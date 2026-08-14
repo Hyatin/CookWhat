@@ -1,0 +1,41 @@
+{
+  "dish": {
+    "id": "mapo_tofu",
+    "cuisine_id": "chinese_sichuan",
+    "names": [
+      {"locale": "zh-CN", "name": "麻婆豆腐", "is_primary": true},
+      {"locale": "en", "name": "Mapo Tofu", "is_primary": true}
+    ]
+  },
+  "variant": {
+    "variant_type": "traditional",
+    "servings": 2,
+    "prep_minutes": 5,
+    "cook_minutes": 10,
+    "difficulty": "NORMAL",
+    "names": []
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "豆腐切小块，放入沸水中焯烫2分钟捞出", "duration_minutes": 3},
+    {"step_number": 2, "instruction": "锅中热油，放入肉末炒散变色", "duration_minutes": 3},
+    {"step_number": 3, "instruction": "加入豆瓣酱炒出红油，放入蒜末和姜末", "duration_minutes": 2},
+    {"step_number": 4, "instruction": "加入适量水煮沸，放入豆腐块轻轻翻动", "duration_minutes": 3},
+    {"step_number": 5, "instruction": "用淀粉水勾芡，撒花椒粉和葱花出锅", "duration_minutes": 2}
+  ],
+  "ingredients": [
+    {"ingredient_id": "tofu", "role": "CORE", "quantity": 400, "unit": "g", "importance": 5, "sort_order": 1, "notes": "嫩豆腐"},
+    {"ingredient_id": "ground_pork", "role": "REQUIRED", "quantity": 100, "unit": "g", "importance": 3, "sort_order": 2},
+    {"ingredient_id": "doubanjiang", "role": "CORE", "quantity": 2, "unit": "tbsp", "importance": 5, "sort_order": 3},
+    {"ingredient_id": "sichuan_peppercorn", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 4, "notes": "碾成粉"},
+    {"ingredient_id": "garlic", "role": "SEASONING", "quantity": 2, "unit": "瓣", "importance": 2, "sort_order": 5},
+    {"ingredient_id": "ginger", "role": "SEASONING", "quantity_text": "少许", "importance": 2, "sort_order": 6},
+    {"ingredient_id": "scallion", "role": "GARNISH", "quantity_text": "适量", "importance": 1, "sort_order": 7},
+    {"ingredient_id": "starch", "role": "SEASONING", "quantity": 1, "unit": "tbsp", "importance": 2, "sort_order": 8},
+    {"ingredient_id": "cooking_oil", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 9},
+    {"ingredient_id": "salt", "role": "SEASONING", "quantity_text": "少许", "importance": 1, "sort_order": 10}
+  ],
+  "equipment": [
+    {"equipment_id": "wok", "relation": "REQUIRED"},
+    {"equipment_id": "saucepan", "relation": "REQUIRED", "requirement_group": "boiling"}
+  ]
+}

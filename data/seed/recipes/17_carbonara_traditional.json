@@ -1,0 +1,40 @@
+{
+  "dish": {
+    "id": "carbonara",
+    "cuisine_id": "italian",
+    "names": [
+      {"locale": "zh-CN", "name": "卡邦尼意面", "is_primary": true},
+      {"locale": "en", "name": "Carbonara", "is_primary": true}
+    ]
+  },
+  "variant": {
+    "variant_type": "traditional",
+    "servings": 2,
+    "prep_minutes": 5,
+    "cook_minutes": 15,
+    "difficulty": "NORMAL",
+    "names": [
+      {"locale": "zh-CN", "name": "传统做法", "is_primary": true},
+      {"locale": "en", "name": "Traditional", "is_primary": true}
+    ]
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "大锅水烧开，加盐，放入意面煮至al dente", "duration_minutes": 10},
+    {"step_number": 2, "instruction": "guanciale切小条，干煎至出油金黄", "duration_minutes": 5},
+    {"step_number": 3, "instruction": "蛋黄加大量parmesan和黑胡椒搅匀", "duration_minutes": 2},
+    {"step_number": 4, "instruction": "意面捞出放入guanciale锅中（关火），快速倒入蛋液翻拌", "duration_minutes": 2},
+    {"step_number": 5, "instruction": "利用余温让蛋液变成 creamy 酱汁，不要炒成蛋块", "tips": "关键：关火操作", "duration_minutes": 1}
+  ],
+  "ingredients": [
+    {"ingredient_id": "spaghetti", "role": "CORE", "quantity": 200, "unit": "g", "importance": 5, "sort_order": 1},
+    {"ingredient_id": "guanciale", "role": "CORE", "quantity": 100, "unit": "g", "importance": 5, "sort_order": 2},
+    {"ingredient_id": "egg", "role": "CORE", "quantity": 3, "unit": "个", "importance": 5, "sort_order": 3, "notes": "只用蛋黄"},
+    {"ingredient_id": "parmesan", "role": "CORE", "quantity": 50, "unit": "g", "importance": 5, "sort_order": 4, "notes": "磨碎"},
+    {"ingredient_id": "black_pepper", "role": "SEASONING", "quantity_text": "大量", "importance": 2, "sort_order": 5},
+    {"ingredient_id": "salt", "role": "SEASONING", "quantity_text": "适量", "importance": 1, "sort_order": 6, "notes": "煮面用"}
+  ],
+  "equipment": [
+    {"equipment_id": "saucepan", "relation": "REQUIRED"},
+    {"equipment_id": "frying_pan", "relation": "REQUIRED"}
+  ]
+}

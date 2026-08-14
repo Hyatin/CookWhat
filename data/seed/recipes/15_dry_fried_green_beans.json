@@ -1,0 +1,37 @@
+{
+  "dish": {
+    "id": "dry_fried_green_beans",
+    "cuisine_id": "chinese_sichuan",
+    "names": [
+      {"locale": "zh-CN", "name": "干煸四季豆", "is_primary": true},
+      {"locale": "en", "name": "Dry-Fried Green Beans", "is_primary": true}
+    ]
+  },
+  "variant": {
+    "variant_type": "traditional",
+    "servings": 2,
+    "prep_minutes": 5,
+    "cook_minutes": 10,
+    "difficulty": "EASY",
+    "names": []
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "四季豆去筋掰段，蒜切末，干辣椒切段", "duration_minutes": 3},
+    {"step_number": 2, "instruction": "锅中多放油，放入四季豆煸炒至表皮起皱", "duration_minutes": 5},
+    {"step_number": 3, "instruction": "捞出四季豆，锅中留底油", "duration_minutes": 1},
+    {"step_number": 4, "instruction": "放入干辣椒、蒜末爆香", "duration_minutes": 1},
+    {"step_number": 5, "instruction": "倒回四季豆，加盐和少许生抽翻炒均匀", "duration_minutes": 2}
+  ],
+  "ingredients": [
+    {"ingredient_id": "green_bean", "role": "CORE", "quantity": 300, "unit": "g", "importance": 5, "sort_order": 1},
+    {"ingredient_id": "dried_chili", "role": "SEASONING", "quantity": 4, "unit": "个", "importance": 2, "sort_order": 2},
+    {"ingredient_id": "garlic", "role": "SEASONING", "quantity": 3, "unit": "瓣", "importance": 2, "sort_order": 3},
+    {"ingredient_id": "light_soy_sauce", "role": "SEASONING", "quantity": 1, "unit": "tbsp", "importance": 1, "sort_order": 4},
+    {"ingredient_id": "salt", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 5},
+    {"ingredient_id": "cooking_oil", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 6}
+  ],
+  "equipment": [
+    {"equipment_id": "wok", "relation": "REQUIRED"},
+    {"equipment_id": "food_processor", "relation": "PREFERRED"}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "dish": {
+    "id": "potato_beef_stew",
+    "cuisine_id": "chinese_home",
+    "names": [
+      {"locale": "zh-CN", "name": "土豆炖牛肉", "is_primary": true},
+      {"locale": "en", "name": "Potato Beef Stew", "is_primary": true}
+    ]
+  },
+  "variant": {
+    "variant_type": "home_style",
+    "servings": 3,
+    "prep_minutes": 15,
+    "cook_minutes": 60,
+    "active_minutes": 15,
+    "difficulty": "NORMAL",
+    "names": []
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "牛肉切块，冷水入锅焯水去血沫", "duration_minutes": 8},
+    {"step_number": 2, "instruction": "土豆、胡萝卜切滚刀块", "duration_minutes": 5},
+    {"step_number": 3, "instruction": "锅中热油，放入姜片、八角爆香", "duration_minutes": 2},
+    {"step_number": 4, "instruction": "放入牛肉翻炒，加入生抽、老抽、料酒", "duration_minutes": 5},
+    {"step_number": 5, "instruction": "加入热水没过牛肉，大火煮开转小火炖40分钟", "duration_minutes": 40},
+    {"step_number": 6, "instruction": "加入土豆和胡萝卜，继续炖15分钟至软烂", "duration_minutes": 15},
+    {"step_number": 7, "instruction": "加盐调味，大火收汁", "duration_minutes": 5}
+  ],
+  "ingredients": [
+    {"ingredient_id": "beef", "role": "CORE", "quantity": 500, "unit": "g", "importance": 5, "sort_order": 1, "notes": "切块"},
+    {"ingredient_id": "potato", "role": "REQUIRED", "quantity": 2, "unit": "个", "importance": 3, "sort_order": 2},
+    {"ingredient_id": "carrot", "role": "OPTIONAL", "quantity": 1, "unit": "根", "importance": 1, "sort_order": 3},
+    {"ingredient_id": "onion", "role": "OPTIONAL", "quantity": 1, "unit": "个", "importance": 1, "sort_order": 4},
+    {"ingredient_id": "ginger", "role": "SEASONING", "quantity": 3, "unit": "片", "importance": 2, "sort_order": 5},
+    {"ingredient_id": "star_anise", "role": "SEASONING", "quantity": 2, "unit": "个", "importance": 2, "sort_order": 6},
+    {"ingredient_id": "light_soy_sauce", "role": "SEASONING", "quantity": 2, "unit": "tbsp", "importance": 2, "sort_order": 7},
+    {"ingredient_id": "dark_soy_sauce", "role": "SEASONING", "quantity": 1, "unit": "tbsp", "importance": 2, "sort_order": 8},
+    {"ingredient_id": "cooking_wine", "role": "SEASONING", "quantity": 2, "unit": "tbsp", "importance": 2, "sort_order": 9},
+    {"ingredient_id": "salt", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 10},
+    {"ingredient_id": "cooking_oil", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 11}
+  ],
+  "equipment": [
+    {"equipment_id": "pot", "relation": "REQUIRED", "requirement_group": "stewing"},
+    {"equipment_id": "pressure_cooker", "relation": "REQUIRED", "requirement_group": "stewing"}
+  ]
+}

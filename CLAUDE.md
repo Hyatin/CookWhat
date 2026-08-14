@@ -1,0 +1,1439 @@
+# CLAUDE.md ¡ª CookWhat
+
+## 1. Project Overview
+
+**CookWhat** is a local-first web application that helps users decide what they can cook from ingredients they currently have.
+
+The primary user flow is:
+
+1. Take or upload one or more photos of available ingredients.
+2. Detect candidate ingredients locally.
+3. Let the user confirm, remove, modify, or manually add ingredients.
+4. Combine the current-session ingredients with the user's saved staple ingredients and seasoning/equipment settings.
+5. Recommend recipes in two primary groups:
+
+   * **Can cook now**
+   * **Can cook after adding a small number of ingredients**
+6. Let the user filter or rank results by cooking difficulty, cooking time, seasoning complexity, equipment availability, dietary preferences, etc.
+
+The recipe collection should be:
+
+* **Chinese cuisine first and deepest**
+* supplemented by common dishes from around the world
+* designed to eventually contain thousands or tens of thousands of recipes
+* easy to expand entirely through backend data ingestion without requiring frontend changes
+
+The intended production environment is a **Raspberry Pi 5**.
+
+The final public entry point is expected to be:
+
+```text
+https://hyatin.com/cook
+```
+
+However, CookWhat must remain an **independent project and service**. It should not be tightly coupled to the source tree of the main personal website.
+
+---
+
+# 2. Core Product Principles
+
+## 2.1 Local-first and zero-token runtime
+
+Normal user requests must not depend on paid LLM APIs or token-based AI services.
+
+The production request path should not require:
+
+* OpenAI API
+* Anthropic API
+* Gemini API
+* other paid generative AI APIs
+* any service that creates a recurring per-request token cost
+
+AI/LLMs may be used **offline during development or data preparation**, for example:
+
+* normalizing imported recipes
+* extracting structured data
+* generating candidate ingredient mappings
+* detecting likely duplicates
+* assisting with translation
+* assisting with classification
+
+Any AI-generated or AI-normalized data must be converted into persistent structured data before production use.
+
+Runtime goal:
+
+```text
+User request
+¡ú local backend
+¡ú local recipe database
+¡ú local recommendation engine
+¡ú local vision inference
+¡ú response
+```
+
+No token consumption should be required.
+
+---
+
+## 2.2 User interaction is part of the recognition system
+
+Computer vision output must never be treated as infallible.
+
+The intended interaction is:
+
+```text
+photo
+¡ú detection
+¡ú candidate ingredients
+¡ú user confirmation / correction
+¡ú recommendation
+```
+
+Users must always be able to:
+
+* remove an incorrectly detected ingredient
+* change a detected ingredient
+* manually add an ingredient
+* upload another image and merge the results
+* continue without image recognition by entering ingredients manually
+
+If confidence is low, prefer asking the user to choose between a few reasonable candidates rather than pretending the result is certain.
+
+Example:
+
+```text
+This looks like:
+
+[ Beef ]
+[ Pork ]
+[ Other ]
+```
+
+Image recognition must not become a hard dependency that blocks the rest of the application.
+
+---
+
+# 3. Persistence Model
+
+CookWhat is **not intended to be a detailed household inventory management system**.
+
+Do not turn the project into a system that requires users to continuously maintain exact pantry inventory.
+
+## 3.1 Data that may be stored persistently for logged-in users
+
+Stable or semi-stable user settings may be saved:
+
+* staple ingredients
+* seasoning profile
+* custom seasoning availability
+* kitchen equipment
+* default number of servings
+* cooking difficulty preference
+* cooking-time preference
+* dietary preferences
+* dietary exclusions
+* other long-term user preferences
+
+Examples of staple ingredients:
+
+```text
+rice
+eggs
+flour
+pasta
+cooking oil
+```
+
+These represent things the user usually has, not guaranteed real-time stock.
+
+The user must be able to temporarily exclude a saved staple from the current cooking session without necessarily removing it from their saved defaults.
+
+Example:
+
+```text
+Eggs ¡ª saved staple
+
+[Exclude for this session]
+```
+
+---
+
+## 3.2 Data that should NOT normally be stored persistently
+
+Ingredients detected from today's photos should normally remain part of the **current cooking session only**.
+
+Example:
+
+```text
+tomato
+beef
+potato
+bok choy
+```
+
+Do not build permanent inventory history around this by default.
+
+Avoid unnecessary features such as:
+
+* exact stock decrement
+* automatic consumption tracking
+* inferred expiry dates
+* household inventory reconciliation
+* detailed food-history tracking
+
+unless explicitly added as a future product requirement.
+
+---
+
+## 3.3 Uploaded photos
+
+Uploaded ingredient photos should not be treated as long-term user data.
+
+The preferred model is:
+
+```text
+upload
+¡ú temporary processing
+¡ú recognition
+¡ú discard
+```
+
+The application should retain structured detection results for the current session, not indefinitely retain the original user photo.
+
+Future opt-in datasets for model improvement must be explicitly separated from normal application behavior.
+
+---
+
+# 4. Authentication
+
+CookWhat is currently the first feature on the personal website that requires user accounts.
+
+Authentication should therefore be designed as a reusable `hyatin.com` capability even if its first consumer is CookWhat.
+
+Do not tightly couple authentication logic to recipe-specific domain code.
+
+Anonymous users should still be able to use the primary workflow:
+
+```text
+upload / enter ingredients
+¡ú edit ingredients
+¡ú configure filters
+¡ú receive recipe recommendations
+```
+
+Login is primarily needed to persist:
+
+* staple ingredients
+* seasoning settings
+* equipment
+* user preferences
+* possibly future favorites/history
+
+Do not force registration before the user can try the core functionality.
+
+For browser authentication, prefer:
+
+```text
+server-side session
++
+Secure HttpOnly cookie
+```
+
+over JWT stored in localStorage.
+
+Password storage must use a modern secure password hashing algorithm such as Argon2id.
+
+Production authentication must eventually include appropriate:
+
+* HTTPS
+* rate limiting
+* secure cookies
+* CSRF protection where relevant
+* input validation
+* upload validation
+* brute-force protection
+
+Do not prematurely overbuild the account system during early milestones.
+
+---
+
+# 5. Recipe Recommendation Model
+
+CookWhat has two primary recommendation groups.
+
+## 5.1 Can Cook Now
+
+A recipe belongs here when all essential requirements are satisfied through:
+
+* current-session ingredients
+* manually entered ingredients
+* saved staple ingredients
+* seasoning profile
+* accepted substitutions
+* available required equipment
+
+Optional ingredients and garnish must not prevent a recipe from entering this group.
+
+A recipe may still belong here if a reasonable substitution is used.
+
+Example:
+
+```text
+Guanciale unavailable
+Pancetta available
+¡ú acceptable substitution
+¡ú recipe may still be "Can Cook Now"
+```
+
+The UI should indicate substitutions when relevant.
+
+---
+
+## 5.2 Add a Few Ingredients
+
+Recipes that are close to being possible should appear here.
+
+Do not rank only by number of missing ingredients.
+
+Consider:
+
+* number of missing essential ingredients
+* importance/weight of missing ingredients
+* whether substitutes exist
+* seasoning requirements
+* equipment requirements
+* overall recipe match
+* user preferences
+
+For example, missing coriander should generally be considered less significant than missing chicken breast.
+
+The recommendation engine should distinguish:
+
+```text
+missing_count
+```
+
+from:
+
+```text
+missing_weight
+```
+
+---
+
+# 6. Recommendation vs Availability
+
+Keep these concepts separate.
+
+## Availability
+
+Determines whether the recipe can technically be made.
+
+Examples:
+
+* core ingredients present
+* required ingredients present
+* required equipment available
+* seasoning conditions satisfied
+* valid substitutions available
+
+## Preference / Ranking
+
+Determines how strongly the recipe should be recommended.
+
+Examples:
+
+* fewer seasonings preferred
+* easier cooking preferred
+* shorter cooking time preferred
+* user prefers certain cuisines
+* high ingredient utilization
+* fewer missing ingredients
+
+A recipe that is technically possible should not automatically disappear just because it is not the user's ideal preference.
+
+Preference should primarily affect ranking unless the setting is explicitly defined as a hard constraint.
+
+---
+
+# 7. Seasoning Profiles
+
+Support seasoning availability as a first-class concept.
+
+Suggested profiles:
+
+```text
+BASIC
+WELL_STOCKED
+MINIMAL
+CUSTOM
+```
+
+Possible semantics:
+
+## BASIC
+
+Assume only very basic seasonings such as:
+
+* salt
+* sugar
+* common cooking oil
+* black pepper
+
+## WELL_STOCKED
+
+Assume a broader common household seasoning collection.
+
+For Chinese-oriented users this may include configurable items such as:
+
+* light soy sauce
+* dark soy sauce
+* vinegar
+* cooking wine
+* starch
+* garlic
+* ginger
+* chili
+* sesame oil
+
+Do not hardcode one cultural pantry as universally correct.
+
+## MINIMAL
+
+This is mainly a ranking preference.
+
+Prefer recipes requiring fewer seasonings and simpler seasoning combinations.
+
+Do not automatically declare complex-seasoning recipes impossible if the required seasonings are otherwise available.
+
+## CUSTOM
+
+Allow the user to specify exactly which seasonings are normally available.
+
+---
+
+# 8. Cooking Difficulty
+
+Do not define cooking difficulty only by step count.
+
+Difficulty may eventually consider:
+
+* number of active steps
+* active cooking time
+* preparation complexity
+* timing sensitivity
+* heat-control sensitivity
+* number of simultaneous operations
+* required techniques
+* marinades
+* fermentation
+* frying
+* baking
+* dough handling
+* sauce preparation
+* special equipment
+
+Public-facing difficulty may be represented as:
+
+```text
+EASY
+NORMAL
+ADVANCED
+```
+
+Internally preserve enough structured information that difficulty scoring can evolve later.
+
+---
+
+# 9. Ingredient Ontology
+
+Ingredients must not be represented only as arbitrary display strings.
+
+Use canonical ingredient IDs.
+
+Example:
+
+```text
+ingredient_id = tomato
+```
+
+Localized names and aliases are separate data.
+
+Example:
+
+```text
+tomato
+
+zh-CN:
+- ·¬ÇÑ
+- Î÷ºìÊÁ
+
+en:
+- tomato
+
+nl:
+- tomaat
+```
+
+Support ingredient hierarchy and relationships.
+
+Example:
+
+```text
+cheese
+©À©¤©¤ mozzarella
+©À©¤©¤ parmesan
+©À©¤©¤ cheddar
+©¸©¤©¤ gouda
+```
+
+Example:
+
+```text
+soy_sauce
+©À©¤©¤ light_soy_sauce
+©À©¤©¤ dark_soy_sauce
+©¸©¤©¤ japanese_soy_sauce
+```
+
+The ontology should support determining when:
+
+* a parent category satisfies a broad recipe requirement
+* a specific subtype is required
+* one ingredient is related but not interchangeable
+* two ingredients are valid substitutes
+
+Do not use localized ingredient names as database primary identifiers.
+
+---
+
+# 10. Ingredient Substitution
+
+Substitution must be modeled independently from recipe text.
+
+Do not reduce substitution to a simple boolean relationship.
+
+Support quality levels such as:
+
+```text
+EQUIVALENT
+GOOD
+ACCEPTABLE
+CHANGES_RECIPE
+```
+
+Potential substitution information includes:
+
+```text
+from_ingredient
+to_ingredient
+quality
+ratio
+context
+flavor_change
+notes
+```
+
+Examples:
+
+```text
+shallot ¡ú onion
+GOOD
+```
+
+```text
+guanciale ¡ú pancetta
+GOOD
+```
+
+```text
+parmesan ¡ú gouda
+ACCEPTABLE / CHANGES_RECIPE
+```
+
+Do not use substitution logic to incorrectly claim that entirely different dishes are the same recipe.
+
+Example:
+
+```text
+beef ¡ú tofu
+```
+
+may often represent a different dish variant rather than a simple substitution.
+
+---
+
+# 11. Recipe Ingredient Roles
+
+Recipe ingredients should support at least these roles:
+
+```text
+CORE
+REQUIRED
+SEASONING
+OPTIONAL
+GARNISH
+```
+
+Semantics:
+
+## CORE
+
+Defines the identity of the dish.
+
+Missing a core ingredient normally means the dish cannot be considered directly available unless a recognized variant/substitution exists.
+
+## REQUIRED
+
+Needed to execute the recipe but does not necessarily define the dish identity.
+
+## SEASONING
+
+Flavoring, sauces, spices, aromatics, etc.
+
+May interact with the user's seasoning profile.
+
+## OPTIONAL
+
+Can be omitted without preventing the recipe from being made.
+
+## GARNISH
+
+Primarily presentation or finishing.
+
+Must not normally affect availability.
+
+---
+
+# 12. Dish vs Recipe Variant
+
+Do not treat every external recipe record as a separate user-facing dish.
+
+Use a two-level model:
+
+```text
+Dish
+©¸©¤©¤ RecipeVariant
+```
+
+Example:
+
+```text
+Yu Xiang Rou Si
+©À©¤©¤ traditional
+©À©¤©¤ home_style
+©¸©¤©¤ simplified
+```
+
+Example:
+
+```text
+Carbonara
+©À©¤©¤ traditional
+©¸©¤©¤ easy_home_version
+```
+
+The recommendation engine should generally recommend the **Dish**, then select or show an appropriate recipe variant.
+
+This avoids duplicate results such as:
+
+```text
+ÓãÏãÈâË¿
+ÓãÏãÈâË¿
+ÓãÏãÈâË¿
+ÓãÏãÈâË¿
+```
+
+after importing multiple recipe sources.
+
+---
+
+# 13. Cuisine Model
+
+Chinese cuisine is the primary coverage target.
+
+Do not model all Chinese food simply as:
+
+```text
+Chinese
+```
+
+Support hierarchical or regional categorization such as:
+
+```text
+Chinese
+©À©¤©¤ Sichuan
+©À©¤©¤ Shandong
+©À©¤©¤ Cantonese
+©À©¤©¤ Jiangsu
+©À©¤©¤ Zhejiang
+©À©¤©¤ Fujian
+©À©¤©¤ Hunan
+©À©¤©¤ Anhui
+©À©¤©¤ Northeastern
+©À©¤©¤ Northwestern
+©À©¤©¤ Yunnan
+©À©¤©¤ Guizhou
+©À©¤©¤ Xinjiang
+©À©¤©¤ Home-style
+©¸©¤©¤ ...
+```
+
+International cuisine should also support regional/substyle information where useful.
+
+The UI does not need to expose the full taxonomy initially, but the backend schema must allow it.
+
+---
+
+# 14. Recipe Data Strategy
+
+CookWhat should maintain its own canonical internal recipe database.
+
+External data sources are inputs, not runtime dependencies.
+
+The required ingestion architecture is:
+
+```text
+External Source
+¡ú Importer
+¡ú Raw / Staging
+¡ú Parsing
+¡ú Normalization
+¡ú Ingredient Mapping
+¡ú Dish Matching / Deduplication
+¡ú Validation
+¡ú Publish
+¡ú Canonical Recipe Database
+```
+
+External schemas must not leak into the main application domain model.
+
+Each source should have a dedicated importer when practical.
+
+Example:
+
+```text
+backend/app/importers/
+©À©¤©¤ howtocook.py
+©À©¤©¤ wikibooks.py
+©À©¤©¤ open_recipes.py
+©À©¤©¤ manual_json.py
+©¸©¤©¤ ...
+```
+
+Adding a new recipe source should primarily require backend ingestion work, not frontend changes.
+
+---
+
+# 15. Recipe Source and Licensing
+
+Every imported recipe should retain provenance information.
+
+At minimum preserve:
+
+```text
+source
+source_recipe_id
+source_url
+license
+attribution
+imported_at
+```
+
+Do not assume that publicly accessible recipes are automatically free to republish.
+
+Do not scrape and republish copyrighted recipe descriptions, instructions, or photographs without appropriate rights.
+
+The ingestion system must make it possible to distinguish recipes/data by licensing requirements.
+
+Images require particularly careful provenance handling.
+
+---
+
+# 16. Canonical Recipe Structure
+
+The long-term schema should support concepts equivalent to:
+
+```text
+Dish
+RecipeVariant
+RecipeIngredient
+RecipeStep
+Ingredient
+IngredientName
+IngredientAlias
+IngredientRelation
+IngredientSubstitution
+Cuisine
+Equipment
+RecipeEquipment
+RecipeTag
+RecipeSource
+```
+
+A `RecipeVariant` should be able to represent:
+
+```text
+dish_id
+name
+variant_type
+servings
+
+prep_minutes
+cook_minutes
+active_minutes
+
+difficulty
+seasoning_complexity
+
+source_id
+license
+status
+```
+
+A `RecipeIngredient` should support:
+
+```text
+recipe_id
+ingredient_id
+
+role
+
+quantity
+unit
+
+optional
+importance
+
+notes
+```
+
+Exact implementation details may evolve during M0, but preserve these domain concepts unless a clearly better model is demonstrated.
+
+---
+
+# 17. Equipment
+
+Kitchen equipment should be normalized.
+
+Examples:
+
+```text
+wok
+frying_pan
+saucepan
+oven
+air_fryer
+microwave
+steamer
+pressure_cooker
+blender
+food_processor
+```
+
+Recipes may specify equipment relationships such as:
+
+```text
+REQUIRED
+PREFERRED
+ALTERNATIVE
+```
+
+Example:
+
+```text
+air_fryer ¡ú PREFERRED
+oven ¡ú ALTERNATIVE
+```
+
+Do not unnecessarily exclude recipes when an acceptable equipment alternative exists.
+
+---
+
+# 18. Quantity Handling
+
+Ingredient quantities should be stored where available.
+
+However, exact quantities should **not initially be a strict requirement for recipe availability**.
+
+Image recognition cannot reliably infer precise food quantities.
+
+Example:
+
+```text
+user has: 2 eggs
+recipe says: 3 eggs
+```
+
+The system may indicate:
+
+```text
+Quantity may be insufficient
+```
+
+rather than automatically declaring the recipe impossible.
+
+Keep quantity logic extensible for future improvements.
+
+---
+
+# 19. Vision Architecture
+
+Vision is not part of M0, but the architecture must leave a clean boundary for it.
+
+Target design:
+
+```text
+Photo
+¡ú Open-vocabulary / broad detector
+¡ú candidate regions
+¡ú optional second-stage classification
+¡ú Ingredient Ontology normalization
+¡ú confidence handling
+¡ú user confirmation
+```
+
+Candidate technologies may include open-vocabulary detection models and lightweight image-text classifiers.
+
+Production inference should preferably converge on a portable local runtime such as:
+
+```text
+ONNX Runtime
+```
+
+when practical.
+
+The exact model must be chosen through Raspberry Pi 5 benchmarking rather than desktop/GPU benchmark claims.
+
+Important metrics:
+
+* real Raspberry Pi 5 latency
+* memory usage
+* accuracy on real food photos
+* multi-object detection quality
+* CPU load
+* model size
+
+Do not buy or require an AI accelerator before CPU performance is measured.
+
+Vision implementation must be replaceable behind a stable interface.
+
+Example conceptual API:
+
+```python
+recognizer.detect(image)
+```
+
+The recommendation engine must not depend directly on a specific vision model.
+
+---
+
+# 20. Raspberry Pi Constraints
+
+The production target is Raspberry Pi 5.
+
+Design accordingly:
+
+* avoid unnecessary heavyweight infrastructure
+* avoid microservices unless justified
+* avoid always-running large LLMs
+* prefer efficient inference
+* keep memory footprint reasonable
+* bound image upload size
+* bound image resolution before inference
+* limit concurrent inference
+* protect public endpoints from abuse
+* ensure database operations remain lightweight
+
+SQLite is acceptable and preferred initially unless a concrete limitation is demonstrated.
+
+Do not introduce PostgreSQL, Redis, message queues, Kubernetes, etc. without a real demonstrated need.
+
+---
+
+# 21. Technology Direction
+
+Preferred initial backend stack:
+
+```text
+Python
+FastAPI
+SQLite
+SQLAlchemy or equivalent lightweight ORM/data layer
+Pydantic
+pytest
+```
+
+Vision will be added later.
+
+Frontend technology should remain lightweight and should not be chosen during M0 unless necessary.
+
+Avoid unnecessary infrastructure.
+
+Prefer:
+
+```text
+simple
+testable
+replaceable
+well-separated
+```
+
+over architecturally fashionable complexity.
+
+---
+
+# 22. Project Structure
+
+The repository is expected to evolve roughly toward:
+
+```text
+CookWhat/
+©À©¤©¤ CLAUDE.md
+©À©¤©¤ README.md
+©À©¤©¤ .gitignore
+©¦
+©À©¤©¤ backend/
+©¦   ©¸©¤©¤ app/
+©¦       ©À©¤©¤ domain/
+©¦       ©À©¤©¤ recommendation/
+©¦       ©À©¤©¤ database/
+©¦       ©À©¤©¤ importers/
+©¦       ©À©¤©¤ vision/
+©¦       ©¸©¤©¤ auth/
+©¦
+©À©¤©¤ frontend/
+©¦
+©À©¤©¤ data/
+©¦   ©À©¤©¤ raw/
+©¦   ©À©¤©¤ staging/
+©¦   ©¸©¤©¤ seed/
+©¦
+©À©¤©¤ models/
+©À©¤©¤ scripts/
+©À©¤©¤ tests/
+©¸©¤©¤ docs/
+```
+
+Do not create large numbers of speculative empty files merely to match this tree.
+
+Create modules when they become necessary.
+
+---
+
+# 23. Development Philosophy
+
+## Prefer domain correctness over UI polish early
+
+Before building a production UI, prove that:
+
+```text
+ingredients
+¡ú recipe availability
+¡ú missing ingredients
+¡ú substitutions
+¡ú ranking
+```
+
+works correctly.
+
+## Prefer deterministic recommendation first
+
+Do not implement ML-based recommendation during early milestones.
+
+The initial recommendation engine should be explainable and deterministic.
+
+Example ranking signals:
+
+```text
+availability
+missing ingredient weight
+substitution quality
+seasoning complexity
+cooking difficulty
+cooking time
+equipment match
+ingredient utilization
+```
+
+The system should be able to explain why a recipe is recommended.
+
+Example:
+
+```text
+All essential ingredients available
+20 minutes
+Easy
+Only 3 seasonings
+```
+
+## Avoid premature optimization
+
+Measure before adding complexity.
+
+## Avoid feature creep
+
+Do not add functionality outside the current milestone simply because it would be useful later.
+
+Future-friendly architecture is encouraged.
+
+Premature implementation is not.
+
+---
+
+# 24. Current Milestone ¡ª M0
+
+## M0 Goal
+
+Build and validate the **data model and recommendation engine foundation**.
+
+M0 is intentionally backend-only.
+
+### M0 must include
+
+1. Schema v1.
+2. Ingredient Ontology v1.
+3. Approximately 20¨C30 realistic test recipes.
+4. Chinese dishes should form the majority.
+5. Include several international recipes to verify that the model is cuisine-agnostic.
+6. Ingredient roles:
+
+   * CORE
+   * REQUIRED
+   * SEASONING
+   * OPTIONAL
+   * GARNISH
+7. Basic substitution relationships.
+8. Basic equipment requirements.
+9. Seasoning profiles.
+10. Deterministic recommendation engine.
+11. `Can Cook Now` classification.
+12. `Add a Few Ingredients` classification.
+13. Ranking by:
+
+    * missing ingredient importance
+    * seasoning complexity
+    * difficulty
+    * time
+    * equipment
+14. Unit tests covering the core recommendation rules.
+15. Seed data that is easy to inspect and modify.
+
+---
+
+# 25. M0 Must NOT Include
+
+Unless required purely to validate the domain architecture, do **not** implement:
+
+* production frontend
+* image recognition
+* user registration
+* login
+* password reset
+* public deployment
+* reverse proxy
+* full recipe scraping
+* thousands of imported recipes
+* recommendation ML
+* LLM runtime
+* mobile app
+* detailed inventory management
+* expiry tracking
+* shopping-list product integrations
+* social features
+
+Do not silently expand M0.
+
+---
+
+# 26. M0 Test Scenarios
+
+The recommendation engine should be tested against scenarios such as:
+
+## Scenario A ¡ª exact availability
+
+User has:
+
+```text
+tomato
+egg
+```
+
+and appropriate basic seasonings.
+
+Tomato scrambled eggs should appear in:
+
+```text
+Can Cook Now
+```
+
+---
+
+## Scenario B ¡ª missing one important ingredient
+
+User has:
+
+```text
+beef
+potato
+onion
+```
+
+A curry recipe requiring curry roux should appear under:
+
+```text
+Add a Few Ingredients
+```
+
+with:
+
+```text
+missing:
+- curry_roux
+```
+
+---
+
+## Scenario C ¡ª optional garnish missing
+
+User has everything except chopped scallion.
+
+The recipe must remain:
+
+```text
+Can Cook Now
+```
+
+if scallion is only `GARNISH` or `OPTIONAL`.
+
+---
+
+## Scenario D ¡ª substitution
+
+Recipe requires:
+
+```text
+guanciale
+```
+
+User has:
+
+```text
+pancetta
+```
+
+If the substitution is configured as acceptable/good, the recipe may remain:
+
+```text
+Can Cook Now
+```
+
+with substitution metadata included in the result.
+
+---
+
+## Scenario E ¡ª seasoning profile
+
+User selects:
+
+```text
+WELL_STOCKED
+```
+
+Common configured seasonings should not incorrectly move recipes into the missing-ingredient group.
+
+---
+
+## Scenario F ¡ª minimal seasoning preference
+
+Two technically available recipes exist.
+
+Recipe A:
+
+```text
+4 seasonings
+```
+
+Recipe B:
+
+```text
+10 seasonings
+```
+
+When `MINIMAL` seasoning preference is selected, Recipe A should rank higher without necessarily removing Recipe B.
+
+---
+
+## Scenario G ¡ª equipment
+
+Recipe requires an oven.
+
+User has no oven and no valid alternative.
+
+It must not be classified as directly cookable.
+
+If an air-fryer alternative is explicitly supported and the user owns one, availability may be restored.
+
+---
+
+# 27. Expected Milestone Sequence
+
+Current intended sequence:
+
+```text
+M0 ¡ª Domain schema + ontology + recommendation engine
+
+M1 ¡ª Recipe ingestion pipeline and larger recipe database
+
+M2 ¡ª Local ingredient vision recognition
+
+M3 ¡ª Web user interface and interactive cooking session
+
+M4 ¡ª Authentication and persistent user settings
+
+M5 ¡ª Raspberry Pi production deployment and hyatin.com/cook integration
+```
+
+Milestones may be adjusted when evidence requires it, but changes should be deliberate.
+
+---
+
+# 28. Future M1 Direction
+
+M1 should establish a scalable ingestion pipeline.
+
+Target flow:
+
+```text
+source
+¡ú importer
+¡ú raw
+¡ú staging
+¡ú normalize
+¡ú ingredient mapping
+¡ú dish deduplication
+¡ú validation
+¡ú publish
+```
+
+Chinese recipes should be prioritized.
+
+The database must eventually support broad global coverage without schema changes.
+
+External data must preserve source/license metadata.
+
+---
+
+# 29. Future Web Experience
+
+The eventual interaction should remain simple even if the backend is sophisticated.
+
+Expected main flow:
+
+```text
+Take/upload photo
+        ¡ý
+Confirm ingredients
+        ¡ý
+Adjust filters
+        ¡ý
+See recommendations
+```
+
+Primary recommendation sections:
+
+```text
+? Can Cook Now
+
+?? Add a Few Ingredients
+```
+
+Useful filters/preferences may include:
+
+```text
+Seasonings
+- well stocked
+- basic
+- use fewer seasonings
+- custom
+
+Difficulty
+- easy
+- normal
+- any
+
+Cooking time
+- ¡Ü15 min
+- ¡Ü30 min
+- ¡Ü60 min
+- unlimited
+
+Equipment
+
+Dietary restrictions
+
+Cuisine
+```
+
+Do not overwhelm the initial interface with every possible filter.
+
+---
+
+# 30. Coding Rules for Claude
+
+Before making significant changes:
+
+1. Read this `CLAUDE.md`.
+2. Inspect the existing repository.
+3. Understand the current milestone.
+4. Avoid implementing future milestones prematurely.
+5. Prefer modifying the existing architecture over creating duplicate systems.
+6. Keep domain logic independent from HTTP/API concerns.
+7. Keep recommendation logic independently testable.
+8. Keep external recipe schemas isolated inside importers/staging.
+9. Use canonical IDs rather than display names for domain relationships.
+10. Add or update tests when changing recommendation semantics.
+
+When a design decision conflicts with this file:
+
+* do not silently ignore the conflict
+* explain the conflict
+* propose the smallest justified change
+* update documentation if the architectural decision is intentionally changed
+
+---
+
+# 31. Definition of Success
+
+CookWhat should eventually allow a user to:
+
+> Photograph or enter ingredients, correct the detected list, combine them with saved staple ingredients and kitchen settings, then receive explainable recommendations for both recipes that can be cooked immediately and recipes that become possible after adding a small number of ingredients.
+
+The system should:
+
+* prioritize Chinese cuisine coverage
+* include common global cuisine
+* remain easy to expand through backend data ingestion
+* run on Raspberry Pi 5
+* avoid ongoing token/API costs
+* preserve user control over AI recognition
+* avoid unnecessary persistent tracking
+* remain modular enough to integrate into `hyatin.com/cook` without merging the CookWhat codebase into the main website repository
+
+---
+
+# 32. Immediate Instruction to Claude
+
+The current task is **M0 only**.
+
+Before writing substantial implementation code:
+
+1. Inspect the repository.
+2. Read this entire file.
+3. Propose the concrete M0 implementation plan.
+4. Define the proposed Schema v1 and major enums.
+5. Identify any ambiguities or risks in the domain model.
+6. Verify that the design supports the M0 test scenarios.
+7. Then implement M0 incrementally with tests.
+
+Do not begin work on Vision, Auth, the production frontend, or deployment during M0 unless explicitly instructed.

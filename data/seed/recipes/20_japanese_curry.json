@@ -1,0 +1,41 @@
+{
+  "dish": {
+    "id": "japanese_curry",
+    "cuisine_id": "japanese",
+    "names": [
+      {"locale": "zh-CN", "name": "日式咖喱", "is_primary": true},
+      {"locale": "en", "name": "Japanese Curry", "is_primary": true}
+    ]
+  },
+  "variant": {
+    "variant_type": "home_style",
+    "servings": 3,
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "difficulty": "EASY",
+    "names": []
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "土豆、胡萝卜、洋葱切块", "duration_minutes": 5},
+    {"step_number": 2, "instruction": "鸡肉切块（可选）", "duration_minutes": 3},
+    {"step_number": 3, "instruction": "锅中热油，炒香洋葱", "duration_minutes": 3},
+    {"step_number": 4, "instruction": "加入鸡肉和蔬菜翻炒", "duration_minutes": 5},
+    {"step_number": 5, "instruction": "加水没过食材，大火煮开转小火炖15分钟", "duration_minutes": 15},
+    {"step_number": 6, "instruction": "关火，放入咖喱块搅拌至融化", "duration_minutes": 2},
+    {"step_number": 7, "instruction": "小火煮至浓稠，配米饭食用", "duration_minutes": 5}
+  ],
+  "ingredients": [
+    {"ingredient_id": "potato_curry_roux", "role": "CORE", "quantity": 100, "unit": "g", "importance": 5, "sort_order": 1, "notes": "咖喱块"},
+    {"ingredient_id": "potato", "role": "REQUIRED", "quantity": 2, "unit": "个", "importance": 3, "sort_order": 2},
+    {"ingredient_id": "carrot", "role": "REQUIRED", "quantity": 1, "unit": "根", "importance": 3, "sort_order": 3},
+    {"ingredient_id": "onion", "role": "REQUIRED", "quantity": 1, "unit": "个", "importance": 3, "sort_order": 4},
+    {"ingredient_id": "chicken", "role": "OPTIONAL", "quantity": 200, "unit": "g", "importance": 2, "sort_order": 5, "notes": "可不加"},
+    {"ingredient_id": "rice", "role": "REQUIRED", "quantity": 2, "unit": "碗", "importance": 3, "sort_order": 6, "notes": "配饭用"},
+    {"ingredient_id": "cooking_oil", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 7},
+    {"ingredient_id": "salt", "role": "SEASONING", "quantity_text": "少许", "importance": 1, "sort_order": 8}
+  ],
+  "equipment": [
+    {"equipment_id": "pot", "relation": "REQUIRED", "requirement_group": "cooking"},
+    {"equipment_id": "saucepan", "relation": "REQUIRED", "requirement_group": "cooking"}
+  ]
+}

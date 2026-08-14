@@ -1,0 +1,36 @@
+{
+  "dish": {
+    "id": "scallion_oil_noodles",
+    "cuisine_id": "chinese_home",
+    "names": [
+      {"locale": "zh-CN", "name": "葱油拌面", "is_primary": true},
+      {"locale": "en", "name": "Scallion Oil Noodles", "is_primary": true}
+    ]
+  },
+  "variant": {
+    "variant_type": "home_style",
+    "servings": 1,
+    "prep_minutes": 5,
+    "cook_minutes": 10,
+    "difficulty": "EASY",
+    "names": []
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "面条煮熟捞出过凉水沥干", "duration_minutes": 5},
+    {"step_number": 2, "instruction": "锅中多放油，小火慢炸葱段至焦黄酥脆", "duration_minutes": 5},
+    {"step_number": 3, "instruction": "葱油中加入生抽、老抽、糖调成酱汁", "duration_minutes": 1},
+    {"step_number": 4, "instruction": "将酱汁浇在面条上拌匀，撒上炸葱碎", "duration_minutes": 2}
+  ],
+  "ingredients": [
+    {"ingredient_id": "noodles", "role": "CORE", "quantity": 150, "unit": "g", "importance": 5, "sort_order": 1},
+    {"ingredient_id": "scallion", "role": "CORE", "quantity": 4, "unit": "根", "importance": 5, "sort_order": 2, "notes": "切段"},
+    {"ingredient_id": "light_soy_sauce", "role": "SEASONING", "quantity": 2, "unit": "tbsp", "importance": 2, "sort_order": 3},
+    {"ingredient_id": "dark_soy_sauce", "role": "SEASONING", "quantity": 1, "unit": "tbsp", "importance": 2, "sort_order": 4},
+    {"ingredient_id": "sugar", "role": "SEASONING", "quantity": 1, "unit": "tsp", "importance": 2, "sort_order": 5},
+    {"ingredient_id": "cooking_oil", "role": "SEASONING", "quantity": 4, "unit": "tbsp", "importance": 2, "sort_order": 6}
+  ],
+  "equipment": [
+    {"equipment_id": "saucepan", "relation": "REQUIRED"},
+    {"equipment_id": "wok", "relation": "REQUIRED", "requirement_group": "frying"}
+  ]
+}

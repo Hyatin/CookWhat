@@ -1,0 +1,12 @@
+[
+  {"id": "wok", "zh": "炒锅", "en": "Wok"},
+  {"id": "frying_pan", "zh": "煎锅", "en": "Frying Pan"},
+  {"id": "saucepan", "zh": "汤锅", "en": "Saucepan"},
+  {"id": "pot", "zh": "锅", "en": "Pot"},
+  {"id": "oven", "zh": "烤箱", "en": "Oven"},
+  {"id": "air_fryer", "zh": "空气炸锅", "en": "Air Fryer"},
+  {"id": "pressure_cooker", "zh": "压力锅", "en": "Pressure Cooker"},
+  {"id": "steamer", "zh": "蒸锅", "en": "Steamer"},
+  {"id": "blender", "zh": "搅拌机", "en": "Blender"},
+  {"id": "food_processor", "zh": "食品料理机", "en": "Food Processor"}
+]

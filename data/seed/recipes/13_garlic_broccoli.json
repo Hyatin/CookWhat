@@ -1,0 +1,34 @@
+{
+  "dish": {
+    "id": "garlic_broccoli",
+    "cuisine_id": "chinese_home",
+    "names": [
+      {"locale": "zh-CN", "name": "蒜蓉西兰花", "is_primary": true},
+      {"locale": "en", "name": "Garlic Broccoli", "is_primary": true}
+    ]
+  },
+  "variant": {
+    "variant_type": "home_style",
+    "servings": 2,
+    "prep_minutes": 5,
+    "cook_minutes": 5,
+    "difficulty": "EASY",
+    "names": []
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "西兰花掰成小朵，洗净", "duration_minutes": 3},
+    {"step_number": 2, "instruction": "蒜切末", "duration_minutes": 1},
+    {"step_number": 3, "instruction": "锅中烧水，放入西兰花焯水1分钟捞出", "duration_minutes": 2},
+    {"step_number": 4, "instruction": "锅中热油，放入蒜末爆香", "duration_minutes": 1},
+    {"step_number": 5, "instruction": "放入西兰花翻炒，加盐调味出锅", "duration_minutes": 2}
+  ],
+  "ingredients": [
+    {"ingredient_id": "broccoli", "role": "CORE", "quantity": 300, "unit": "g", "importance": 5, "sort_order": 1},
+    {"ingredient_id": "garlic", "role": "REQUIRED", "quantity": 4, "unit": "瓣", "importance": 4, "sort_order": 2},
+    {"ingredient_id": "salt", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 3},
+    {"ingredient_id": "cooking_oil", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 4}
+  ],
+  "equipment": [
+    {"equipment_id": "wok", "relation": "REQUIRED"}
+  ]
+}

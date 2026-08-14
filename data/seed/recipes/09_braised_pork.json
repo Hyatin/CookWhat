@@ -1,0 +1,43 @@
+{
+  "dish": {
+    "id": "braised_pork",
+    "cuisine_id": "chinese_home",
+    "names": [
+      {"locale": "zh-CN", "name": "红烧肉", "is_primary": true},
+      {"locale": "en", "name": "Red Braised Pork Belly", "is_primary": true}
+    ]
+  },
+  "variant": {
+    "variant_type": "traditional",
+    "servings": 3,
+    "prep_minutes": 10,
+    "cook_minutes": 60,
+    "active_minutes": 15,
+    "difficulty": "NORMAL",
+    "names": []
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "五花肉切块，冷水入锅焯水去血沫", "duration_minutes": 8},
+    {"step_number": 2, "instruction": "锅中少许油，放入冰糖或白糖小火炒糖色", "duration_minutes": 3},
+    {"step_number": 3, "instruction": "放入五花肉翻炒上色", "duration_minutes": 3},
+    {"step_number": 4, "instruction": "加入姜片、八角、桂皮、香叶、生抽、老抽", "duration_minutes": 2},
+    {"step_number": 5, "instruction": "加入料酒和适量热水没过肉，大火煮开转小火炖45分钟", "duration_minutes": 45},
+    {"step_number": 6, "instruction": "大火收汁至浓稠即可", "duration_minutes": 5}
+  ],
+  "ingredients": [
+    {"ingredient_id": "pork_belly", "role": "CORE", "quantity": 500, "unit": "g", "importance": 5, "sort_order": 1},
+    {"ingredient_id": "ginger", "role": "SEASONING", "quantity": 3, "unit": "片", "importance": 2, "sort_order": 2},
+    {"ingredient_id": "star_anise", "role": "SEASONING", "quantity": 2, "unit": "个", "importance": 2, "sort_order": 3},
+    {"ingredient_id": "cinnamon", "role": "SEASONING", "quantity": 1, "unit": "小段", "importance": 1, "sort_order": 4},
+    {"ingredient_id": "bay_leaf", "role": "SEASONING", "quantity": 2, "unit": "片", "importance": 1, "sort_order": 5},
+    {"ingredient_id": "light_soy_sauce", "role": "SEASONING", "quantity": 2, "unit": "tbsp", "importance": 2, "sort_order": 6},
+    {"ingredient_id": "dark_soy_sauce", "role": "SEASONING", "quantity": 1, "unit": "tbsp", "importance": 2, "sort_order": 7},
+    {"ingredient_id": "cooking_wine", "role": "SEASONING", "quantity": 2, "unit": "tbsp", "importance": 2, "sort_order": 8},
+    {"ingredient_id": "sugar", "role": "SEASONING", "quantity": 1, "unit": "tbsp", "importance": 2, "sort_order": 9, "notes": "炒糖色用"},
+    {"ingredient_id": "cooking_oil", "role": "SEASONING", "quantity_text": "少许", "importance": 2, "sort_order": 10}
+  ],
+  "equipment": [
+    {"equipment_id": "wok", "relation": "REQUIRED"},
+    {"equipment_id": "pressure_cooker", "relation": "PREFERRED"}
+  ]
+}

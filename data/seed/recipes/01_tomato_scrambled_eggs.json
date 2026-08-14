@@ -1,0 +1,36 @@
+{
+  "dish": {
+    "id": "tomato_scrambled_eggs",
+    "cuisine_id": "chinese_home",
+    "names": [
+      {"locale": "zh-CN", "name": "番茄炒蛋", "is_primary": true},
+      {"locale": "en", "name": "Tomato Scrambled Eggs", "is_primary": true}
+    ]
+  },
+  "variant": {
+    "variant_type": "home_style",
+    "servings": 2,
+    "prep_minutes": 5,
+    "cook_minutes": 5,
+    "difficulty": "EASY",
+    "names": []
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "番茄切块，鸡蛋打散加少许盐搅匀", "duration_minutes": 3},
+    {"step_number": 2, "instruction": "锅中热油，倒入蛋液炒至凝固，盛出备用", "duration_minutes": 2},
+    {"step_number": 3, "instruction": "锅中再加少许油，放入番茄翻炒出汁", "duration_minutes": 2},
+    {"step_number": 4, "instruction": "加入适量糖和盐调味，倒回鸡蛋翻炒均匀", "duration_minutes": 1},
+    {"step_number": 5, "instruction": "撒上葱花出锅", "duration_minutes": 1, "tips": "葱花可省略"}
+  ],
+  "ingredients": [
+    {"ingredient_id": "tomato", "role": "CORE", "quantity": 2, "unit": "个", "importance": 5, "sort_order": 1},
+    {"ingredient_id": "egg", "role": "CORE", "quantity": 3, "unit": "个", "importance": 5, "sort_order": 2},
+    {"ingredient_id": "scallion", "role": "GARNISH", "quantity_text": "少许", "importance": 1, "sort_order": 3, "notes": "切葱花"},
+    {"ingredient_id": "salt", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 4},
+    {"ingredient_id": "sugar", "role": "SEASONING", "quantity_text": "少许", "importance": 1, "sort_order": 5, "tips": "提鲜用"},
+    {"ingredient_id": "cooking_oil", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 6}
+  ],
+  "equipment": [
+    {"equipment_id": "wok", "relation": "REQUIRED"}
+  ]
+}

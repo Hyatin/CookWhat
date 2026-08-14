@@ -1,0 +1,74 @@
+[
+  {
+    "from": "guanciale",
+    "to": "pancetta",
+    "quality": "GOOD",
+    "notes": "Pancetta is a common substitute for guanciale in carbonara"
+  },
+  {
+    "from": "pancetta",
+    "to": "guanciale",
+    "quality": "ACCEPTABLE",
+    "notes": "Guanciale has more fat, different flavor profile"
+  },
+  {
+    "from": "parmesan",
+    "to": "gouda",
+    "quality": "ACCEPTABLE",
+    "notes": "Gouda works but flavor is noticeably different"
+  },
+  {
+    "from": "light_soy_sauce",
+    "to": "soy_sauce",
+    "quality": "GOOD",
+    "notes": "Generic soy sauce can substitute light soy in most cases"
+  },
+  {
+    "from": "beef",
+    "to": "tofu",
+    "quality": "CHANGES_RECIPE",
+    "notes": "Tofu creates a fundamentally different dish"
+  },
+  {
+    "from": "chicken_breast",
+    "to": "chicken",
+    "quality": "GOOD",
+    "notes": "Generic chicken works for most chicken breast recipes"
+  },
+  {
+    "from": "corn_starch",
+    "to": "potato_starch",
+    "quality": "EQUIVALENT",
+    "notes": "Both work as thickening agents"
+  },
+  {
+    "from": "shallot",
+    "to": "onion",
+    "quality": "GOOD",
+    "notes": "Onion is a reasonable substitute for shallot"
+  },
+  {
+    "from": "spaghetti",
+    "to": "noodles",
+    "quality": "ACCEPTABLE",
+    "notes": "Chinese noodles work but texture is different"
+  },
+  {
+    "from": "cooking_oil",
+    "to": "olive_oil",
+    "quality": "ACCEPTABLE",
+    "notes": "Olive oil works for stir-frying but changes flavor slightly"
+  },
+  {
+    "from": "olive_oil",
+    "to": "cooking_oil",
+    "quality": "GOOD",
+    "notes": "Neutral oil can replace olive oil in most recipes"
+  },
+  {
+    "from": "mozzarella",
+    "to": "gouda",
+    "quality": "ACCEPTABLE",
+    "notes": "Different melting properties and flavor"
+  }
+]

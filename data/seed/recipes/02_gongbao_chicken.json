@@ -1,0 +1,45 @@
+{
+  "dish": {
+    "id": "gongbao_chicken",
+    "cuisine_id": "chinese_sichuan",
+    "names": [
+      {"locale": "zh-CN", "name": "宫保鸡丁", "is_primary": true},
+      {"locale": "en", "name": "Kung Pao Chicken", "is_primary": true}
+    ]
+  },
+  "variant": {
+    "variant_type": "traditional",
+    "servings": 2,
+    "prep_minutes": 15,
+    "cook_minutes": 10,
+    "difficulty": "NORMAL",
+    "names": []
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "鸡胸肉切丁，加料酒、淀粉、少许盐腌制10分钟", "duration_minutes": 12},
+    {"step_number": 2, "instruction": "花生米炒熟备用", "duration_minutes": 3},
+    {"step_number": 3, "instruction": "碗中调汁：生抽、醋、糖、淀粉、少许水拌匀", "duration_minutes": 2},
+    {"step_number": 4, "instruction": "锅中热油，放入干辣椒和花椒爆香", "duration_minutes": 1},
+    {"step_number": 5, "instruction": "放入鸡丁滑炒至变色", "duration_minutes": 3},
+    {"step_number": 6, "instruction": "倒入调好的酱汁翻炒均匀，加入花生米", "duration_minutes": 2}
+  ],
+  "ingredients": [
+    {"ingredient_id": "chicken_breast", "role": "CORE", "quantity": 300, "unit": "g", "importance": 5, "sort_order": 1},
+    {"ingredient_id": "peanut", "role": "REQUIRED", "quantity": 50, "unit": "g", "importance": 3, "sort_order": 2},
+    {"ingredient_id": "dried_chili", "role": "REQUIRED", "quantity": 8, "unit": "个", "importance": 3, "sort_order": 3},
+    {"ingredient_id": "sichuan_peppercorn", "role": "SEASONING", "quantity_text": "一小撮", "importance": 2, "sort_order": 4},
+    {"ingredient_id": "scallion", "role": "OPTIONAL", "quantity_text": "适量", "importance": 1, "sort_order": 5, "notes": "切段"},
+    {"ingredient_id": "garlic", "role": "SEASONING", "quantity": 2, "unit": "瓣", "importance": 2, "sort_order": 6},
+    {"ingredient_id": "ginger", "role": "SEASONING", "quantity_text": "少许", "importance": 2, "sort_order": 7},
+    {"ingredient_id": "light_soy_sauce", "role": "SEASONING", "quantity": 1, "unit": "tbsp", "importance": 2, "sort_order": 8},
+    {"ingredient_id": "vinegar", "role": "SEASONING", "quantity": 1, "unit": "tbsp", "importance": 2, "sort_order": 9},
+    {"ingredient_id": "sugar", "role": "SEASONING", "quantity": 1, "unit": "tsp", "importance": 2, "sort_order": 10},
+    {"ingredient_id": "cooking_wine", "role": "SEASONING", "quantity": 1, "unit": "tbsp", "importance": 2, "sort_order": 11},
+    {"ingredient_id": "starch", "role": "SEASONING", "quantity": 1, "unit": "tbsp", "importance": 2, "sort_order": 12},
+    {"ingredient_id": "cooking_oil", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 13},
+    {"ingredient_id": "salt", "role": "SEASONING", "quantity_text": "少许", "importance": 1, "sort_order": 14}
+  ],
+  "equipment": [
+    {"equipment_id": "wok", "relation": "REQUIRED"}
+  ]
+}

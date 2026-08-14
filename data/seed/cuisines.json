@@ -1,0 +1,12 @@
+[
+  {"id": "chinese", "parent": null, "zh": "中餐", "en": "Chinese"},
+  {"id": "chinese_sichuan", "parent": "chinese", "zh": "川菜", "en": "Sichuan"},
+  {"id": "chinese_cantonese", "parent": "chinese", "zh": "粤菜", "en": "Cantonese"},
+  {"id": "chinese_shandong", "parent": "chinese", "zh": "鲁菜", "en": "Shandong"},
+  {"id": "chinese_hunan", "parent": "chinese", "zh": "湘菜", "en": "Hunan"},
+  {"id": "chinese_jiangsu", "parent": "chinese", "zh": "苏菜", "en": "Jiangsu"},
+  {"id": "chinese_home", "parent": "chinese", "zh": "家常菜", "en": "Home-style Chinese"},
+  {"id": "italian", "parent": null, "zh": "意大利菜", "en": "Italian"},
+  {"id": "japanese", "parent": null, "zh": "日本料理", "en": "Japanese"},
+  {"id": "international", "parent": null, "zh": "国际", "en": "International"}
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "availability": "BASIC",
+    "ingredients": [
+      "salt",
+      "sugar",
+      "cooking_oil",
+      "black_pepper"
+    ]
+  },
+  {
+    "availability": "WELL_STOCKED",
+    "ingredients": [
+      "salt",
+      "sugar",
+      "cooking_oil",
+      "black_pepper",
+      "light_soy_sauce",
+      "dark_soy_sauce",
+      "vinegar",
+      "cooking_wine",
+      "starch",
+      "sesame_oil",
+      "garlic",
+      "ginger"
+    ]
+  }
+]

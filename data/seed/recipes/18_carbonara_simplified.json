@@ -1,0 +1,35 @@
+{
+  "dish": {
+    "id": "carbonara",
+    "cuisine_id": "italian"
+  },
+  "variant": {
+    "variant_type": "simplified",
+    "servings": 2,
+    "prep_minutes": 3,
+    "cook_minutes": 12,
+    "difficulty": "EASY",
+    "names": [
+      {"locale": "zh-CN", "name": "简易做法", "is_primary": true},
+      {"locale": "en", "name": "Simplified", "is_primary": true}
+    ]
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "意面煮熟捞出", "duration_minutes": 10},
+    {"step_number": 2, "instruction": "培根切小条煎至出油", "duration_minutes": 4},
+    {"step_number": 3, "instruction": "鸡蛋加parmesan和黑胡椒搅匀", "duration_minutes": 2},
+    {"step_number": 4, "instruction": "关火，倒入意面和蛋液快速翻拌", "duration_minutes": 1}
+  ],
+  "ingredients": [
+    {"ingredient_id": "spaghetti", "role": "CORE", "quantity": 200, "unit": "g", "importance": 5, "sort_order": 1},
+    {"ingredient_id": "pancetta", "role": "CORE", "quantity": 80, "unit": "g", "importance": 5, "sort_order": 2},
+    {"ingredient_id": "egg", "role": "CORE", "quantity": 2, "unit": "个", "importance": 5, "sort_order": 3},
+    {"ingredient_id": "parmesan", "role": "CORE", "quantity": 40, "unit": "g", "importance": 5, "sort_order": 4},
+    {"ingredient_id": "black_pepper", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 5},
+    {"ingredient_id": "salt", "role": "SEASONING", "quantity_text": "适量", "importance": 1, "sort_order": 6}
+  ],
+  "equipment": [
+    {"equipment_id": "saucepan", "relation": "REQUIRED"},
+    {"equipment_id": "frying_pan", "relation": "REQUIRED"}
+  ]
+}

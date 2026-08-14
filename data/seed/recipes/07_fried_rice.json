@@ -1,0 +1,34 @@
+{
+  "dish": {
+    "id": "egg_fried_rice",
+    "cuisine_id": "chinese_home",
+    "names": [
+      {"locale": "zh-CN", "name": "蛋炒饭", "is_primary": true},
+      {"locale": "en", "name": "Egg Fried Rice", "is_primary": true}
+    ]
+  },
+  "variant": {
+    "variant_type": "home_style",
+    "servings": 1,
+    "prep_minutes": 2,
+    "cook_minutes": 5,
+    "difficulty": "EASY",
+    "names": []
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "鸡蛋打散，隔夜米饭打散", "duration_minutes": 2},
+    {"step_number": 2, "instruction": "锅中多放油烧热，倒入蛋液快速滑散", "duration_minutes": 1},
+    {"step_number": 3, "instruction": "加入米饭大火翻炒，使米粒均匀裹上蛋液", "duration_minutes": 3},
+    {"step_number": 4, "instruction": "加盐调味，撒葱花出锅", "duration_minutes": 1}
+  ],
+  "ingredients": [
+    {"ingredient_id": "rice", "role": "CORE", "quantity": 1, "unit": "碗", "importance": 5, "sort_order": 1, "notes": "隔夜饭更佳"},
+    {"ingredient_id": "egg", "role": "CORE", "quantity": 2, "unit": "个", "importance": 5, "sort_order": 2},
+    {"ingredient_id": "scallion", "role": "GARNISH", "quantity_text": "少许", "importance": 1, "sort_order": 3, "notes": "切葱花"},
+    {"ingredient_id": "salt", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 4},
+    {"ingredient_id": "cooking_oil", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 5}
+  ],
+  "equipment": [
+    {"equipment_id": "wok", "relation": "REQUIRED"}
+  ]
+}

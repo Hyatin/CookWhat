@@ -1,0 +1,38 @@
+{
+  "dish": {
+    "id": "aglio_e_olio",
+    "cuisine_id": "italian",
+    "names": [
+      {"locale": "zh-CN", "name": "蒜油意面", "is_primary": true},
+      {"locale": "en", "name": "Pasta Aglio e Olio", "is_primary": true}
+    ]
+  },
+  "variant": {
+    "variant_type": "traditional",
+    "servings": 2,
+    "prep_minutes": 3,
+    "cook_minutes": 12,
+    "difficulty": "EASY",
+    "names": []
+  },
+  "steps": [
+    {"step_number": 1, "instruction": "意面煮熟，留一杯面汤", "duration_minutes": 10},
+    {"step_number": 2, "instruction": "蒜切薄片，小火用橄榄油慢慢炸至金黄", "duration_minutes": 4},
+    {"step_number": 3, "instruction": "加入辣椒碎（可选），倒入煮好的意面", "duration_minutes": 1},
+    {"step_number": 4, "instruction": "加面汤调整浓稠度，撒盐和黑胡椒调味", "duration_minutes": 2},
+    {"step_number": 5, "instruction": "撒上欧芹或葱花出锅", "duration_minutes": 1}
+  ],
+  "ingredients": [
+    {"ingredient_id": "spaghetti", "role": "CORE", "quantity": 200, "unit": "g", "importance": 5, "sort_order": 1},
+    {"ingredient_id": "garlic", "role": "CORE", "quantity": 6, "unit": "瓣", "importance": 5, "sort_order": 2},
+    {"ingredient_id": "olive_oil", "role": "CORE", "quantity": 60, "unit": "ml", "importance": 5, "sort_order": 3},
+    {"ingredient_id": "chili_flake", "role": "OPTIONAL", "quantity_text": "少许", "importance": 1, "sort_order": 4},
+    {"ingredient_id": "scallion", "role": "GARNISH", "quantity_text": "少许", "importance": 1, "sort_order": 5},
+    {"ingredient_id": "salt", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 6},
+    {"ingredient_id": "black_pepper", "role": "SEASONING", "quantity_text": "适量", "importance": 2, "sort_order": 7}
+  ],
+  "equipment": [
+    {"equipment_id": "saucepan", "relation": "REQUIRED"},
+    {"equipment_id": "frying_pan", "relation": "REQUIRED"}
+  ]
+}
