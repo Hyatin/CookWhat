@@ -14,8 +14,10 @@ from backend.app.domain.models import (
     IngredientName,
     RecipeEquipment,
     RecipeIngredient,
+    RecipeIngredientText,
     RecipeSource,
     RecipeStep,
+    RecipeStepText,
     RecipeVariant,
     RecipeVariantName,
     SeasoningProfile,
@@ -120,8 +122,8 @@ def test_seasoning_profile_unique(db_session: Session):
 def test_recipe_step_unique_step_number(db_session: Session, full_recipe_setup):
     """Two steps with same step_number in same recipe should fail."""
     _, _, variant = full_recipe_setup
-    s1 = RecipeStep(recipe_id=variant.id, step_number=1, instruction="Step A")
-    s2 = RecipeStep(recipe_id=variant.id, step_number=1, instruction="Step B")
+    s1 = RecipeStep(recipe_id=variant.id, step_number=1)
+    s2 = RecipeStep(recipe_id=variant.id, step_number=1)
     db_session.add_all([s1, s2])
     with pytest.raises(sa_exc.IntegrityError):
         db_session.flush()
@@ -130,7 +132,7 @@ def test_recipe_step_unique_step_number(db_session: Session, full_recipe_setup):
 def test_recipe_step_positive_number(db_session: Session, full_recipe_setup):
     """step_number must be >= 1."""
     _, _, variant = full_recipe_setup
-    s = RecipeStep(recipe_id=variant.id, step_number=0, instruction="Bad")
+    s = RecipeStep(recipe_id=variant.id, step_number=0)
     db_session.add(s)
     with pytest.raises(sa_exc.IntegrityError):
         db_session.flush()

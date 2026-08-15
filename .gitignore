@@ -12,3 +12,10 @@ venv/
 *.sqlite3
 .pytest_cache/
 .mypy_cache/
+
+# M1: raw source data (external repos, not tracked in CookWhat git)
+data/raw/
+
+# M1: runtime staging/reports output (generated, not committed)
+data/staging/
+data/reports/

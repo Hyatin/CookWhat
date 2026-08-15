@@ -266,16 +266,19 @@ class RecipeVariant(Base):
         String(128), ForeignKey("dishes.id", ondelete="CASCADE"), nullable=False
     )
     variant_type: Mapped[str] = mapped_column(String(64), nullable=False)
-    servings: Mapped[int] = mapped_column(Integer, nullable=False)
-    prep_minutes: Mapped[int] = mapped_column(Integer, nullable=False)
-    cook_minutes: Mapped[int] = mapped_column(Integer, nullable=False)
+    servings: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    prep_minutes: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    cook_minutes: Mapped[int | None] = mapped_column(Integer, nullable=True)
     active_minutes: Mapped[int | None] = mapped_column(Integer, nullable=True)
-    difficulty: Mapped[str] = mapped_column(String(16), nullable=False)
+    difficulty: Mapped[str | None] = mapped_column(String(16), nullable=True)
     source_id: Mapped[int | None] = mapped_column(
         Integer, ForeignKey("recipe_sources.id"), nullable=True
     )
     source_recipe_id: Mapped[str | None] = mapped_column(String(256), nullable=True)
     source_url: Mapped[str | None] = mapped_column(String(512), nullable=True)
+    source_revision: Mapped[str | None] = mapped_column(String(128), nullable=True)
+    source_path: Mapped[str | None] = mapped_column(String(512), nullable=True)
+    source_content_hash: Mapped[str | None] = mapped_column(String(128), nullable=True)
     status: Mapped[str] = mapped_column(String(32), default="active", nullable=False)
 
     dish: Mapped["Dish"] = relationship(back_populates="variants")
@@ -336,11 +339,31 @@ class RecipeStep(Base):
         nullable=False,
     )
     step_number: Mapped[int] = mapped_column(Integer, nullable=False)
-    instruction: Mapped[str] = mapped_column(Text, nullable=False)
     duration_minutes: Mapped[int | None] = mapped_column(Integer, nullable=True)
-    tips: Mapped[str | None] = mapped_column(Text, nullable=True)
 
     recipe: Mapped["RecipeVariant"] = relationship(back_populates="steps")
+    texts: Mapped[list["RecipeStepText"]] = relationship(
+        back_populates="step", cascade="all, delete-orphan"
+    )
+
+
+class RecipeStepText(Base):
+    __tablename__ = "recipe_step_texts"
+    __table_args__ = (
+        UniqueConstraint("step_id", "locale", name="uq_step_text_locale"),
+    )
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    step_id: Mapped[int] = mapped_column(
+        Integer,
+        ForeignKey("recipe_steps.id", ondelete="CASCADE"),
+        nullable=False,
+    )
+    locale: Mapped[str] = mapped_column(String(16), nullable=False)
+    instruction: Mapped[str] = mapped_column(Text, nullable=False)
+    tips: Mapped[str | None] = mapped_column(Text, nullable=True)
+
+    step: Mapped["RecipeStep"] = relationship(back_populates="texts")
 
 
 # ---------------------------------------------------------------------------
@@ -367,13 +390,33 @@ class RecipeIngredient(Base):
     role: Mapped[str] = mapped_column(String(16), nullable=False)
     quantity: Mapped[float | None] = mapped_column(Float, nullable=True)
     unit: Mapped[str | None] = mapped_column(String(32), nullable=True)
-    quantity_text: Mapped[str | None] = mapped_column(String(128), nullable=True)
     importance: Mapped[int] = mapped_column(Integer, nullable=False)
     sort_order: Mapped[int] = mapped_column(Integer, nullable=False)
-    notes: Mapped[str | None] = mapped_column(String(256), nullable=True)
 
     recipe: Mapped["RecipeVariant"] = relationship(back_populates="recipe_ingredients")
     ingredient: Mapped["Ingredient"] = relationship()
+    texts: Mapped[list["RecipeIngredientText"]] = relationship(
+        back_populates="recipe_ingredient", cascade="all, delete-orphan"
+    )
+
+
+class RecipeIngredientText(Base):
+    __tablename__ = "recipe_ingredient_texts"
+    __table_args__ = (
+        UniqueConstraint("recipe_ingredient_id", "locale", name="uq_ri_text_locale"),
+    )
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    recipe_ingredient_id: Mapped[int] = mapped_column(
+        Integer,
+        ForeignKey("recipe_ingredients.id", ondelete="CASCADE"),
+        nullable=False,
+    )
+    locale: Mapped[str] = mapped_column(String(16), nullable=False)
+    quantity_text: Mapped[str | None] = mapped_column(String(128), nullable=True)
+    notes: Mapped[str | None] = mapped_column(String(256), nullable=True)
+
+    recipe_ingredient: Mapped["RecipeIngredient"] = relationship(back_populates="texts")
 
 
 # ---------------------------------------------------------------------------

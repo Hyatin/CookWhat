@@ -1,4 +1,4 @@
-# CLAUDE.md ¡ª CookWhat
+# CLAUDE.md ï¿½ï¿½ CookWhat
 
 ## 1. Project Overview
 
@@ -64,11 +64,11 @@ Runtime goal:
 
 ```text
 User request
-¡ú local backend
-¡ú local recipe database
-¡ú local recommendation engine
-¡ú local vision inference
-¡ú response
+ï¿½ï¿½ local backend
+ï¿½ï¿½ local recipe database
+ï¿½ï¿½ local recommendation engine
+ï¿½ï¿½ local vision inference
+ï¿½ï¿½ response
 ```
 
 No token consumption should be required.
@@ -83,10 +83,10 @@ The intended interaction is:
 
 ```text
 photo
-¡ú detection
-¡ú candidate ingredients
-¡ú user confirmation / correction
-¡ú recommendation
+ï¿½ï¿½ detection
+ï¿½ï¿½ candidate ingredients
+ï¿½ï¿½ user confirmation / correction
+ï¿½ï¿½ recommendation
 ```
 
 Users must always be able to:
@@ -151,7 +151,7 @@ The user must be able to temporarily exclude a saved staple from the current coo
 Example:
 
 ```text
-Eggs ¡ª saved staple
+Eggs ï¿½ï¿½ saved staple
 
 [Exclude for this session]
 ```
@@ -193,9 +193,9 @@ The preferred model is:
 
 ```text
 upload
-¡ú temporary processing
-¡ú recognition
-¡ú discard
+ï¿½ï¿½ temporary processing
+ï¿½ï¿½ recognition
+ï¿½ï¿½ discard
 ```
 
 The application should retain structured detection results for the current session, not indefinitely retain the original user photo.
@@ -216,9 +216,9 @@ Anonymous users should still be able to use the primary workflow:
 
 ```text
 upload / enter ingredients
-¡ú edit ingredients
-¡ú configure filters
-¡ú receive recipe recommendations
+ï¿½ï¿½ edit ingredients
+ï¿½ï¿½ configure filters
+ï¿½ï¿½ receive recipe recommendations
 ```
 
 Login is primarily needed to persist:
@@ -281,8 +281,8 @@ Example:
 ```text
 Guanciale unavailable
 Pancetta available
-¡ú acceptable substitution
-¡ú recipe may still be "Can Cook Now"
+ï¿½ï¿½ acceptable substitution
+ï¿½ï¿½ recipe may still be "Can Cook Now"
 ```
 
 The UI should indicate substitutions when relevant.
@@ -465,8 +465,8 @@ Example:
 tomato
 
 zh-CN:
-- ·¬ÇÑ
-- Î÷ºìÊÁ
+- ï¿½ï¿½ï¿½ï¿½
+- ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 en:
 - tomato
@@ -481,19 +481,19 @@ Example:
 
 ```text
 cheese
-©À©¤©¤ mozzarella
-©À©¤©¤ parmesan
-©À©¤©¤ cheddar
-©¸©¤©¤ gouda
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ mozzarella
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ parmesan
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ cheddar
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ gouda
 ```
 
 Example:
 
 ```text
 soy_sauce
-©À©¤©¤ light_soy_sauce
-©À©¤©¤ dark_soy_sauce
-©¸©¤©¤ japanese_soy_sauce
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ light_soy_sauce
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ dark_soy_sauce
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ japanese_soy_sauce
 ```
 
 The ontology should support determining when:
@@ -537,17 +537,17 @@ notes
 Examples:
 
 ```text
-shallot ¡ú onion
+shallot ï¿½ï¿½ onion
 GOOD
 ```
 
 ```text
-guanciale ¡ú pancetta
+guanciale ï¿½ï¿½ pancetta
 GOOD
 ```
 
 ```text
-parmesan ¡ú gouda
+parmesan ï¿½ï¿½ gouda
 ACCEPTABLE / CHANGES_RECIPE
 ```
 
@@ -556,7 +556,7 @@ Do not use substitution logic to incorrectly claim that entirely different dishe
 Example:
 
 ```text
-beef ¡ú tofu
+beef ï¿½ï¿½ tofu
 ```
 
 may often represent a different dish variant rather than a simple substitution.
@@ -613,24 +613,24 @@ Use a two-level model:
 
 ```text
 Dish
-©¸©¤©¤ RecipeVariant
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ RecipeVariant
 ```
 
 Example:
 
 ```text
 Yu Xiang Rou Si
-©À©¤©¤ traditional
-©À©¤©¤ home_style
-©¸©¤©¤ simplified
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ traditional
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ home_style
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ simplified
 ```
 
 Example:
 
 ```text
 Carbonara
-©À©¤©¤ traditional
-©¸©¤©¤ easy_home_version
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ traditional
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ easy_home_version
 ```
 
 The recommendation engine should generally recommend the **Dish**, then select or show an appropriate recipe variant.
@@ -638,10 +638,10 @@ The recommendation engine should generally recommend the **Dish**, then select o
 This avoids duplicate results such as:
 
 ```text
-ÓãÏãÈâË¿
-ÓãÏãÈâË¿
-ÓãÏãÈâË¿
-ÓãÏãÈâË¿
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ë¿
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ë¿
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ë¿
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ë¿
 ```
 
 after importing multiple recipe sources.
@@ -662,21 +662,21 @@ Support hierarchical or regional categorization such as:
 
 ```text
 Chinese
-©À©¤©¤ Sichuan
-©À©¤©¤ Shandong
-©À©¤©¤ Cantonese
-©À©¤©¤ Jiangsu
-©À©¤©¤ Zhejiang
-©À©¤©¤ Fujian
-©À©¤©¤ Hunan
-©À©¤©¤ Anhui
-©À©¤©¤ Northeastern
-©À©¤©¤ Northwestern
-©À©¤©¤ Yunnan
-©À©¤©¤ Guizhou
-©À©¤©¤ Xinjiang
-©À©¤©¤ Home-style
-©¸©¤©¤ ...
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Sichuan
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Shandong
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Cantonese
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Jiangsu
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Zhejiang
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Fujian
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Hunan
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Anhui
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Northeastern
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Northwestern
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Yunnan
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Guizhou
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Xinjiang
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Home-style
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ...
 ```
 
 International cuisine should also support regional/substyle information where useful.
@@ -695,15 +695,15 @@ The required ingestion architecture is:
 
 ```text
 External Source
-¡ú Importer
-¡ú Raw / Staging
-¡ú Parsing
-¡ú Normalization
-¡ú Ingredient Mapping
-¡ú Dish Matching / Deduplication
-¡ú Validation
-¡ú Publish
-¡ú Canonical Recipe Database
+ï¿½ï¿½ Importer
+ï¿½ï¿½ Raw / Staging
+ï¿½ï¿½ Parsing
+ï¿½ï¿½ Normalization
+ï¿½ï¿½ Ingredient Mapping
+ï¿½ï¿½ Dish Matching / Deduplication
+ï¿½ï¿½ Validation
+ï¿½ï¿½ Publish
+ï¿½ï¿½ Canonical Recipe Database
 ```
 
 External schemas must not leak into the main application domain model.
@@ -714,11 +714,11 @@ Example:
 
 ```text
 backend/app/importers/
-©À©¤©¤ howtocook.py
-©À©¤©¤ wikibooks.py
-©À©¤©¤ open_recipes.py
-©À©¤©¤ manual_json.py
-©¸©¤©¤ ...
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ howtocook.py
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ wikibooks.py
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ open_recipes.py
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ manual_json.py
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ...
 ```
 
 Adding a new recipe source should primarily require backend ingestion work, not frontend changes.
@@ -747,6 +747,75 @@ Do not scrape and republish copyrighted recipe descriptions, instructions, or ph
 The ingestion system must make it possible to distinguish recipes/data by licensing requirements.
 
 Images require particularly careful provenance handling.
+
+---
+
+# 15a. Ingestion Principles
+
+These principles govern how external recipe data enters the canonical database.
+
+## External source is input, not domain
+
+External data formats, field names, and structures must not leak into the canonical domain model.
+
+Each source has its own importer. The canonical schema is source-agnostic.
+
+## Unknown must not be invented
+
+If a field value is unknown (servings, time, difficulty, quantity), it must remain NULL.
+
+Do not substitute defaults (e.g., `servings or 2`, `difficulty or "NORMAL"`).
+
+NULL means "unknown", not "use default".
+
+## No silent drops
+
+Every ingredient in a source recipe must appear in the published canonical recipe, or the recipe must be quarantined.
+
+Unresolved CORE/REQUIRED ingredients â†’ quarantine (ERROR).
+
+Unresolved SEASONING ingredients â†’ warning. If the recipe is published, unresolved SEASONING must be preserved as placeholder ingredients (`_unresolved:<name>`) so the requirement is never silently lost.
+
+Unresolved OPTIONAL/GARNISH ingredients may be dropped with a warning.
+
+## Provenance and license required
+
+Every published recipe variant must carry:
+
+- source_id
+- source_path (relative path within source repo)
+- source_content_hash (SHA-256 of original file, truncated to 16 hex chars)
+
+The source must have a valid license recorded in the manifest.
+
+## Stage before publish
+
+Recipes must pass through: discover â†’ parse â†’ normalize â†’ map â†’ validate â†’ publish.
+
+Validation errors (ERROR) block publish. Validation warnings (WARNING) allow publish.
+
+No recipe may bypass validation to enter the canonical database.
+
+## Unresolved semantic requirements cannot silently disappear
+
+If a recipe requires an ingredient that cannot be mapped, the system must either:
+
+1. Quarantine the recipe (for CORE/REQUIRED), or
+2. Preserve the requirement as a placeholder ingredient (for SEASONING)
+
+At no point may an unresolved requirement be silently discarded during publish.
+
+## Publish must be idempotent
+
+Running the same source data through the pipeline twice must produce zero new database rows on the second run.
+
+Idempotency is enforced by content hash matching: if a recipe variant with the same source_content_hash and source_path already exists, it is skipped.
+
+## Manual canonical data protected
+
+Seed data and manually curated data (ingredients, dishes, substitutions, equipment, cuisine hierarchy) must not be overwritten by ingestion.
+
+Ingestion creates new entries; it does not modify existing canonical data.
 
 ---
 
@@ -842,8 +911,8 @@ ALTERNATIVE
 Example:
 
 ```text
-air_fryer ¡ú PREFERRED
-oven ¡ú ALTERNATIVE
+air_fryer ï¿½ï¿½ PREFERRED
+oven ï¿½ï¿½ ALTERNATIVE
 ```
 
 Do not unnecessarily exclude recipes when an acceptable equipment alternative exists.
@@ -885,12 +954,12 @@ Target design:
 
 ```text
 Photo
-¡ú Open-vocabulary / broad detector
-¡ú candidate regions
-¡ú optional second-stage classification
-¡ú Ingredient Ontology normalization
-¡ú confidence handling
-¡ú user confirmation
+ï¿½ï¿½ Open-vocabulary / broad detector
+ï¿½ï¿½ candidate regions
+ï¿½ï¿½ optional second-stage classification
+ï¿½ï¿½ Ingredient Ontology normalization
+ï¿½ï¿½ confidence handling
+ï¿½ï¿½ user confirmation
 ```
 
 Candidate technologies may include open-vocabulary detection models and lightweight image-text classifiers.
@@ -989,30 +1058,30 @@ The repository is expected to evolve roughly toward:
 
 ```text
 CookWhat/
-©À©¤©¤ CLAUDE.md
-©À©¤©¤ README.md
-©À©¤©¤ .gitignore
-©¦
-©À©¤©¤ backend/
-©¦   ©¸©¤©¤ app/
-©¦       ©À©¤©¤ domain/
-©¦       ©À©¤©¤ recommendation/
-©¦       ©À©¤©¤ database/
-©¦       ©À©¤©¤ importers/
-©¦       ©À©¤©¤ vision/
-©¦       ©¸©¤©¤ auth/
-©¦
-©À©¤©¤ frontend/
-©¦
-©À©¤©¤ data/
-©¦   ©À©¤©¤ raw/
-©¦   ©À©¤©¤ staging/
-©¦   ©¸©¤©¤ seed/
-©¦
-©À©¤©¤ models/
-©À©¤©¤ scripts/
-©À©¤©¤ tests/
-©¸©¤©¤ docs/
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ CLAUDE.md
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ README.md
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ .gitignore
+ï¿½ï¿½
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ backend/
+ï¿½ï¿½   ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ app/
+ï¿½ï¿½       ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ domain/
+ï¿½ï¿½       ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ recommendation/
+ï¿½ï¿½       ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ database/
+ï¿½ï¿½       ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ importers/
+ï¿½ï¿½       ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ vision/
+ï¿½ï¿½       ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ auth/
+ï¿½ï¿½
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ frontend/
+ï¿½ï¿½
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ data/
+ï¿½ï¿½   ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ raw/
+ï¿½ï¿½   ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ staging/
+ï¿½ï¿½   ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ seed/
+ï¿½ï¿½
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ models/
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ scripts/
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ tests/
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ docs/
 ```
 
 Do not create large numbers of speculative empty files merely to match this tree.
@@ -1029,10 +1098,10 @@ Before building a production UI, prove that:
 
 ```text
 ingredients
-¡ú recipe availability
-¡ú missing ingredients
-¡ú substitutions
-¡ú ranking
+ï¿½ï¿½ recipe availability
+ï¿½ï¿½ missing ingredients
+ï¿½ï¿½ substitutions
+ï¿½ï¿½ ranking
 ```
 
 works correctly.
@@ -1081,7 +1150,7 @@ Premature implementation is not.
 
 ---
 
-# 24. Current Milestone ¡ª M0
+# 24. Current Milestone ï¿½ï¿½ M0
 
 ## M0 Goal
 
@@ -1093,7 +1162,7 @@ M0 is intentionally backend-only.
 
 1. Schema v1.
 2. Ingredient Ontology v1.
-3. Approximately 20¨C30 realistic test recipes.
+3. Approximately 20ï¿½C30 realistic test recipes.
 4. Chinese dishes should form the majority.
 5. Include several international recipes to verify that the model is cuisine-agnostic.
 6. Ingredient roles:
@@ -1150,7 +1219,7 @@ Do not silently expand M0.
 
 The recommendation engine should be tested against scenarios such as:
 
-## Scenario A ¡ª exact availability
+## Scenario A ï¿½ï¿½ exact availability
 
 User has:
 
@@ -1169,7 +1238,7 @@ Can Cook Now
 
 ---
 
-## Scenario B ¡ª missing one important ingredient
+## Scenario B ï¿½ï¿½ missing one important ingredient
 
 User has:
 
@@ -1194,7 +1263,7 @@ missing:
 
 ---
 
-## Scenario C ¡ª optional garnish missing
+## Scenario C ï¿½ï¿½ optional garnish missing
 
 User has everything except chopped scallion.
 
@@ -1208,7 +1277,7 @@ if scallion is only `GARNISH` or `OPTIONAL`.
 
 ---
 
-## Scenario D ¡ª substitution
+## Scenario D ï¿½ï¿½ substitution
 
 Recipe requires:
 
@@ -1232,7 +1301,7 @@ with substitution metadata included in the result.
 
 ---
 
-## Scenario E ¡ª seasoning profile
+## Scenario E ï¿½ï¿½ seasoning profile
 
 User selects:
 
@@ -1244,7 +1313,7 @@ Common configured seasonings should not incorrectly move recipes into the missin
 
 ---
 
-## Scenario F ¡ª minimal seasoning preference
+## Scenario F ï¿½ï¿½ minimal seasoning preference
 
 Two technically available recipes exist.
 
@@ -1264,7 +1333,7 @@ When `MINIMAL` seasoning preference is selected, Recipe A should rank higher wit
 
 ---
 
-## Scenario G ¡ª equipment
+## Scenario G ï¿½ï¿½ equipment
 
 Recipe requires an oven.
 
@@ -1281,17 +1350,17 @@ If an air-fryer alternative is explicitly supported and the user owns one, avail
 Current intended sequence:
 
 ```text
-M0 ¡ª Domain schema + ontology + recommendation engine
+M0 ï¿½ï¿½ Domain schema + ontology + recommendation engine
 
-M1 ¡ª Recipe ingestion pipeline and larger recipe database
+M1 ï¿½ï¿½ Recipe ingestion pipeline and larger recipe database
 
-M2 ¡ª Local ingredient vision recognition
+M2 ï¿½ï¿½ Local ingredient vision recognition
 
-M3 ¡ª Web user interface and interactive cooking session
+M3 ï¿½ï¿½ Web user interface and interactive cooking session
 
-M4 ¡ª Authentication and persistent user settings
+M4 ï¿½ï¿½ Authentication and persistent user settings
 
-M5 ¡ª Raspberry Pi production deployment and hyatin.com/cook integration
+M5 ï¿½ï¿½ Raspberry Pi production deployment and hyatin.com/cook integration
 ```
 
 Milestones may be adjusted when evidence requires it, but changes should be deliberate.
@@ -1306,14 +1375,14 @@ Target flow:
 
 ```text
 source
-¡ú importer
-¡ú raw
-¡ú staging
-¡ú normalize
-¡ú ingredient mapping
-¡ú dish deduplication
-¡ú validation
-¡ú publish
+ï¿½ï¿½ importer
+ï¿½ï¿½ raw
+ï¿½ï¿½ staging
+ï¿½ï¿½ normalize
+ï¿½ï¿½ ingredient mapping
+ï¿½ï¿½ dish deduplication
+ï¿½ï¿½ validation
+ï¿½ï¿½ publish
 ```
 
 Chinese recipes should be prioritized.
@@ -1332,11 +1401,11 @@ Expected main flow:
 
 ```text
 Take/upload photo
-        ¡ý
+        ï¿½ï¿½
 Confirm ingredients
-        ¡ý
+        ï¿½ï¿½
 Adjust filters
-        ¡ý
+        ï¿½ï¿½
 See recommendations
 ```
 
@@ -1363,9 +1432,9 @@ Difficulty
 - any
 
 Cooking time
-- ¡Ü15 min
-- ¡Ü30 min
-- ¡Ü60 min
+- ï¿½ï¿½15 min
+- ï¿½ï¿½30 min
+- ï¿½ï¿½60 min
 - unlimited
 
 Equipment

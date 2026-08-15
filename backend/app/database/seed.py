@@ -13,6 +13,8 @@ from backend.app.domain.models import (
     EquipmentName,
     Ingredient,
     IngredientName,
+    RecipeIngredientText,
+    RecipeStepText,
     SeasoningProfile,
     Substitution,
 )
@@ -178,14 +180,17 @@ def _load_single_recipe(session: Session, data: dict) -> None:
     variant = RecipeVariant(
         dish_id=dish_id,
         variant_type=rv_data["variant_type"],
-        servings=rv_data["servings"],
-        prep_minutes=rv_data["prep_minutes"],
-        cook_minutes=rv_data["cook_minutes"],
+        servings=rv_data.get("servings"),
+        prep_minutes=rv_data.get("prep_minutes"),
+        cook_minutes=rv_data.get("cook_minutes"),
         active_minutes=rv_data.get("active_minutes"),
-        difficulty=rv_data["difficulty"],
+        difficulty=rv_data.get("difficulty"),
         source_id=source_id,
         source_recipe_id=rv_data.get("source_recipe_id"),
         source_url=rv_data.get("source_url"),
+        source_revision=rv_data.get("source_revision"),
+        source_path=rv_data.get("source_path"),
+        source_content_hash=rv_data.get("source_content_hash"),
     )
     session.add(variant)
     session.flush()
@@ -197,27 +202,39 @@ def _load_single_recipe(session: Session, data: dict) -> None:
             name=name["name"], is_primary=name.get("is_primary", False),
         ))
 
-    # Steps
+    # Steps — structural data on RecipeStep, text in RecipeStepText
     for step in data.get("steps", []):
-        session.add(RecipeStep(
+        rs = RecipeStep(
             recipe_id=variant.id,
             step_number=step["step_number"],
-            instruction=step["instruction"],
             duration_minutes=step.get("duration_minutes"),
+        )
+        session.add(rs)
+        session.flush()
+        session.add(RecipeStepText(
+            step_id=rs.id,
+            locale="zh-CN",
+            instruction=step["instruction"],
             tips=step.get("tips"),
         ))
 
-    # Ingredients
+    # Ingredients — structural data on RecipeIngredient, text in RecipeIngredientText
     for idx, ri in enumerate(data.get("ingredients", []), start=1):
-        session.add(RecipeIngredient(
+        recipe_ing = RecipeIngredient(
             recipe_id=variant.id,
             ingredient_id=ri["ingredient_id"],
             role=ri["role"],
             quantity=ri.get("quantity"),
             unit=ri.get("unit"),
-            quantity_text=ri.get("quantity_text"),
             importance=ri.get("importance", _default_importance(ri["role"])),
             sort_order=ri.get("sort_order", idx),
+        )
+        session.add(recipe_ing)
+        session.flush()
+        session.add(RecipeIngredientText(
+            recipe_ingredient_id=recipe_ing.id,
+            locale="zh-CN",
+            quantity_text=ri.get("quantity_text"),
             notes=ri.get("notes"),
         ))
 

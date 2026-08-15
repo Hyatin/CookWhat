@@ -1,0 +1,12 @@
+{
+  "source_id": "howtocook",
+  "source_name": "HowToCook (程序员做饭指南)",
+  "repository": "https://github.com/Anduin2017/HowToCook.git",
+  "revision": "0477799945082b72d6ac5c86a9752fddccf086e4",
+  "license": "Unlicense",
+  "acquired_at": "2026-08-14T13:47:09.022686+00:00",
+  "importer_version": "1.0.0",
+  "recipe_dirs": [
+    "dishes"
+  ]
+}

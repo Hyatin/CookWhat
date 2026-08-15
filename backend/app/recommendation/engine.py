@@ -123,7 +123,7 @@ class RecommendationEngine:
                 if ri.role == IngredientRole.SEASONING.value
             )
 
-            total_minutes = variant.prep_minutes + variant.cook_minutes
+            total_minutes = (variant.prep_minutes or 0) + (variant.cook_minutes or 0)
 
             vr = VariantResult(
                 recipe_id=variant.id,
