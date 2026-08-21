@@ -948,54 +948,225 @@ Keep quantity logic extensible for future improvements.
 
 # 19. Vision Architecture
 
-Vision is not part of M0, but the architecture must leave a clean boundary for it.
+## Core Principles
 
-Target design:
+Vision is **advisory, not authoritative**. The user can always correct, remove, or override any detected ingredient.
+
+Vision outputs canonical Ingredient IDs — never display names or raw model labels.
+
+Unknown labels never create new canonical ingredients. Unknowns are returned as `UNKNOWN` status.
+
+Production inference is **local** — no external API calls, no token cost.
+
+Model licenses must be verified before production use. License is a hard gate.
+
+The vision provider is **replaceable** behind the `VisionRecognizer` protocol.
+
+User photos are not persisted by default — processing is transient.
+
+Target hardware benchmark precedes production selection — desktop/GPU benchmarks do not count.
+
+## Architecture (M2 Implementation)
 
 ```text
 Photo
-�� Open-vocabulary / broad detector
-�� candidate regions
-�� optional second-stage classification
-�� Ingredient Ontology normalization
-�� confidence handling
-�� user confirmation
+→ preprocessing (validate, EXIF, RGB, resize)
+→ VisionRecognizer.recognize(image_path)
+→ postprocessing (confidence policy, NMS)
+→ canonical ID mapping (vocabulary + label_mappings)
+→ RecognitionResult (detections, bbox, candidates, status)
+→ user confirmation
 ```
 
-Candidate technologies may include open-vocabulary detection models and lightweight image-text classifiers.
-
-Production inference should preferably converge on a portable local runtime such as:
-
-```text
-ONNX Runtime
-```
-
-when practical.
-
-The exact model must be chosen through Raspberry Pi 5 benchmarking rather than desktop/GPU benchmark claims.
-
-Important metrics:
-
-* real Raspberry Pi 5 latency
-* memory usage
-* accuracy on real food photos
-* multi-object detection quality
-* CPU load
-* model size
-
-Do not buy or require an AI accelerator before CPU performance is measured.
-
-Vision implementation must be replaceable behind a stable interface.
-
-Example conceptual API:
+### Stable API
 
 ```python
-recognizer.detect(image)
+class VisionRecognizer(Protocol):
+    @property
+    def model_id(self) -> str: ...
+    def recognize(self, image_path: Path) -> RecognitionResult: ...
 ```
 
-The recommendation engine must not depend directly on a specific vision model.
+### Key Types
 
----
+- `RecognitionResult` — complete recognition output with detections and metadata
+- `Detection` — single detection with bbox, candidates, and status
+- `IngredientCandidate` — a candidate ingredient with confidence
+- `BBox` — normalized bounding box [0, 1]
+- `DetectionStatus` — CONFIDENT / REVIEW / AMBIGUOUS / UNKNOWN
+- `ConfidencePolicy` — configurable thresholds (high, low, ambiguity_gap)
+- `VisionVocabulary` — vision-eligible ingredients and label mappings
+
+### Confidence Policy
+
+```text
+CONFIDENT: top confidence >= high_threshold AND gap >= ambiguity_gap
+AMBIGUOUS: top confidence >= low_threshold BUT gap < ambiguity_gap
+REVIEW:    top confidence >= low_threshold BUT < high_threshold
+UNKNOWN:   top confidence < low_threshold
+```
+
+Default thresholds: high=0.70, low=0.35, gap=0.10
+
+Only CONFIDENT detections are auto-accepted for recommendation.
+
+### Production Model
+
+**OWL-ViT** (google/owlvit-base-patch32)
+- License: Apache-2.0
+- Pi 5 latency: ~1.9s per inference
+- Runtime: PyTorch / HuggingFace Transformers
+
+### Vision Vocabulary
+
+Separate from the canonical Ingredient Ontology. Vision vocabulary lives in `data/vision/`.
+
+Vision-eligible ingredients: vegetables, meat, seafood, tofu, fruit, common processed foods.
+
+Excluded: powders, crystals, liquids, sauces, packaged goods (salt, sugar, soy sauce, oil, etc.).
+
+### Provider Isolation
+
+Provider-specific code lives in `backend/app/vision/providers/`.
+
+The recommendation engine only receives canonical ingredient IDs — it never sees model labels or provider names.
+
+Vision must never auto-create new canonical ingredients. Unknowns → `UNKNOWN` status only.
+
+## 19a. Fixed Detector Data Engineering
+
+The fixed-vocabulary detector (8 classes) follows these data engineering principles.
+
+### Data Versioning
+
+Each dataset version is a separate directory (`fixed_detector/`, `fixed_detector_v2/`).
+No version overwrites a previous version. Training results are tied to dataset version.
+
+### Acquisition Accounting
+
+Acquisition gap is measured as **class-image incidences**, not physical image count.
+- 197 total incidence gap across 8 classes (target_total - v1_total)
+- Gap includes both train and dev requirements
+- Candidate pool model: acquire → provenance/group/duplicate processing → group-aware split → final gate check
+- Do NOT pre-split acquisitions into train/dev before processing
+
+Per-class targets:
+- Train: ≥ 40 per class (all ≥ 50 preferred)
+- Dev: ≥ 10 per class
+- High priority: bell_pepper, broccoli, carrot, potato
+- Medium priority: chicken
+- Low priority: egg, mushroom, tomato
+
+### Hard-Negative Lifecycle
+
+Hard negatives have explicit roles:
+- `calibration_only`: per-class negatives for AP calibration. NEVER enters training.
+- `evaluation_negative`: multi-class negatives for mAP evaluation. NEVER enters training.
+- `train_negative`: requires M2.5F verification before entering training.
+
+Hard negatives must NOT contain target-class bboxes. They are unlabeled images, not background crops.
+
+### COCO Bbox Validation
+
+Canonical bbox format is **COCO pixel-space**: `[x, y, width, height]` in pixels.
+NOT normalized [0,1]. NOT YOLO format. Validation rules: x ≥ 0, y ≥ 0, w > 0, h > 0,
+x + w ≤ image_width, y + h ≤ image_height.
+
+YOLO normalized export is a separate export gate, not a validation gate.
+
+### Group-Aware Split
+
+Same physical scene must not appear in both train and dev. Group identity priority:
+1. `source_group_id` (for cross-domain: OpenImages, VegFresh)
+2. `capture_session_id` (for self-captured)
+3. pHash distance ≤ 6 (for within-domain near duplicates)
+
+Cross-split exact duplicate (same content_sha256) → BLOCK.
+Cross-split pHash/group near duplicate → BLOCK.
+
+### Domain Group Semantics
+
+`source_provider` identifies the source (e.g., `self`, `open_images`). It is NOT a domain group.
+`source_group_id` is the atomic group for split policy (must not span train/dev).
+`capture_session_id` is required for self-captured images. Same scene/arrangement = same session.
+`domain_group_id` is used for H3 dev CookWhat-domain group diversity:
+- Self-captured: `domain_group_id = capture_session_id`
+- External: derived from collection/session/source_group info
+- `source_provider = "self"` must NOT be used as a domain group ID
+
+### Domain Dev Gate
+
+Dev set must contain ≥ 3 distinct CookWhat-domain groups per class. Multi-camera captures
+from the same capture_session_id count as one group. source_provider is NOT a domain group.
+
+### Hard Negatives
+
+Each target class has a set of hard-negative classes (visually similar but different).
+Hard negatives are collected as unannotated images for confidence calibration.
+Only positive annotations count toward per-class coverage metrics.
+
+### V1 Baseline Anchor
+
+V1 train (183 images) and V1 dev (44 images) are frozen for M2.5D baseline comparison.
+- V1 train: `preferred_split = train`, `split_lock = true`
+- V1 dev: `preferred_split = dev`, `split_lock = true`
+- Locked images must NEVER be reassigned to satisfy 75/25 or coverage targets
+- New acquisitions fill remaining gaps via group-aware allocator
+- Cross-locked conflicts (exact/pHash/group leakage) → `BASELINE_SPLIT_CONFLICT = FAIL`
+
+### Candidate Staging
+
+V2 uses a candidate staging area before publishing to final splits:
+- `candidates/positive/`: Ingested positive assets, not yet split
+- `candidates/negative/`: Negative assets, not yet published
+- `candidates/quarantine/`: Failed provenance/license/format/dedup
+- `images/{train,dev}/`: Published ONLY by deterministic builder
+- Acquisition tools must NEVER write directly to final train/dev
+
+### Quality Gates
+
+14 hard gates (BLOCK) and 6 soft gates (WARNING).
+
+Hard gates:
+- H1-H2: Train/dev image count thresholds
+- H3: Dev domain groups ≥ 3 per class
+- H4: Exact train/dev overlap (same content_sha256)
+- H5: Group leakage (same source_group_id/capture_session across splits)
+- H6: Perceptual cross-split leakage (pHash distance ≤ 6)
+- H7: COCO bbox validation (pixel-space xywh)
+- H8-H10: Canonical class IDs, ordering, image existence
+- H11: Provenance completeness (legacy_unverified acceptable as explicit state)
+- H12: License policy state recorded (unknown_legacy acceptable as explicit state)
+- H13: Positive-only annotation coverage ≥ 80%
+- H14: V1 baseline untouched
+
+Soft gates: S1 class balance, S2 object size, S3 domain coverage, S4 hard negatives, S5 source diversity, S6 within-split duplicates.
+
+### Provenance and License
+
+Asset-level license metadata is required for every image (H11 BLOCK).
+Required fields: image_id, source_provider, source_asset_id, source_url, acquired_at,
+license_id, license_name, license_url, license_recorded_at, redistribution_allowed,
+derivative_allowed, commercial_use_allowed, domain, source_group_id, domain_group_id,
+content_sha256, perceptual_hash.
+
+Conditional: capture_session_id + creator required for self-captured; source_asset_id +
+acquired_at + license_recorded_at required for external.
+
+Legacy V1 assets: provenance_status=legacy_unverified, license_status=unknown_legacy,
+redistributable_with_dataset=false. State is explicit; fabricating license info is prohibited.
+
+New external unknown license → quarantine. Eligibility flags: usable_for_local_training
+is distinct from redistributable_with_dataset.
+
+### Baseline Preservation
+
+V1 data (`fixed_detector/`) and M2.5D training results are preserved as baseline.
+V2 quality reports include V1 stats for comparison. V1 annotations and splits must never be modified.
+
+### Training Readiness Gate
+
+Training may begin ONLY when all hard gates pass and the user explicitly confirms.
 
 # 20. Raspberry Pi Constraints
 

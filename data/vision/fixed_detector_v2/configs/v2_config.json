@@ -1,0 +1,472 @@
+{
+  "dataset_id": "cookwhat-fixed-detector-v2",
+  "version": "2.0",
+  "created_at": "2026-08-21",
+  "base_version": "cookwhat-fixed-detector-pilot-v1",
+  "base_path": "data/vision/fixed_detector",
+  "classes": [
+    "bell_pepper",
+    "broccoli",
+    "carrot",
+    "chicken",
+    "egg",
+    "mushroom",
+    "potato",
+    "tomato"
+  ],
+  "class_count": 8,
+  "canonical_class_map": {
+    "0": "bell_pepper",
+    "1": "broccoli",
+    "2": "carrot",
+    "3": "chicken",
+    "4": "egg",
+    "5": "mushroom",
+    "6": "potato",
+    "7": "tomato"
+  },
+  "targets": {
+    "train_images_per_class": 40,
+    "dev_images_per_class": 10,
+    "dev_images_per_class_recommended": 12,
+    "dev_domain_groups_per_class": 3,
+    "hard_negatives_total": 60,
+    "cookwhat_domain_ratio_high_priority": 0.5,
+    "cookwhat_domain_ratio_overall": 0.4,
+    "max_single_source_ratio": 0.6,
+    "train_dev_ratio_soft_target": 0.75
+  },
+  "acquisition_accounting": {
+    "note": "gap_total = target_total - v1_total. Multi-ingredient images contribute to multiple class-image incidences. 197 is per-class incidence count, not physical image count.",
+    "total_class_image_incidence_gap": 197,
+    "per_class": {
+      "bell_pepper": {
+        "v1_train": 10,
+        "v1_dev": 2,
+        "v1_total": 12,
+        "target_train": 40,
+        "target_dev": 12,
+        "target_total": 52,
+        "gap_total": 40,
+        "priority": "HIGH",
+        "domain_ratio": 0.5,
+        "notes": "Varied colors: green, red, yellow, orange. Hard cases: sliced, occluded."
+      },
+      "broccoli": {
+        "v1_train": 14,
+        "v1_dev": 4,
+        "v1_total": 18,
+        "target_train": 40,
+        "target_dev": 12,
+        "target_total": 52,
+        "gap_total": 34,
+        "priority": "HIGH",
+        "domain_ratio": 0.5,
+        "notes": "Raw, cooked, florets, whole head. Hard cases: broccoli rabe."
+      },
+      "carrot": {
+        "v1_train": 13,
+        "v1_dev": 3,
+        "v1_total": 16,
+        "target_train": 40,
+        "target_dev": 12,
+        "target_total": 52,
+        "gap_total": 36,
+        "priority": "HIGH",
+        "domain_ratio": 0.5,
+        "notes": "Whole, sliced, shredded, baby carrots. Hard cases: purple/yellow."
+      },
+      "chicken": {
+        "v1_train": 22,
+        "v1_dev": 5,
+        "v1_total": 27,
+        "target_train": 40,
+        "target_dev": 12,
+        "target_total": 52,
+        "gap_total": 25,
+        "priority": "MEDIUM",
+        "domain_ratio": 0.5,
+        "notes": "Raw breast, thigh, drumstick. Hard cases: cooked, in dishes."
+      },
+      "egg": {
+        "v1_train": 31,
+        "v1_dev": 8,
+        "v1_total": 39,
+        "target_train": 40,
+        "target_dev": 12,
+        "target_total": 52,
+        "gap_total": 13,
+        "priority": "LOW",
+        "domain_ratio": 0.3,
+        "notes": "White, brown, in carton, cracked. Priority: domain diversity."
+      },
+      "mushroom": {
+        "v1_train": 46,
+        "v1_dev": 12,
+        "v1_total": 58,
+        "target_train": 50,
+        "target_dev": 15,
+        "target_total": 65,
+        "gap_total": 7,
+        "priority": "LOW",
+        "domain_ratio": 0.5,
+        "notes": "Shiitake, oyster, enoki. Priority: CookWhat-domain scenes."
+      },
+      "potato": {
+        "v1_train": 16,
+        "v1_dev": 4,
+        "v1_total": 20,
+        "target_train": 40,
+        "target_dev": 12,
+        "target_total": 52,
+        "gap_total": 32,
+        "priority": "HIGH",
+        "domain_ratio": 0.5,
+        "notes": "Whole, sliced, different varieties. Hard cases: sweet potato."
+      },
+      "tomato": {
+        "v1_train": 38,
+        "v1_dev": 9,
+        "v1_total": 47,
+        "target_train": 45,
+        "target_dev": 12,
+        "target_total": 57,
+        "gap_total": 10,
+        "priority": "LOW",
+        "domain_ratio": 0.4,
+        "notes": "Hard cases only: cherry, green, sun-dried. Do NOT increase unless hard-case/domain."
+      }
+    }
+  },
+  "hard_negatives": {
+    "taxonomy": {
+      "bell_pepper": ["tomato_red", "apple_red", "pomegranate"],
+      "broccoli": ["cauliflower", "broccoli_rabe", "romanesco"],
+      "carrot": ["sweet_potato", "parsnip", "orange_whole"],
+      "chicken": ["turkey", "pork_chop", "tofu_white"],
+      "egg": ["golf_ball", "onion_white", "mozzarella_ball"],
+      "mushroom": ["small_stone", "cookie", "garlic_bulb"],
+      "potato": ["onion", "turnip", "daikon", "ginger_root"],
+      "tomato": ["apple_red", "peach", "red_pepper"]
+    },
+    "roles": {
+      "calibration_only": {
+        "description": "Not in detector training split. Used for confidence threshold / false-positive analysis.",
+        "enters_training": false,
+        "enters_dev": false,
+        "enters_calibration_set": true
+      },
+      "evaluation_negative": {
+        "description": "In dedicated negative evaluation set. Used to measure false positives. Not in training.",
+        "enters_training": false,
+        "enters_dev": false,
+        "enters_eval_set": true
+      },
+      "train_negative": {
+        "description": "Only enabled after M2.5F verifies YOLOX/NanoDet loaders support COCO image-with-zero-annotations.",
+        "enters_training": true,
+        "enters_dev": false,
+        "enters_eval_set": false,
+        "requires_verification": true,
+        "train_negative_enabled": false,
+        "note": "M2.5E designs schema only. Not enabled until M2.5F."
+      }
+    },
+    "per_type_target": "5-10 images",
+    "total_target": 60,
+    "rules": [
+      "Hard negatives must NOT contain target-class bboxes.",
+      "Each negative image contains ONLY the hard-negative object.",
+      "negative_role must be recorded in provenance.",
+      "M2.5E phase: only calibration_only and evaluation_negative are populated.",
+      "train_negative_enabled must be explicitly true before train_negative assets enter detector train JSON."
+    ]
+  },
+  "sources": {
+    "open_images_v7": {
+      "license_template": "CC-BY-4.0",
+      "domain": "public",
+      "has_annotations": true,
+      "notes": "Official bbox annotations. Primary source for V1."
+    },
+    "flickr_cc": {
+      "license_template": "CC-BY-2.0 / CC-BY-SA-2.0",
+      "domain": "public",
+      "has_annotations": false,
+      "notes": "Must verify per-image license. Need manual annotation."
+    },
+    "wikimedia": {
+      "license_template": "CC-BY-SA-3.0 / CC0",
+      "domain": "public",
+      "has_annotations": false,
+      "notes": "Must verify per-image. Need manual annotation."
+    },
+    "pexels": {
+      "license_template": "Pexels License",
+      "domain": "public",
+      "has_annotations": false,
+      "notes": "Free for commercial use. Need manual annotation."
+    },
+    "unsplash": {
+      "license_template": "Unsplash License",
+      "domain": "public",
+      "has_annotations": false,
+      "notes": "Free for commercial use. Need manual annotation."
+    },
+    "self_captured": {
+      "license_template": "All rights reserved",
+      "domain": "cookwhat",
+      "has_annotations": false,
+      "notes": "User phone photos. Need manual annotation."
+    }
+  },
+  "provenance_schema": {
+    "required_fields": [
+      "image_id",
+      "source_provider",
+      "source_asset_id",
+      "source_url",
+      "acquired_at",
+      "license_id",
+      "license_name",
+      "license_url",
+      "license_recorded_at",
+      "redistribution_allowed",
+      "derivative_allowed",
+      "commercial_use_allowed",
+      "domain",
+      "source_group_id",
+      "domain_group_id",
+      "content_sha256",
+      "perceptual_hash"
+    ],
+    "optional_fields": [
+      "source_page_url",
+      "author",
+      "creator",
+      "capture_session_id",
+      "negative_role",
+      "derived_from_asset_id",
+      "notes"
+    ],
+    "conditional_fields": {
+      "self_captured": {
+        "required": ["capture_session_id", "creator"],
+        "notes": "capture_session_id must be present for all self-captured. domain_group_id = capture_session_id."
+      },
+      "external": {
+        "required": ["source_asset_id", "acquired_at", "license_recorded_at"],
+        "notes": "External images must have per-asset license verification."
+      }
+    },
+    "eligibility_flags": {
+      "usable_for_local_training": "Boolean. True if license permits local training use.",
+      "redistributable_with_dataset": "Boolean. True only if license explicitly permits redistribution. Required for public dataset bundles."
+    },
+    "legacy_fields": {
+      "provenance_status": {
+        "values": ["complete", "legacy_unverified", "quarantined"],
+        "notes": "legacy_unverified = V1 asset with incomplete original license info. Cannot fabricate."
+      },
+      "license_status": {
+        "values": ["verified", "unknown_legacy", "quarantined"],
+        "notes": "unknown_legacy = V1 asset without original license proof. redistributable_with_dataset = false."
+      }
+    },
+    "quarantine_policy": "New external images with unknown license must be quarantined, never silently accepted into candidate pool."
+  },
+  "quality_gates": {
+    "hard": {
+      "H1": {
+        "name": "train_image_count",
+        "condition": "Each class has >= 40 unique train images",
+        "severity": "BLOCK",
+        "scope": "positive images only (excludes negatives)"
+      },
+      "H2": {
+        "name": "dev_image_count",
+        "condition": "Each class has >= 10 unique dev images",
+        "severity": "BLOCK",
+        "scope": "positive images only"
+      },
+      "H3": {
+        "name": "dev_domain_groups",
+        "condition": "Each class has >= 3 independent CookWhat-domain groups in dev",
+        "severity": "BLOCK",
+        "scope": "dev only",
+        "note": "domain_group_id = capture_session_id for self-captured. Same capture_session_id counts as 1 group regardless of camera count. source_provider is NOT a domain group."
+      },
+      "H4": {
+        "name": "exact_train_dev_overlap",
+        "condition": "0 images appear in both train and dev",
+        "severity": "BLOCK"
+      },
+      "H5": {
+        "name": "group_leakage",
+        "condition": "0 groups span train and dev",
+        "severity": "BLOCK",
+        "note": "Group determined by source_group_id, capture_session_id, same original asset, or pHash distance <= 6."
+      },
+      "H6": {
+        "name": "perceptual_cross_split_leakage",
+        "condition": "0 perceptual near-duplicates (pHash distance <= 6) cross train/dev",
+        "severity": "BLOCK"
+      },
+      "H7": {
+        "name": "coco_bbox_valid",
+        "condition": "All COCO bboxes [x,y,w,h] are valid pixel-space",
+        "severity": "BLOCK",
+        "validation": {
+          "format": "COCO xywh pixel-space",
+          "rules": [
+            "x >= 0",
+            "y >= 0",
+            "w > 0",
+            "h > 0",
+            "x + w <= image_width + tolerance_px",
+            "y + h <= image_height + tolerance_px"
+          ],
+          "tolerance_px": 1,
+          "note": "This is NOT normalized [0,1] bbox. YOLO normalized bbox is a separate export gate."
+        }
+      },
+      "H8": {
+        "name": "missing_annotated_images",
+        "condition": "All images referenced in annotations exist on disk",
+        "severity": "BLOCK"
+      },
+      "H9": {
+        "name": "canonical_class_ids",
+        "condition": "All category IDs match canonical class map",
+        "severity": "BLOCK"
+      },
+      "H10": {
+        "name": "canonical_class_ordering",
+        "condition": "Category ordering matches canonical class map exactly",
+        "severity": "BLOCK"
+      },
+      "H11": {
+        "name": "provenance_complete",
+        "condition": "Every image has a provenance entry with all required fields",
+        "severity": "BLOCK",
+        "note": "For legacy V1 assets with incomplete original license info, provenance_status=legacy_unverified and license_status=unknown_legacy are acceptable explicit states."
+      },
+      "H12": {
+        "name": "license_policy_recorded",
+        "condition": "Every image has explicit license state: verified, unknown_legacy, or quarantined",
+        "severity": "BLOCK",
+        "note": "H12 means license STATE is explicitly recorded, not that all licenses are known. legacy_unverified + redistributable_with_dataset=false satisfies H12."
+      },
+      "H13": {
+        "name": "positive_annotation_coverage",
+        "condition": ">= 80% of positive train/dev images have >= 1 annotation",
+        "severity": "BLOCK",
+        "scope": "Excludes calibration_only, evaluation_negative, and train_negative images."
+      },
+      "H14": {
+        "name": "v1_baseline_untouched",
+        "condition": "V1 data directory is unchanged",
+        "severity": "BLOCK"
+      }
+    },
+    "soft": {
+      "S1": {
+        "name": "class_balance",
+        "condition": "Max class image count < 3x min class image count",
+        "severity": "WARNING"
+      },
+      "S2": {
+        "name": "object_size_distribution",
+        "condition": ">= 10% small, >= 30% medium, >= 30% large objects",
+        "severity": "WARNING"
+      },
+      "S3": {
+        "name": "overall_domain_coverage",
+        "condition": ">= 30% of all images are CookWhat-domain",
+        "severity": "WARNING"
+      },
+      "S4": {
+        "name": "hard_negatives_present",
+        "condition": ">= 50 hard-negative images present",
+        "severity": "WARNING"
+      },
+      "S5": {
+        "name": "source_diversity",
+        "condition": "No single source provider > 60% of any class",
+        "severity": "WARNING"
+      },
+      "S6": {
+        "name": "within_split_duplicates",
+        "condition": "Excessive perceptual near-duplicates within same split flagged",
+        "severity": "WARNING",
+        "note": "Hard FAIL only for cross-split. Within-split is warning."
+      }
+    }
+  },
+  "split_policy": {
+    "train_ratio": 0.75,
+    "dev_ratio": 0.25,
+    "group_aware": true,
+    "deterministic_seed": "cookwhat-v2-split-2026",
+    "constraint_priority": [
+      "split_lock",
+      "group_atomicity",
+      "no_exact_or_perceptual_leakage",
+      "train_coverage_per_class",
+      "dev_coverage_per_class",
+      "dev_domain_groups_per_class",
+      "overall_75_25_ratio",
+      "class_balance",
+      "source_balance",
+      "domain_balance"
+    ],
+    "group_identity_priority": [
+      "explicit source_group_id or capture_session_id",
+      "same original source asset",
+      "derived crop/rotation/resized version",
+      "perceptual near-duplicate (pHash distance <= 6)"
+    ],
+    "phash_distance_threshold": 6,
+    "self_captured_grouping": "domain_group_id = capture_session_id. Same plate/arrangement/background = same group even if different camera or > 5 seconds apart."
+  },
+  "v1_baseline_anchor": {
+    "split_lock_enabled": true,
+    "train_images_locked": 183,
+    "dev_images_locked": 44,
+    "total_locked": 227,
+    "notes": "V1 train/dev split is frozen for M2.5D baseline comparison. Locked images cannot be reassigned. New acquisitions fill remaining gaps via group-aware allocator.",
+    "conflict_policy": "If V1 locked train and locked dev contain exact duplicates, pHash near-duplicates, or source-group/capture-session leakage: BASELINE_SPLIT_CONFLICT = FAIL. Output conflict list for manual adjudication. Do NOT silently move V1 images."
+  },
+  "candidate_staging": {
+    "directories": {
+      "positive": "candidates/positive",
+      "negative": "candidates/negative",
+      "quarantine": "candidates/quarantine"
+    },
+    "pipeline": "acquire → ingest → provenance/group/duplicate processing → group-aware split → publish to images/{train,dev}",
+    "direct_publish_prohibited": "Acquisition tools must NOT write directly to images/train or images/dev. All assets must go through candidates/ first."
+  },
+  "bbox_validation": {
+    "coco_canonical": {
+      "format": "[x, y, width, height] in pixels",
+      "rules": {
+        "x": ">= 0",
+        "y": ">= 0",
+        "width": "> 0",
+        "height": "> 0",
+        "x_plus_w": "<= image_width + 1px tolerance",
+        "y_plus_h": "<= image_height + 1px tolerance"
+      }
+    },
+    "yolo_export": {
+      "format": "[cx, cy, w, h] normalized to [0,1]",
+      "rules": {
+        "cx": "in [0, 1]",
+        "cy": "in [0, 1]",
+        "w": "in (0, 1]",
+        "h": "in (0, 1]"
+      },
+      "note": "YOLO export validation is a separate gate applied during TRAINING_READY bundle generation. NOT the same as COCO canonical validation."
+    }
+  }
+}
