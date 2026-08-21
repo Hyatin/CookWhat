@@ -184,10 +184,12 @@
   },
   "sources": {
     "open_images_v7": {
-      "license_template": "CC-BY-4.0",
+      "image_license": "CC-BY-2.0",
+      "annotation_license": "CC-BY-4.0",
+      "repository_license": "Apache-2.0",
       "domain": "public",
       "has_annotations": true,
-      "notes": "Official bbox annotations. Primary source for V1."
+      "notes": "Repository code: Apache-2.0. Annotations: CC-BY-4.0. Images: CC-BY-2.0 (per-asset not verified)."
     },
     "flickr_cc": {
       "license_template": "CC-BY-2.0 / CC-BY-SA-2.0",
@@ -218,6 +220,15 @@
       "domain": "cookwhat",
       "has_annotations": false,
       "notes": "User phone photos. Need manual annotation."
+    }
+  },
+  "annotation_provenance": {
+    "open_images_v7": {
+      "annotation_source": "Open Images V7",
+      "annotation_license_id": "CC-BY-4.0",
+      "annotation_license_name": "Creative Commons Attribution 4.0 International",
+      "annotation_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Annotations are CC-BY-4.0. Images are CC-BY-2.0. Repository code is Apache-2.0. These are distinct licenses."
     }
   },
   "provenance_schema": {
@@ -273,7 +284,8 @@
         "notes": "unknown_legacy = V1 asset without original license proof. redistributable_with_dataset = false."
       }
     },
-    "quarantine_policy": "New external images with unknown license must be quarantined, never silently accepted into candidate pool."
+    "quarantine_policy": "New external images with unknown license must be quarantined, never silently accepted into candidate pool.",
+    "local_training_policy": "Legacy V1 assets (Open Images, CC-BY-2.0 default) are eligible for local training (usable_for_local_training=true) but NOT for redistribution (redistributable_with_dataset=false) until per-asset verification is complete."
   },
   "quality_gates": {
     "hard": {
