@@ -267,6 +267,189 @@ def import_v1(
     }
 
 
+def import_candidates(
+    v2_dir: Path,
+    v1_dir: Path,
+    config: dict,
+    dry_run: bool = False,
+) -> dict:
+    """Import unrecovered candidate images into manifest.
+
+    Scans candidates/positive/ for images not yet in the manifest,
+    looks up their Open Images annotations, and creates asset records.
+
+    Returns import report dict.
+    """
+    import csv
+
+    candidate_dir = v2_dir / "candidates" / "positive"
+    manifest_path = v2_dir / "candidate_manifest.json"
+
+    # Load existing manifest
+    existing_assets: list[CanonicalAssetRecord] = []
+    existing_by_file: dict[str, CanonicalAssetRecord] = {}
+    if manifest_path.exists():
+        existing_assets = load_asset_manifest(manifest_path)
+        existing_by_file = {a.original_file_name: a for a in existing_assets}
+
+    # Find new images
+    all_images = sorted(candidate_dir.glob("*.jpg"))
+    new_images = [img for img in all_images if img.name not in existing_by_file]
+
+    if not new_images:
+        return {
+            "total_candidates": len(all_images),
+            "existing_in_manifest": len(existing_assets),
+            "new_images": 0,
+            "registered": 0,
+        }
+
+    # Load Open Images annotations from cache
+    cache_dir = v1_dir / "cache"
+    target_mids = {
+        "/m/0jg57": "bell_pepper",
+        "/m/0hkxq": "broccoli",
+        "/m/0fj52s": "carrot",
+        "/m/09b5t": "chicken",
+        "/m/033cnk": "egg",
+        "/m/052sf": "mushroom",
+        "/m/05vtc": "potato",
+        "/m/07j87": "tomato",
+    }
+    class_name_to_id = {name: idx for idx, name in enumerate(CLASSES)}
+
+    # Build annotation lookup from CSVs
+    oi_annotations: dict[str, list[dict]] = {}
+    for csv_name in ["train-annotations-bbox.csv", "validation-annotations-bbox.csv"]:
+        csv_path = cache_dir / csv_name
+        if not csv_path.exists():
+            continue
+        with open(csv_path) as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                mid = row.get("LabelName", "")
+                if mid not in target_mids:
+                    continue
+                img_id = row.get("ImageID", "")
+                conf = int(row.get("Confidence", "0"))
+                if conf != 1:
+                    continue
+                cls = target_mids[mid]
+                if img_id not in oi_annotations:
+                    oi_annotations[img_id] = []
+                oi_annotations[img_id].append({
+                    "class": cls,
+                    "bbox": [
+                        float(row["XMin"]),
+                        float(row["YMin"]),
+                        float(row["XMax"]),
+                        float(row["YMax"]),
+                    ],
+                })
+
+    # Register new images
+    registered = 0
+    errors = []
+    for img_path in new_images:
+        image_id = img_path.stem
+
+        try:
+            with Image.open(img_path) as img:
+                width, height = img.size
+        except Exception as e:
+            errors.append(f"{image_id}: {e}")
+            continue
+
+        content_sha256 = compute_sha256(img_path)
+        perceptual_hash = compute_phash(img_path)
+
+        # Get annotations
+        oi_anns = oi_annotations.get(image_id, [])
+        if not oi_anns:
+            errors.append(f"{image_id}: no Open Images annotations found")
+            continue
+
+        # Build COCO annotations
+        coco_annotations = []
+        class_ids = set()
+        for ann in oi_anns:
+            cls = ann["class"]
+            cls_id = class_name_to_id[cls]
+            class_ids.add(cls_id)
+            xn, yn, wn, hn = ann["bbox"]
+            coco_annotations.append(Annotation(
+                category_id=cls_id,
+                bbox=[
+                    round(xn * width),
+                    round(yn * height),
+                    round((wn - xn) * width),
+                    round((hn - yn) * height),
+                ],
+                area=round((wn - xn) * width * (hn - yn) * height),
+            ))
+
+        asset_id = compute_asset_id("open_images_v7", image_id, content_sha256)
+
+        provenance = Provenance(
+            image_id=image_id,
+            source_provider="open_images_v7",
+            source_asset_id=image_id,
+            source_url=f"https://storage.googleapis.com/openimages/v7/{image_id}.jpg",
+            acquired_at="2026-08-21T00:00:00Z",
+            license_id="CC-BY-2.0",
+            license_name="Creative Commons Attribution 2.0",
+            license_url="https://creativecommons.org/licenses/by/2.0/",
+            license_recorded_at="2026-08-21T00:00:00Z",
+            redistribution_allowed=True,
+            derivative_allowed=True,
+            commercial_use_allowed=True,
+            usable_for_local_training=True,
+            redistributable_with_dataset=False,
+            domain="public",
+            source_group_id=f"openimages_{image_id}",
+            domain_group_id=f"openimages_{image_id}",
+            content_sha256=content_sha256,
+            perceptual_hash=perceptual_hash,
+            provenance_status=ProvenanceStatus.LEGACY_UNVERIFIED.value,
+            license_status=LicenseStatus.UNKNOWN_LEGACY.value,
+            source_dataset_reported_license_id="CC-BY-2.0",
+            asset_license_id=None,
+            notes="Recovered from V1 excluded set. Open Images default license.",
+        )
+
+        asset = CanonicalAssetRecord(
+            asset_id=asset_id,
+            origin_dataset="fixed_detector_v1",
+            original_file_name=img_path.name,
+            candidate_path=str(img_path),
+            width=width,
+            height=height,
+            positive_or_negative="positive",
+            class_ids=sorted(class_ids),
+            annotation_count=len(coco_annotations),
+            annotations=coco_annotations,
+            preferred_split=None,
+            split_lock=False,
+            provenance=provenance,
+        )
+
+        existing_assets.append(asset)
+        registered += 1
+
+    # Save updated manifest
+    if not dry_run:
+        save_asset_manifest(existing_assets, manifest_path)
+
+    return {
+        "total_candidates": len(all_images),
+        "existing_in_manifest": len(existing_assets) - registered,
+        "new_images": len(new_images),
+        "registered": registered,
+        "errors": errors,
+        "manifest_path": str(manifest_path),
+    }
+
+
 def audit_candidates(v2_dir: Path, config: dict) -> dict:
     """Audit candidate pool for integrity issues.
 

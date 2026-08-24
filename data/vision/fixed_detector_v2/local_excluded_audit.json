@@ -1,0 +1,395 @@
+{
+  "summary": {
+    "total_excluded": 27,
+    "recoverable_v2": 27,
+    "quarantine": 0,
+    "reject": 0,
+    "per_class": {
+      "mushroom": 9,
+      "egg": 7,
+      "chicken": 7,
+      "tomato": 3,
+      "bell_pepper": 1
+    }
+  },
+  "images": [
+    {
+      "image_id": "001150b396f6e68c",
+      "source": "open_images_v7",
+      "file_name": "001150b396f6e68c.jpg",
+      "width": 1154,
+      "height": 866,
+      "content_sha256": "c267af49387528a54c37659326520a832adac590c7e5fc294f2755c745b53515",
+      "classes": [
+        "mushroom"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "00541b3fca88462c",
+      "source": "open_images_v7",
+      "file_name": "00541b3fca88462c.jpg",
+      "width": 2548,
+      "height": 3387,
+      "content_sha256": "ac37795c7321cea0dd9508b57a4f5995281d083e6b88dd15477abe24e33497ae",
+      "classes": [
+        "egg"
+      ],
+      "annotation_count": 5,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "005b4a8238c9b906",
+      "source": "open_images_v7",
+      "file_name": "005b4a8238c9b906.jpg",
+      "width": 1000,
+      "height": 750,
+      "content_sha256": "2da3aaf2554c904d9222c9f651d4a94e7986ef1a42e8d55d98d77d2c36871f9d",
+      "classes": [
+        "chicken"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "006679aa2ca8ff77",
+      "source": "open_images_v7",
+      "file_name": "006679aa2ca8ff77.jpg",
+      "width": 1280,
+      "height": 853,
+      "content_sha256": "7e71fccb72954504581b218aa58a7c667a5a6fda402f58ff96027673399c8a62",
+      "classes": [
+        "chicken"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "007898b7d94c2bb7",
+      "source": "open_images_v7",
+      "file_name": "007898b7d94c2bb7.jpg",
+      "width": 351,
+      "height": 468,
+      "content_sha256": "b1cb1615b4c890165d8303763e4660c0dfbf64f1e5525a8c9649f22fdefe81db",
+      "classes": [
+        "mushroom"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "0080feb6677af72b",
+      "source": "open_images_v7",
+      "file_name": "0080feb6677af72b.jpg",
+      "width": 4000,
+      "height": 3000,
+      "content_sha256": "5cb580894d9ef051c2996e95e68e779c72f4a3f830ae68e719c27efd4ebb16c9",
+      "classes": [
+        "chicken"
+      ],
+      "annotation_count": 10,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "0083fff9c50f930a",
+      "source": "open_images_v7",
+      "file_name": "0083fff9c50f930a.jpg",
+      "width": 2592,
+      "height": 1936,
+      "content_sha256": "1a70e384d4e16bdcdb1123bb36925c9b95e67e02bea0f8bce7bf64ef30929359",
+      "classes": [
+        "egg"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "00863c5b0017c8f0",
+      "source": "open_images_v7",
+      "file_name": "00863c5b0017c8f0.jpg",
+      "width": 1910,
+      "height": 1202,
+      "content_sha256": "b3346fdd85128d451704cb48a47a8d8c00a809346fd048877711b9c28542712b",
+      "classes": [
+        "egg"
+      ],
+      "annotation_count": 3,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "00b48d8ced6da07b",
+      "source": "open_images_v7",
+      "file_name": "00b48d8ced6da07b.jpg",
+      "width": 795,
+      "height": 1064,
+      "content_sha256": "31307dc370ed7501d665e8773ed2f98322bc53d744f0af71c30edda3a63be61a",
+      "classes": [
+        "egg"
+      ],
+      "annotation_count": 2,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "00c064cfca0a7b71",
+      "source": "open_images_v7",
+      "file_name": "00c064cfca0a7b71.jpg",
+      "width": 1315,
+      "height": 2187,
+      "content_sha256": "6744f7f2f409d0ef70357033d4c0e981aa98851020b28ae33a8466fb82e2d060",
+      "classes": [
+        "mushroom"
+      ],
+      "annotation_count": 4,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "00c18a68080cfdf8",
+      "source": "open_images_v7",
+      "file_name": "00c18a68080cfdf8.jpg",
+      "width": 3562,
+      "height": 4433,
+      "content_sha256": "39f1c909340a656f1120d38761bae5532c673157741f8e2d201d8f7f0183ad2b",
+      "classes": [
+        "chicken"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "00c7858d73727417",
+      "source": "open_images_v7",
+      "file_name": "00c7858d73727417.jpg",
+      "width": 4752,
+      "height": 3168,
+      "content_sha256": "629b0ca9639ec042d23b0e05fe117a2f7618554a325eef340265469962a55348",
+      "classes": [
+        "mushroom"
+      ],
+      "annotation_count": 3,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "00ef499aa1f25b63",
+      "source": "open_images_v7",
+      "file_name": "00ef499aa1f25b63.jpg",
+      "width": 1936,
+      "height": 2592,
+      "content_sha256": "fbedfeaa0068e37d892fa268ca381a9dc1a3f9caf65543bb480e81d6fe4bede7",
+      "classes": [
+        "egg"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "010fbed48351676d",
+      "source": "open_images_v7",
+      "file_name": "010fbed48351676d.jpg",
+      "width": 1468,
+      "height": 1800,
+      "content_sha256": "4821fcb55b6a1b8bf5bbf184130ad8907a94097000ad08b44075a4778ea19238",
+      "classes": [
+        "chicken"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "011c0f70cee7c568",
+      "source": "open_images_v7",
+      "file_name": "011c0f70cee7c568.jpg",
+      "width": 800,
+      "height": 531,
+      "content_sha256": "7127a12020fc49e698f465135004ea825975457263eb160bd6a25ad0da3ce94c",
+      "classes": [
+        "chicken"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "012650589d4237d2",
+      "source": "open_images_v7",
+      "file_name": "012650589d4237d2.jpg",
+      "width": 1600,
+      "height": 1063,
+      "content_sha256": "d268a67f904624a5b96b42e3a73bcbdab40539bb334f10345bdba2dfe71daed3",
+      "classes": [
+        "chicken"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "014053f6fa83acee",
+      "source": "open_images_v7",
+      "file_name": "014053f6fa83acee.jpg",
+      "width": 594,
+      "height": 383,
+      "content_sha256": "49a81235ad466614936194118b7b4928134938b2ae289f9b7c4b7d9726cb4e32",
+      "classes": [
+        "tomato"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "01503ce887a3e6c2",
+      "source": "open_images_v7",
+      "file_name": "01503ce887a3e6c2.jpg",
+      "width": 1199,
+      "height": 1927,
+      "content_sha256": "a55f6d7550f8d0b7e8b46803a7a1a9a0dc7b06deb2d8cb354af4d06ad4a5d721",
+      "classes": [
+        "mushroom"
+      ],
+      "annotation_count": 3,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "01752ff075c0d567",
+      "source": "open_images_v7",
+      "file_name": "01752ff075c0d567.jpg",
+      "width": 4000,
+      "height": 3000,
+      "content_sha256": "943a03af2aeae9abc3e7d3f65903a25c0114f208396b8ada0920b58daf3e876f",
+      "classes": [
+        "mushroom"
+      ],
+      "annotation_count": 3,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "017bcf272303ae9d",
+      "source": "open_images_v7",
+      "file_name": "017bcf272303ae9d.jpg",
+      "width": 2017,
+      "height": 3367,
+      "content_sha256": "686eb8143558acbeadd639d1bc1e81a0fec08eeb7343b253a2d700deedb4423c",
+      "classes": [
+        "egg"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "018f8b3527a59c03",
+      "source": "open_images_v7",
+      "file_name": "018f8b3527a59c03.jpg",
+      "width": 2336,
+      "height": 3504,
+      "content_sha256": "6b0cad25a769adb3ac1b929b583cf3f27d409bbfb0f22ac16e311ef7ac59dc0e",
+      "classes": [
+        "mushroom"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "01939d369dfd7b34",
+      "source": "open_images_v7",
+      "file_name": "01939d369dfd7b34.jpg",
+      "width": 4288,
+      "height": 2848,
+      "content_sha256": "04a06bb20d3a91532603483091a6b296ff1f108327bf1cbf2d1808fd8d0546e9",
+      "classes": [
+        "mushroom"
+      ],
+      "annotation_count": 5,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "01caab4739a293b3",
+      "source": "open_images_v7",
+      "file_name": "01caab4739a293b3.jpg",
+      "width": 500,
+      "height": 500,
+      "content_sha256": "e171f0235905d56eb5bc2352fb2c51d2d106ba54829b16f6318a32ce1518a292",
+      "classes": [
+        "egg"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "021f80f77789ada5",
+      "source": "open_images_v7",
+      "file_name": "021f80f77789ada5.jpg",
+      "width": 1180,
+      "height": 1908,
+      "content_sha256": "4c3a224d3ada3d4d341f25a5b3009505a45086dcb419413e16506db324356666",
+      "classes": [
+        "mushroom"
+      ],
+      "annotation_count": 9,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "023808332645895d",
+      "source": "open_images_v7",
+      "file_name": "023808332645895d.jpg",
+      "width": 1200,
+      "height": 798,
+      "content_sha256": "6bc8771682208047371256d389d75145a26bd2dfeaa8f4257a5e7f21b028f1de",
+      "classes": [
+        "tomato"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "025500582ffeee61",
+      "source": "open_images_v7",
+      "file_name": "025500582ffeee61.jpg",
+      "width": 1280,
+      "height": 960,
+      "content_sha256": "67bf76b25e087394c220457d08bf613b38b08b7cc3704a36fcf73c02f5b66bc5",
+      "classes": [
+        "tomato"
+      ],
+      "annotation_count": 1,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    },
+    {
+      "image_id": "0286f56f802c46c0",
+      "source": "open_images_v7",
+      "file_name": "0286f56f802c46c0.jpg",
+      "width": 2816,
+      "height": 2112,
+      "content_sha256": "94905861011d6034f88284013d8a848467882c4a600b6c2a1930065a03b74016",
+      "classes": [
+        "bell_pepper"
+      ],
+      "annotation_count": 4,
+      "classification": "RECOVERABLE_V2",
+      "reason": "Valid Open Images annotation, not in locked V1 split"
+    }
+  ]
+}
