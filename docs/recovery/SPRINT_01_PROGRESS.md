@@ -30,3 +30,17 @@
 - 构建命令为 `.venv/bin/python -m backend.app.vision.fixed_detector_v2.cli build --version <new-version>`。可用 `report --version sprint01-b-r1` 查看该构建的实际门禁。Phase C 在另行授权后开始，实验训练需要先补齐经人工确认、可追溯的类别覆盖，尤需正确的食用鸡肉，并保留独立真实厨房测试集。
 
 - 完整离线回归由本机虚拟环境执行。682 passed, 12 warnings in 119.87s (0:01:59)。Phase B 的本地交付提交以 “Deliver Phase B photo flow and reviewed dataset tooling” 为标题。
+
+## Phase C · 预训练开放词汇识别
+
+- 保留 Phase B 提交 `b60c5f1`。V2 固定八类 **VISION_EXPERIMENTAL_TRAIN_GATE = FAIL**，完整发布也 FAIL。新路线使用预训练模型，不以 V2 H1/H2 补齐为前置。
+- 选定官方 YOLO‑World v2-S 640 FP32 ONNX。代码与作者所选权重版本均标记 GPL-3.0，精确修订、权重 SHA-256、WSL 导出和 Pi 验证命令见 [实验导出交接](YOLOWORLD_EXPORT_HANDOFF.md)。现有 Pi 没有官方导出所需的旧版 GPU/OpenMMLab 环境，真实候选导出转交 WSL。没有安装 YOLOE-26n，也没有改动生产虚拟环境。
+- 冻结清单 50 张（8 calibration、42 frozen），全部为已有本地图片，经人工查看，保留来源、许可、SHA 和 presence 标签。精确 SHA 不重复，感知哈希距离 ≤6 的成对重叠为零。样本包含单食材、多食材、非目标物、活鸡与食用鸡肉。只比较 10 个明确英文提示词，后续根据证据扩展到 50–100 类。最终清单 SHA-256 `06615bf432d86e437e6141a8da7ec7b456b402893e818489bcf81c5a53916ebe`。
+- OWL-ViT 官方缓存 `cbc355fb364588351c5d51c7f74465e8e7ec6f72`，权重 612,983,940 B。最终 42 图，阈值 0.35，TP 21、FP 3、FN 16，precision **87.5%**、recall **56.8%**、micro F1 **68.9%**、macro F1 **44.1%**。多食材完整命中 0/3，非目标误识别 0/9。逐图记录位于 `data/handoff/open-vocab/owlvit-frozen-v1.json`。
+- 逐类按支持数 / P / R 列出。甜椒 11 / 100% / 73%，西兰花 4 / — / 0%，胡萝卜 5 / 80% / 80%，食用鸡肉 1 / — / 0%，鸡蛋 2 / 100% / 100%，蘑菇 2 / 100% / 100%，土豆 2 / — / 0%，番茄 6 / 71% / 83%，洋葱 3 / — / 0%，豆腐 1 / — / 0%。无预测时 precision 为 —，计算 macro 时按零分。部分支持数很小。
+- Pi 5 以两线程运行，OWL-ViT 构建加首图 5.30 秒，warm p50/p95 **2.99/3.30 秒**，进程峰值 RSS **1,510,784 KiB**。这是 provider 路径实测。YOLO-World 未取得自定义 ONNX，真实质量、耗时、RSS 和导出体积均未测。
+- **ZERO_SHOT_VISION_QUALITY_GATE = FAIL（OWL-ViT 基线）/ NOT_VERIFIED（YOLO-World）**。基线 recall / Macro F1 低于 75% / 80%。
+- **PI_INFERENCE_PERFORMANCE_GATE = FAIL（OWL-ViT 基线）/ NOT_VERIFIED（YOLO-World）**。基线超过 warm p95 ≤2 秒。
+- **VISION_PROVIDER_INTEGRATION_GATE = PARTIAL**。Pi 上隔离安装的 ONNX Runtime 1.23.2 已跑通合成图的 CPUExecutionProvider、真实坐标反变换和 HTTP 上传到候选输出。双请求确认同实例复用，公开端 404。合成图不代表真实模型效果，待导出真实权重后补齐照片验收。
+- **REAL_DOMAIN_VALIDATION_STATUS = PENDING**。本次是有审核的公开图代理集，鸡肉、豆腐及多食材支持有限，缺独立真实厨房验证。下一步先在 WSL 运行导出交接，再同清单运行真实候选，之后根据少数失败类确定最小补充数据。
+- 相关回归 **42 passed**（开放词汇、部署、照片、推荐），导出脚本通过 bash 语法检查。没有进行训练或公网启用。

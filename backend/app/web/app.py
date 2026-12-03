@@ -33,13 +33,20 @@ def problem(code, status):
     return JSONResponse({"error": {"code": code}}, status_code=status)
 
 
-def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=None, base_path="", public=False):
+def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=None, base_path="", public=False, vision_model=None):
     base = normalize_base(base_path)
     public = public or bool(base)
     factory = vision_factory or photos.owlvit_service
+    if vision_model and vision_factory is None:
+        def factory():
+            return photos.yolo_world_service(vision_model)
 
     def vision_available():
-        return not public and (vision_factory is not None or photos.ready(vision))
+        if public:
+            return False
+        if vision_factory is not None:
+            return True
+        return photos.yolo_ready(vision_model) if vision_model else photos.ready(vision)
 
     @asynccontextmanager
     async def lifespan(app):
@@ -178,7 +185,7 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
     def vision_status() -> api.VisionStatus:
         available = vision_available()
         service = app.state.photo_runner.service
-        provider = service.model_id if service else ("owlvit" if vision and available else None)
+        provider = service.model_id if service else ("yolo-world-v2-s" if vision_model and available else ("owlvit" if vision and available else None))
         return dict(available=available, provider=provider, experimental=True)
 
     @app.post("/api/v1/vision/recognize")
@@ -209,4 +216,5 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
 
 app = create_app(Path(os.getenv("COOKWHAT_RECIPE_DB", CANDIDATE)), os.getenv("COOKWHAT_VISION") == "owlvit",
                  base_path=os.getenv("COOKWHAT_BASE_PATH", ""),
-                 public=os.getenv("COOKWHAT_PUBLIC") == "1")
+                 public=os.getenv("COOKWHAT_PUBLIC") == "1",
+                 vision_model=os.getenv("COOKWHAT_YOLO_WORLD_ONNX") if os.getenv("COOKWHAT_VISION") == "yolo-world" else None)

@@ -4,15 +4,15 @@
 
 ## 0. 当前执行范围（优先于本文其他阶段）
 
-**ACTIVE_PHASE: B — 照片流程与视觉数据**
+**ACTIVE_PHASE: C — 预训练开放词汇食材识别**
 
 - 用户已将 Codex 切换到 GPT-6.2 Sol Low。优先单代理、短上下文、实际实现；不启动新的 subagents/forks。若旧代理仍在运行，先检查状态，停止非必要工作并保留已有成果。
 - 从当前工作树和已有源码 checkpoint 继续，不重新做恢复审计，不重复已经完成的修改、备份、依赖安装或测试。
 - 先查看 `git status --short`、`git log -5 --oneline` 及与当前阶段有关的 diff；不要输出大量未跟踪图片列表。使用 `rg` 和精准行范围，按需查阅相关项目约定，不反复读取高度重复的完整历史文档。
-- 先进模型研究、GPU 训练交接均暂缓；已完成的子代理成果保留，未经验证不直接合并。不因视觉工作阻塞手动 Web MVP。
-- 当前阶段完成照片流程、真实图片端到端验收和视觉数据修复。先运行相关测试，收尾时完整测试一次。遇到测试失败先定位根因，不把真实缺陷隐藏为通过。
+- 保持主代理执行。只开展预训练视觉评估与必要导出交接。
+- 当前阶段完成冻结评估、Pi 实验与可验证的 provider 接入。先运行相关测试，收尾时完整测试一次。遇到测试失败先定位根因，不把真实缺陷隐藏为通过。
 - 每次结束仅更新简洁进度记录 `docs/recovery/SPRINT_01_PROGRESS.md`：已完成事项、证据/测试、当前阻塞、下一条可执行任务、相关 commit、候选 DB 路径和启动命令。文件存在则续写或更新，不重新生成长报告。
-- 当前阶段结束后停止，不自动启动 Phase C。真正需要用户操作的外部依赖、不可逆操作或许可决策才询问。
+- 当前阶段结束后停止，不自动启动后续阶段。真正需要用户操作的外部依赖、不可逆操作或许可决策才询问。
 
 ## 1. 项目背景、真实基线及安全边界
 
@@ -86,15 +86,15 @@ API 至少覆盖 health、ingredient search、equipment、seasoning profiles、r
 - 修复训练实物门禁、语义、来源与使用资格；重算有效 H1/H2。H3 可以仅为实验训练豁免，完整 release 仍要求每类 ≥3 独立真实 CookWhat-domain dev groups；不得把网络图伪装成自拍。没达标就报告实际缺口，不要求用户立即自拍，不无界下载。
 - 输出 VISION_DATA_INTEGRITY_GATE、VISION_EXPERIMENTAL_TRAIN_GATE、V2_DATASET_RELEASE_GATE 及 REAL_DOMAIN_VALIDATION_PENDING。
 
-## 5. Phase C — 轻量视觉选型、GPU 训练和 Pi 验证（暂缓）
+## 5. Phase C — 预训练开放词汇食材识别
 
-旧 YOLOX-Nano、NanoDet-Plus 只作历史 baseline，不盲目恢复两套训练环境。重新核实当时最新官方资料、代码和具体权重许可。候选方向包括 YOLO26n（AGPL/企业许可需确认）、RF-DETR-Nano、DEIMv2-Pico、RTMDet-Tiny，以及轻量 multi-label presence classifier（如 MobileNetV3 骨干）。候选列表是研究范围，不是必须全安装训练的要求。最多选两个主要候选；比较 Pi CPU、RTX 3070 Ti 8GB、迁移学习、ARM64 导出、许可、成本和可维护性。不得只看官方 benchmark 代替实测。
+以官方 YOLO-World v2-S 为首选，按官方 ONNX 导出流程固定英文提示词。先测 FP32 ARM64 CPU，速度成为瓶颈时再试量化。YOLOE-26n 为备用。代码和具体权重先核许可，公开部署单独决策。已有 OWL-ViT 保留作同集基线与回退，最高实际测试两个新候选。
 
-CookWhat 核心目标为 ingredient presence，可比较 object detection 与 sigmoid multi-label classification；后者不能用单标签 softmax，未标注目标不得默认作负类。完整标签确认后才从 bbox 派生图像级标签。最终尽量只维护一种生产模型。
+复用 canonical ID。本轮从原八类及常见扩展食材起步，逐步扩展到 50–100 类。只评图像能可靠区分的食材。区分食用肉与活禽、原料与成品。提示词在导出时重参数化，推理时只输入图像。
 
-使用可信数据、预训练迁移、受控增强、类别不平衡处理、validation-based best checkpoint、early stopping、seed、固定 split。独立 final test/challenge set 不参与模型选择和阈值优化。记录 presence precision/recall/macro & micro F1、per-class 指标、误识别、多食材、未知/非目标、校准；检测器额外报告 COCO mAP。Pi 实测端到端延迟、RSS、模型大小与导出一致性。建议目标（非保证）：precision≥0.85、recall≥0.75、macro F1≥0.80、warm p95≤2s。报告样本量和不确定性，不能为指标调整 final test。
+小规模人工审核集分 calibration 与 frozen。两种模型使用同一份图片和有序提示词，报告 presence precision/recall、macro/micro F1、逐类支持、多食材及非目标表现，以及 Pi 5 冷启动、warm p50/p95、RSS 和模型大小。候选目标 P≥0.85、R≥0.75、Macro F1≥0.80、warm p95≤2s。V2 缺口只限制八类固定检测器训练，旧门禁维持真实状态。新路线不要求重启采集或训练。
 
-外部 GPU 不可访问则生成可复现训练交接：可信 dataset manifest + SHA、干净 train/dev/test、八类映射、模型及许可、固定依赖/预训练身份、config、sanity/tiny-overfit smoke、训练/评估/导出/回传与 Pi 验证命令。核实 GPU 上历史 checkpoint/log/config/哈希，避免重复训练。无实际证据不宣称训练成功。输出 GPU_TRAINING_HANDOFF_GATE。
+复用 VisionService，保持手动回退、临时照片清理和单模型实例。模型选择和公开启用需要实际质量、性能与许可证据。Pi 安装只用隔离运行时，旧版导出依赖交给 Windows GPU 工作站的 WSL。没有真实 ONNX 和同集比较时，相关门禁保持未验证。
 
 ## 6. 后续产品完成范围（暂缓）
 

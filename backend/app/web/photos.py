@@ -96,3 +96,17 @@ class PhotoRunner:
             raise
         except Exception:
             raise HTTPException(503, "vision_failed") from None
+
+
+def yolo_ready(model):
+    path = Path(model)
+    return (path.is_file() and path.with_suffix(".json").is_file()
+            and all(importlib.util.find_spec(m) for m in ("onnxruntime", "PIL", "numpy")))
+
+
+def yolo_world_service(model):
+    from backend.app.vision.providers.yolo_world import YoloWorldRecognizer
+    from backend.app.vision.service import VisionService
+
+    recognizer = YoloWorldRecognizer(Path(model), ROOT / "data/vision/open_vocab/prompts-v1.json")
+    return VisionService(recognizer, None)

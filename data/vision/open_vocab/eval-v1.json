@@ -1,0 +1,636 @@
+[
+  {
+    "path": "data/vision/network_benchmark/images/bell_pepper_02.jpg",
+    "labels": [
+      "bell_pepper"
+    ],
+    "sha256": "629655ef18e05fe5ba37c97398bdae57b1a0c565dbf5befd105d3a55d835c970",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Capsicum annuum fruits IMGP0049.jpg",
+    "creator": "Nikodem Nijaki",
+    "review": "manual_contact_sheet",
+    "split": "calibration"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/broccoli_00.jpg",
+    "labels": [
+      "broccoli",
+      "carrot"
+    ],
+    "sha256": "32299e1372ab45bd0fae926863470b437b199ca9763770b8d17e3a9da6789b6c",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Broccoli And Carrots (140120937).jpeg",
+    "creator": "Federica Bertoldi",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/carrot_01.jpg",
+    "labels": [
+      "carrot"
+    ],
+    "sha256": "be9fe7df5c5ff2fda04801299c24245acab40321b9f87b6bbc18c18bbfdc5e9e",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Liat Portal for Foodie Disorder - Carrots from San Francisco farmers market.jpg",
+    "creator": "HaJunkiyada",
+    "review": "manual_contact_sheet",
+    "split": "calibration"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/chicken_breast_00.jpg",
+    "labels": [
+      "chicken"
+    ],
+    "sha256": "ffa62ef970603f390e91f49ffbce09762fdb844b406372f3dd8f31d3e4c10c05",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CHICKEN BREAST.jpg",
+    "creator": "MrBeastRapper",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/chicken_breast_01.jpg",
+    "labels": [],
+    "sha256": "425cfc2afb26fb4994be4de1aa87aa9e88c8eb0e1cbd060ce9c798de862ffaf7",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken rooster in the Pleasure Grounds at Parham Park, West Sussex, England 3.jpg",
+    "creator": "Acabashi",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/chicken_breast_02.jpg",
+    "labels": [
+      "chicken"
+    ],
+    "sha256": "d6c09d78c873d4e6099ab3d3e887c9355c9d335150afd2a1c672f380538ec8b5",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Raw chicken slices.jpg",
+    "creator": "kakyusei",
+    "review": "manual_contact_sheet",
+    "split": "calibration"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/egg_03.jpg",
+    "labels": [
+      "egg"
+    ],
+    "sha256": "ec20421519598af040d2fc01a38a99edb472253f21d8c1f04695640b8568ebf6",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Egg cartons with chicken eggs 02.jpg",
+    "creator": "Krzysztof Golik",
+    "review": "manual_contact_sheet",
+    "split": "calibration"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_00.jpg",
+    "labels": [
+      "carrot"
+    ],
+    "sha256": "35b17a73ffd6993c62af92ff78d6d9074532262aaa0908c8c249510308511df5",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:11. place vegetables on cutting board.jpg",
+    "creator": "Datariumrex",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_03.jpg",
+    "labels": [
+      "onion"
+    ],
+    "sha256": "dcc0da69fe626a09a30106a2d74a550ca902c78cee262d52917832a3940db715",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Onion and a group of vegetables on a cutting board.jpg",
+    "creator": "Webvilla on Unsplash",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_05.jpg",
+    "labels": [
+      "tomato",
+      "onion",
+      "bell_pepper"
+    ],
+    "sha256": "98212f796529f87ede086c90913f2e874c2840ce67f4353389431a52df46f103",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red onion on a cutting board.jpg",
+    "creator": "V.Boldychev",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_07.jpg",
+    "labels": [
+      "tomato"
+    ],
+    "sha256": "74edc6ede41f003f2cfbfff64c76a66caf893b923b160bcc02c971ac38d12d72",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Veggies on a cutting board.jpg",
+    "creator": "Robert Loescher",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_09.jpg",
+    "labels": [
+      "tomato",
+      "bell_pepper"
+    ],
+    "sha256": "0a3fff4dee4bf147b78834cf19e2c041a7dd5ac2afe1d6827dc3e5ad8d522324",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Liat Portal for Foodie Disorder - Ingredient preparation before cooking.jpg",
+    "creator": "HaJunkiyada",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_12.jpg",
+    "labels": [],
+    "sha256": "cf7c6abdf99e0784395e8b6114a7624a56defcb172f39cf7db039b3652112fed",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vegetable preparation factory - geograph.org.uk - 531428.jpg",
+    "creator": "Tom Sargent",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/mushroom_00.jpg",
+    "labels": [
+      "mushroom"
+    ],
+    "sha256": "9e91fcd71c61737378034aad41b2b776ba72a84c9a6296110441b75103c7e34f",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:(Gemeine Steinpilz) Boletus edulis.jpg",
+    "creator": "Holger Krisp",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/mushroom_02.jpg",
+    "labels": [
+      "mushroom"
+    ],
+    "sha256": "d36b2a3bd22b7ae34150662f2d53d9edab1fc29d340b69ed8b9d6149b53268c7",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Boletus edulis.Mushrooms of Russia.jpg",
+    "creator": "Nikolay Kashpor",
+    "review": "manual_contact_sheet",
+    "split": "calibration"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/mushroom_03.jpg",
+    "labels": [
+      "mushroom"
+    ],
+    "sha256": "6325ba396a32b98a4e9ad1c86ae69ee601cdf5e5f41b440693906b3f7969902d",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Boletus edulis20130728 095.jpg",
+    "creator": "Bff",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/negative_08.jpg",
+    "labels": [],
+    "sha256": "b401fd76e995c138a54724e73539c10f85f8a9221d0433ac1a1843c26ea7d0bd",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:1-2-3-4 Cake cooking implements.JPG",
+    "creator": "me (w:User:pfctdayelise)",
+    "review": "manual_contact_sheet",
+    "split": "calibration"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/negative_10.jpg",
+    "labels": [],
+    "sha256": "f001f8d119485c1e4250560aff563d3ee2840a554ac2b03cbad9d517ef5b478f",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hahn Stainless Pan Range.jpg",
+    "creator": "Cooks &amp; Kitchens from Darlington, UK",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/negative_11.jpg",
+    "labels": [],
+    "sha256": "1d974bac1e01aa8174462d3d5b5c8c2a2e633684f82f013120d3f0e69fce8b61",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:India - Chennai - Stainless Steel shops - 02 (3015170045).jpg",
+    "creator": "McKay Savage from London, UK",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/negative_12.jpg",
+    "labels": [],
+    "sha256": "dc6ce01198ffcf4e77556161b444505f271651b093298e26541ca45b21bb3bec",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lota (water vessel ) and cooking pot (Himachal Pradesh).jpg",
+    "creator": "Rajani Gairshail",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/onion_01.jpg",
+    "labels": [
+      "onion"
+    ],
+    "sha256": "b74926718429d9ea5e3036be2f32cb01d3d97778aae5dbbe3d5caa8ad3fa0e03",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Onion bulb - prize winner.jpg",
+    "creator": "Eric Polk",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/onion_02.jpg",
+    "labels": [
+      "onion"
+    ],
+    "sha256": "a8dbca92f4cf054da7b84a8f117623869493cc6671bdfc05e24403ab30b9745b",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Onion mother plants (bulbs) for production seeds.jpg",
+    "creator": "Shuhrataxmedov",
+    "review": "manual_contact_sheet",
+    "split": "calibration"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/onion_03.jpg",
+    "labels": [],
+    "sha256": "ce3088afe52d8c32361bdf1f43372b6a180d656317408ea85b91e9ede932fb06",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plant epidermis (248 04) Epidermis of onion bulb; dry.jpg",
+    "creator": "Doc. RNDr. Josef Reischig, CSc.",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/potato_02.jpg",
+    "labels": [
+      "potato"
+    ],
+    "sha256": "06d23c676026ecb975ab88d1acf2975cf484334b07e264110f23d8469d9e7f66",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RAW SWEET POTATOES.JPG",
+    "creator": "PETER LUNGILE CHIDOTHE",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/tomato_00.jpg",
+    "labels": [
+      "tomato"
+    ],
+    "sha256": "55ebd94e704bbd8f8b0b451ace941190705a8c7d591f143cd727e583579c717a",
+    "license": "GFDL 1.2",
+    "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "source": "https://commons.wikimedia.org/wiki/File:Bright red tomato and cross section02.jpg",
+    "creator": "fir0002  flagstaffotos [at] gmail.com\n\t\tCanon 20D + Sigma 150mm f/2.8",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/tomato_02.jpg",
+    "labels": [
+      "tomato"
+    ],
+    "sha256": "2bff3bea7d2b8ccd94e099304363ae05f885aba46ba565dfb401638049238ef6",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Organic home-grown tomatoes - unripe to ripe.jpg",
+    "creator": "Michal Klajban",
+    "review": "manual_contact_sheet",
+    "split": "calibration"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/tomato_03.jpg",
+    "labels": [
+      "tomato"
+    ],
+    "sha256": "f4e096bc0edf3091cfdc7b7524ca7fe86cfb74a8c789158db149460c9dd1f1e7",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red tomato fruit.jpg",
+    "creator": "P1898",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/fdd8f789a0edf3d1.jpg",
+    "labels": [
+      "tomato"
+    ],
+    "sha256": "8af431a5107699396217214eb837d23838e8a0992963030ce96a02b53f127e19",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/vasenka/15324078420",
+    "creator": "VasenkaPhotography",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/9508d00ccb269cfd.jpg",
+    "labels": [
+      "egg"
+    ],
+    "sha256": "fd299481108faf84da6107b2c0d8255b9fdf76010a170ec362291c53f5e4e463",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/picturesbyann/16361990487",
+    "creator": "Ann",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/9a2843119061d7bc.jpg",
+    "labels": [
+      "bell_pepper"
+    ],
+    "sha256": "09dc91b30416205657e1d7ee445c44588bf0fe74b7d713585f2e1e87298823eb",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/21045446@N00/6297891250",
+    "creator": "jh_tan84",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/54a7f84bab01fbbc.jpg",
+    "labels": [
+      "egg"
+    ],
+    "sha256": "9bb2635ed3504c4fdc11b79a5592f5996501b783a9383193b926fcc99876b7fa",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/bluemaumau/17291110532",
+    "creator": "Mr. Blue MauMau",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/3341297a4022f7cb.jpg",
+    "labels": [
+      "bell_pepper"
+    ],
+    "sha256": "32f61ac4afa58d23fc23a34d97fe36be66ba86548bec75ba80fd391cfc6dd154",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/dinnerseries/6172466198",
+    "creator": "Didriks",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/e99d1915fd49c5ba.jpg",
+    "labels": [
+      "carrot"
+    ],
+    "sha256": "b2e880fd3503a4c384af81869f9c00ad859bf68bbbed0a30fc552379996b0969",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/fiskfisk/3228758191",
+    "creator": "Mats Lindh",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/3602f9dc50bc5029.jpg",
+    "labels": [
+      "broccoli"
+    ],
+    "sha256": "a94897305b0d03d34bf8d848e55ffc4e6ecc709e962576c72d570e002f0aa68a",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/cuyahogajco/14352208930",
+    "creator": "Joanne",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/242515bc105db7ca.jpg",
+    "labels": [
+      "bell_pepper"
+    ],
+    "sha256": "1fe6e5874d74f6852f5fa13703f220cec632aa4ead97a921ff34d6784d16107f",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/calliope/16146382862",
+    "creator": "liz west",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/c860d437c7b85679.jpg",
+    "labels": [
+      "bell_pepper"
+    ],
+    "sha256": "9bfc151fe79aceb4eea3485b9ae5e7f5a94e2eea373171bfac767bed1abe4232",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/thskyt/4691907856/",
+    "creator": "thskyt",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/7a856fb74c08a59d.jpg",
+    "labels": [
+      "bell_pepper"
+    ],
+    "sha256": "e4b75b56ab655b79430c164d999b2f97a0b187a44fd2b2802e5f1914d1b2a398",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/stevendepolo/5191189482",
+    "creator": "Steven Depolo",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/863dea19744791bc.jpg",
+    "labels": [
+      "bell_pepper"
+    ],
+    "sha256": "f0a8a5da754adab29dac98ab33cc4855e35fa539c2925b886be36540731f1591",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/stuffedpeppers/5572058294",
+    "creator": "Sharunas Jurevic",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/83f2daa2d2ebd14a.jpg",
+    "labels": [
+      "bell_pepper"
+    ],
+    "sha256": "75c3e2296482a4d1be11584315352e82d984cd6f430e593e7a7234b6ea8d9de9",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/jlcernadas/5041062083",
+    "creator": "Jose Luis Cernadas Iglesias",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/1ac4a30a52c10efc.jpg",
+    "labels": [
+      "potato"
+    ],
+    "sha256": "b9ea9d1f932ef6a3a5d87a867e22fb1f22d5b0cb84fa71d7f5a52bf51876aff4",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/dana_moos/20625482070",
+    "creator": "Dana Moos",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/train/3e6cb1fe6a854c05.jpg",
+    "labels": [
+      "broccoli"
+    ],
+    "sha256": "80f69243b23824462d266933d6ba90a2bf89ec1b22f2401ad50b130556052d68",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/mauroescritor/10247785736",
+    "creator": "MAURO CATEB",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/dev/55e49e662a052172.jpg",
+    "labels": [
+      "broccoli"
+    ],
+    "sha256": "3f3ecd3bf6cac633dd379699b5c3cf64164e79f4662c91cf838919d6e34873a7",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/alamosbasement/12167381463",
+    "creator": "alamosbasement",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/dev/5f3634309d0c21f0.jpg",
+    "labels": [
+      "carrot"
+    ],
+    "sha256": "a0064b6b5b725194cd9ec530c3c44280c064c3170bfbc659172c766ca9a8dc18",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/brettf/196682698",
+    "creator": "Brett Forsyth",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/dev/46f2a55b627a055d.jpg",
+    "labels": [
+      "carrot"
+    ],
+    "sha256": "797cea923364c64d065c8f36d7516e22396f7dfdd5da4c2b04aefeee694156b5",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/zeevveez/4919706356",
+    "creator": "zeevveez",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/fixed_detector_v2/releases/sprint01-b-r1/images/dev/74478da6b3afbb15.jpg",
+    "labels": [
+      "bell_pepper"
+    ],
+    "sha256": "00d923ae7281ae7a565cb173c81d94dfd3c4b2ab3ae7ff0c24aaf62b6ad5ae7a",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/nikonvscanon/474277210",
+    "creator": "David Blaikie",
+    "review": "phase_b_manual",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_17.jpg",
+    "labels": [
+      "bell_pepper"
+    ],
+    "sha256": "4a183c38f7924c5604e1210c51db69e6927cffa3c57b0c214e827cd40a571b47",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red bell peppers on a kitchen counter.jpg",
+    "creator": "Shixart1985",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/negative_15.jpg",
+    "labels": [],
+    "sha256": "9241f9839951a5a24abb086a6826d4fd0e644e62d8ee41bc940fa4a859935c19",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Steam-boiling green asparagus.jpg",
+    "creator": "W.carter",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/negative_16.png",
+    "labels": [],
+    "sha256": "24aa21c7f8b6e631cf56567615103ed9886e55bdd3cd3ac85fa93437c0b36d46",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black electric frying pan.png",
+    "creator": "Jkfrangeskakis",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/negative_17.jpg",
+    "labels": [],
+    "sha256": "a48c84ea6771d74f3eab55570f5afec9c719aea53be51b558e5edb6d001d190f",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Frying Pan 2 2019-03-21.jpg",
+    "creator": "FASTILY",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/tofu_04.jpg",
+    "labels": [
+      "tofu"
+    ],
+    "sha256": "1cfe97299f5dde62e7669482175a1e835d7d903281ab2dc02fbc3e7fbbb7959e",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Milk tofu.JPG",
+    "creator": "Wwbread",
+    "review": "manual_contact_sheet",
+    "split": "frozen"
+  }
+]
