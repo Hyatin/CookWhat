@@ -108,5 +108,6 @@ def yolo_world_service(model):
     from backend.app.vision.providers.yolo_world import YoloWorldRecognizer
     from backend.app.vision.service import VisionService
 
-    recognizer = YoloWorldRecognizer(Path(model), ROOT / "data/vision/open_vocab/prompts-v1.json")
+    recognizer = YoloWorldRecognizer(Path(model), ROOT / "data/vision/open_vocab/prompts-v1.json",
+                                     threads=4, threshold=.35)
     return VisionService(recognizer, None)

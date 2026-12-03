@@ -13,7 +13,7 @@ class YoloWorldRecognizer:
     model_id = "yolo-world-v2-s-onnx-experimental"
     outputs = ["num_dets", "labels", "scores", "boxes"]
 
-    def __init__(self, model: Path, prompts: Path):
+    def __init__(self, model: Path, prompts: Path, threads: int = 2, threshold: float = .25):
         import onnxruntime as ort
 
         prompt_bytes = prompts.read_bytes()
@@ -25,8 +25,11 @@ class YoloWorldRecognizer:
             raise ValueError("Model or ordered prompts hash mismatch")
         vocabulary = json.loads(prompt_bytes)
         self.classes = list(vocabulary)
+        self.threshold = threshold
+        if manifest.get("ordered_class_ids", self.classes) != self.classes:
+            raise ValueError("Ordered class IDs mismatch")
         options = ort.SessionOptions()
-        options.intra_op_num_threads = 2
+        options.intra_op_num_threads = threads
         options.inter_op_num_threads = 1
         self.session = ort.InferenceSession(str(model), sess_options=options, providers=["CPUExecutionProvider"])
         inputs = self.session.get_inputs()
@@ -52,6 +55,7 @@ class YoloWorldRecognizer:
         count, labels, scores, boxes = self.session.run(self.outputs, {"images": tensor})
         detections = self.decode(int(count.reshape(-1)[0]), labels[0], scores[0], boxes[0],
                                  width, height, size, left, top)
+        detections = [d for d in detections if d.candidates[0].confidence >= self.threshold]
         return RecognitionResult(detections, (time.perf_counter()-start)*1000, self.model_id)
 
     def decode(self, count, labels, scores, boxes, width, height, size, left, top):

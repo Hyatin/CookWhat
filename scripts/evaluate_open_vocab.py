@@ -33,7 +33,12 @@ def main():
     parser.add_argument("--split", choices=["calibration", "frozen"], default="frozen")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--onnx", type=Path)
+    parser.add_argument("--threads", type=int, choices=[2, 4], default=2)
+    parser.add_argument("--threshold", type=float)
     args = parser.parse_args()
+    score_min = args.threshold if args.threshold is not None else (.25 if args.onnx else .35)
+    if not (.25 if args.onnx else .15) <= score_min <= 1:
+        parser.error("Threshold must respect the model output floor and be at most 1")
     root = Path("data/vision/open_vocab")
     prompts = json.loads((root/"prompts-v1.json").read_text())
     manifest_path = root/"eval-v1.json"
@@ -47,7 +52,7 @@ def main():
     start = time.perf_counter()
     if args.onnx:
         from backend.app.vision.providers.yolo_world import YoloWorldRecognizer
-        recognizer = YoloWorldRecognizer(args.onnx, root/"prompts-v1.json")
+        recognizer = YoloWorldRecognizer(args.onnx, root/"prompts-v1.json", threads=args.threads)
         weights = args.onnx
     else:
         from backend.app.vision.providers.owlvit import OwlViTRecognizer
@@ -61,7 +66,6 @@ def main():
     timings, predictions, truths = [], [], []
     for row in rows:
         start = time.perf_counter()
-        score_min = .25 if args.onnx else .35
         detections = recognizer.recognize(Path(row["path"])).detections
         predicted = {c.ingredient_id for d in detections for c in d.candidates if c.confidence >= score_min}
         timings.append(time.perf_counter()-start)
@@ -70,7 +74,7 @@ def main():
         print(row["path"], round(timings[-1],2), sorted(predicted), flush=True)
     ordered=sorted(timings[1:])
     import math
-    report=dict(model=recognizer.model_id, split=args.split, threshold=score_min, count=len(rows),
+    report=dict(model=recognizer.model_id, split=args.split, threshold=score_min, onnx_threads=args.threads if args.onnx else None, count=len(rows),
                 manifest_sha256=hashlib.sha256(manifest_path.read_bytes()).hexdigest(),
                 load_s=load, first_image_s=timings[0], cold_load_plus_first_s=load+timings[0],
                 warm_p50_s=ordered[math.ceil(.50*len(ordered))-1],

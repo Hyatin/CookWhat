@@ -44,3 +44,28 @@
 - **VISION_PROVIDER_INTEGRATION_GATE = PARTIAL**。Pi 上隔离安装的 ONNX Runtime 1.23.2 已跑通合成图的 CPUExecutionProvider、真实坐标反变换和 HTTP 上传到候选输出。双请求确认同实例复用，公开端 404。合成图不代表真实模型效果，待导出真实权重后补齐照片验收。
 - **REAL_DOMAIN_VALIDATION_STATUS = PENDING**。本次是有审核的公开图代理集，鸡肉、豆腐及多食材支持有限，缺独立真实厨房验证。下一步先在 WSL 运行导出交接，再同清单运行真实候选，之后根据少数失败类确定最小补充数据。
 - 相关回归 **42 passed**（开放词汇、部署、照片、推荐），导出脚本通过 bash 语法检查。没有进行训练或公网启用。
+
+### Phase C · Pi 实机验收
+
+- 回传 ONNX 51,127,173 B，SHA-256 `80ceb012441f12bddcea7f51222fcf4b75c5bfb89f0ae378e55be6a87ebf261e`，sidecar SHA-256 `916368a6f2a72d26849182e8ee3796c2b8f88fe99a00b7445f9a91555ab1b238`。SHA256SUMS 四项均通过，词汇哈希和顺序一致。Pi ONNX checker 和 ARM64 ORT 1.23.2 确认 RGB FP32 NCHW `1×3×640×640`、四个输出及标准 opset 12 NMS。8 张校准图逐图检查计数、填充、ID、顺序及 XYXY 反变换，结果一致。WSL 的 49 图 / 101 框是导出等价性证据。
+- 按 8 张 calibration 比较 2/4 线程。warm p50/p95 为 0.944/1.045 s 与 0.746/0.839 s，选择 4 线程。固定阈值 0.35，calibration Micro F1 为 42.9%，高于 0.25/0.45/0.55/0.70 的 40.0/33.3/33.3/0%。图内按类 NMS 底线 0.25、IoU 0.65、最多 100 框，应用不能从现有导出恢复低于 0.25 的框。冻结清单及真值哈希不变。
+- 42 图冻结对比（OWL‑ViT / YOLO‑World）。Precision **87.5/51.7%**，Recall **56.8/40.5%**，Micro F1 **68.9/45.5%**，Macro F1 **44.1/17.5%**。多食材完整命中 0/3 与 1/3，非目标误检 0/9 与 1/9。YOLO‑World 15 TP、14 FP、22 FN，全部 FP 为甜椒（8）和番茄（6），鸡胸肉误报甜椒，鸡蛋照片无合格候选。
+
+| 类别 | 支持 | OWL‑ViT P/R | YOLO‑World P/R |
+|---|---:|---:|---:|
+| 甜椒 | 11 | 100/73% | 50/73% |
+| 西兰花 | 4 | —/0% | —/0% |
+| 胡萝卜 | 5 | 80/80% | 100/40% |
+| 食用鸡肉 | 1 | —/0% | —/0% |
+| 鸡蛋 | 2 | 100/100% | —/0% |
+| 蘑菇 | 2 | 100/100% | —/0% |
+| 土豆 | 2 | —/0% | —/0% |
+| 番茄 | 6 | 71/83% | 45/83% |
+| 洋葱 | 3 | —/0% | —/0% |
+| 豆腐 | 1 | —/0% | —/0% |
+
+- Chromium 390 px 真实双图上传，首张混合食材 **2.21 秒**，续张鸡蛋 **1.70 秒**。确认照片中的番茄，手填模型漏检的鸡蛋，推荐并打开 variant 1 番茄炒蛋详情。线上公开模式保持关闭。
+- **ZERO_SHOT_VISION_QUALITY_GATE = FAIL**。保留 OWL‑ViT 为较准确的实验选项，YOLO‑World 仅显式本地实验，不替换默认路径。最小改善方案是单独补少量食用鸡肉、鸡蛋、甜椒与番茄易混图用于校准，先测试高风险混淆的候选标记或抑制，再以新的独立测试集确认。当前误检与漏检一起出现，全局提阈值在校准集已降低召回。
+- **PI_INFERENCE_PERFORMANCE_GATE = PASS（YOLO‑World 的 provider warm p95）**。**VISION_PROVIDER_INTEGRATION_GATE = PASS（实验集成，含手动补录）**。**REAL_DOMAIN_VALIDATION_STATUS = PENDING**。原 V2 训练和发布 gate 仍为 FAIL。
+- 关掉浏览器与测试服务后，用同一锁定配置重复测量，42/42 图的 presence 输出完全一致。YOLO‑World 冷启动含首图 **0.894 s**、warm p50/p95 **0.688/0.968 s**、峰值 RSS **352,704 KiB**。OWL‑ViT 对照 **5.30 / 2.99 / 3.30 s** 和 **1,510,784 KiB**。原始逐图输出和校准对照保存在 `data/handoff/open-vocab/`。
+- 实机验收提交标题为 `Validate YOLO-World v2-S on Raspberry Pi`。针对性开放词汇、部署、照片及推荐回归 42 passed（1.79 秒）。
