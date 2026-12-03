@@ -10,3 +10,21 @@ details,.primary{margin-top:1rem}.primary{background:var(--green);color:white;wi
 #photo-inputs input{margin:.25rem 0 .6rem}
 .photo-candidate{border-top:1px solid var(--line);padding:.5rem 0}
 .photo-candidate p{margin:0 0 .4rem}.photo-candidate button{margin-right:.35rem}
+
+/* Mainweb's neutral surfaces, blue accent, and shared theme setting. */
+:root{--surface:oklch(1 0 0);--ink:oklch(.145 0 0);--muted:oklch(.556 0 0);--line:oklch(.922 0 0);--accent:oklch(.55 .2 250);--accent-ink:oklch(.985 0 0);--subtle:oklch(.97 0 0);--radius:.625rem;color:var(--ink);background:var(--surface);font-family:Geist,"Noto Sans CJK SC",system-ui,sans-serif}
+:root.dark{color-scheme:dark;--surface:oklch(.13 .01 260);--ink:oklch(.95 0 0);--muted:oklch(.65 0 0);--line:oklch(1 0 0/.15);--accent:oklch(.65 .2 250);--accent-ink:oklch(.13 .01 260);--subtle:oklch(.22 .01 260)}
+header{background:var(--surface);color:var(--ink);border-bottom:1px solid var(--line);gap:.65rem;flex-wrap:wrap}
+header nav,.controls{display:flex;align-items:center;gap:.75rem}
+header a{color:var(--muted);text-decoration:none}a{color:var(--accent)}
+.hero h1{color:var(--ink)}.hero p,.card p{color:var(--muted)}
+.panel,.card,dialog,button,select{background:var(--surface);color:var(--ink);border-radius:var(--radius)}
+.chip,button:hover{background:var(--subtle)}
+.primary,.primary:hover{background:var(--accent);color:var(--accent-ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+:root{--card:var(--surface);font-family:Geist,ui-sans-serif,system-ui,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif}
+:root.dark{--card:oklch(.18 .01 260)}
+.hero h1{font-size:clamp(1.875rem,5vw,2.25rem);letter-spacing:-.025em}
+.panel,.card,dialog{background:var(--card);border-radius:.75rem}
+button,select{border-radius:calc(var(--radius)*.8)}
+@font-face{font-family:Geist;src:url("fonts/geist-latin.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}

@@ -1,4 +1,20 @@
 const el = id => document.getElementById(id);
+const base = document.querySelector('meta[name="cookwhat-base"]').content;
+const sharedTheme = window.matchMedia('(prefers-color-scheme: dark)');
+function applyTheme() {
+  const value = localStorage.getItem('theme');
+  const dark = value === 'dark' || (value !== 'light' && sharedTheme.matches);
+  document.documentElement.classList.toggle('dark', dark);
+  el('theme').setAttribute('aria-pressed', String(dark));
+}
+el('theme').onclick = () => {
+  localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'light' : 'dark');
+  applyTheme();
+};
+sharedTheme.addEventListener('change', applyTheme);
+window.addEventListener('storage', applyTheme);
+applyTheme();
+el('locale').value = localStorage.getItem('locale') === 'en' ? 'en' : 'zh-CN';
 const locale = () => el('locale').value;
 const tr = (zh, en) => locale() === 'en' ? en : zh;
 const selected = new Map();
@@ -16,7 +32,7 @@ const paragraph = (label, container, tag = 'p') => {
   container.append(node);
 };
 async function api(path, options) {
-  const response = await fetch('/api/v1/' + path + (path.includes('?') ? '&' : '?') +
+  const response = await fetch(base + '/api/v1/' + path + (path.includes('?') ? '&' : '?') +
     'locale=' + encodeURIComponent(locale()), options);
   if (!response.ok) throw new Error((await response.json()).error?.code || response.status);
   return response.json();
@@ -158,6 +174,7 @@ el('search').onsubmit = event => { event.preventDefault(); clearTimeout(timer); 
 el('recommend').onclick = recommend;
 el('profile').onchange = () => { el('seasonings').hidden = el('profile').value !== 'CUSTOM'; };
 el('locale').onchange = async () => {
+  localStorage.setItem('locale', locale() === 'en' ? 'en' : 'zh');
   localeUI();
   try {
     await settings(false);
@@ -169,6 +186,7 @@ el('locale').onchange = async () => {
     if (el('now').childElementCount || el('near').childElementCount) recommend();
   } catch { failure(); }
 };
+localeUI();
 el('status').textContent = tr('添加食材后，查找适合你的菜谱。','Add ingredients to start finding recipes.');
 settings(true).catch(failure);
 

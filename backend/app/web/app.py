@@ -9,9 +9,8 @@ from typing import Annotated
 
 from fastapi import Depends, FastAPI, HTTPException, Query as Param, Request
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import HTMLResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import ValidationError
 from sqlalchemy import create_engine, text
 from sqlalchemy.orm import Session, selectinload
 from starlette.exceptions import HTTPException as StarletteError
@@ -23,6 +22,7 @@ from backend.app.domain.schemas import RecommendationRequest
 from backend.app.recommendation.engine import RecommendationEngine
 from . import contracts as api
 from . import photos
+from .boundary import PublicBoundary, normalize_base
 
 ROOT = Path(__file__).resolve().parents[3]
 STATIC = Path(__file__).with_name("static")
@@ -33,11 +33,13 @@ def problem(code, status):
     return JSONResponse({"error": {"code": code}}, status_code=status)
 
 
-def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=None):
+def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=None, base_path="", public=False):
+    base = normalize_base(base_path)
+    public = public or bool(base)
     factory = vision_factory or photos.owlvit_service
 
     def vision_available():
-        return vision_factory is not None or photos.ready(vision)
+        return not public and (vision_factory is not None or photos.ready(vision))
 
     @asynccontextmanager
     async def lifespan(app):
@@ -58,7 +60,9 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         finally:
             engine.dispose()
 
-    app = FastAPI(title="CookWhat", lifespan=lifespan, docs_url=None, redoc_url=None)
+    app = FastAPI(title="CookWhat", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None,
+                  debug=False, redirect_slashes=False)
+    template = (STATIC.parent / "index.html").read_text().replace("{{base_path}}", base).replace("{{home_url}}", "/" if base else "https://hyatin.com/")
     def db():
         with Session(app.state.engine) as session:
             yield session
@@ -87,7 +91,9 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         # Bound JSON before FastAPI materializes/validates it, including chunked requests.
         if request.method == "POST" and request.url.path == "/api/v1/recommendations":
             try:
-                request._body = await photos.read_limited(request, 32 * 1024)
+                request._body = await asyncio.wait_for(photos.read_limited(request, 32 * 1024), 5)
+            except TimeoutError:
+                return problem("upload_timeout", 408)
             except HTTPException as exc:
                 return problem(exc.detail, exc.status_code)
         response = await call_next(request)
@@ -97,24 +103,24 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         response.headers["Cache-Control"] = "no-store"
         return response
 
-    @app.get("/", include_in_schema=False)
+    @app.api_route("/", methods=["GET", "HEAD"], include_in_schema=False)
     def index():
-        return FileResponse(STATIC / "index.html")
+        return HTMLResponse(template)
 
-    @app.get("/api/v1/health")
+    @app.api_route("/api/v1/health", methods=["GET", "HEAD"])
     def health(session: Session = Depends(db)) -> api.Health:
         session.execute(text("select 1 from recipe_variants limit 1")).one()
         return {"status": "ok"}
 
-    @app.get("/api/v1/ingredients/search")
+    @app.api_route("/api/v1/ingredients/search", methods=["GET", "HEAD"])
     def search(q: Annotated[str, Param(max_length=128)] = "", locale: api.Locale = "zh-CN") -> api.Search:
         return app.state.catalog.search(q, locale)
 
-    @app.get("/api/v1/equipment")
+    @app.api_route("/api/v1/equipment", methods=["GET", "HEAD"])
     def equipment(locale: api.Locale = "zh-CN") -> list[api.Item]:
         return [tool(i, locale) for i in sorted(app.state.tools)]
 
-    @app.get("/api/v1/seasoning-profiles")
+    @app.api_route("/api/v1/seasoning-profiles", methods=["GET", "HEAD"])
     def profiles(locale: api.Locale = "zh-CN", session: Session = Depends(db)) -> list[api.Profile]:
         items = {"BASIC": [], "WELL_STOCKED": [], "CUSTOM": []}
         for row in session.query(SeasoningProfile).order_by(SeasoningProfile.ingredient_id):
@@ -143,7 +149,7 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         return {"can_cook_now": [card(d) for d in result.can_cook_now],
                 "add_few_ingredients": [card(d) for d in result.add_few_ingredients]}
 
-    @app.get("/api/v1/recipes/{recipe_id}")
+    @app.api_route("/api/v1/recipes/{recipe_id}", methods=["GET", "HEAD"])
     def detail(recipe_id: int, locale: api.Locale = "zh-CN", session: Session = Depends(db)) -> api.Detail:
         v = session.get(RecipeVariant, recipe_id)
         if not v or v.status != "active":
@@ -197,7 +203,10 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         return dict(provider=result.model_id, experimental=True, detections=detections)
 
     app.mount("/static", StaticFiles(directory=STATIC), name="static")
+    app.add_middleware(PublicBoundary, base=base, public=public)
     return app
 
 
-app = create_app(Path(os.getenv("COOKWHAT_RECIPE_DB", CANDIDATE)), os.getenv("COOKWHAT_VISION") == "owlvit")
+app = create_app(Path(os.getenv("COOKWHAT_RECIPE_DB", CANDIDATE)), os.getenv("COOKWHAT_VISION") == "owlvit",
+                 base_path=os.getenv("COOKWHAT_BASE_PATH", ""),
+                 public=os.getenv("COOKWHAT_PUBLIC") == "1")
