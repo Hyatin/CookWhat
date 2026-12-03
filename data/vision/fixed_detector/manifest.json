@@ -1,0 +1,21 @@
+{
+  "dataset_id": "cookwhat-fixed-detector-pilot-v1",
+  "version": "1.0",
+  "created_at": "2026-08-19T03:24:02Z",
+  "classes": [
+    "egg",
+    "mushroom",
+    "tomato",
+    "potato",
+    "carrot",
+    "broccoli",
+    "bell_pepper",
+    "chicken"
+  ],
+  "class_count": 8,
+  "source": "open_images_v7",
+  "train_count": 620,
+  "dev_count": 128,
+  "total_images": 748,
+  "license": "Apache-2.0 (Open Images V7)"
+}

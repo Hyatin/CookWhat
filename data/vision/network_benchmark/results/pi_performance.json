@@ -1,0 +1,23 @@
+{
+  "run_id": "pi-perf-20260817-123851",
+  "timestamp": "2026-08-17T12:38:51.496245+00:00",
+  "hardware": "Raspberry Pi 5",
+  "model_id": "owlvit-base-patch32",
+  "model_revision": "cbc355fb364588351c5d51c7f74465e8e7ec6f72",
+  "vocabulary_classes": 105,
+  "vocabulary_prompts": 292,
+  "test_image_count": 15,
+  "metrics": {
+    "model_load_ms": 730.0,
+    "cold_inference_ms": 10452.2,
+    "warm_median_ms": 10120.5,
+    "warm_p95_ms": 10381.4,
+    "warm_max_ms": 10381.4,
+    "warm_mean_ms": 10128.2,
+    "inference_median_ms": 9994.7,
+    "inference_p95_ms": 10272.8,
+    "rss_model_mb": 617.5,
+    "rss_total_mb": 959.4,
+    "model_size_mb": 2341.5
+  }
+}

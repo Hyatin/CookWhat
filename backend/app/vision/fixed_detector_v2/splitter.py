@@ -49,8 +49,11 @@ def deterministic_split(
     """
     targets = config.get("targets", {})
     train_target = targets.get("train_images_per_class", 40)
-    dev_target = targets.get("dev_images_per_class", 10)
+    dev_target = targets.get("dev_images_per_class_recommended", 12)
     phash_threshold = config.get("split_policy", {}).get("phash_distance_threshold", 6)
+
+    # Per-class dev targets from acquisition_accounting
+    acq_per_class = config.get("acquisition_accounting", {}).get("per_class", {})
 
     # Build group assignments
     group_map = build_groups(assets, phash_threshold)
@@ -133,8 +136,10 @@ def deterministic_split(
 
     # For each class, allocate until dev target met
     for cls_idx in range(len(classes)):
+        cls = classes[cls_idx]
+        cls_dev_target = acq_per_class.get(cls, {}).get("target_dev", dev_target)
         current_dev = class_dev_count.get(cls_idx, 0)
-        if current_dev >= dev_target:
+        if current_dev >= cls_dev_target:
             continue
 
         for gid in sorted_groups:
@@ -147,7 +152,7 @@ def deterministic_split(
                     asset = _find_asset(assets, aid)
                     if asset and cls_idx in asset.class_ids:
                         current_dev += 1
-                if current_dev >= dev_target:
+                if current_dev >= cls_dev_target:
                     break
 
     # Step 5: Assign remaining unlocked groups to train

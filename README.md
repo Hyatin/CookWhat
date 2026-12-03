@@ -4,7 +4,7 @@
 
 ## 当前阶段
 
-**M1** — 菜谱导入管线 + HowToCook 数据接入（101 道已发布菜谱）
+**M2** — 本地食材视觉识别（OWL-ViT on Raspberry Pi 5）
 
 ## 技术栈
 
@@ -114,10 +114,57 @@ CookWhat/
 
 代码内部使用英文 canonical ID（如 `tomato`、`light_soy_sauce`）。
 
+## M2 覆盖范围
+
+- 食材视觉词汇表（43 个可视化食材，6 个歧义类别）
+- 视觉领域 API（VisionRecognizer 协议、RecognitionResult、Detection、BBox）
+- 置信度策略（CONFIDENT / REVIEW / AMBIGUOUS / UNKNOWN）
+- 非极大值抑制（NMS）去重
+- OWL-ViT 生产候选（Apache-2.0，Pi 5 ~1.9s/次推理）
+- Grounding DINO 候选（Apache-2.0，Pi 5 ~21s，性能淘汰）
+- YOLO-World 候选（GPL-3.0，许可证淘汰）
+- 食材识别 CLI（中文默认，JSON 输出）
+- 185 个测试全通过（119 M0/M1 + 66 M2）
+- Vision → Recommendation 端到端管线验证
+
+### 食材识别 CLI
+
+```bash
+# 中文输出（默认）
+.venv/bin/python scripts/recognize_ingredients.py photo.jpg
+
+# JSON 输出
+.venv/bin/python scripts/recognize_ingredients.py photo.jpg --json
+
+# 使用 mock 模型（测试用）
+.venv/bin/python scripts/recognize_ingredients.py photo.jpg --model mock
+```
+
+### Pi 5 性能基准
+
+| 模型 | 许可证 | 加载时间 | 推理时间 | 内存 |
+|---|---|---|---|---|
+| OWL-ViT | Apache-2.0 | ~1.2s | ~1.9s | ~1.5 GB |
+| Grounding DINO | Apache-2.0 | ~1.9s | ~21s | ~1.5 GB |
+
+### 视觉依赖
+
+```bash
+.venv/bin/pip install ".[vision]"
+```
+
+包含：Pillow、torch (CPU)、transformers、groundingdino
+
+## M2 已知限制
+
+- 无可用于精度评估的真实食材照片（需要用户提供）
+- OWL-ViT 在 Pi 5 上约 1.9 秒/次推理（可接受但非即时）
+- 置信度阈值为初始值，需要真实数据校准
+- 肉类细粒度识别（beef vs pork）可能不可靠，建议返回父类别
+
 ## M1 不包含
 
 - Web 界面 / FastAPI
 - 用户认证
-- 图像识别
 - LLM / AI API
 - 生产部署

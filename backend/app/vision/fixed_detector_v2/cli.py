@@ -101,7 +101,9 @@ def cmd_build(args):
     print(f"  Published dev: {report['published_dev']}")
     print(f"  Locked train: {report['locked_train']}")
     print(f"  Locked dev: {report['locked_dev']}")
-    print(f"  Hard pass: {report['hard_pass']}")
+    print(f"  Release gate (V2_DATASET_RELEASE_GATE): {'PASS' if report.get('release_pass') else 'FAIL'}")
+    print(f"  Experimental gate (V2_EXPERIMENTAL_TRAIN_GATE): {'PASS' if report.get('experimental_pass') else 'FAIL'}")
+    print(f"  Real domain validation pending: {report.get('real_domain_validation_pending', True)}")
     if report['violations']:
         print(f"  Violations:")
         for v in report['violations']:
@@ -144,6 +146,7 @@ def cmd_acquire(args):
 
     v1_dir = Path(args.v1_dir)
     v2_dir = Path(args.v2_dir)
+    target_classes = set(args.classes.split(",")) if args.classes else None
 
     existing = set()
     v1_imgs = v1_dir / "images"
@@ -159,12 +162,15 @@ def cmd_acquire(args):
                 existing.add(f.stem)
 
     print(f"Existing images to skip: {len(existing)}")
+    if target_classes:
+        print(f"Target classes: {target_classes}")
     report = acquire_from_open_images(
         v2_dir=v2_dir,
         v1_dir=v1_dir,
         existing_image_ids=existing,
         budget=budget,
         dry_run=args.dry_run,
+        target_classes=target_classes,
     )
     print(json.dumps(report.to_dict(), indent=2))
 
@@ -226,6 +232,91 @@ def cmd_register_capture(args):
         print(f"Registered: {asset.asset_id} ({class_name})")
     else:
         print("Registration failed")
+
+
+def cmd_batch_register(args):
+    """Batch register self-captured images from JSON manifest.
+
+    Manifest format:
+    {
+      "capture_session_id": "cookwhat-dev-d1",
+      "preferred_split": "dev",
+      "images": [
+        {
+          "path": "/path/to/photo.jpg",
+          "annotations": [
+            {"class": "bell_pepper", "bbox": [0.1, 0.2, 0.3, 0.4]},
+            {"class": "potato", "bbox": [0.5, 0.6, 0.2, 0.3]}
+          ]
+        }
+      ]
+    }
+
+    bbox is [x, y, width, height] normalized [0, 1].
+    If bbox omitted, uses full image.
+    """
+    from .self_capture import register_self_captured, validate_captured_image, CLASS_TO_IDX
+
+    manifest_path = Path(args.manifest)
+    v2_dir = Path(args.v2_dir)
+
+    with open(manifest_path) as f:
+        manifest = json.load(f)
+
+    session_id = manifest["capture_session_id"]
+    preferred_split = manifest.get("preferred_split")
+
+    manifest_file = v2_dir / "candidate_manifest.json"
+    existing = load_asset_manifest(manifest_file) if manifest_file.exists() else []
+
+    registered = 0
+    errors = []
+
+    for img_entry in manifest["images"]:
+        img_path = Path(img_path["path"] if "path" in img_entry else img_entry.get("path", ""))
+
+        # Validate
+        qc = validate_captured_image(img_path)
+        if not qc.passed:
+            errors.append(f"{img_path}: {qc.issues}")
+            continue
+
+        for ann in img_entry.get("annotations", []):
+            cls_name = ann["class"]
+            if cls_name not in CLASS_TO_IDX:
+                errors.append(f"{img_path}: unknown class {cls_name}")
+                continue
+
+            class_id = CLASS_TO_IDX[cls_name]
+            bbox = ann.get("bbox", [0.0, 0.0, 1.0, 1.0])
+
+            asset = register_self_captured(
+                v2_dir=v2_dir,
+                image_path=img_path,
+                class_id=class_id,
+                bbox=bbox,
+                capture_session_id=session_id,
+                notes=ann.get("notes", ""),
+            )
+
+            if asset:
+                if preferred_split:
+                    asset.preferred_split = preferred_split
+                existing.append(asset)
+                registered += 1
+                print(f"  ✓ {img_path.name} → {cls_name}")
+            else:
+                errors.append(f"{img_path}: registration failed for {cls_name}")
+
+    save_asset_manifest(existing, manifest_file)
+
+    result = {
+        "session_id": session_id,
+        "images_processed": len(manifest["images"]),
+        "registered": registered,
+        "errors": errors,
+    }
+    print(json.dumps(result, indent=2))
 
 
 def cmd_validate_capture(args):
@@ -349,6 +440,8 @@ def main():
     p_acquire.add_argument("--max-images", type=int, default=120)
     p_acquire.add_argument("--max-attempts", type=int, default=200)
     p_acquire.add_argument("--dry-run", action="store_true", default=False)
+    p_acquire.add_argument("--classes", type=str, default=None,
+                           help="Comma-separated class names to target (e.g. chicken,broccoli)")
 
     sub.add_parser("recover")
     sub.add_parser("audit-excluded")
@@ -362,6 +455,9 @@ def main():
 
     p_validate = sub.add_parser("validate-capture")
     p_validate.add_argument("--image", required=True, help="Path to image to validate")
+
+    p_batch = sub.add_parser("batch-register")
+    p_batch.add_argument("--manifest", required=True, help="Path to batch manifest JSON")
 
     args = parser.parse_args()
 
@@ -378,6 +474,7 @@ def main():
         "audit-excluded": cmd_audit_excluded,
         "register-capture": cmd_register_capture,
         "validate-capture": cmd_validate_capture,
+        "batch-register": cmd_batch_register,
     }
 
     if args.command in cmds:

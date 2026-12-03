@@ -40,3 +40,14 @@ data/vision/fixed_detector_v2/manifest.json
 data/vision/fixed_detector_v2/annotations/
 data/vision/fixed_detector_v2/splits/
 data/vision/fixed_detector_v2/quality/
+
+# Local frozen image assets and generated label/bundle copies
+data/vision/fixed_detector/images/
+data/vision/fixed_detector/**/images/
+data/vision/fixed_detector/**/labels/
+data/vision/fixed_detector/**/weights/
+data/vision/fixed_detector/**/coco_format/
+data/vision/fixed_detector_v2/releases/
+data/vision/fixed_detector_v2/review-output/
+data/candidates/
+data/handoff/

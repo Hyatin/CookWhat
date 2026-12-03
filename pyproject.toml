@@ -12,7 +12,17 @@ dependencies = [
 dev = [
     "pytest>=8.0",
 ]
+vision = [
+    "Pillow>=10.0",
+    "torch>=2.0",
+    "torchvision>=0.15",
+    "transformers>=4.30",
+    "groundingdino>=0.1.0",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["backend"]
+markers = [
+    "slow: marks tests as slow (require real model loading/inference)",
+]

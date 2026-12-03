@@ -1,0 +1,1582 @@
+[
+  {
+    "image": "tomato_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "tomato"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'tomato' found in Wikimedia title"
+  },
+  {
+    "image": "tomato_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "tomato"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'tomato' found in Wikimedia title"
+  },
+  {
+    "image": "tomato_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "tomato"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'tomato' found in Wikimedia title"
+  },
+  {
+    "image": "tomato_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "tomato"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'tomato' found in Wikimedia title"
+  },
+  {
+    "image": "tomato_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "tomato"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'tomato' found in Wikimedia title"
+  },
+  {
+    "image": "tomato_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "tomato"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'tomato' found in Wikimedia title"
+  },
+  {
+    "image": "potato_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "potato"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'potato' found in Wikimedia title"
+  },
+  {
+    "image": "potato_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "potato"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'potato' found in Wikimedia title"
+  },
+  {
+    "image": "potato_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "potato"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'potato' found in Wikimedia title"
+  },
+  {
+    "image": "potato_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "potato"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'potato' found in Wikimedia title"
+  },
+  {
+    "image": "potato_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "potato"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'potato' found in Wikimedia title"
+  },
+  {
+    "image": "potato_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "potato"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'potato' found in Wikimedia title"
+  },
+  {
+    "image": "onion_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "onion"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'onion' found in Wikimedia title"
+  },
+  {
+    "image": "onion_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "onion"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'onion' found in Wikimedia title"
+  },
+  {
+    "image": "onion_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "onion"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'onion' found in Wikimedia title"
+  },
+  {
+    "image": "onion_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "onion"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'onion' found in Wikimedia title"
+  },
+  {
+    "image": "onion_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "onion"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'onion' found in Wikimedia title"
+  },
+  {
+    "image": "onion_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "onion"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'onion' found in Wikimedia title"
+  },
+  {
+    "image": "carrot_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "carrot"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'carrot' found in Wikimedia title"
+  },
+  {
+    "image": "carrot_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "carrot"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'carrot' found in Wikimedia title"
+  },
+  {
+    "image": "carrot_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "carrot"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Could not confirm 'carrot' in title 'pasta crudivegana - raw vegan pasta (4659900388).jpg'"
+  },
+  {
+    "image": "carrot_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "carrot"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'carrot' found in Wikimedia title"
+  },
+  {
+    "image": "carrot_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "carrot"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'carrot' found in Wikimedia title"
+  },
+  {
+    "image": "carrot_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "carrot"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'carrot' found in Wikimedia title"
+  },
+  {
+    "image": "broccoli_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "broccoli"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'broccoli' found in Wikimedia title"
+  },
+  {
+    "image": "broccoli_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "broccoli"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'broccoli' found in Wikimedia title"
+  },
+  {
+    "image": "broccoli_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "broccoli"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'broccoli' found in Wikimedia title"
+  },
+  {
+    "image": "broccoli_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "broccoli"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'broccoli' found in Wikimedia title"
+  },
+  {
+    "image": "broccoli_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "broccoli"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'broccoli' found in Wikimedia title"
+  },
+  {
+    "image": "broccoli_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "broccoli"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'broccoli' found in Wikimedia title"
+  },
+  {
+    "image": "eggplant_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "eggplant"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Synonym 'aubergine' found in Wikimedia title"
+  },
+  {
+    "image": "eggplant_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "eggplant"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_domain_knowledge",
+    "label_leakage": false,
+    "notes": "Manually verified: baigan = eggplant (Hindi) in 'baigan ka salan'"
+  },
+  {
+    "image": "eggplant_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "eggplant"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_domain_knowledge",
+    "label_leakage": false,
+    "notes": "Manually verified: bitter tomato = Solanum incanum, a type of eggplant"
+  },
+  {
+    "image": "eggplant_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "eggplant"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_domain_knowledge",
+    "label_leakage": false,
+    "notes": "Manually verified: makheua = eggplant (Thai) in 'makheua pro'"
+  },
+  {
+    "image": "eggplant_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "eggplant"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_domain_knowledge",
+    "label_leakage": false,
+    "notes": "Manually verified: makhuea = eggplant (Thai) in 'phla nuea makhuea on'"
+  },
+  {
+    "image": "eggplant_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "eggplant"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Synonym 'aubergine' found in Wikimedia title"
+  },
+  {
+    "image": "garlic_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "garlic"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Could not confirm 'garlic' in title 'bumbu rawon.jpg'"
+  },
+  {
+    "image": "garlic_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "garlic"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Could not confirm 'garlic' in title 'bumbu dan rempah - rempah.jpg'"
+  },
+  {
+    "image": "garlic_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "garlic"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Could not confirm 'garlic' in title 'easter breakfast in serbia (close-up).jpg'"
+  },
+  {
+    "image": "garlic_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "garlic"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'garlic' found in Wikimedia title"
+  },
+  {
+    "image": "garlic_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "garlic"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'garlic' found in Wikimedia title"
+  },
+  {
+    "image": "garlic_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "garlic"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'garlic' found in Wikimedia title"
+  },
+  {
+    "image": "scallion_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "scallion"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Could not confirm 'scallion' in title 'food market in bizerte 03.jpg'"
+  },
+  {
+    "image": "scallion_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "scallion"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Could not confirm 'scallion' in title 'gemüse auf einem markt in gallicano 01.jpg'"
+  },
+  {
+    "image": "scallion_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "scallion"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'scallion' found in Wikimedia title"
+  },
+  {
+    "image": "scallion_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "scallion"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'scallion' found in Wikimedia title"
+  },
+  {
+    "image": "scallion_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "scallion"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'scallion' found in Wikimedia title"
+  },
+  {
+    "image": "scallion_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "scallion"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'scallion' found in Wikimedia title"
+  },
+  {
+    "image": "egg_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "egg"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'egg' found in Wikimedia title"
+  },
+  {
+    "image": "egg_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "egg"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'egg' found in Wikimedia title"
+  },
+  {
+    "image": "egg_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "egg"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'egg' found in Wikimedia title"
+  },
+  {
+    "image": "egg_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "egg"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'egg' found in Wikimedia title"
+  },
+  {
+    "image": "egg_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "egg"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'egg' found in Wikimedia title"
+  },
+  {
+    "image": "egg_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "egg"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'egg' found in Wikimedia title"
+  },
+  {
+    "image": "chicken_breast_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "chicken_breast"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'chicken_breast' found in Wikimedia title"
+  },
+  {
+    "image": "chicken_breast_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "chicken_breast"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Synonym 'chicken' found in Wikimedia title"
+  },
+  {
+    "image": "chicken_breast_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "chicken_breast"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Synonym 'chicken' found in Wikimedia title"
+  },
+  {
+    "image": "pork_belly_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "pork_belly"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Could not confirm 'pork_belly' in title 'abura soba with raw egg by kimishowota in kichijoji, tokyo.jpg'"
+  },
+  {
+    "image": "pork_belly_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "pork_belly"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'pork_belly' found in Wikimedia title"
+  },
+  {
+    "image": "pork_belly_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "pork_belly"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'pork_belly' found in Wikimedia title"
+  },
+  {
+    "image": "pork_belly_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "pork_belly"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'pork_belly' found in Wikimedia title"
+  },
+  {
+    "image": "beef_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "beef"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'beef' found in Wikimedia title"
+  },
+  {
+    "image": "beef_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "beef"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'beef' found in Wikimedia title"
+  },
+  {
+    "image": "beef_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "beef"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'beef' found in Wikimedia title"
+  },
+  {
+    "image": "beef_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "beef"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'beef' found in Wikimedia title"
+  },
+  {
+    "image": "beef_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "beef"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'beef' found in Wikimedia title"
+  },
+  {
+    "image": "beef_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "beef"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'beef' found in Wikimedia title"
+  },
+  {
+    "image": "tofu_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "tofu"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'tofu' found in Wikimedia title"
+  },
+  {
+    "image": "tofu_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "tofu"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'tofu' found in Wikimedia title"
+  },
+  {
+    "image": "tofu_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "tofu"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'tofu' found in Wikimedia title"
+  },
+  {
+    "image": "tofu_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "tofu"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'tofu' found in Wikimedia title"
+  },
+  {
+    "image": "tofu_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "tofu"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'tofu' found in Wikimedia title"
+  },
+  {
+    "image": "tofu_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "tofu"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Could not confirm 'tofu' in title 'shrimp cakes (20241011).jpg'"
+  },
+  {
+    "image": "bell_pepper_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "bell_pepper"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'bell_pepper' found in Wikimedia title"
+  },
+  {
+    "image": "bell_pepper_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "bell_pepper"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'bell_pepper' found in Wikimedia title"
+  },
+  {
+    "image": "bell_pepper_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "bell_pepper"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Synonym 'capsicum' found in Wikimedia title"
+  },
+  {
+    "image": "bell_pepper_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "bell_pepper"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'bell_pepper' found in Wikimedia title"
+  },
+  {
+    "image": "bell_pepper_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "bell_pepper"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_domain_knowledge",
+    "label_leakage": false,
+    "notes": "Manually verified: 'pepper no. 30' = bell pepper photo"
+  },
+  {
+    "image": "bell_pepper_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "bell_pepper"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_domain_knowledge",
+    "label_leakage": false,
+    "notes": "Manually verified: 'peppers in water' = bell peppers"
+  },
+  {
+    "image": "mushroom_00.jpg",
+    "objects": [
+      {
+        "ingredient_id": "mushroom"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_domain_knowledge",
+    "label_leakage": false,
+    "notes": "Manually verified: Steinpilz/boletus edulis = porcini mushroom"
+  },
+  {
+    "image": "mushroom_01.jpg",
+    "objects": [
+      {
+        "ingredient_id": "mushroom"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_domain_knowledge",
+    "label_leakage": false,
+    "notes": "Manually verified: boletus edulis = porcini mushroom"
+  },
+  {
+    "image": "mushroom_02.jpg",
+    "objects": [
+      {
+        "ingredient_id": "mushroom"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "wikimedia_metadata",
+    "label_leakage": false,
+    "notes": "Auto-verified: Ingredient 'mushroom' found in Wikimedia title"
+  },
+  {
+    "image": "mushroom_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "mushroom"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_domain_knowledge",
+    "label_leakage": false,
+    "notes": "Manually verified: boletus edulis = porcini mushroom"
+  },
+  {
+    "image": "mushroom_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "mushroom"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_domain_knowledge",
+    "label_leakage": false,
+    "notes": "Manually verified: boletus edulis/steinpilz = porcini mushroom"
+  },
+  {
+    "image": "mushroom_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "mushroom"
+      }
+    ],
+    "scene_type": "single",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_domain_knowledge",
+    "label_leakage": false,
+    "notes": "Manually verified: edible fungi in basket = mushrooms"
+  },
+  {
+    "image": "multi_00.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Generic 'vegetables on cutting board' — specific ingredients unclear from title"
+  },
+  {
+    "image": "multi_01.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Generic 'chopped veggies' — specific ingredients unclear"
+  },
+  {
+    "image": "multi_02.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Generic 'chopped vegetables' — specific ingredients unclear"
+  },
+  {
+    "image": "multi_03.jpg",
+    "objects": [
+      {
+        "ingredient_id": "onion"
+      }
+    ],
+    "scene_type": "multi",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Title: 'Onion and a group of vegetables on a cutting board' — onion confirmed"
+  },
+  {
+    "image": "multi_04.jpg",
+    "objects": [
+      {
+        "ingredient_id": "onion"
+      },
+      {
+        "ingredient_id": "bell_pepper"
+      },
+      {
+        "ingredient_id": "tomato"
+      }
+    ],
+    "scene_type": "multi",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Title: 'onion pepper cherry tomatoes' — onion, bell_pepper, tomato confirmed"
+  },
+  {
+    "image": "multi_05.jpg",
+    "objects": [
+      {
+        "ingredient_id": "onion"
+      }
+    ],
+    "scene_type": "multi",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Title: 'Red onion on a cutting board' — onion confirmed (single-ingredient scene)"
+  },
+  {
+    "image": "multi_06.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Generic 'Vegetables on Cutting Board' — specific ingredients unclear"
+  },
+  {
+    "image": "multi_07.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Generic 'Veggies on a cutting board' — specific ingredients unclear"
+  },
+  {
+    "image": "multi_08.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Generic 'salad vegetables' — specific ingredients unclear"
+  },
+  {
+    "image": "multi_09.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Generic 'ingredient preparation' — specific ingredients unclear"
+  },
+  {
+    "image": "multi_10.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Generic 'vegetables for antipasti' — specific ingredients unclear"
+  },
+  {
+    "image": "multi_11.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Raw-Mango-Uddamethi — mango/methi not in benchmark set"
+  },
+  {
+    "image": "multi_12.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Vegetable preparation factory — industrial scene, specific ingredients unclear"
+  },
+  {
+    "image": "multi_13.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Generic 'fruits and vegetables' — specific ingredients unclear"
+  },
+  {
+    "image": "multi_14.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Market kitchen preparing vegetables — specific ingredients unclear"
+  },
+  {
+    "image": "multi_15.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Family in kitchen — scene too broad to identify specific ingredients"
+  },
+  {
+    "image": "multi_16.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Mediterranean vegetable pesto ingredients — specific ingredients unclear from title"
+  },
+  {
+    "image": "multi_17.jpg",
+    "objects": [
+      {
+        "ingredient_id": "bell_pepper"
+      }
+    ],
+    "scene_type": "multi",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Title: 'Red bell peppers on a kitchen counter' — bell_pepper confirmed (single-ingredient scene)"
+  },
+  {
+    "image": "negative_00.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "REJECTED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Title: 'Chicken pieces on a white plate' — contains food, not a true negative"
+  },
+  {
+    "image": "negative_01.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Modern kitchen with no food visible — true negative"
+  },
+  {
+    "image": "negative_02.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Modern kitchen with no food visible — true negative"
+  },
+  {
+    "image": "negative_03.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Modern kitchen with no food visible — true negative"
+  },
+  {
+    "image": "negative_04.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Modern kitchen nook with no food visible — true negative"
+  },
+  {
+    "image": "negative_05.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Modern kitchen with no food visible — true negative"
+  },
+  {
+    "image": "negative_06.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Modern kitchen with no food visible — true negative"
+  },
+  {
+    "image": "negative_07.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "White House kitchen historical photo — no visible food ingredients"
+  },
+  {
+    "image": "negative_08.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Cooking implements (cake tools) — no food ingredients"
+  },
+  {
+    "image": "negative_09.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Cooking pots — no food ingredients"
+  },
+  {
+    "image": "negative_10.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Stainless pan range (product photo) — no food ingredients"
+  },
+  {
+    "image": "negative_11.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Stainless steel shops — no food ingredients"
+  },
+  {
+    "image": "negative_12.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Water vessel and cooking pot — no food ingredients"
+  },
+  {
+    "image": "negative_13.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "REJECTED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Title: 'butternut, beetroot and sweet potato cooking' — contains food, not a true negative"
+  },
+  {
+    "image": "negative_14.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Pot on stove — unclear if food is visible inside"
+  },
+  {
+    "image": "negative_15.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "REJECTED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Title: 'Steam-boiling green asparagus' — contains food, not a true negative"
+  },
+  {
+    "image": "negative_17.jpg",
+    "objects": [],
+    "scene_type": "negative",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Frying pan (empty) — no food ingredients"
+  },
+  {
+    "image": "multi_18.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Vegetables of Poland — generic, specific ingredients unclear"
+  },
+  {
+    "image": "multi_19.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Crudites Platter — mixed raw vegetables, specific ingredients unclear"
+  },
+  {
+    "image": "multi_20.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Crudités en Provence — mixed raw vegetables, specific ingredients unclear"
+  },
+  {
+    "image": "multi_21.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Gemuese (vegetables) — generic, specific ingredients unclear"
+  },
+  {
+    "image": "multi_22.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Crudités en Provence — mixed raw vegetables, specific ingredients unclear"
+  },
+  {
+    "image": "multi_23.jpg",
+    "objects": [
+      {
+        "ingredient_id": "garlic"
+      },
+      {
+        "ingredient_id": "bell_pepper"
+      },
+      {
+        "ingredient_id": "carrot"
+      },
+      {
+        "ingredient_id": "mushroom"
+      },
+      {
+        "ingredient_id": "onion"
+      }
+    ],
+    "scene_type": "multi",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Title: 'garlic and red peppers with carrots, mushrooms, chicken, red onions' — garlic, bell_pepper, carrot, mushroom, onion confirmed"
+  },
+  {
+    "image": "multi_24.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Food basket — generic, specific ingredients unclear"
+  },
+  {
+    "image": "multi_25.jpg",
+    "objects": [
+      {
+        "ingredient_id": "mushroom"
+      }
+    ],
+    "scene_type": "multi",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Title: 'Mixed mushrooms on toast' — mushroom confirmed"
+  },
+  {
+    "image": "multi_26.jpg",
+    "objects": [
+      {
+        "ingredient_id": "mushroom"
+      },
+      {
+        "ingredient_id": "onion"
+      },
+      {
+        "ingredient_id": "garlic"
+      }
+    ],
+    "scene_type": "multi",
+    "verification_status": "VERIFIED",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Title: 'mushrooms...added them to the sauted onions and garlic' — mushroom, onion, garlic confirmed"
+  },
+  {
+    "image": "multi_27.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Sandwich with meats/cheeses — specific benchmark ingredients unclear"
+  },
+  {
+    "image": "multi_28.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Food at Davids Kitchen — generic, specific ingredients unclear"
+  },
+  {
+    "image": "multi_29.jpg",
+    "objects": [],
+    "scene_type": "multi",
+    "verification_status": "NEEDS_REVIEW",
+    "verification_source": "manual_title_inspection",
+    "label_leakage": false,
+    "notes": "Wok cooking — specific ingredients unclear from title"
+  }
+]

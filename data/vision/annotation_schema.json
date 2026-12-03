@@ -1,0 +1,56 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CookWhat Vision Benchmark Annotation",
+  "description": "Annotation format for benchmark images. Supports ingredient-level and bbox-level evaluation.",
+  "type": "object",
+  "required": ["image", "objects", "scene_type"],
+  "properties": {
+    "image": {
+      "type": "string",
+      "description": "Image filename (relative to benchmark/images/)"
+    },
+    "scene_type": {
+      "type": "string",
+      "enum": ["single", "multi", "negative"],
+      "description": "single = one ingredient, multi = multiple ingredients, negative = no food"
+    },
+    "objects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ingredient_id"],
+        "properties": {
+          "ingredient_id": {
+            "type": "string",
+            "description": "Canonical ingredient ID from the ontology"
+          },
+          "bbox": {
+            "type": "array",
+            "items": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+            "minItems": 4,
+            "maxItems": 4,
+            "description": "Optional bounding box [x_min, y_min, x_max, y_max] in normalized coordinates (0..1)"
+          }
+        }
+      },
+      "description": "List of ingredient objects. Empty for negative scenes."
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": ["VERIFIED", "NEEDS_REVIEW", "REJECTED"],
+      "description": "Annotation verification status. Only VERIFIED images enter DEV/HOLDOUT benchmarks."
+    },
+    "verification_source": {
+      "type": "string",
+      "description": "How the annotation was verified (e.g. 'wikimedia_metadata', 'manual_inspection', 'source_categories')"
+    },
+    "label_leakage": {
+      "type": "boolean",
+      "description": "True if the image contains a visible text label revealing the ingredient (e.g. packaging). Not used as primary accuracy sample."
+    },
+    "notes": {
+      "type": "string",
+      "description": "Optional human-readable notes about the image"
+    }
+  }
+}

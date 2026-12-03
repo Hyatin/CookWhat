@@ -53,11 +53,20 @@ class GateResult:
 
 @dataclass
 class QualityReport:
-    """Complete quality report."""
+    """Complete quality report.
+
+    Two gate levels:
+      release_pass: H1–H14 ALL PASS (V2_DATASET_RELEASE_GATE)
+      experimental_pass: H1, H2, H4–H14 PASS; H3 may FAIL (V2_EXPERIMENTAL_TRAIN_GATE)
+      hard_pass: alias for release_pass (backward compat)
+    """
     hard_pass: bool
     soft_warnings: list[str]
     gates: list[GateResult]
     per_class_stats: dict = field(default_factory=dict)
+    experimental_pass: bool = False
+    release_pass: bool = False
+    real_domain_validation_pending: bool = True
 
 
 def _get_per_class_targets(config: dict) -> dict[str, dict[str, int]]:
@@ -585,7 +594,19 @@ def run_all_gates(
 
     # Determine hard pass
     hard_gates = [g for g in gates if g.severity == "BLOCK"]
-    hard_pass = all(g.status == "PASS" for g in hard_gates)
+    release_pass = all(g.status == "PASS" for g in hard_gates)
+
+    # Experimental gate: H1, H2, H4–H14 PASS; H3 may FAIL
+    experimental_gate_ids = {"H1", "H2", "H4", "H5", "H6", "H7", "H8", "H9", "H10", "H11", "H12", "H13", "H14"}
+    experimental_pass = all(
+        g.status == "PASS" for g in hard_gates if g.id in experimental_gate_ids
+    )
+    h3_gate = next((g for g in gates if g.id == "H3"), None)
+    h3_failed = h3_gate is not None and h3_gate.status == "FAIL"
+
+    # real_domain_validation_pending is true when experimental passes but H3 still fails
+    real_domain_validation_pending = experimental_pass and h3_failed
+
     soft_warnings = [g.id for g in gates if g.status == "WARNING"]
 
     # Per-class stats
@@ -601,11 +622,59 @@ def run_all_gates(
         }
 
     return QualityReport(
-        hard_pass=hard_pass,
+        hard_pass=release_pass,
         soft_warnings=soft_warnings,
         gates=gates,
         per_class_stats=per_class,
+        experimental_pass=experimental_pass,
+        release_pass=release_pass,
+        real_domain_validation_pending=real_domain_validation_pending,
     )
+
+
+def run_experimental_train_gate(report: QualityReport) -> dict:
+    """Evaluate V2_EXPERIMENTAL_TRAIN_GATE.
+
+    Experimental training gate allows model development when:
+    - H1 PASS (train coverage)
+    - H2 PASS (dev coverage)
+    - H4-H14 PASS (all integrity gates)
+    - H3 may remain FAIL (no CookWhat-domain data yet)
+
+    This does NOT replace V2_DATASET_RELEASE_GATE which requires all H1-H14.
+    """
+    h1_pass = False
+    h2_pass = False
+    h3_pass = False
+    h4_h14_pass = True
+
+    for g in report.gates:
+        if g.severity != "BLOCK":
+            continue
+        if g.id == "H1":
+            h1_pass = g.status == "PASS"
+        elif g.id == "H2":
+            h2_pass = g.status == "PASS"
+        elif g.id == "H3":
+            h3_pass = g.status == "PASS"
+        elif g.id in ("H4", "H5", "H6", "H7", "H8", "H9", "H10",
+                       "H11", "H12", "H13", "H14"):
+            if g.status != "PASS":
+                h4_h14_pass = False
+
+    experimental_pass = h1_pass and h2_pass and h4_h14_pass
+    release_pass = report.hard_pass  # All H1-H14 including H3
+
+    return {
+        "v2_experimental_train_gate": "PASS" if experimental_pass else "FAIL",
+        "v2_dataset_release_gate": "PASS" if release_pass else "FAIL",
+        "real_domain_validation_pending": not h3_pass,
+        "h1_pass": h1_pass,
+        "h2_pass": h2_pass,
+        "h3_pass": h3_pass,
+        "h4_h14_pass": h4_h14_pass,
+        "note": "Experimental training permitted. Real-world CookWhat validation pending.",
+    }
 
 
 def save_quality_report(report: QualityReport, output_dir: Path) -> None:
@@ -615,6 +684,9 @@ def save_quality_report(report: QualityReport, output_dir: Path) -> None:
     # Machine-readable
     report_dict = {
         "hard_pass": report.hard_pass,
+        "experimental_pass": report.experimental_pass,
+        "release_pass": report.release_pass,
+        "real_domain_validation_pending": report.real_domain_validation_pending,
         "soft_warnings": report.soft_warnings,
         "gates": [asdict(g) for g in report.gates],
         "per_class_stats": report.per_class_stats,
@@ -624,7 +696,9 @@ def save_quality_report(report: QualityReport, output_dir: Path) -> None:
 
     # Human-readable
     lines = ["=" * 60, "QUALITY REPORT", "=" * 60, ""]
-    lines.append(f"Hard Pass: {'YES' if report.hard_pass else 'NO'}")
+    lines.append(f"Release Gate (V2_DATASET_RELEASE_GATE): {'PASS' if report.release_pass else 'FAIL'}")
+    lines.append(f"Experimental Gate (V2_EXPERIMENTAL_TRAIN_GATE): {'PASS' if report.experimental_pass else 'FAIL'}")
+    lines.append(f"Real Domain Validation Pending: {report.real_domain_validation_pending}")
     lines.append(f"Soft Warnings: {', '.join(report.soft_warnings) if report.soft_warnings else 'None'}")
     lines.append("")
 

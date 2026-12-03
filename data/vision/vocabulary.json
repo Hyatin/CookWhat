@@ -1,0 +1,1036 @@
+{
+  "version": "2.0",
+  "description": "Vision Vocabulary v2 — based on full 424 canonical ingredient ontology",
+  "canonical_source": "data/cookwhat.db",
+  "canonical_ingredient_count": 424,
+  "audit_date": "2026-08-16",
+  "categories": {
+    "visual": {
+      "description": "Visually identifiable whole ingredients — high confidence expected",
+      "ingredients": [
+        {
+          "id": "egg",
+          "prompts": [
+            "egg",
+            "eggs",
+            "chicken egg",
+            "an egg",
+            "a raw egg",
+            "a white egg"
+          ]
+        },
+        {
+          "id": "tofu",
+          "prompts": [
+            "tofu",
+            "bean curd",
+            "firm tofu",
+            "a block of tofu"
+          ]
+        },
+        {
+          "id": "silken_tofu",
+          "prompts": [
+            "silken tofu",
+            "soft tofu"
+          ]
+        },
+        {
+          "id": "fermented_tofu",
+          "prompts": [
+            "fermented tofu",
+            "preserved tofu"
+          ]
+        },
+        {
+          "id": "tomato",
+          "prompts": [
+            "tomato",
+            "red tomato",
+            "fresh tomato",
+            "a tomato",
+            "a fresh tomato",
+            "a red tomato",
+            "tomato fruit"
+          ]
+        },
+        {
+          "id": "potato",
+          "prompts": [
+            "potato",
+            "raw potato",
+            "a potato",
+            "a raw potato",
+            "a fresh potato",
+            "potatoes"
+          ]
+        },
+        {
+          "id": "onion",
+          "prompts": [
+            "onion",
+            "yellow onion",
+            "red onion",
+            "an onion",
+            "a yellow onion",
+            "a red onion",
+            "onion bulb"
+          ]
+        },
+        {
+          "id": "carrot",
+          "prompts": [
+            "carrot",
+            "carrots",
+            "raw carrot",
+            "a carrot",
+            "a fresh carrot",
+            "a raw carrot"
+          ]
+        },
+        {
+          "id": "broccoli",
+          "prompts": [
+            "broccoli",
+            "fresh broccoli",
+            "a broccoli",
+            "a broccoli head"
+          ]
+        },
+        {
+          "id": "cauliflower",
+          "prompts": [
+            "cauliflower"
+          ]
+        },
+        {
+          "id": "cabbage",
+          "prompts": [
+            "cabbage",
+            "green cabbage",
+            "head of cabbage"
+          ]
+        },
+        {
+          "id": "bok_choy",
+          "prompts": [
+            "bok choy",
+            "chinese cabbage",
+            "pak choi"
+          ]
+        },
+        {
+          "id": "eggplant",
+          "prompts": [
+            "eggplant",
+            "aubergine",
+            "an eggplant",
+            "a purple eggplant"
+          ]
+        },
+        {
+          "id": "黄瓜",
+          "prompts": [
+            "cucumber",
+            "fresh cucumber",
+            "黄瓜"
+          ]
+        },
+        {
+          "id": "zucchini",
+          "prompts": [
+            "zucchini",
+            "courgette"
+          ]
+        },
+        {
+          "id": "pumpkin",
+          "prompts": [
+            "pumpkin",
+            "squash"
+          ]
+        },
+        {
+          "id": "bitter_gourd",
+          "prompts": [
+            "bitter gourd",
+            "bitter melon"
+          ]
+        },
+        {
+          "id": "lotus_root",
+          "prompts": [
+            "lotus root"
+          ]
+        },
+        {
+          "id": "white_radish",
+          "prompts": [
+            "white radish",
+            "daikon"
+          ]
+        },
+        {
+          "id": "corn",
+          "prompts": [
+            "corn",
+            "corn on the cob",
+            "ear of corn"
+          ]
+        },
+        {
+          "id": "bell_pepper",
+          "prompts": [
+            "bell pepper",
+            "red bell pepper",
+            "green bell pepper",
+            "capsicum",
+            "a bell pepper",
+            "a red bell pepper",
+            "sweet pepper"
+          ]
+        },
+        {
+          "id": "green_pepper",
+          "prompts": [
+            "green pepper",
+            "green chili pepper"
+          ]
+        },
+        {
+          "id": "celery",
+          "prompts": [
+            "celery",
+            "celery stalk"
+          ]
+        },
+        {
+          "id": "leek",
+          "prompts": [
+            "leek",
+            "leeks"
+          ]
+        },
+        {
+          "id": "spinach",
+          "prompts": [
+            "spinach",
+            "fresh spinach"
+          ]
+        },
+        {
+          "id": "lettuce",
+          "prompts": [
+            "lettuce",
+            "lettuce head"
+          ]
+        },
+        {
+          "id": "garlic",
+          "prompts": [
+            "garlic",
+            "garlic bulb",
+            "garlic head",
+            "garlic cloves",
+            "a garlic bulb",
+            "fresh garlic"
+          ]
+        },
+        {
+          "id": "ginger",
+          "prompts": [
+            "ginger",
+            "ginger root",
+            "fresh ginger"
+          ]
+        },
+        {
+          "id": "scallion",
+          "prompts": [
+            "scallion",
+            "green onion",
+            "spring onion",
+            "scallions",
+            "green onions",
+            "spring onions"
+          ]
+        },
+        {
+          "id": "chives",
+          "prompts": [
+            "chives",
+            "chinese chives"
+          ]
+        },
+        {
+          "id": "cilantro",
+          "prompts": [
+            "cilantro",
+            "coriander",
+            "fresh coriander"
+          ]
+        },
+        {
+          "id": "parsley",
+          "prompts": [
+            "parsley",
+            "fresh parsley"
+          ]
+        },
+        {
+          "id": "bamboo_shoot",
+          "prompts": [
+            "bamboo shoot",
+            "bamboo shoots"
+          ]
+        },
+        {
+          "id": "mushroom",
+          "prompts": [
+            "mushroom",
+            "white mushroom",
+            "button mushroom",
+            "a mushroom",
+            "a white mushroom",
+            "fresh mushroom"
+          ]
+        },
+        {
+          "id": "enoki",
+          "prompts": [
+            "enoki mushroom",
+            "enoki",
+            "golden needle mushroom"
+          ]
+        },
+        {
+          "id": "shiitake",
+          "prompts": [
+            "shiitake",
+            "shiitake mushroom"
+          ]
+        },
+        {
+          "id": "wood_ear",
+          "prompts": [
+            "wood ear mushroom",
+            "black fungus"
+          ]
+        },
+        {
+          "id": "dried_mushroom",
+          "prompts": [
+            "dried mushroom",
+            "dried shiitake"
+          ]
+        },
+        {
+          "id": "bean_sprout",
+          "prompts": [
+            "bean sprout",
+            "bean sprouts"
+          ]
+        },
+        {
+          "id": "green_bean",
+          "prompts": [
+            "green bean",
+            "green beans",
+            "string beans"
+          ]
+        },
+        {
+          "id": "garlic_scape",
+          "prompts": [
+            "garlic scape",
+            "garlic shoots"
+          ]
+        },
+        {
+          "id": "water_spinach",
+          "prompts": [
+            "water spinach",
+            "kangkong",
+            "morning glory"
+          ]
+        },
+        {
+          "id": "winter_melon",
+          "prompts": [
+            "winter melon",
+            "wax gourd"
+          ]
+        },
+        {
+          "id": "taro",
+          "prompts": [
+            "taro",
+            "taro root"
+          ]
+        },
+        {
+          "id": "yam",
+          "prompts": [
+            "yam",
+            "chinese yam"
+          ]
+        },
+        {
+          "id": "chicken_breast",
+          "prompts": [
+            "chicken breast",
+            "raw chicken breast",
+            "a chicken breast",
+            "a raw chicken breast",
+            "raw chicken"
+          ]
+        },
+        {
+          "id": "chicken_wing",
+          "prompts": [
+            "chicken wing",
+            "chicken wings"
+          ]
+        },
+        {
+          "id": "chicken_thigh",
+          "prompts": [
+            "chicken thigh",
+            "chicken leg"
+          ]
+        },
+        {
+          "id": "chicken_feet",
+          "prompts": [
+            "chicken feet",
+            "chicken foot"
+          ]
+        },
+        {
+          "id": "duck",
+          "prompts": [
+            "duck",
+            "whole duck",
+            "duck meat"
+          ]
+        },
+        {
+          "id": "pork_belly",
+          "prompts": [
+            "pork belly",
+            "raw pork belly",
+            "bacon",
+            "a piece of pork belly"
+          ]
+        },
+        {
+          "id": "pork_ribs",
+          "prompts": [
+            "pork ribs",
+            "pork spare ribs",
+            "ribs"
+          ]
+        },
+        {
+          "id": "pork_loin",
+          "prompts": [
+            "pork loin",
+            "pork tenderloin"
+          ]
+        },
+        {
+          "id": "pig_trotter",
+          "prompts": [
+            "pig trotter",
+            "pig foot",
+            "pig feet"
+          ]
+        },
+        {
+          "id": "beef",
+          "prompts": [
+            "beef",
+            "raw beef",
+            "beef steak",
+            "a piece of raw beef",
+            "raw meat"
+          ]
+        },
+        {
+          "id": "lamb",
+          "prompts": [
+            "lamb",
+            "lamb meat",
+            "mutton"
+          ]
+        },
+        {
+          "id": "rabbit",
+          "prompts": [
+            "rabbit",
+            "rabbit meat"
+          ]
+        },
+        {
+          "id": "shrimp",
+          "prompts": [
+            "shrimp",
+            "prawns",
+            "raw shrimp"
+          ]
+        },
+        {
+          "id": "crab",
+          "prompts": [
+            "crab",
+            "crustacean"
+          ]
+        },
+        {
+          "id": "fish",
+          "prompts": [
+            "fish",
+            "whole fish",
+            "raw fish"
+          ]
+        },
+        {
+          "id": "eel",
+          "prompts": [
+            "eel",
+            "freshwater eel"
+          ]
+        },
+        {
+          "id": "oyster",
+          "prompts": [
+            "oyster",
+            "oysters"
+          ]
+        },
+        {
+          "id": "razor_clam",
+          "prompts": [
+            "razor clam",
+            "razor clams"
+          ]
+        },
+        {
+          "id": "crawfish",
+          "prompts": [
+            "crawfish",
+            "crayfish"
+          ]
+        },
+        {
+          "id": "mandarin_fish",
+          "prompts": [
+            "mandarin fish",
+            "perch"
+          ]
+        },
+        {
+          "id": "bacon",
+          "prompts": [
+            "bacon",
+            "strips of bacon"
+          ]
+        },
+        {
+          "id": "ham",
+          "prompts": [
+            "ham",
+            "ham slice"
+          ]
+        },
+        {
+          "id": "sausage",
+          "prompts": [
+            "sausage",
+            "sausages"
+          ]
+        },
+        {
+          "id": "guanciale",
+          "prompts": [
+            "guanciale",
+            "cured pork jowl"
+          ]
+        },
+        {
+          "id": "pancetta",
+          "prompts": [
+            "pancetta",
+            "italian bacon"
+          ]
+        },
+        {
+          "id": "century_egg",
+          "prompts": [
+            "century egg",
+            "preserved egg",
+            "pidan"
+          ]
+        },
+        {
+          "id": "bread",
+          "prompts": [
+            "bread",
+            "loaf of bread",
+            "sliced bread"
+          ]
+        },
+        {
+          "id": "noodles",
+          "prompts": [
+            "noodles",
+            "fresh noodles",
+            "chinese noodles"
+          ]
+        },
+        {
+          "id": "spaghetti",
+          "prompts": [
+            "spaghetti",
+            "pasta"
+          ]
+        },
+        {
+          "id": "rice_noodle",
+          "prompts": [
+            "rice noodle",
+            "rice noodles",
+            "rice vermicelli"
+          ]
+        },
+        {
+          "id": "pizza_dough",
+          "prompts": [
+            "pizza dough",
+            "raw pizza dough"
+          ]
+        },
+        {
+          "id": "walnut",
+          "prompts": [
+            "walnut",
+            "walnuts",
+            "walnut halves"
+          ]
+        },
+        {
+          "id": "peanut",
+          "prompts": [
+            "peanut",
+            "peanuts",
+            "shelled peanuts"
+          ]
+        },
+        {
+          "id": "cashew",
+          "prompts": [
+            "cashew",
+            "cashew nuts"
+          ]
+        },
+        {
+          "id": "butter",
+          "prompts": [
+            "butter",
+            "stick of butter",
+            "butter block"
+          ]
+        },
+        {
+          "id": "mozzarella",
+          "prompts": [
+            "mozzarella",
+            "mozzarella cheese"
+          ]
+        },
+        {
+          "id": "parmesan",
+          "prompts": [
+            "parmesan",
+            "parmesan cheese"
+          ]
+        },
+        {
+          "id": "gouda",
+          "prompts": [
+            "gouda",
+            "gouda cheese"
+          ]
+        },
+        {
+          "id": "lemon",
+          "prompts": [
+            "lemon",
+            "fresh lemon"
+          ]
+        },
+        {
+          "id": "strawberry",
+          "prompts": [
+            "strawberry",
+            "strawberries"
+          ]
+        },
+        {
+          "id": "seaweed",
+          "prompts": [
+            "seaweed",
+            "dried seaweed",
+            "nori"
+          ]
+        },
+        {
+          "id": "dried_chili",
+          "prompts": [
+            "dried chili",
+            "dried red pepper",
+            "dried chili pepper"
+          ]
+        },
+        {
+          "id": "chili",
+          "prompts": [
+            "chili",
+            "chili pepper",
+            "hot pepper",
+            "fresh chili"
+          ]
+        },
+        {
+          "id": "star_anise",
+          "prompts": [
+            "star anise",
+            "eight-pointed star"
+          ]
+        },
+        {
+          "id": "bay_leaf",
+          "prompts": [
+            "bay leaf",
+            "bay leaves",
+            "dried bay leaf"
+          ]
+        },
+        {
+          "id": "cinnamon",
+          "prompts": [
+            "cinnamon",
+            "cinnamon stick",
+            "cinnamon bark"
+          ]
+        },
+        {
+          "id": "coconut_milk",
+          "prompts": [
+            "coconut milk",
+            "can of coconut milk"
+          ]
+        },
+        {
+          "id": "honey",
+          "prompts": [
+            "honey",
+            "jar of honey"
+          ]
+        },
+        {
+          "id": "mayonnaise",
+          "prompts": [
+            "mayonnaise",
+            "mayo"
+          ]
+        },
+        {
+          "id": "doubanjiang",
+          "prompts": [
+            "doubanjiang",
+            "fermented chili bean paste"
+          ]
+        },
+        {
+          "id": "bird_eye_chili",
+          "prompts": [
+            "bird eye chili",
+            "thai chili",
+            "small chili"
+          ]
+        },
+        {
+          "id": "wild_chili",
+          "prompts": [
+            "wild chili",
+            "wild pepper"
+          ]
+        },
+        {
+          "id": "red_pepper",
+          "prompts": [
+            "red pepper",
+            "red chili pepper"
+          ]
+        }
+      ]
+    },
+    "ambiguous": {
+      "description": "Visually similar to other ingredients — needs user confirmation",
+      "ingredients": [
+        {
+          "id": "ground_pork",
+          "prompts": [
+            "ground pork",
+            "minced pork"
+          ],
+          "confused_with": [
+            "beef (ground)"
+          ]
+        },
+        {
+          "id": "shallot",
+          "prompts": [
+            "shallot",
+            "shallots"
+          ],
+          "confused_with": [
+            "onion (small)"
+          ]
+        },
+        {
+          "id": "dried_shrimp",
+          "prompts": [
+            "dried shrimp",
+            "small dried shrimp"
+          ],
+          "confused_with": [
+            "other dried seafood"
+          ]
+        },
+        {
+          "id": "fermented_bean_paste",
+          "prompts": [
+            "fermented bean paste",
+            "doenjang"
+          ],
+          "confused_with": [
+            "doubanjiang"
+          ]
+        },
+        {
+          "id": "chicken",
+          "prompts": [
+            "chicken",
+            "whole chicken",
+            "raw chicken"
+          ],
+          "confused_with": [
+            "duck"
+          ]
+        },
+        {
+          "id": "pork",
+          "prompts": [
+            "pork",
+            "raw pork meat",
+            "pork slices"
+          ],
+          "confused_with": [
+            "beef",
+            "lamb"
+          ]
+        },
+        {
+          "id": "cheese",
+          "prompts": [
+            "cheese",
+            "block of cheese"
+          ],
+          "confused_with": [
+            "specific cheese types"
+          ]
+        }
+      ]
+    },
+    "packaged_or_liquid": {
+      "description": "Require label/OCR/packaging recognition — not reliable vision-only",
+      "ingredients": [
+        "rice",
+        "flour",
+        "all_purpose_flour",
+        "glutinous_flour",
+        "glutinous_rice",
+        "cooking_oil",
+        "olive_oil",
+        "sesame_oil",
+        "chili_oil",
+        "pepper_oil",
+        "soy_sauce",
+        "light_soy_sauce",
+        "dark_soy_sauce",
+        "steamed_fish_soy",
+        "vinegar",
+        "black_vinegar",
+        "cooking_wine",
+        "wine",
+        "rum",
+        "gin",
+        "starch",
+        "corn_starch",
+        "potato_starch",
+        "tomato_sauce",
+        "tomato_paste",
+        "ketchup",
+        "oyster_sauce",
+        "hoisin_sauce",
+        "miso_paste",
+        "tahini",
+        "cream",
+        "milk",
+        "yogurt",
+        "stock",
+        "water",
+        "sugar",
+        "salt",
+        "msg",
+        "rock_sugar",
+        "baking_powder",
+        "baking_soda",
+        "yeast",
+        "vanilla_extract",
+        "soda_water",
+        "cola",
+        "chili_crisp",
+        "chili_flake",
+        "chili_powder",
+        "pepper_flake",
+        "hotpot_base",
+        "potato_curry_roux",
+        "curry_powder",
+        "fermented_black_bean",
+        "fermented_tofu",
+        "tofu_sheet",
+        "pizza_dough",
+        "vermicelli",
+        "pasta",
+        "five_spice",
+        "garam_masala",
+        "turmeric",
+        "cardamom",
+        "clove",
+        "cumin",
+        "saffron",
+        "black_pepper",
+        "white_pepper",
+        "sichuan_peppercorn",
+        "cocoa_powder",
+        "sesame",
+        "fennel",
+        "bay_leaf",
+        "black_tea",
+        "date",
+        "longan",
+        "raisin",
+        "lotus_seed",
+        "wolfberry",
+        "mung_bean",
+        "red_bean",
+        "red_bean",
+        "job_tears",
+        "oat",
+        "millet",
+        "bread_crumb",
+        "ice",
+        "wasabi",
+        "honey",
+        "mayonnaise",
+        "coconut_milk",
+        "dried_tangerine",
+        "pickled_cabbage",
+        "pickled_chili",
+        "sour_bamboo",
+        "血肠",
+        "dried_shrimp"
+      ]
+    },
+    "not_visual": {
+      "description": "Powders, crystals, small bits, equipment — not identifiable by shape alone",
+      "ingredients": [
+        "salt",
+        "sugar",
+        "black_pepper",
+        "white_pepper",
+        "sichuan_peppercorn",
+        "cumin",
+        "saffron",
+        "chili_flake",
+        "chili_powder",
+        "msg",
+        "rock_sugar",
+        "bowl",
+        "plate",
+        "pot",
+        "american_ginseng",
+        "angelica",
+        "dendrobium",
+        "ophiopogon",
+        "polygonatum"
+      ]
+    },
+    "abstract_parent": {
+      "description": "Parent categories — safe fallback labels but not normal detection targets",
+      "ingredients": [
+        {
+          "id": "cheese",
+          "note": "general category; specific types in ambiguous"
+        },
+        {
+          "id": "chicken",
+          "note": "parent of chicken_breast, chicken_wing, etc."
+        },
+        {
+          "id": "pork",
+          "note": "parent of pork_belly, pork_ribs, ground_pork, etc."
+        },
+        {
+          "id": "cooking_oil",
+          "note": "parent of olive_oil, etc."
+        },
+        {
+          "id": "flour",
+          "note": "parent of pizza_dough, etc."
+        },
+        {
+          "id": "noodles",
+          "note": "parent of spaghetti, etc."
+        },
+        {
+          "id": "onion",
+          "note": "parent of shallot"
+        },
+        {
+          "id": "soy_sauce",
+          "note": "parent of light_soy_sauce, dark_soy_sauce"
+        },
+        {
+          "id": "starch",
+          "note": "parent of corn_starch, potato_starch"
+        },
+        {
+          "id": "tomato_sauce",
+          "note": "parent of ketchup, tomato_paste"
+        },
+        {
+          "id": "meat",
+          "note": "very broad parent category"
+        },
+        {
+          "id": "vegetable",
+          "note": "very broad parent category"
+        }
+      ]
+    }
+  }
+}

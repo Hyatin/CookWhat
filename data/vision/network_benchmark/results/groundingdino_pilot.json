@@ -1,0 +1,1907 @@
+{
+  "run_id": "groundingdino-pilot-1787017346",
+  "timestamp": "2026-08-18T01:42:26Z",
+  "dataset_id": "cookwhat-network-benchmark-v1",
+  "split": "PILOT",
+  "model_id": "groundingdino-swint-ogc",
+  "model_revision": "3b3ca2563c77c69f651d7bd133e97139c186df06231157a64c507099c52bc799",
+  "vocabulary_version": "105-class",
+  "thresholds": {
+    "high": 0.7,
+    "low": 0.35,
+    "gap": 0.1
+  },
+  "image_count": 36,
+  "metrics": {
+    "presence_precision": 0.0,
+    "presence_recall": 0.0,
+    "presence_f1": 0.0,
+    "raw_recall": 0.3333,
+    "review_recall": 0.0909,
+    "top1_recall": 0.1212,
+    "top3_recall": 0.2727,
+    "top5_recall": 0.2727,
+    "multi_food_recall": 0.0,
+    "negative_fp_rate": 0.0,
+    "avg_inference_ms": 28359.2
+  },
+  "score_distributions": {
+    "correct": {
+      "count": 11,
+      "min": 0.2532,
+      "p25": 0.2828,
+      "median": 0.3107,
+      "p75": 0.4095,
+      "max": 0.4759,
+      "mean": 0.3356
+    },
+    "correct_all": {
+      "count": 33,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.2828,
+      "max": 0.4759,
+      "mean": 0.1119
+    },
+    "wrong": {
+      "count": 158,
+      "min": 0.25,
+      "p25": 0.2653,
+      "median": 0.2956,
+      "p75": 0.3374,
+      "max": 0.5932,
+      "mean": 0.3131
+    }
+  },
+  "per_class": {
+    "fish": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 4,
+        "min": 0.2545,
+        "p25": 0.2582,
+        "median": 0.2606,
+        "p75": 0.2764,
+        "max": 0.2764,
+        "mean": 0.2624
+      }
+    },
+    "enoki": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 8,
+        "min": 0.2701,
+        "p25": 0.2969,
+        "median": 0.3355,
+        "p75": 0.385,
+        "max": 0.3857,
+        "mean": 0.3262
+      }
+    },
+    "egg": {
+      "support": 2,
+      "raw_recall": 0.5,
+      "correct_scores": {
+        "count": 1,
+        "min": 0.4143,
+        "p25": 0.4143,
+        "median": 0.4143,
+        "p75": 0.4143,
+        "max": 0.4143,
+        "mean": 0.4143
+      },
+      "wrong_scores": {
+        "count": 2,
+        "min": 0.2596,
+        "p25": 0.2596,
+        "median": 0.2889,
+        "p75": 0.2889,
+        "max": 0.2889,
+        "mean": 0.2743
+      }
+    },
+    "mayonnaise": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.2519,
+        "p25": 0.2519,
+        "median": 0.2519,
+        "p75": 0.2519,
+        "max": 0.2519,
+        "mean": 0.2519
+      }
+    },
+    "chicken_thigh": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.3016,
+        "p25": 0.3016,
+        "median": 0.3016,
+        "p75": 0.3016,
+        "max": 0.3016,
+        "mean": 0.3016
+      }
+    },
+    "beef": {
+      "support": 2,
+      "raw_recall": 0.0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 0
+      }
+    },
+    "pumpkin": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.2709,
+        "p25": 0.2709,
+        "median": 0.2709,
+        "p75": 0.2709,
+        "max": 0.2709,
+        "mean": 0.2709
+      }
+    },
+    "lamb": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.258,
+        "p25": 0.258,
+        "median": 0.258,
+        "p75": 0.258,
+        "max": 0.258,
+        "mean": 0.258
+      }
+    },
+    "dried_chili": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 2,
+        "min": 0.2501,
+        "p25": 0.2501,
+        "median": 0.2517,
+        "p75": 0.2517,
+        "max": 0.2517,
+        "mean": 0.2509
+      }
+    },
+    "chives": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.2777,
+        "p25": 0.2777,
+        "median": 0.2777,
+        "p75": 0.2777,
+        "max": 0.2777,
+        "mean": 0.2777
+      }
+    },
+    "pancetta": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 2,
+        "min": 0.2653,
+        "p25": 0.2653,
+        "median": 0.2696,
+        "p75": 0.2696,
+        "max": 0.2696,
+        "mean": 0.2674
+      }
+    },
+    "mandarin_fish": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 5,
+        "min": 0.2569,
+        "p25": 0.262,
+        "median": 0.291,
+        "p75": 0.3025,
+        "max": 0.3624,
+        "mean": 0.295
+      }
+    },
+    "chicken_breast": {
+      "support": 2,
+      "raw_recall": 0.0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 0
+      }
+    },
+    "wood_ear": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.3885,
+        "p25": 0.3885,
+        "median": 0.3885,
+        "p75": 0.3885,
+        "max": 0.3885,
+        "mean": 0.3885
+      }
+    },
+    "carrot": {
+      "support": 2,
+      "raw_recall": 0.5,
+      "correct_scores": {
+        "count": 1,
+        "min": 0.3107,
+        "p25": 0.3107,
+        "median": 0.3107,
+        "p75": 0.3107,
+        "max": 0.3107,
+        "mean": 0.3107
+      },
+      "wrong_scores": {
+        "count": 3,
+        "min": 0.354,
+        "p25": 0.354,
+        "median": 0.4347,
+        "p75": 0.5932,
+        "max": 0.5932,
+        "mean": 0.4607
+      }
+    },
+    "silken_tofu": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 10,
+        "min": 0.2761,
+        "p25": 0.3077,
+        "median": 0.3314,
+        "p75": 0.3636,
+        "max": 0.4072,
+        "mean": 0.3339
+      }
+    },
+    "pizza_dough": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 2,
+        "min": 0.2754,
+        "p25": 0.2754,
+        "median": 0.2756,
+        "p75": 0.2756,
+        "max": 0.2756,
+        "mean": 0.2755
+      }
+    },
+    "pork_belly": {
+      "support": 2,
+      "raw_recall": 0.5,
+      "correct_scores": {
+        "count": 1,
+        "min": 0.2534,
+        "p25": 0.2534,
+        "median": 0.2534,
+        "p75": 0.2534,
+        "max": 0.2534,
+        "mean": 0.2534
+      },
+      "wrong_scores": {
+        "count": 5,
+        "min": 0.2513,
+        "p25": 0.2552,
+        "median": 0.2577,
+        "p75": 0.2588,
+        "max": 0.2784,
+        "mean": 0.2603
+      }
+    },
+    "\u9ec4\u74dc": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 2,
+        "min": 0.2657,
+        "p25": 0.2657,
+        "median": 0.4939,
+        "p75": 0.4939,
+        "max": 0.4939,
+        "mean": 0.3798
+      }
+    },
+    "parsley": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 3,
+        "min": 0.2523,
+        "p25": 0.2523,
+        "median": 0.2565,
+        "p75": 0.2726,
+        "max": 0.2726,
+        "mean": 0.2605
+      }
+    },
+    "water_spinach": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.3224,
+        "p25": 0.3224,
+        "median": 0.3224,
+        "p75": 0.3224,
+        "max": 0.3224,
+        "mean": 0.3224
+      }
+    },
+    "bean_sprout": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 6,
+        "min": 0.2945,
+        "p25": 0.309,
+        "median": 0.3176,
+        "p75": 0.3338,
+        "max": 0.3686,
+        "mean": 0.3227
+      }
+    },
+    "cauliflower": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.4162,
+        "p25": 0.4162,
+        "median": 0.4162,
+        "p75": 0.4162,
+        "max": 0.4162,
+        "mean": 0.4162
+      }
+    },
+    "cashew": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.2548,
+        "p25": 0.2548,
+        "median": 0.2548,
+        "p75": 0.2548,
+        "max": 0.2548,
+        "mean": 0.2548
+      }
+    },
+    "bitter_gourd": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 2,
+        "min": 0.2637,
+        "p25": 0.2637,
+        "median": 0.3058,
+        "p75": 0.3058,
+        "max": 0.3058,
+        "mean": 0.2847
+      }
+    },
+    "pig_trotter": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 3,
+        "min": 0.296,
+        "p25": 0.296,
+        "median": 0.3013,
+        "p75": 0.3079,
+        "max": 0.3079,
+        "mean": 0.3017
+      }
+    },
+    "pork_ribs": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 2,
+        "min": 0.2643,
+        "p25": 0.2643,
+        "median": 0.3279,
+        "p75": 0.3279,
+        "max": 0.3279,
+        "mean": 0.2961
+      }
+    },
+    "chicken_wing": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 3,
+        "min": 0.2568,
+        "p25": 0.2568,
+        "median": 0.2577,
+        "p75": 0.3112,
+        "max": 0.3112,
+        "mean": 0.2752
+      }
+    },
+    "bell_pepper": {
+      "support": 3,
+      "raw_recall": 0.3333,
+      "correct_scores": {
+        "count": 1,
+        "min": 0.3482,
+        "p25": 0.3482,
+        "median": 0.3482,
+        "p75": 0.3482,
+        "max": 0.3482,
+        "mean": 0.3482
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.477,
+        "p25": 0.477,
+        "median": 0.477,
+        "p75": 0.477,
+        "max": 0.477,
+        "mean": 0.477
+      }
+    },
+    "mozzarella": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.2763,
+        "p25": 0.2763,
+        "median": 0.2763,
+        "p75": 0.2763,
+        "max": 0.2763,
+        "mean": 0.2763
+      }
+    },
+    "bread": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.2774,
+        "p25": 0.2774,
+        "median": 0.2774,
+        "p75": 0.2774,
+        "max": 0.2774,
+        "mean": 0.2774
+      }
+    },
+    "century_egg": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 2,
+        "min": 0.2675,
+        "p25": 0.2675,
+        "median": 0.359,
+        "p75": 0.359,
+        "max": 0.359,
+        "mean": 0.3132
+      }
+    },
+    "chili": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 2,
+        "min": 0.25,
+        "p25": 0.25,
+        "median": 0.3875,
+        "p75": 0.3875,
+        "max": 0.3875,
+        "mean": 0.3188
+      }
+    },
+    "spinach": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.2906,
+        "p25": 0.2906,
+        "median": 0.2906,
+        "p75": 0.2906,
+        "max": 0.2906,
+        "mean": 0.2906
+      }
+    },
+    "mushroom": {
+      "support": 2,
+      "raw_recall": 1.0,
+      "correct_scores": {
+        "count": 2,
+        "min": 0.2532,
+        "p25": 0.2532,
+        "median": 0.2975,
+        "p75": 0.2975,
+        "max": 0.2975,
+        "mean": 0.2754
+      },
+      "wrong_scores": {
+        "count": 13,
+        "min": 0.2524,
+        "p25": 0.2757,
+        "median": 0.2852,
+        "p75": 0.325,
+        "max": 0.4038,
+        "mean": 0.3048
+      }
+    },
+    "pork_loin": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 4,
+        "min": 0.2686,
+        "p25": 0.2695,
+        "median": 0.2951,
+        "p75": 0.3655,
+        "max": 0.3655,
+        "mean": 0.2997
+      }
+    },
+    "cabbage": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.3113,
+        "p25": 0.3113,
+        "median": 0.3113,
+        "p75": 0.3113,
+        "max": 0.3113,
+        "mean": 0.3113
+      }
+    },
+    "garlic": {
+      "support": 2,
+      "raw_recall": 0.0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 0
+      }
+    },
+    "zucchini": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 4,
+        "min": 0.2547,
+        "p25": 0.2575,
+        "median": 0.2854,
+        "p75": 0.4032,
+        "max": 0.4032,
+        "mean": 0.3002
+      }
+    },
+    "potato": {
+      "support": 2,
+      "raw_recall": 0.0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 0
+      }
+    },
+    "broccoli": {
+      "support": 2,
+      "raw_recall": 1.0,
+      "correct_scores": {
+        "count": 2,
+        "min": 0.3475,
+        "p25": 0.3475,
+        "median": 0.4095,
+        "p75": 0.4095,
+        "max": 0.4095,
+        "mean": 0.3785
+      },
+      "wrong_scores": {
+        "count": 0
+      }
+    },
+    "cilantro": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 6,
+        "min": 0.2583,
+        "p25": 0.2847,
+        "median": 0.322,
+        "p75": 0.3286,
+        "max": 0.3877,
+        "mean": 0.3146
+      }
+    },
+    "tofu": {
+      "support": 2,
+      "raw_recall": 0.5,
+      "correct_scores": {
+        "count": 1,
+        "min": 0.2982,
+        "p25": 0.2982,
+        "median": 0.2982,
+        "p75": 0.2982,
+        "max": 0.2982,
+        "mean": 0.2982
+      },
+      "wrong_scores": {
+        "count": 5,
+        "min": 0.2518,
+        "p25": 0.2556,
+        "median": 0.2606,
+        "p75": 0.3252,
+        "max": 0.3425,
+        "mean": 0.2871
+      }
+    },
+    "chicken": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 1,
+        "min": 0.2509,
+        "p25": 0.2509,
+        "median": 0.2509,
+        "p75": 0.2509,
+        "max": 0.2509,
+        "mean": 0.2509
+      }
+    },
+    "onion": {
+      "support": 4,
+      "raw_recall": 0.0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 2,
+        "min": 0.2529,
+        "p25": 0.2529,
+        "median": 0.2547,
+        "p75": 0.2547,
+        "max": 0.2547,
+        "mean": 0.2538
+      }
+    },
+    "green_bean": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 7,
+        "min": 0.2794,
+        "p25": 0.2958,
+        "median": 0.3424,
+        "p75": 0.3705,
+        "max": 0.4493,
+        "mean": 0.3422
+      }
+    },
+    "white_radish": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 7,
+        "min": 0.2543,
+        "p25": 0.2618,
+        "median": 0.2708,
+        "p75": 0.3255,
+        "max": 0.4104,
+        "mean": 0.3004
+      }
+    },
+    "chicken_feet": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 3,
+        "min": 0.2625,
+        "p25": 0.2625,
+        "median": 0.2902,
+        "p75": 0.3342,
+        "max": 0.3342,
+        "mean": 0.2956
+      }
+    },
+    "scallion": {
+      "support": 2,
+      "raw_recall": 0.0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 0
+      }
+    },
+    "bamboo_shoot": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 8,
+        "min": 0.2756,
+        "p25": 0.2985,
+        "median": 0.2996,
+        "p75": 0.3386,
+        "max": 0.5504,
+        "mean": 0.3332
+      }
+    },
+    "dried_mushroom": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 6,
+        "min": 0.2674,
+        "p25": 0.2875,
+        "median": 0.3499,
+        "p75": 0.3558,
+        "max": 0.4052,
+        "mean": 0.3323
+      }
+    },
+    "tomato": {
+      "support": 2,
+      "raw_recall": 0.5,
+      "correct_scores": {
+        "count": 1,
+        "min": 0.4759,
+        "p25": 0.4759,
+        "median": 0.4759,
+        "p75": 0.4759,
+        "max": 0.4759,
+        "mean": 0.4759
+      },
+      "wrong_scores": {
+        "count": 7,
+        "min": 0.2635,
+        "p25": 0.2745,
+        "median": 0.4063,
+        "p75": 0.5292,
+        "max": 0.5729,
+        "mean": 0.3935
+      }
+    },
+    "eggplant": {
+      "support": 2,
+      "raw_recall": 0.5,
+      "correct_scores": {
+        "count": 1,
+        "min": 0.2828,
+        "p25": 0.2828,
+        "median": 0.2828,
+        "p75": 0.2828,
+        "max": 0.2828,
+        "mean": 0.2828
+      },
+      "wrong_scores": {
+        "count": 0
+      }
+    },
+    "rice_noodle": {
+      "support": 0,
+      "raw_recall": 0,
+      "correct_scores": {
+        "count": 0
+      },
+      "wrong_scores": {
+        "count": 3,
+        "min": 0.2718,
+        "p25": 0.2718,
+        "median": 0.3117,
+        "p75": 0.3374,
+        "max": 0.3374,
+        "mean": 0.3069
+      }
+    }
+  },
+  "per_image": [
+    {
+      "image_id": "tomato_00",
+      "scene_type": "single",
+      "ground_truth": [
+        "tomato"
+      ],
+      "confident": [],
+      "review": [
+        "tomato"
+      ],
+      "total_candidates": 3,
+      "top5_ids": [
+        "tomato",
+        "cilantro",
+        "mushroom"
+      ],
+      "top5_scores": [
+        0.4759,
+        0.2847,
+        0.2574
+      ],
+      "inference_ms": 30743.32423901069,
+      "raw_recall_hit": [
+        "tomato"
+      ],
+      "raw_recall_miss": []
+    },
+    {
+      "image_id": "tomato_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "tomato"
+      ],
+      "confident": [],
+      "review": [
+        "dried_mushroom"
+      ],
+      "total_candidates": 4,
+      "top5_ids": [
+        "dried_mushroom",
+        "green_bean",
+        "mushroom",
+        "egg"
+      ],
+      "top5_scores": [
+        0.4052,
+        0.3424,
+        0.325,
+        0.2889
+      ],
+      "inference_ms": 32683.13615801162,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "tomato"
+      ]
+    },
+    {
+      "image_id": "potato_00",
+      "scene_type": "single",
+      "ground_truth": [
+        "potato"
+      ],
+      "confident": [],
+      "review": [
+        "bamboo_shoot",
+        "pork_loin",
+        "silken_tofu",
+        "century_egg"
+      ],
+      "total_candidates": 9,
+      "top5_ids": [
+        "bamboo_shoot",
+        "pork_loin",
+        "silken_tofu",
+        "century_egg",
+        "white_radish"
+      ],
+      "top5_scores": [
+        0.5504,
+        0.3655,
+        0.3636,
+        0.359,
+        0.3174
+      ],
+      "inference_ms": 27439.3965510244,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "potato"
+      ]
+    },
+    {
+      "image_id": "potato_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "potato"
+      ],
+      "confident": [],
+      "review": [],
+      "total_candidates": 1,
+      "top5_ids": [
+        "mushroom"
+      ],
+      "top5_scores": [
+        0.309
+      ],
+      "inference_ms": 26945.448257989483,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "potato"
+      ]
+    },
+    {
+      "image_id": "onion_00",
+      "scene_type": "single",
+      "ground_truth": [
+        "onion"
+      ],
+      "confident": [],
+      "review": [],
+      "total_candidates": 2,
+      "top5_ids": [
+        "bamboo_shoot",
+        "mushroom"
+      ],
+      "top5_scores": [
+        0.2985,
+        0.2535
+      ],
+      "inference_ms": 27345.2070740168,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "onion"
+      ]
+    },
+    {
+      "image_id": "onion_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "onion"
+      ],
+      "confident": [],
+      "review": [
+        "zucchini"
+      ],
+      "total_candidates": 1,
+      "top5_ids": [
+        "zucchini"
+      ],
+      "top5_scores": [
+        0.4032
+      ],
+      "inference_ms": 28681.746672984445,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "onion"
+      ]
+    },
+    {
+      "image_id": "carrot_00",
+      "scene_type": "single",
+      "ground_truth": [
+        "carrot"
+      ],
+      "confident": [],
+      "review": [],
+      "total_candidates": 2,
+      "top5_ids": [
+        "fish",
+        "lamb"
+      ],
+      "top5_scores": [
+        0.2606,
+        0.258
+      ],
+      "inference_ms": 27182.478712988086,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "carrot"
+      ]
+    },
+    {
+      "image_id": "carrot_03",
+      "scene_type": "single",
+      "ground_truth": [
+        "carrot"
+      ],
+      "confident": [],
+      "review": [
+        "tomato"
+      ],
+      "total_candidates": 8,
+      "top5_ids": [
+        "tomato",
+        "carrot",
+        "pig_trotter",
+        "green_bean",
+        "pork_belly"
+      ],
+      "top5_scores": [
+        0.4063,
+        0.3107,
+        0.296,
+        0.2958,
+        0.2784
+      ],
+      "inference_ms": 25703.98352999473,
+      "raw_recall_hit": [
+        "carrot"
+      ],
+      "raw_recall_miss": []
+    },
+    {
+      "image_id": "broccoli_00",
+      "scene_type": "single",
+      "ground_truth": [
+        "broccoli"
+      ],
+      "confident": [],
+      "review": [
+        "broccoli"
+      ],
+      "total_candidates": 5,
+      "top5_ids": [
+        "broccoli",
+        "chicken_wing",
+        "cilantro",
+        "mandarin_fish",
+        "pork_belly"
+      ],
+      "top5_scores": [
+        0.4095,
+        0.3112,
+        0.3063,
+        0.291,
+        0.2513
+      ],
+      "inference_ms": 30210.75966497301,
+      "raw_recall_hit": [
+        "broccoli"
+      ],
+      "raw_recall_miss": []
+    },
+    {
+      "image_id": "broccoli_02",
+      "scene_type": "single",
+      "ground_truth": [
+        "broccoli"
+      ],
+      "confident": [],
+      "review": [
+        "cauliflower"
+      ],
+      "total_candidates": 8,
+      "top5_ids": [
+        "cauliflower",
+        "broccoli",
+        "bean_sprout",
+        "zucchini",
+        "mushroom"
+      ],
+      "top5_scores": [
+        0.4162,
+        0.3475,
+        0.3176,
+        0.2854,
+        0.2757
+      ],
+      "inference_ms": 26466.90210700035,
+      "raw_recall_hit": [
+        "broccoli"
+      ],
+      "raw_recall_miss": []
+    },
+    {
+      "image_id": "eggplant_00",
+      "scene_type": "single",
+      "ground_truth": [
+        "eggplant"
+      ],
+      "confident": [],
+      "review": [
+        "silken_tofu"
+      ],
+      "total_candidates": 2,
+      "top5_ids": [
+        "silken_tofu",
+        "mushroom"
+      ],
+      "top5_scores": [
+        0.4008,
+        0.2852
+      ],
+      "inference_ms": 27076.594564015977,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "eggplant"
+      ]
+    },
+    {
+      "image_id": "eggplant_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "eggplant"
+      ],
+      "confident": [],
+      "review": [],
+      "total_candidates": 5,
+      "top5_ids": [
+        "eggplant",
+        "chives",
+        "enoki",
+        "pancetta",
+        "pork_ribs"
+      ],
+      "top5_scores": [
+        0.2828,
+        0.2777,
+        0.2701,
+        0.2653,
+        0.2643
+      ],
+      "inference_ms": 30199.927259003744,
+      "raw_recall_hit": [
+        "eggplant"
+      ],
+      "raw_recall_miss": []
+    },
+    {
+      "image_id": "garlic_03",
+      "scene_type": "single",
+      "ground_truth": [
+        "garlic"
+      ],
+      "confident": [],
+      "review": [],
+      "total_candidates": 6,
+      "top5_ids": [
+        "bean_sprout",
+        "mushroom",
+        "bread",
+        "tofu",
+        "pork_belly"
+      ],
+      "top5_scores": [
+        0.3127,
+        0.2813,
+        0.2774,
+        0.2606,
+        0.2588
+      ],
+      "inference_ms": 27647.918023983948,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "garlic"
+      ]
+    },
+    {
+      "image_id": "garlic_04",
+      "scene_type": "single",
+      "ground_truth": [
+        "garlic"
+      ],
+      "confident": [],
+      "review": [],
+      "total_candidates": 5,
+      "top5_ids": [
+        "dried_mushroom",
+        "bean_sprout",
+        "mushroom",
+        "mozzarella",
+        "white_radish"
+      ],
+      "top5_scores": [
+        0.3283,
+        0.309,
+        0.2822,
+        0.2763,
+        0.2629
+      ],
+      "inference_ms": 30076.319304993376,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "garlic"
+      ]
+    },
+    {
+      "image_id": "scallion_02",
+      "scene_type": "single",
+      "ground_truth": [
+        "scallion"
+      ],
+      "confident": [],
+      "review": [],
+      "total_candidates": 5,
+      "top5_ids": [
+        "bean_sprout",
+        "enoki",
+        "bamboo_shoot",
+        "green_bean",
+        "century_egg"
+      ],
+      "top5_scores": [
+        0.3338,
+        0.3172,
+        0.2996,
+        0.2794,
+        0.2675
+      ],
+      "inference_ms": 26945.2886589861,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "scallion"
+      ]
+    },
+    {
+      "image_id": "scallion_03",
+      "scene_type": "single",
+      "ground_truth": [
+        "scallion"
+      ],
+      "confident": [],
+      "review": [
+        "wood_ear",
+        "silken_tofu"
+      ],
+      "total_candidates": 3,
+      "top5_ids": [
+        "wood_ear",
+        "silken_tofu",
+        "enoki"
+      ],
+      "top5_scores": [
+        0.3885,
+        0.3508,
+        0.3391
+      ],
+      "inference_ms": 26966.526041011093,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "scallion"
+      ]
+    },
+    {
+      "image_id": "egg_00",
+      "scene_type": "single",
+      "ground_truth": [
+        "egg"
+      ],
+      "confident": [],
+      "review": [
+        "egg"
+      ],
+      "total_candidates": 4,
+      "top5_ids": [
+        "egg",
+        "dried_mushroom",
+        "silken_tofu",
+        "dried_chili"
+      ],
+      "top5_scores": [
+        0.4143,
+        0.3499,
+        0.277,
+        0.2501
+      ],
+      "inference_ms": 32483.20337498444,
+      "raw_recall_hit": [
+        "egg"
+      ],
+      "raw_recall_miss": []
+    },
+    {
+      "image_id": "egg_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "egg"
+      ],
+      "confident": [],
+      "review": [],
+      "total_candidates": 1,
+      "top5_ids": [
+        "tofu"
+      ],
+      "top5_scores": [
+        0.3425
+      ],
+      "inference_ms": 29954.116089007584,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "egg"
+      ]
+    },
+    {
+      "image_id": "chicken_breast_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "chicken_breast"
+      ],
+      "confident": [],
+      "review": [
+        "mushroom"
+      ],
+      "total_candidates": 4,
+      "top5_ids": [
+        "mushroom",
+        "enoki",
+        "mandarin_fish",
+        "pork_loin"
+      ],
+      "top5_scores": [
+        0.3501,
+        0.3355,
+        0.3025,
+        0.2695
+      ],
+      "inference_ms": 27108.588139992207,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "chicken_breast"
+      ]
+    },
+    {
+      "image_id": "chicken_breast_02",
+      "scene_type": "single",
+      "ground_truth": [
+        "chicken_breast"
+      ],
+      "confident": [],
+      "review": [],
+      "total_candidates": 4,
+      "top5_ids": [
+        "silken_tofu",
+        "fish",
+        "pork_loin",
+        "tofu"
+      ],
+      "top5_scores": [
+        0.3077,
+        0.2764,
+        0.2686,
+        0.2556
+      ],
+      "inference_ms": 29536.391053989064,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "chicken_breast"
+      ]
+    },
+    {
+      "image_id": "pork_belly_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "pork_belly"
+      ],
+      "confident": [],
+      "review": [
+        "\u9ec4\u74dc",
+        "carrot",
+        "dried_mushroom"
+      ],
+      "total_candidates": 10,
+      "top5_ids": [
+        "\u9ec4\u74dc",
+        "carrot",
+        "dried_mushroom",
+        "white_radish",
+        "pork_loin"
+      ],
+      "top5_scores": [
+        0.4939,
+        0.4347,
+        0.3558,
+        0.3255,
+        0.2951
+      ],
+      "inference_ms": 30064.746601012303,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "pork_belly"
+      ]
+    },
+    {
+      "image_id": "pork_belly_02",
+      "scene_type": "single",
+      "ground_truth": [
+        "pork_belly"
+      ],
+      "confident": [],
+      "review": [
+        "green_bean",
+        "silken_tofu",
+        "mushroom",
+        "carrot"
+      ],
+      "total_candidates": 8,
+      "top5_ids": [
+        "green_bean",
+        "silken_tofu",
+        "mushroom",
+        "carrot",
+        "dried_mushroom"
+      ],
+      "top5_scores": [
+        0.4493,
+        0.4072,
+        0.4038,
+        0.354,
+        0.2674
+      ],
+      "inference_ms": 30086.708552000346,
+      "raw_recall_hit": [
+        "pork_belly"
+      ],
+      "raw_recall_miss": []
+    },
+    {
+      "image_id": "beef_00",
+      "scene_type": "single",
+      "ground_truth": [
+        "beef"
+      ],
+      "confident": [],
+      "review": [
+        "cilantro",
+        "enoki"
+      ],
+      "total_candidates": 11,
+      "top5_ids": [
+        "cilantro",
+        "enoki",
+        "rice_noodle",
+        "bamboo_shoot",
+        "\u9ec4\u74dc"
+      ],
+      "top5_scores": [
+        0.3877,
+        0.385,
+        0.3117,
+        0.2991,
+        0.2657
+      ],
+      "inference_ms": 26827.787051995983,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "beef"
+      ]
+    },
+    {
+      "image_id": "beef_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "beef"
+      ],
+      "confident": [],
+      "review": [
+        "mandarin_fish"
+      ],
+      "total_candidates": 5,
+      "top5_ids": [
+        "mandarin_fish",
+        "silken_tofu",
+        "cilantro",
+        "white_radish",
+        "onion"
+      ],
+      "top5_scores": [
+        0.3624,
+        0.3314,
+        0.3286,
+        0.2708,
+        0.2529
+      ],
+      "inference_ms": 26968.86171301594,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "beef"
+      ]
+    },
+    {
+      "image_id": "tofu_00",
+      "scene_type": "single",
+      "ground_truth": [
+        "tofu"
+      ],
+      "confident": [],
+      "review": [],
+      "total_candidates": 3,
+      "top5_ids": [
+        "chicken_feet",
+        "tofu",
+        "mushroom"
+      ],
+      "top5_scores": [
+        0.3342,
+        0.2982,
+        0.2524
+      ],
+      "inference_ms": 28653.912822977873,
+      "raw_recall_hit": [
+        "tofu"
+      ],
+      "raw_recall_miss": []
+    },
+    {
+      "image_id": "tofu_02",
+      "scene_type": "single",
+      "ground_truth": [
+        "tofu"
+      ],
+      "confident": [],
+      "review": [],
+      "total_candidates": 5,
+      "top5_ids": [
+        "silken_tofu",
+        "bamboo_shoot",
+        "pig_trotter",
+        "chicken_feet",
+        "parsley"
+      ],
+      "top5_scores": [
+        0.3168,
+        0.3092,
+        0.3079,
+        0.2902,
+        0.2726
+      ],
+      "inference_ms": 21762.561640003696,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "tofu"
+      ]
+    },
+    {
+      "image_id": "bell_pepper_00",
+      "scene_type": "single",
+      "ground_truth": [
+        "bell_pepper"
+      ],
+      "confident": [],
+      "review": [
+        "bean_sprout"
+      ],
+      "total_candidates": 5,
+      "top5_ids": [
+        "bean_sprout",
+        "green_bean",
+        "enoki",
+        "mandarin_fish",
+        "zucchini"
+      ],
+      "top5_scores": [
+        0.3686,
+        0.298,
+        0.2801,
+        0.262,
+        0.2547
+      ],
+      "inference_ms": 23298.54247099138,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "bell_pepper"
+      ]
+    },
+    {
+      "image_id": "bell_pepper_02",
+      "scene_type": "single",
+      "ground_truth": [
+        "bell_pepper"
+      ],
+      "confident": [],
+      "review": [
+        "tomato",
+        "green_bean"
+      ],
+      "total_candidates": 7,
+      "top5_ids": [
+        "tomato",
+        "green_bean",
+        "bell_pepper",
+        "water_spinach",
+        "mushroom"
+      ],
+      "top5_scores": [
+        0.5292,
+        0.3705,
+        0.3482,
+        0.3224,
+        0.2956
+      ],
+      "inference_ms": 25373.764538002433,
+      "raw_recall_hit": [
+        "bell_pepper"
+      ],
+      "raw_recall_miss": []
+    },
+    {
+      "image_id": "mushroom_00",
+      "scene_type": "single",
+      "ground_truth": [
+        "mushroom"
+      ],
+      "confident": [],
+      "review": [
+        "enoki"
+      ],
+      "total_candidates": 7,
+      "top5_ids": [
+        "enoki",
+        "silken_tofu",
+        "pizza_dough",
+        "chicken_feet",
+        "chicken_wing"
+      ],
+      "top5_scores": [
+        0.3857,
+        0.3077,
+        0.2756,
+        0.2625,
+        0.2568
+      ],
+      "inference_ms": 29382.18788400991,
+      "raw_recall_hit": [
+        "mushroom"
+      ],
+      "raw_recall_miss": []
+    },
+    {
+      "image_id": "mushroom_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "mushroom"
+      ],
+      "confident": [],
+      "review": [],
+      "total_candidates": 6,
+      "top5_ids": [
+        "pig_trotter",
+        "mushroom",
+        "enoki",
+        "bamboo_shoot",
+        "pizza_dough"
+      ],
+      "top5_scores": [
+        0.3013,
+        0.2975,
+        0.2969,
+        0.2756,
+        0.2754
+      ],
+      "inference_ms": 29759.77467300254,
+      "raw_recall_hit": [
+        "mushroom"
+      ],
+      "raw_recall_miss": []
+    },
+    {
+      "image_id": "multi_03",
+      "scene_type": "multi",
+      "ground_truth": [
+        "onion"
+      ],
+      "confident": [],
+      "review": [
+        "carrot",
+        "mushroom"
+      ],
+      "total_candidates": 10,
+      "top5_ids": [
+        "carrot",
+        "mushroom",
+        "bamboo_shoot",
+        "rice_noodle",
+        "cilantro"
+      ],
+      "top5_scores": [
+        0.5932,
+        0.3908,
+        0.3386,
+        0.3374,
+        0.322
+      ],
+      "inference_ms": 29341.795112006366,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "onion"
+      ]
+    },
+    {
+      "image_id": "multi_05",
+      "scene_type": "multi",
+      "ground_truth": [
+        "onion"
+      ],
+      "confident": [],
+      "review": [
+        "tomato",
+        "bell_pepper",
+        "white_radish",
+        "green_bean"
+      ],
+      "total_candidates": 7,
+      "top5_ids": [
+        "tomato",
+        "bell_pepper",
+        "white_radish",
+        "green_bean",
+        "pork_ribs"
+      ],
+      "top5_scores": [
+        0.5729,
+        0.477,
+        0.4104,
+        0.3599,
+        0.3279
+      ],
+      "inference_ms": 30280.652168003144,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "onion"
+      ]
+    },
+    {
+      "image_id": "multi_17",
+      "scene_type": "multi",
+      "ground_truth": [
+        "bell_pepper"
+      ],
+      "confident": [],
+      "review": [
+        "tomato",
+        "chili"
+      ],
+      "total_candidates": 3,
+      "top5_ids": [
+        "tomato",
+        "chili",
+        "pork_belly"
+      ],
+      "top5_scores": [
+        0.4203,
+        0.3875,
+        0.2577
+      ],
+      "inference_ms": 29538.14619599143,
+      "raw_recall_hit": [],
+      "raw_recall_miss": [
+        "bell_pepper"
+      ]
+    },
+    {
+      "image_id": "negative_01",
+      "scene_type": "negative",
+      "ground_truth": [],
+      "total_candidates": 0,
+      "inference_ms": 29277.175242023077
+    },
+    {
+      "image_id": "negative_03",
+      "scene_type": "negative",
+      "ground_truth": [],
+      "total_candidates": 3,
+      "inference_ms": 29579.651127016405
+    },
+    {
+      "image_id": "negative_04",
+      "scene_type": "negative",
+      "ground_truth": [],
+      "total_candidates": 2,
+      "inference_ms": 29336.630992009304
+    }
+  ]
+}

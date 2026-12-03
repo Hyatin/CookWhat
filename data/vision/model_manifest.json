@@ -1,0 +1,112 @@
+{
+  "version": "2.0",
+  "description": "Manifest of vision model candidates with pinned revisions and artifact integrity",
+  "audit_date": "2026-08-16",
+  "candidates": [
+    {
+      "model_id": "groundingdino-swint",
+      "source": "https://github.com/IDEA-Research/GroundingDINO",
+      "revision": "v0.1.0-alpha",
+      "code_license": "Apache-2.0",
+      "weights_license": "Apache-2.0",
+      "status": "PERFORMANCE_REJECTED",
+      "runtime": "PyTorch (CPU)",
+      "model_size_mb": 662,
+      "artifacts": [
+        {
+          "filename": "groundingdino_swint_ogc.pth",
+          "local_path": "models/groundingdino/groundingdino_swint_ogc.pth",
+          "sha256": "3b3ca2563c77c69f651d7bd133e97139c186df06231157a64c507099c52bc799",
+          "size_bytes": 694190443
+        }
+      ],
+      "pi5_benchmark": {
+        "load_time_s": 1.90,
+        "cold_inference_ms": 21522,
+        "warm_inference_median_ms": 20862,
+        "warm_inference_min_ms": 20505,
+        "warm_inference_max_ms": 21111,
+        "memory_rss_mb": 1500
+      },
+      "rejection_reason": "~21s inference on Pi 5 CPU — too slow for production",
+      "notes": "License OK. CUDA extensions unavailable on Pi. CPU-only mode too slow."
+    },
+    {
+      "model_id": "yolo-world-v2.1",
+      "source": "https://github.com/AILab-CVC/YOLO-World",
+      "revision": "v2.1",
+      "code_license": "GPL-3.0",
+      "weights_license": "GPL-3.0",
+      "status": "LICENSE_REJECTED",
+      "rejection_reason": "GPL-3.0 copyleft incompatible with CookWhat's intended licensing",
+      "notes": "Not installed or benchmarked due to license hard gate."
+    },
+    {
+      "model_id": "owlvit-base-patch32",
+      "source": "https://huggingface.co/google/owlvit-base-patch32",
+      "hf_revision": "cbc355fb364588351c5d51c7f74465e8e7ec6f72",
+      "code_license": "Apache-2.0",
+      "weights_license": "Apache-2.0",
+      "status": "PROVISIONAL_LEADING_CANDIDATE",
+      "runtime": "PyTorch / HuggingFace Transformers",
+      "model_size_mb": 587,
+      "artifacts": [
+        {
+          "filename": "model.safetensors",
+          "description": "Main model weights (safetensors format)",
+          "sha256": "4dbe0399f0b7d7c8dddf1535a98769cc30743bebc877aea681998c8d984ce52b",
+          "size_bytes": 612983940
+        },
+        {
+          "filename": "pytorch_model.bin",
+          "description": "Main model weights (PyTorch format, alternative)",
+          "sha256": "02437334ba11db56...",
+          "size_bytes": 613049157
+        },
+        {
+          "filename": "config.json",
+          "description": "Model configuration",
+          "sha256": "b5934e0d2933194b8a85f93674e577feaa1a1ba2dc1d143b2d5e5305ff7a9d7c",
+          "size_bytes": 4418
+        },
+        {
+          "filename": "preprocessor_config.json",
+          "description": "Image preprocessor configuration",
+          "sha256": "2010d320cd2c68a8...",
+          "size_bytes": 392
+        },
+        {
+          "filename": "tokenizer_config.json",
+          "description": "Tokenizer configuration",
+          "sha256": "da35aceebeda2adf...",
+          "size_bytes": 775
+        },
+        {
+          "filename": "vocab.json",
+          "description": "Tokenizer vocabulary",
+          "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+          "size_bytes": 1059962
+        },
+        {
+          "filename": "merges.txt",
+          "description": "BPE merges file",
+          "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+          "size_bytes": 524619
+        }
+      ],
+      "pi5_benchmark": {
+        "load_time_s": 1.21,
+        "cold_inference_ms": 1931,
+        "warm_inference_median_ms": 1886,
+        "warm_inference_min_ms": 1863,
+        "warm_inference_max_ms": 1927,
+        "memory_rss_mb": 1500
+      },
+      "provisional_reason": "License OK, latency OK, accuracy NOT YET VERIFIED",
+      "accuracy_gate": "BLOCKED_BY_DATA",
+      "notes": "~1.9s on Pi 5 CPU. Needs real benchmark images for accuracy evaluation before promotion to PRODUCTION_SELECTED."
+    }
+  ],
+  "selected_candidate": null,
+  "selection_status": "PROVISIONAL_LEADING_CANDIDATE — accuracy gate pending"
+}

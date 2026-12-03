@@ -17,7 +17,7 @@ from PIL import Image
 from .hashing import compute_sha256, compute_phash
 from .grouper import build_groups, get_group_members
 from .splitter import deterministic_split, verify_split_constraints
-from .gates import run_all_gates, save_quality_report
+from .gates import run_all_gates, run_experimental_train_gate, save_quality_report
 from .models import (
     CanonicalAssetRecord, Provenance, Annotation,
     ProvenanceStatus, LicenseStatus, SplitName,
@@ -634,6 +634,9 @@ def build_v2(v2_dir: Path, config: dict) -> dict:
         "train_count": len(split_result.train_ids),
         "dev_count": len(split_result.dev_ids),
         "hard_pass": report.hard_pass,
+        "release_pass": report.release_pass,
+        "experimental_pass": report.experimental_pass,
+        "real_domain_validation_pending": report.real_domain_validation_pending,
         "locked_train": split_result.locked_train,
         "locked_dev": split_result.locked_dev,
     }
@@ -668,6 +671,9 @@ def build_v2(v2_dir: Path, config: dict) -> dict:
         "locked_dev": split_result.locked_dev,
         "violations": violations,
         "hard_pass": report.hard_pass,
+        "release_pass": report.release_pass,
+        "experimental_pass": report.experimental_pass,
+        "real_domain_validation_pending": report.real_domain_validation_pending,
         "per_class": per_class_report,
     }
 

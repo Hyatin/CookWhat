@@ -500,12 +500,12 @@ class TestQualityGatesExecutable:
         h14 = next(g for g in report.gates if g.id == "H14")
         assert h14.status == "PASS"
 
-    def test_v1_only_release_gate_fails(self, assets, config):
-        """V1-only build correctly FAILS dataset release gate."""
+    def test_release_gate_fails_because_h3(self, assets, config):
+        """Dataset release gate FAILS because H3 fails (no CookWhat-domain groups)."""
         report = _run_gates(assets, config)
-        h1 = next(g for g in report.gates if g.id == "H1")
-        h2 = next(g for g in report.gates if g.id == "H2")
-        assert h1.status == "FAIL" or h2.status == "FAIL"
+        h3 = next(g for g in report.gates if g.id == "H3")
+        assert report.release_pass is False
+        assert h3.status == "FAIL"
 
 
 # ============================================================
@@ -563,23 +563,19 @@ class TestPerClassTargets:
         h2 = next(g for g in report.gates if g.id == "H2")
         assert "15" in h2.required  # mushroom target is 15
 
-    def test_H1_classes_fail_after_recovery(self, assets, config):
-        """After recovery: 7 classes fail H1 (mushroom passes at 55/50)."""
+    def test_H1_pass_after_acquisition(self, assets, config):
+        """After acquisition: H1 passes with all classes meeting targets."""
         report = _run_gates(assets, config)
         h1 = next(g for g in report.gates if g.id == "H1")
-        assert h1.status == "FAIL"
-        assert h1.failed_classes is not None
-        assert len(h1.failed_classes) == 7
-        assert "mushroom" not in h1.failed_classes
+        assert h1.status == "PASS"
+        assert h1.failed_classes is None
 
-    def test_H2_classes_fail(self, assets, config):
-        """7 classes fail H2 after acquisition (tomato passes at 12/12)."""
+    def test_H2_pass_after_acquisition(self, assets, config):
+        """After acquisition: H2 passes with all classes meeting dev targets."""
         report = _run_gates(assets, config)
         h2 = next(g for g in report.gates if g.id == "H2")
-        assert h2.status == "FAIL"
-        assert h2.failed_classes is not None
-        assert len(h2.failed_classes) == 7
-        assert "tomato" not in h2.failed_classes
+        assert h2.status == "PASS"
+        assert h2.failed_classes is None
 
 
 # ============================================================
@@ -793,15 +789,15 @@ class TestCOCOBboxValidation:
 class TestExpectedQualityResult:
     """Test expected quality result for V1-only dataset."""
 
-    def test_H1_fail(self, assets, config):
+    def test_H1_pass(self, assets, config):
         report = _run_gates(assets, config)
         h1 = next(g for g in report.gates if g.id == "H1")
-        assert h1.status == "FAIL"
+        assert h1.status == "PASS"
 
-    def test_H2_fail(self, assets, config):
+    def test_H2_pass(self, assets, config):
         report = _run_gates(assets, config)
         h2 = next(g for g in report.gates if g.id == "H2")
-        assert h2.status == "FAIL"
+        assert h2.status == "PASS"
 
     def test_H3_fail(self, assets, config):
         report = _run_gates(assets, config)
@@ -864,9 +860,14 @@ class TestExpectedQualityResult:
         assert h14.status == "PASS"
 
     def test_overall_hard_pass_false(self, assets, config):
-        """V1-only dataset should NOT pass hard gates."""
+        """Dataset should NOT pass release gates (H3 fails)."""
         report = _run_gates(assets, config)
         assert report.hard_pass is False
+
+    def test_release_gate_fails(self, assets, config):
+        """Dataset release gate FAILS (H3 blocks it)."""
+        report = _run_gates(assets, config)
+        assert report.release_pass is False
 
     def test_H13_pass_post_acquisition(self, assets, config):
         """H13 passes after acquisition."""
@@ -993,3 +994,70 @@ class TestBboxRoundTrip:
         result = verify_bbox_roundtrip(V1_DIR, MANIFEST_PATH)
         dim_mismatches = [m for m in result["mismatches"] if "dimension" in m.lower()]
         assert len(dim_mismatches) == 0
+
+
+# ============================================================
+# Section 23: Experimental Train Gate (V2_EXPERIMENTAL_TRAIN_GATE)
+# ============================================================
+
+class TestExperimentalTrainGate:
+    """Test experimental train gate allows training when only H3 fails."""
+
+    def test_experimental_pass_when_h3_only_fail(self, assets, config):
+        """Experimental gate PASS when H1, H2, H4-H14 pass and only H3 fails."""
+        report = _run_gates(assets, config)
+        h3 = next(g for g in report.gates if g.id == "H3")
+        assert h3.status == "FAIL"
+        assert report.experimental_pass is True
+
+    def test_release_gate_fails_when_h3_fails(self, assets, config):
+        """Release gate FAILS when H3 fails."""
+        report = _run_gates(assets, config)
+        assert report.release_pass is False
+
+    def test_real_domain_validation_pending(self, assets, config):
+        """real_domain_validation_pending is True when experimental passes but release fails."""
+        report = _run_gates(assets, config)
+        assert report.real_domain_validation_pending is True
+
+    def test_h1_pass_experimental(self, assets, config):
+        """H1 passes for experimental gate."""
+        report = _run_gates(assets, config)
+        h1 = next(g for g in report.gates if g.id == "H1")
+        assert h1.status == "PASS"
+
+    def test_h2_pass_experimental(self, assets, config):
+        """H2 passes for experimental gate."""
+        report = _run_gates(assets, config)
+        h2 = next(g for g in report.gates if g.id == "H2")
+        assert h2.status == "PASS"
+
+    def test_h4_to_h14_pass_experimental(self, assets, config):
+        """H4-H14 all pass for experimental gate."""
+        report = _run_gates(assets, config)
+        for gate_id in ["H4", "H5", "H6", "H7", "H8", "H9", "H10", "H11", "H12", "H13", "H14"]:
+            gate = next(g for g in report.gates if g.id == gate_id)
+            assert gate.status == "PASS", f"{gate_id} must PASS for experimental gate"
+
+    def test_experimental_gate_requires_h1_h2(self, assets, config):
+        """Experimental gate requires H1 and H2 to pass."""
+        report = _run_gates(assets, config)
+        assert report.experimental_pass is True
+        h1 = next(g for g in report.gates if g.id == "H1")
+        h2 = next(g for g in report.gates if g.id == "H2")
+        assert h1.status == "PASS"
+        assert h2.status == "PASS"
+
+    def test_experimental_gate_allows_h3_fail(self, assets, config):
+        """Experimental gate allows H3 to fail."""
+        report = _run_gates(assets, config)
+        h3 = next(g for g in report.gates if g.id == "H3")
+        assert h3.status == "FAIL"
+        assert report.experimental_pass is True
+
+    def test_experimental_gate_json_in_report(self, assets, config):
+        """Experimental gate fields present in saved report."""
+        report = _run_gates(assets, config)
+        assert hasattr(report, 'experimental_pass')
+        assert hasattr(report, 'release_pass')
+        assert hasattr(report, 'real_domain_validation_pending')

@@ -1,0 +1,64 @@
+{
+  "execution_revision": "m2.5c-1",
+  "patch_date": "2026-08-20",
+  "target_bundle": "TRAINING_READY_V2",
+  "target_machine": {
+    "os": "Ubuntu 24.04 WSL2",
+    "system_python": "3.12.3",
+    "gpu": "RTX 3070 Ti 8GB",
+    "cuda_driver": "11.8+"
+  },
+  "environments": {
+    "cookwhat-yolox": {
+      "python": "3.10",
+      "torch": "2.0.1+cu118",
+      "torchvision": "0.15.2+cu118",
+      "cuda_runtime": "11.8"
+    },
+    "cookwhat-nanodet": {
+      "python": "3.10",
+      "torch": "1.13.1+cu117",
+      "torchvision": "0.14.1+cu117",
+      "cuda_runtime": "11.7"
+    }
+  },
+  "frameworks": {
+    "YOLOX": {
+      "repo": "https://github.com/Megvii-BaseDetection/YOLOX.git",
+      "tag": "v0.3.0",
+      "commit_sha": "419778480ab6ec0590e5d3831b3afb3b46ab2aa3",
+      "install": "pip install -v -e ."
+    },
+    "NanoDet": {
+      "repo": "https://github.com/RangiLyu/nanodet.git",
+      "tag": "v1.0.0-alpha-1",
+      "commit_sha": "08bad3294608953b1e1a8aacc50f67336420a435",
+      "install": "pip install -r requirements.txt && python setup.py develop"
+    }
+  },
+  "pretrained_weights": {
+    "yolox_nano": {
+      "url": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_nano.pth",
+      "expected_sha256": "TO_BE_COMPUTED_ON_FIRST_DOWNLOAD",
+      "note": "SHA-256 computed on first download and pinned in script"
+    },
+    "nanodet_plus_m_320": {
+      "url": "https://github.com/RangiLyu/nanodet/releases/download/v1.0.0-alpha-1/nanodet-plus-m_320.pth",
+      "expected_sha256": "TO_BE_COMPUTED_ON_FIRST_DOWNLOAD",
+      "note": "SHA-256 computed on first download and pinned in script"
+    }
+  },
+  "tiny_overfit": {
+    "image_count": 16,
+    "selection": "first 16 COCO images sorted by image_id",
+    "deterministic": true,
+    "epochs": 5
+  },
+  "dataset": {
+    "train_images": 183,
+    "dev_images": 44,
+    "train_annotations": 490,
+    "dev_annotations": 107,
+    "classes": 8
+  }
+}

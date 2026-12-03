@@ -1,0 +1,477 @@
+{
+  "run_id": "run-20260817-123251",
+  "timestamp": "2026-08-17T12:32:51.488023+00:00",
+  "dataset_id": "cookwhat-network-benchmark-v1",
+  "split": "NETWORK_HOLDOUT",
+  "model_id": "owlvit-base-patch32",
+  "model_revision": "cbc355fb364588351c5d51c7f74465e8e7ec6f72",
+  "vocabulary_version": "127-class",
+  "thresholds": {
+    "high": 0.7,
+    "low": 0.35,
+    "gap": 0.1
+  },
+  "image_count": 20,
+  "metrics": {
+    "presence_precision": 1.0,
+    "presence_recall": 0.0556,
+    "presence_f1": 0.1053,
+    "top_1_accuracy": 0.0667,
+    "top_3_accuracy": 0.0667,
+    "negative_fp_rate": 0.0,
+    "avg_false_detections": 0.0,
+    "multi_recall": 0.0,
+    "avg_inference_ms": 10366.5
+  },
+  "per_class": {
+    "beef": {
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "bell_pepper": {
+      "support": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "broccoli": {
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "carrot": {
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "chicken_breast": {
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "egg": {
+      "support": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "eggplant": {
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "garlic": {
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "mushroom": {
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "onion": {
+      "support": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "pork_belly": {
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "potato": {
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "scallion": {
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "tofu": {
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "tomato": {
+      "support": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "error_counts": {
+    "MODEL_MISS": 15
+  },
+  "per_image": [
+    {
+      "image_id": "tomato_03",
+      "scene_type": "single",
+      "ground_truth": [
+        "tomato"
+      ],
+      "confident": [],
+      "review": [
+        "tomato",
+        "tomato"
+      ],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "tomato"
+      ],
+      "inference_ms": 10339.0
+    },
+    {
+      "image_id": "potato_03",
+      "scene_type": "single",
+      "ground_truth": [
+        "potato"
+      ],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "potato"
+      ],
+      "inference_ms": 10492.5
+    },
+    {
+      "image_id": "onion_03",
+      "scene_type": "single",
+      "ground_truth": [
+        "onion"
+      ],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "onion"
+      ],
+      "inference_ms": 10255.8
+    },
+    {
+      "image_id": "carrot_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "carrot"
+      ],
+      "confident": [],
+      "review": [
+        "carrot",
+        "carrot",
+        "carrot"
+      ],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "carrot"
+      ],
+      "inference_ms": 11067.0
+    },
+    {
+      "image_id": "broccoli_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "broccoli"
+      ],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "broccoli"
+      ],
+      "inference_ms": 10507.7
+    },
+    {
+      "image_id": "eggplant_02",
+      "scene_type": "single",
+      "ground_truth": [
+        "eggplant"
+      ],
+      "confident": [],
+      "review": [
+        "onion",
+        "potato",
+        "tomato",
+        "onion"
+      ],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "eggplant"
+      ],
+      "inference_ms": 10219.4
+    },
+    {
+      "image_id": "garlic_05",
+      "scene_type": "single",
+      "ground_truth": [
+        "garlic"
+      ],
+      "confident": [],
+      "review": [
+        "onion"
+      ],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "garlic"
+      ],
+      "inference_ms": 10992.8
+    },
+    {
+      "image_id": "scallion_04",
+      "scene_type": "single",
+      "ground_truth": [
+        "scallion"
+      ],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "scallion"
+      ],
+      "inference_ms": 10372.9
+    },
+    {
+      "image_id": "egg_02",
+      "scene_type": "single",
+      "ground_truth": [
+        "egg"
+      ],
+      "confident": [
+        "egg"
+      ],
+      "review": [
+        "egg",
+        "egg",
+        "egg",
+        "egg"
+      ],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [],
+      "inference_ms": 10158.3
+    },
+    {
+      "image_id": "chicken_breast_00",
+      "scene_type": "single",
+      "ground_truth": [
+        "chicken_breast"
+      ],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "chicken_breast"
+      ],
+      "inference_ms": 10447.0
+    },
+    {
+      "image_id": "pork_belly_03",
+      "scene_type": "single",
+      "ground_truth": [
+        "pork_belly"
+      ],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "pork_belly"
+      ],
+      "inference_ms": 10117.2
+    },
+    {
+      "image_id": "beef_02",
+      "scene_type": "single",
+      "ground_truth": [
+        "beef"
+      ],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "beef"
+      ],
+      "inference_ms": 10467.8
+    },
+    {
+      "image_id": "tofu_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "tofu"
+      ],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "tofu"
+      ],
+      "inference_ms": 9986.8
+    },
+    {
+      "image_id": "bell_pepper_01",
+      "scene_type": "single",
+      "ground_truth": [
+        "bell_pepper"
+      ],
+      "confident": [],
+      "review": [
+        "bell_pepper"
+      ],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "bell_pepper"
+      ],
+      "inference_ms": 10227.3
+    },
+    {
+      "image_id": "mushroom_05",
+      "scene_type": "single",
+      "ground_truth": [
+        "mushroom"
+      ],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "mushroom"
+      ],
+      "inference_ms": 10855.9
+    },
+    {
+      "image_id": "multi_04",
+      "scene_type": "multi",
+      "ground_truth": [
+        "onion",
+        "bell_pepper",
+        "tomato"
+      ],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [
+        "onion",
+        "bell_pepper",
+        "tomato"
+      ],
+      "inference_ms": 10651.2
+    },
+    {
+      "image_id": "negative_02",
+      "scene_type": "negative",
+      "ground_truth": [],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [],
+      "inference_ms": 10148.9
+    },
+    {
+      "image_id": "negative_06",
+      "scene_type": "negative",
+      "ground_truth": [],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [],
+      "inference_ms": 10323.0
+    },
+    {
+      "image_id": "negative_10",
+      "scene_type": "negative",
+      "ground_truth": [],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [],
+      "inference_ms": 10147.5
+    },
+    {
+      "image_id": "negative_12",
+      "scene_type": "negative",
+      "ground_truth": [],
+      "confident": [],
+      "review": [],
+      "ambiguous": [],
+      "false_positive": [],
+      "false_negative": [],
+      "inference_ms": 9552.5
+    }
+  ]
+}

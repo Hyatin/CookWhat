@@ -1,0 +1,13 @@
+{
+  "version": "2.0",
+  "dataset_id": "cookwhat-vision-v1",
+  "description": "CookWhat M2 benchmark dataset",
+  "status": "DATA_PENDING",
+  "image_count": 0,
+  "class_count": 0,
+  "annotation_count": 0,
+  "created_at": "2026-08-16",
+  "annotation_format": "data/vision/annotations.json",
+  "image_directory": "data/vision/benchmark/images/",
+  "notes": "User must provide real food photos. See docs/vision/benchmark_capture_plan.md."
+}

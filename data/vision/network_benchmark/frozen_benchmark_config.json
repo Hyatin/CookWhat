@@ -1,0 +1,61 @@
+{
+  "benchmark_config_id": "owlvit-network-v1-config-01",
+  "created_at": "2026-08-17T14:00:00Z",
+  "description": "Frozen config for OWL-ViT network benchmark evaluation",
+
+  "model": {
+    "model_id": "owlvit-base-patch32",
+    "hf_repo": "google/owlvit-base-patch32",
+    "hf_revision": "cbc355fb364588351c5d51c7f74465e8e7ec6f72"
+  },
+
+  "vocabulary": {
+    "version": "2.0",
+    "path": "data/vision/vocabulary.json",
+    "mappings_path": "data/vision/label_mappings.json",
+    "vision_eligible_count": 105,
+    "prompt_tuning": {
+      "description": "Added article-noun phrases to improve OWL-ViT confidence",
+      "before": "Simple noun phrases (e.g., 'tomato', 'egg', 'mushroom')",
+      "after": "Article-noun phrases (e.g., 'a tomato', 'an egg', 'a mushroom')",
+      "affected_ingredients": ["tomato", "potato", "onion", "carrot", "broccoli", "eggplant", "garlic", "scallion", "egg", "chicken_breast", "pork_belly", "beef", "tofu", "bell_pepper", "mushroom"],
+      "improvement": {
+        "tomato": "confidence 0.35 → 0.85",
+        "egg": "confidence 0.61 → 0.76",
+        "mushroom": "confidence 0.37 → 0.95"
+      }
+    }
+  },
+
+  "thresholds": {
+    "high_threshold": 0.70,
+    "low_threshold": 0.35,
+    "ambiguity_gap": 0.10,
+    "rationale": "CONFIDENT precision priority — no false positives acceptable at CONFIDENT level"
+  },
+
+  "dataset": {
+    "dataset_id": "cookwhat-network-benchmark-v1",
+    "split_file": "data/vision/network_benchmark/splits.json",
+    "annotation_file": "data/vision/network_benchmark/annotations.json",
+    "manifest_file": "data/vision/network_benchmark/manifest.json",
+    "verified_only": true,
+    "dev_count": 77,
+    "holdout_count": 20
+  },
+
+  "dev_tuning_summary": {
+    "baseline_before_prompt_tuning": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "baseline_after_prompt_tuning": {
+      "precision": 1.0,
+      "recall": 0.1486,
+      "f1": 0.2588
+    },
+    "prompt_changes": "Added article-noun phrases (e.g., 'a tomato' instead of 'tomato')",
+    "threshold_changes": "None — kept at HIGH=0.70, LOW=0.35, GAP=0.10"
+  }
+}

@@ -32,22 +32,23 @@ OI_CLASS_MIDS = {
     "/m/07j87": "tomato",
 }
 
-# Per-class acquisition goals (from M2.5G spec)
+# Per-class acquisition goals (M2.5G.3 — fill remaining H1/H2 gaps)
+# Goals include buffer for group-aware split allocation.
 PER_CLASS_GOALS = {
-    "bell_pepper": 30,
-    "broccoli": 30,
-    "carrot": 30,
-    "potato": 30,
-    "chicken": 20,
-    "egg": 10,
-    "tomato": 10,
-    "mushroom": 5,
+    "potato": 40,
+    "chicken": 25,
+    "broccoli": 20,
+    "egg": 12,
+    "carrot": 8,
+    "mushroom": 8,
+    "bell_pepper": 0,
+    "tomato": 0,
 }
 
-# Hard budget
-MAX_IMAGES = 120
-MAX_ATTEMPTS = 200
-MAX_BYTES = 1_500_000_000  # 1.5GB
+# Hard budget (M2.5G.3)
+MAX_IMAGES = 150
+MAX_ATTEMPTS = 300
+MAX_BYTES = 2_000_000_000  # 2GB
 
 OI_USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -156,6 +157,46 @@ def load_oi_image_index(
     return {}
 
 
+def load_oi_flickr_index(
+    cache_dir: Path,
+    split: str = "train",
+) -> dict[str, dict[str, str]]:
+    """Load Open Images image ID → Flickr URLs from cached CSVs.
+
+    Returns both OriginalURL and Thumbnail300KURL for fallback.
+
+    Args:
+        cache_dir: Directory containing OI cache CSVs.
+        split: 'train' or 'validation'.
+
+    Returns:
+        Dict mapping image_id to {"original": url, "thumb": url, "license": str}.
+    """
+    fiftyone_paths = [
+        Path.home() / "fiftyone" / "open-images-v7" / split / "metadata" / "image_ids.csv",
+        cache_dir / f"{split}-image_ids.csv",
+    ]
+
+    for csv_path in fiftyone_paths:
+        if csv_path.exists():
+            index: dict[str, dict[str, str]] = {}
+            with open(csv_path) as f:
+                reader = csv.DictReader(f)
+                for row in reader:
+                    img_id = row.get("ImageID", "")
+                    original = row.get("OriginalURL", "")
+                    thumb = row.get("Thumbnail300KURL", "")
+                    license_str = row.get("License", "")
+                    if img_id and original:
+                        index[img_id] = {
+                            "original": original,
+                            "thumb": thumb or "",
+                            "license": license_str or "",
+                        }
+            return index
+    return {}
+
+
 def load_oi_bbox_index(
     cache_dir: Path,
     target_mids: dict[str, str],
@@ -203,28 +244,122 @@ def load_oi_bbox_index(
     return index
 
 
+def _load_targeted_flickr_index(
+    cache_dir: Path,
+    needed_ids: set[str],
+) -> dict[str, dict[str, str]]:
+    """Load Flickr URLs only for needed image IDs.
+
+    Much faster than loading the full 1.7M row CSV.
+
+    Args:
+        cache_dir: Directory containing OI cache CSVs.
+        needed_ids: Set of image IDs to look up.
+
+    Returns:
+        Dict mapping image_id to {"original": url, "thumb": url}.
+    """
+    result: dict[str, dict[str, str]] = {}
+    remaining = set(needed_ids)
+
+    for split in ("train", "validation"):
+        if not remaining:
+            break
+        csv_path = Path.home() / f"fiftyone/open-images-v7/{split}/metadata/image_ids.csv"
+        if not csv_path.exists():
+            csv_path = cache_dir / f"{split}-image_ids.csv"
+        if not csv_path.exists():
+            continue
+
+        with open(csv_path) as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                img_id = row.get("ImageID", "")
+                if img_id in remaining:
+                    original = row.get("OriginalURL", "")
+                    thumb = row.get("Thumbnail300KURL", "")
+                    if original:
+                        result[img_id] = {"original": original, "thumb": thumb or ""}
+                        remaining.discard(img_id)
+                    if not remaining:
+                        break
+
+    return result
+
+
 def download_image(
     url: str,
     dest: Path,
     timeout: int = 15,
+    max_retries: int = 3,
+    backoff_base: float = 10.0,
+    backoff_cap: float = 60.0,
 ) -> tuple[bool, int, Optional[str]]:
-    """Download a single image from URL.
+    """Download a single image from URL with exponential backoff on 429.
 
     Returns (success, size_bytes, error).
     """
-    try:
-        req = Request(url, headers={
-            "User-Agent": OI_USER_AGENT,
-            "Accept": "image/webp,image/apng,image/*,*/*;q=q=0.8",
-        })
-        with urlopen(req, timeout=timeout) as response:
-            data = response.read()
-            if len(data) < 1000:
-                return False, 0, "too small"
-            dest.write_bytes(data)
-            return True, len(data), None
-    except Exception as e:
-        return False, 0, str(e)[:100]
+    for attempt in range(max_retries):
+        try:
+            req = Request(url, headers={
+                "User-Agent": OI_USER_AGENT,
+                "Accept": "image/webp,image/apng,image/*,*/*;q=0.8",
+            })
+            with urlopen(req, timeout=timeout) as response:
+                data = response.read()
+                if len(data) < 1000:
+                    return False, 0, "too small"
+                dest.write_bytes(data)
+                return True, len(data), None
+        except Exception as e:
+            error_str = str(e)
+            is_rate_limit = "429" in error_str
+            if is_rate_limit and attempt < max_retries - 1:
+                wait = min(backoff_base * (2 ** attempt), backoff_cap)
+                time.sleep(wait)
+                continue
+            if is_rate_limit:
+                return False, 0, "rate_limited"
+            return False, 0, error_str[:100]
+    return False, 0, "exhausted_retries"
+
+
+def download_image_with_fallback(
+    img_id: str,
+    flickr_urls: Optional[dict[str, str]],
+    dest: Path,
+    timeout: int = 15,
+) -> tuple[bool, int, Optional[str]]:
+    """Download image trying Flickr original → Flickr thumb → GCS.
+
+    Args:
+        img_id: Open Images image ID.
+        flickr_urls: {"original": url, "thumb": url} from FiftyOne cache, or None.
+        dest: Destination path.
+        timeout: Request timeout.
+
+    Returns:
+        (success, size_bytes, error).
+    """
+    # Strategy 1: Flickr original URL
+    if flickr_urls and flickr_urls.get("original"):
+        success, size, error = download_image(flickr_urls["original"], dest, timeout)
+        if success:
+            return True, size, None
+
+    # Strategy 2: Flickr thumbnail URL
+    if flickr_urls and flickr_urls.get("thumb"):
+        success, size, error = download_image(flickr_urls["thumb"], dest, timeout)
+        if success:
+            return True, size, None
+
+    # Strategy 3: GCS direct URL (may 403/404)
+    gcs_url = f"https://storage.googleapis.com/openimages/v7/{img_id}.jpg"
+    success, size, error = download_image(gcs_url, dest, timeout)
+    if success:
+        return True, size, None
+
+    return False, 0, f"All sources failed for {img_id}"
 
 
 def acquire_from_open_images(
@@ -233,6 +368,7 @@ def acquire_from_open_images(
     existing_image_ids: set[str],
     budget: Optional[AcquisitionBudget] = None,
     dry_run: bool = False,
+    target_classes: Optional[set[str]] = None,
 ) -> AcquisitionReport:
     """Download candidate images from Open Images within budget.
 
@@ -282,10 +418,12 @@ def acquire_from_open_images(
         avail = len(class_candidates.get(cls, []))
         print(f"  {cls}: {avail} candidates, goal={goal}")
 
-    # Priority order for acquisition
-    priority_order = ["bell_pepper", "carrot", "broccoli", "potato", "chicken", "egg", "tomato", "mushroom"]
+    # Priority order for acquisition (M2.5G.3 — largest gaps first)
+    priority_order = ["potato", "chicken", "broccoli", "egg", "carrot", "mushroom"]
+    if target_classes:
+        priority_order = [cls for cls in priority_order if cls in target_classes]
     per_class_counts: dict[str, int] = {cls: 0 for cls in priority_order}
-    per_class_goals = dict(PER_CLASS_GOALS)
+    per_class_goals = {cls: PER_CLASS_GOALS[cls] for cls in priority_order}
 
     # Build download queue: prioritize classes with largest gaps
     download_queue: list[tuple[str, str]] = []  # (image_id, class)
@@ -310,11 +448,11 @@ def acquire_from_open_images(
             print(f"  ... and {len(download_queue) - 10} more")
         return report
 
-    # Load URL index
-    print("Loading URL index...")
-    train_urls = load_oi_image_index(cache_dir, "train")
-    val_urls = load_oi_image_index(cache_dir, "validation")
-    all_urls = {**train_urls, **val_urls}
+    # Load targeted URL index (only for image IDs in download queue)
+    needed_ids = {img_id for img_id, _ in download_queue}
+    print(f"Loading URLs for {len(needed_ids)} needed images...")
+    all_flickr = _load_targeted_flickr_index(cache_dir, needed_ids)
+    print(f"  Flickr URLs found: {len(all_flickr)}")
 
     # Download
     print(f"\nDownloading (budget: {budget.max_images} images, {budget.max_attempts} attempts)...")
@@ -323,14 +461,14 @@ def acquire_from_open_images(
             print(f"Budget exhausted after {budget.attempts} attempts")
             break
 
-        url = all_urls.get(img_id)
-        if not url:
+        flickr = all_flickr.get(img_id)
+        if not flickr:
             report.errors.append(f"No URL for {img_id}")
             budget.record_attempt(False)
             continue
 
         dest = candidates_dir / f"{img_id}.jpg"
-        success, size, error = download_image(url, dest)
+        success, size, error = download_image_with_fallback(img_id, flickr, dest)
         budget.record_attempt(success, size)
 
         result = AcquisitionResult(
@@ -351,8 +489,8 @@ def acquire_from_open_images(
             if dest.exists():
                 dest.unlink()
 
-        # Rate limiting (increased to avoid 429s)
-        time.sleep(1.0)
+        # Rate limiting (2s to avoid Flickr/GCS throttling)
+        time.sleep(2.0)
 
     report.per_class_counts = per_class_counts
 

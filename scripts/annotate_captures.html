@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CookWhat BBox Annotator</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: system-ui; background: #1a1a1a; color: #eee; }
+#app { display: flex; height: 100vh; }
+#sidebar { width: 280px; background: #222; padding: 12px; overflow-y: auto; }
+#canvas-area { flex: 1; position: relative; overflow: hidden; }
+canvas { display: block; }
+h3 { margin-bottom: 8px; font-size: 14px; color: #aaa; }
+.class-list { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 12px; }
+.class-btn { padding: 4px 8px; border: none; border-radius: 4px; cursor: pointer; font-size: 12px; }
+.class-btn.active { outline: 2px solid #fff; outline-offset: 1px; }
+.btn { padding: 6px 12px; border: none; border-radius: 4px; cursor: pointer; font-size: 12px; background: #444; color: #eee; margin: 2px; }
+.btn:hover { background: #555; }
+.btn.danger { background: #a33; }
+.btn.danger:hover { background: #c44; }
+#bbox-list { margin-top: 12px; }
+.bbox-item { padding: 4px 8px; margin: 2px 0; background: #333; border-radius: 4px; font-size: 12px; cursor: pointer; display: flex; justify-content: space-between; }
+.bbox-item:hover { background: #444; }
+.bbox-item.selected { background: #2a5a2a; }
+input[type="file"] { margin: 8px 0; }
+#status { padding: 8px; background: #2a2a2a; font-size: 12px; }
+label { font-size: 12px; color: #aaa; display: block; margin: 4px 0; }
+select, input { background: #333; color: #eee; border: 1px solid #555; padding: 4px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<div id="app">
+<div id="sidebar">
+<h3>Image</h3>
+<input type="file" id="file-input" accept="image/*" multiple>
+<div id="image-list" style="margin:8px 0; font-size:12px;"></div>
+
+<h3>Session</h3>
+<select id="session-select">
+<option value="cookwhat-dev-d1">D1: Kitchen Counter</option>
+<option value="cookwhat-dev-d2">D2: Refrigerator/Grocery</option>
+<option value="cookwhat-dev-d3">D3: Chopping Board</option>
+</select>
+<label><input type="radio" name="split" value="dev" checked> dev</label>
+<label><input type="radio" name="split" value="train"> train</label>
+
+<h3>Active Class</h3>
+<div class="class-list" id="class-list"></div>
+
+<h3>Actions</h3>
+<button class="btn" onclick="addBBox()">Draw Box</button>
+<button class="btn danger" onclick="deleteSelected()">Delete Selected</button>
+<button class="btn" onclick="exportJSON()">Export JSON</button>
+<button class="btn" onclick="importJSON()">Import JSON</button>
+<button class="btn" onclick="saveManifest()">Save Manifest</button>
+
+<h3>Bounding Boxes</h3>
+<div id="bbox-list"></div>
+
+<h3>Instructions</h3>
+<div style="font-size:11px; color:#888; line-height:1.4;">
+1. Load images<br>
+2. Select class<br>
+3. Click "Draw Box"<br>
+4. Click+drag on image<br>
+5. Repeat for each ingredient<br>
+6. Export when done
+</div>
+</div>
+<div id="canvas-area">
+<canvas id="canvas"></canvas>
+<div id="status">Ready</div>
+</div>
+</div>
+
+<script>
+const CLASSES = ['bell_pepper','broccoli','carrot','chicken','egg','mushroom','potato','tomato'];
+const COLORS = ['#e6194b','#3cb44b','#ffe119','#4363d8','#f58231','#911eb4','#42d4f4','#f032e6'];
+
+let images = []; // {name, path, img, bboxes: [{class, x, y, w, h}]}
+let currentImageIdx = -1;
+let currentClass = 0;
+let drawing = false;
+let drawStart = null;
+let selectedBBox = -1;
+let canvas, ctx;
+
+window.onload = function() {
+    canvas = document.getElementById('canvas');
+    ctx = canvas.getContext('2d');
+
+    const classList = document.getElementById('class-list');
+    CLASSES.forEach((c, i) => {
+        const btn = document.createElement('button');
+        btn.className = 'class-btn' + (i === 0 ? ' active' : '');
+        btn.style.background = COLORS[i];
+        btn.style.color = '#fff';
+        btn.textContent = c;
+        btn.onclick = () => selectClass(i);
+        btn.id = 'class-btn-' + i;
+        classList.appendChild(btn);
+    });
+
+    document.getElementById('file-input').addEventListener('change', handleFiles);
+
+    canvas.addEventListener('mousedown', onMouseDown);
+    canvas.addEventListener('mousemove', onMouseMove);
+    canvas.addEventListener('mouseup', onMouseUp);
+    canvas.addEventListener('contextmenu', e => e.preventDefault());
+
+    window.addEventListener('keydown', e => {
+        if (e.key === 'Delete' || e.key === 'Backspace') deleteSelected();
+        if (e.key === 'Escape') { drawing = false; drawStart = null; render(); }
+    });
+};
+
+function handleFiles(e) {
+    for (const file of e.target.files) {
+        const img = new Image();
+        img.onload = () => {
+            images.push({name: file.name, path: file.name, img, bboxes: []});
+            if (currentImageIdx === -1) selectImage(0);
+            updateImageList();
+        };
+        img.src = URL.createObjectURL(file);
+    }
+}
+
+function updateImageList() {
+    const el = document.getElementById('image-list');
+    el.innerHTML = images.map((im, i) =>
+        `<div style="cursor:pointer;${i===currentImageIdx?'color:#4f4':''}" onclick="selectImage(${i})">${im.name} (${im.bboxes.length} boxes)</div>`
+    ).join('');
+}
+
+function selectImage(idx) {
+    currentImageIdx = idx;
+    selectedBBox = -1;
+    resizeCanvas();
+    render();
+    updateImageList();
+    updateBBoxList();
+}
+
+function resizeCanvas() {
+    if (currentImageIdx < 0) return;
+    const img = images[currentImageIdx].img;
+    const area = document.getElementById('canvas-area');
+    canvas.width = area.clientWidth;
+    canvas.height = area.clientHeight - 30;
+}
+
+function render() {
+    if (currentImageIdx < 0) return;
+    const data = images[currentImageIdx];
+    const img = data.img;
+
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    // Fit image
+    const scale = Math.min(canvas.width / img.width, canvas.height / img.height, 1);
+    const ox = (canvas.width - img.width * scale) / 2;
+    const oy = (canvas.height - img.height * scale) / 2;
+
+    ctx.drawImage(img, ox, oy, img.width * scale, img.height * scale);
+
+    // Draw bboxes
+    data.bboxes.forEach((bb, i) => {
+        const x = ox + bb.x * img.width * scale;
+        const y = oy + bb.y * img.height * scale;
+        const w = bb.w * img.width * scale;
+        const h = bb.h * img.height * scale;
+
+        ctx.strokeStyle = COLORS[bb.cls];
+        ctx.lineWidth = i === selectedBBox ? 3 : 2;
+        ctx.strokeRect(x, y, w, h);
+
+        ctx.fillStyle = COLORS[bb.cls];
+        ctx.globalAlpha = 0.3;
+        ctx.fillRect(x, y, w, h);
+        ctx.globalAlpha = 1;
+
+        ctx.fillStyle = '#fff';
+        ctx.font = '12px system-ui';
+        ctx.fillText(CLASSES[bb.cls], x + 4, y + 14);
+    });
+
+    // Drawing preview
+    if (drawing && drawStart) {
+        ctx.strokeStyle = COLORS[currentClass];
+        ctx.lineWidth = 2;
+        ctx.setLineDash([5, 5]);
+        ctx.strokeRect(drawStart.x, drawStart.y, drawStart.w, drawStart.h);
+        ctx.setLineDash([]);
+    }
+
+    document.getElementById('status').textContent =
+        `Image ${currentImageIdx+1}/${images.length}: ${data.name} | ` +
+        `${data.bboxes.length} boxes | Class: ${CLASSES[currentClass]}`;
+}
+
+function selectClass(idx) {
+    document.getElementById('class-btn-' + currentClass).classList.remove('active');
+    currentClass = idx;
+    document.getElementById('class-btn-' + idx).classList.add('active');
+    render();
+}
+
+function getMousePos(e) {
+    const rect = canvas.getBoundingClientRect();
+    return {x: e.clientX - rect.left, y: e.clientY - rect.top};
+}
+
+function canvasToNorm(cx, cy) {
+    if (currentImageIdx < 0) return null;
+    const img = images[currentImageIdx].img;
+    const scale = Math.min(canvas.width / img.width, canvas.height / img.height, 1);
+    const ox = (canvas.width - img.width * scale) / 2;
+    const oy = (canvas.height - img.height * scale) / 2;
+    return {
+        x: (cx - ox) / (img.width * scale),
+        y: (cy - oy) / (img.height * scale),
+    };
+}
+
+function onMouseDown(e) {
+    if (currentImageIdx < 0) return;
+    const pos = getMousePos(e);
+
+    if (e.button === 2) {
+        // Right click: select
+        const norm = canvasToNorm(pos.x, pos.y);
+        selectedBBox = -1;
+        for (let i = images[currentImageIdx].bboxes.length - 1; i >= 0; i--) {
+            const bb = images[currentImageIdx].bboxes[i];
+            if (norm.x >= bb.x && norm.x <= bb.x + bb.w &&
+                norm.y >= bb.y && norm.y <= bb.y + bb.h) {
+                selectedBBox = i;
+                break;
+            }
+        }
+        updateBBoxList();
+        render();
+        return;
+    }
+
+    if (drawing) {
+        drawStart = {sx: pos.x, sy: pos.y, x: pos.x, y: pos.y, w: 0, h: 0};
+    }
+}
+
+function onMouseMove(e) {
+    if (!drawing || !drawStart) return;
+    const pos = getMousePos(e);
+    drawStart.x = Math.min(drawStart.sx, pos.x);
+    drawStart.y = Math.min(drawStart.sy, pos.y);
+    drawStart.w = Math.abs(pos.x - drawStart.sx);
+    drawStart.h = Math.abs(pos.y - drawStart.sy);
+    render();
+}
+
+function onMouseUp(e) {
+    if (!drawing || !drawStart) return;
+    if (drawStart.w < 5 || drawStart.h < 5) { drawStart = null; render(); return; }
+
+    const start = canvasToNorm(drawStart.x, drawStart.y);
+    const end = canvasToNorm(drawStart.x + drawStart.w, drawStart.y + drawStart.h);
+
+    if (!start || !end) { drawStart = null; render(); return; }
+
+    images[currentImageIdx].bboxes.push({
+        cls: currentClass,
+        x: Math.max(0, start.x),
+        y: Math.max(0, start.y),
+        w: Math.min(1, end.x) - Math.max(0, start.x),
+        h: Math.min(1, end.y) - Math.max(0, start.y),
+    });
+
+    drawing = false;
+    drawStart = null;
+    updateBBoxList();
+    updateImageList();
+    render();
+}
+
+function addBBox() {
+    drawing = true;
+    drawStart = null;
+    canvas.style.cursor = 'crosshair';
+    document.getElementById('status').textContent = 'Click and drag to draw box. ESC to cancel.';
+}
+
+function deleteSelected() {
+    if (currentImageIdx < 0 || selectedBBox < 0) return;
+    images[currentImageIdx].bboxes.splice(selectedBBox, 1);
+    selectedBBox = -1;
+    updateBBoxList();
+    updateImageList();
+    render();
+}
+
+function updateBBoxList() {
+    if (currentImageIdx < 0) return;
+    const el = document.getElementById('bbox-list');
+    el.innerHTML = images[currentImageIdx].bboxes.map((bb, i) =>
+        `<div class="bbox-item${i===selectedBBox?' selected':''}" onclick="selectedBBox=${i};updateBBoxList();render();">` +
+        `${CLASSES[bb.cls]} (${(bb.x*100).toFixed(0)}%,${(bb.y*100).toFixed(0)}% ${bb.w*100}x${bb.h*100})</div>`
+    ).join('');
+}
+
+function exportJSON() {
+    const session = document.getElementById('session-select').value;
+    const split = document.querySelector('input[name="split"]:checked').value;
+
+    const manifest = {
+        capture_session_id: session,
+        preferred_split: split,
+        domain: "cookwhat",
+        images: images.map(im => ({
+            path: im.name,
+            annotations: im.bboxes.map(bb => ({
+                class: CLASSES[bb.cls],
+                bbox: [bb.x, bb.y, bb.w, bb.h],
+            })),
+        })),
+    };
+
+    const blob = new Blob([JSON.stringify(manifest, null, 2)], {type: 'application/json'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `${session}_annotations.json`;
+    a.click();
+}
+
+function importJSON() {
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.accept = '.json';
+    input.onchange = e => {
+        const file = e.target.files[0];
+        const reader = new FileReader();
+        reader.onload = ev => {
+            try {
+                const data = JSON.parse(ev.target.result);
+                document.getElementById('session-select').value = data.capture_session_id || 'cookwhat-dev-d1';
+                if (data.preferred_split === 'train') {
+                    document.querySelector('input[name="split"][value="train"]').checked = true;
+                }
+                // Map annotations back to images
+                for (const imgEntry of data.images || []) {
+                    const existing = images.find(im => im.name === imgEntry.path || im.name.endsWith(imgEntry.path));
+                    if (existing) {
+                        existing.bboxes = (imgEntry.annotations || []).map(ann => ({
+                            cls: CLASSES.indexOf(ann.class),
+                            x: ann.bbox[0], y: ann.bbox[1],
+                            w: ann.bbox[2], h: ann.bbox[3],
+                        }));
+                    }
+                }
+                updateBBoxList();
+                updateImageList();
+                render();
+            } catch(err) { alert('Invalid JSON: ' + err.message); }
+        };
+        reader.readAsText(file);
+    };
+    input.click();
+}
+
+function saveManifest() {
+    exportJSON();
+}
+</script>
+</body>
+</html>
