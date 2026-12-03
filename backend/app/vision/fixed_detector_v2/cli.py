@@ -88,35 +88,20 @@ def cmd_dedup(args):
 
 
 def cmd_build(args):
-    v2_dir = Path(args.v2_dir)
-    config = load_config(Path(args.config))
+    from scripts.build_reviewed_vision import build
 
-    report = build_v2(v2_dir, config)
-    if "error" in report:
-        print(f"Error: {report['error']}", file=sys.stderr)
-        sys.exit(1)
-
-    print(f"Build report:")
-    print(f"  Published train: {report['published_train']}")
-    print(f"  Published dev: {report['published_dev']}")
-    print(f"  Locked train: {report['locked_train']}")
-    print(f"  Locked dev: {report['locked_dev']}")
-    print(f"  Release gate (V2_DATASET_RELEASE_GATE): {'PASS' if report.get('release_pass') else 'FAIL'}")
-    print(f"  Experimental gate (V2_EXPERIMENTAL_TRAIN_GATE): {'PASS' if report.get('experimental_pass') else 'FAIL'}")
-    print(f"  Real domain validation pending: {report.get('real_domain_validation_pending', True)}")
-    if report['violations']:
-        print(f"  Violations:")
-        for v in report['violations']:
-            print(f"    - {v}")
-    print(f"\nPer-class stats:")
-    for cls, stats in report['per_class'].items():
-        gap = stats.get('remaining_gap', 0)
-        print(f"  {cls}: train={stats['effective_train']}/{stats['target_train']} "
-              f"dev={stats['effective_dev']}/{stats['target_dev']} gap={gap}")
+    result = build(Path(args.v2_dir), args.version, Path(args.metadata))
+    print(json.dumps(result, indent=2))
 
 
 def cmd_report(args):
     v2_dir = Path(args.v2_dir)
+    if args.version:
+        if Path(args.version).name != args.version:
+            raise SystemExit("Invalid release version")
+        print((v2_dir / "releases" / args.version / "report.json").read_text())
+        return
+    print("Historical logical report. Use report --version for the reviewed physical dataset.")
     quality_dir = v2_dir / "quality"
     report_path = quality_dir / "QUALITY_REPORT.txt"
     if report_path.exists():
@@ -430,8 +415,10 @@ def main():
     p_import.add_argument("--dry-run", action="store_true", default=False)
     sub.add_parser("audit")
     sub.add_parser("dedup")
-    sub.add_parser("build")
-    sub.add_parser("report")
+    build_parser = sub.add_parser("build")
+    build_parser.add_argument("--version", required=True)
+    build_parser.add_argument("--metadata", default=Path.home() / "fiftyone/open-images-v7")
+    sub.add_parser("report").add_argument("--version")
 
     p_import_cand = sub.add_parser("import-candidates")
     p_import_cand.add_argument("--dry-run", action="store_true", default=False)

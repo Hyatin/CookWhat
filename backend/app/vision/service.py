@@ -33,6 +33,10 @@ class VisionService:
         self._vocabulary = vocabulary
         self._policy = policy
 
+    @property
+    def model_id(self) -> str:
+        return self._recognizer.model_id
+
     def recognize(self, image_path: Path) -> RecognitionResult:
         """Run the full recognition pipeline on an image.
 

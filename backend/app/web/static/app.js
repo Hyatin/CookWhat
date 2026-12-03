@@ -171,3 +171,70 @@ el('locale').onchange = async () => {
 };
 el('status').textContent = tr('添加食材后，查找适合你的菜谱。','Add ingredients to start finding recipes.');
 settings(true).catch(failure);
+
+const photoCandidates = new Map();
+let photoBusy = false;
+function showPhotoCandidates() {
+  const panel = el('photo-candidates');
+  panel.replaceChildren();
+  if (photoCandidates.size) paragraph(tr('确认识别候选', 'Confirm detected ingredients'), panel, 'h3');
+  for (const [id, item] of photoCandidates) {
+    const row = document.createElement('div');
+    row.className = 'photo-candidate';
+    const confidence = item.status === 'CONFIDENT' ? tr('高置信度', 'High confidence') : tr('待确认', 'Review');
+    paragraph(item.name + ' · ' + confidence + ' · ' + Math.round(item.confidence * 100) + '%', row);
+    function remove() { photoCandidates.delete(id); showPhotoCandidates(); }
+    row.append(button(tr('确认', 'Confirm'), () => { add(item); remove(); }),
+      button(tr('修改', 'Change'), () => {
+        remove();
+        el('food').value = item.name;
+        el('food').focus();
+        el('food').select();
+        search();
+      }),
+      button(tr('删除', 'Remove'), remove));
+    panel.append(row);
+  }
+}
+async function loadVisionStatus() {
+  let available = false;
+  try { available = (await api('vision/status')).available; } catch {}
+  el('photo-inputs').hidden = !available;
+  el('vision-state').textContent = available
+    ? tr('本地照片识别 · 实验功能', 'Local photo recognition · Experimental')
+    : tr('照片识别暂不可用，可继续手动添加。', 'Photo recognition is unavailable. You can still add ingredients.');
+}
+async function uploadPhotos(input) {
+  if (photoBusy) return;
+  const files = [...input.files];
+  input.value = '';
+  if (!files.length) return;
+  photoBusy = el('photo-files').disabled = el('camera').disabled = true;
+  let failures = 0;
+  try {
+    for (const [index, file] of files.entries()) {
+      el('photo-status').textContent = tr('正在识别 ', 'Recognizing ') + (index + 1) + '/' + files.length;
+      try {
+        if (file.size > 8 * 1024 * 1024) throw Error('size');
+        const result = await api('vision/recognize', {method:'POST', body:file, signal:AbortSignal.timeout(85000)});
+        for (const detection of result.detections) {
+          for (const candidate of detection.candidates) {
+            if (selected.has(candidate.id)) continue;
+            const existing = photoCandidates.get(candidate.id);
+            if (!existing || candidate.confidence > existing.confidence) {
+              photoCandidates.set(candidate.id, {...candidate, status:detection.status});
+            }
+          }
+        }
+        showPhotoCandidates();
+      } catch { failures++; }
+    }
+  } finally {
+    photoBusy = el('photo-files').disabled = el('camera').disabled = false;
+    el('photo-status').textContent = failures ? failures + tr(' 张识别失败，可重试或手动添加。', ' photos failed. Retry or add ingredients manually.')
+      : photoCandidates.size ? '' : tr('没有新的候选食材。', 'No new ingredient candidates.');
+  }
+}
+for (const id of ['photo-files','camera']) el(id).onchange = event => uploadPhotos(event.target);
+el('locale').addEventListener('change', () => { loadVisionStatus(); showPhotoCandidates(); });
+loadVisionStatus();

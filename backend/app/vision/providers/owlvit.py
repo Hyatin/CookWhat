@@ -44,10 +44,10 @@ class OwlViTRecognizer:
         # Load model with pinned revision
         cache_dir = str(model_cache_dir) if model_cache_dir else None
         self._processor = OwlViTProcessor.from_pretrained(
-            self.HF_REPO, revision=self.HF_REVISION, cache_dir=cache_dir
+            self.HF_REPO, revision=self.HF_REVISION, cache_dir=cache_dir, local_files_only=True
         )
         self._model = OwlViTForObjectDetection.from_pretrained(
-            self.HF_REPO, revision=self.HF_REVISION, cache_dir=cache_dir
+            self.HF_REPO, revision=self.HF_REVISION, cache_dir=cache_dir, local_files_only=True
         )
         self._model.eval()
 

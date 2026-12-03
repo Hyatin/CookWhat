@@ -12,3 +12,21 @@
 - RECOMMENDATION_CORRECTNESS_GATE、RECIPE_DATA_MIGRATION_GATE、MANUAL_WEB_MVP_GATE 均 PASS。覆盖范围为现有本体、候选库和匿名手动流程。源文档仍有 86 份隔离；没有完整逐字人工复核所有配方。
 - Phase A 到此结束。下一条可执行任务为用户授权后单独开始 Phase B。已有视觉改动保留在工作树。
 
+
+## Phase B · 照片流程与视觉数据
+
+- 基线 `788736c`。实验启动命令如下。保持单个 Uvicorn worker，确保仅加载一个模型且一次处理一张照片。绑定回环地址，异机可用 SSH 转发。
+
+  ```bash
+  COOKWHAT_VISION=owlvit OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 .venv/bin/python -m uvicorn backend.app.web.app:app --host 127.0.0.1 --port 8088
+  ```
+
+- **PHOTO_FLOW_INTEGRATION_GATE = PASS（实验集成）**。Chromium 390 px 用真实番茄和鸡蛋 JPEG 走多选、识别合并、逐项确认、推荐及番茄炒蛋详情（variant 1）。服务为 Pi 5 本机同一个进程，首张含首次加载 15.724 秒，续张 14.388 秒。峰值 RSS 1,546,608 KiB。鸡蛋图另有 tofu 候选，保持未确认。移动拍照入口使用后置相机 capture，实机相机权限弹窗未测。
+- VisionService 由工厂注入，复用同一模型对象。接收上限 8 MiB、解码上限 2000 万像素，仅 JPEG/PNG/WebP，校正 EXIF，尺寸缩到 1024，临时文件退出即清理。无效上传实测 415，超限 413。请求 60 秒超时后可继续手动输入；后台推理执行结束前保持独占，从而防止并发累积，并在完成后清理。照片或当次食材不入库。
+- 生成 22 页带框 contact sheet，见 `data/vision/fixed_detector_v2/review-output/`。逐张复核前三页中的全部 66 张 chicken，没有符合厨房鸡肉语义的图。复核已有 ACCEPT 缩略图并下调了 3 个不确定项。合并既有审核记录的最终分布为 22 ACCEPT、344 QUARANTINE、162 REVIEW_REQUIRED。剩余候选和细小漏框需要人工复核，未将模型推断作为真值。
+- **VISION_DATA_INTEGRITY_GATE = PASS（18 张发布子集）**。新版本 `data/vision/fixed_detector_v2/releases/sprint01-b-r1/` 有 14 train、4 dev，实际文件与 manifest 双向一致，跨 split SHA、已记录组、阈值内 dHash 泄漏均为 0。原目录的历史残留文件保留为旧版证据。校准、评估 negatives 分流至独立集合，train_negative 禁用。V1 annotations/splits 哈希等于冻结值。
+- 528 条均匹配本机 Open Images 逐图元数据，445 条字节匹配 OriginalMD5 并具有作者、页和许可证 URL，83 条字节关系无法证实而未获资格。账本按 227 V1 锁定、27 回收、274 新公网资产区分来源。原图取得时间无法恢复时为 null。191 条新增资产字节与原图一致，另 83 条新增资产进入隔离。物理发布 18 条，最终账本另有 370 条隔离和 140 条待复核。
+- **VISION_EXPERIMENTAL_TRAIN_GATE = FAIL**。有效 train/dev，括号为剩余缺口。甜椒 7/1（33/11），西兰花 2/1（38/11），胡萝卜 1/2（39/10），鸡肉 0/0（40/12），鸡蛋 2/0（38/12），蘑菇 0/0（50/15），土豆 1/0（39/12），番茄 1/0（44/12）。V2_DATASET_RELEASE_GATE = FAIL，REAL_DOMAIN_VALIDATION_PENDING = true。
+- 构建命令为 `.venv/bin/python -m backend.app.vision.fixed_detector_v2.cli build --version <new-version>`。可用 `report --version sprint01-b-r1` 查看该构建的实际门禁。Phase C 在另行授权后开始，实验训练需要先补齐经人工确认、可追溯的类别覆盖，尤需正确的食用鸡肉，并保留独立真实厨房测试集。
+
+- 完整离线回归由本机虚拟环境执行。682 passed, 12 warnings in 119.87s (0:01:59)。Phase B 的本地交付提交以 “Deliver Phase B photo flow and reviewed dataset tooling” 为标题。

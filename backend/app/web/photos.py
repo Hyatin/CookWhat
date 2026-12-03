@@ -1,10 +1,7 @@
-"""One bounded offline recognizer subprocess per photo on the Pi."""
+"""Bounded photo processing with a lazily loaded, reusable vision provider."""
 import asyncio
 import importlib.util
 import io
-import json
-import os
-import sys
 import tempfile
 from pathlib import Path
 
@@ -58,24 +55,44 @@ def sanitize(data: bytes, dest: Path):
         raise HTTPException(415, "invalid_image") from None
 
 
-async def recognize(data: bytes):
-    with tempfile.TemporaryDirectory(prefix="cookwhat-photo-") as directory:
-        photo = Path(directory) / "input.jpg"
-        await asyncio.to_thread(sanitize, data, photo)
-        proc = await asyncio.create_subprocess_exec(
-            sys.executable, str(ROOT / "scripts/recognize_ingredients.py"), str(photo), "--json",
-            cwd=ROOT, env={**os.environ, "HF_HUB_OFFLINE": "1", "TRANSFORMERS_OFFLINE": "1",
-                           "HF_HUB_DISABLE_TELEMETRY": "1", "TOKENIZERS_PARALLELISM": "false"},
-            stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.DEVNULL,
-        )
+def owlvit_service():
+    from backend.app.vision.providers.owlvit import OwlViTRecognizer
+    from backend.app.vision.service import VisionService
+    from backend.app.vision.vocabulary import VisionVocabulary
+
+    root = ROOT / "data/vision"
+    vocabulary = VisionVocabulary(root / "vocabulary.json", root / "label_mappings.json")
+    return VisionService(OwlViTRecognizer(vocabulary), vocabulary)
+
+
+class PhotoRunner:
+    def __init__(self, factory):
+        self.factory = factory
+        self.service = None
+        self.pending = None
+
+    @property
+    def busy(self):
+        return self.pending is not None and not self.pending.done()
+
+    def _infer(self, data):
+        with tempfile.TemporaryDirectory(prefix="cookwhat-photo-") as directory:
+            photo = Path(directory) / "input.jpg"
+            sanitize(data, photo)
+            if self.service is None:
+                self.service = self.factory()
+            return self.service.recognize(photo)
+
+    async def recognize(self, data):
+        if self.busy:
+            raise HTTPException(429, "vision_busy")
+        self.pending = asyncio.create_task(asyncio.to_thread(self._infer, data))
+        self.pending.add_done_callback(lambda task: None if task.cancelled() else task.exception())
         try:
-            stdout, _ = await asyncio.wait_for(proc.communicate(), timeout=TIMEOUT)
+            return await asyncio.wait_for(asyncio.shield(self.pending), TIMEOUT)
         except TimeoutError:
             raise HTTPException(504, "vision_timeout") from None
-        finally:
-            if proc.returncode is None:
-                proc.kill()
-                await proc.wait()
-        if proc.returncode:
-            raise HTTPException(503, "vision_failed")
-        return json.loads(stdout)
+        except HTTPException:
+            raise
+        except Exception:
+            raise HTTPException(503, "vision_failed") from None

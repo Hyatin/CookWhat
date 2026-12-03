@@ -47,6 +47,9 @@ def deterministic_split(
 
     Same inputs always produce identical split assignments.
     """
+    assets = [asset for asset in assets
+              if asset.positive_or_negative == "positive"
+              and not (asset.provenance and asset.provenance.negative_role)]
     targets = config.get("targets", {})
     train_target = targets.get("train_images_per_class", 40)
     dev_target = targets.get("dev_images_per_class_recommended", 12)

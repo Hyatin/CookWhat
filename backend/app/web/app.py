@@ -2,6 +2,7 @@
 import asyncio
 import json
 import os
+from dataclasses import asdict
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Annotated
@@ -32,7 +33,12 @@ def problem(code, status):
     return JSONResponse({"error": {"code": code}}, status_code=status)
 
 
-def create_app(database: Path = CANDIDATE, vision: bool = False):
+def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=None):
+    factory = vision_factory or photos.owlvit_service
+
+    def vision_available():
+        return vision_factory is not None or photos.ready(vision)
+
     @asynccontextmanager
     async def lifespan(app):
         if not database.is_file():
@@ -47,6 +53,7 @@ def create_app(database: Path = CANDIDATE, vision: bool = False):
                     for eq in session.query(Equipment).options(selectinload(Equipment.names))
                 }
             app.state.photo_lock = asyncio.Lock()
+            app.state.photo_runner = photos.PhotoRunner(factory)
             yield
         finally:
             engine.dispose()
@@ -163,29 +170,31 @@ def create_app(database: Path = CANDIDATE, vision: bool = False):
 
     @app.get("/api/v1/vision/status")
     def vision_status() -> api.VisionStatus:
-        available = photos.ready(vision)
-        return dict(available=available, provider="owlvit" if available else None, experimental=True)
+        available = vision_available()
+        service = app.state.photo_runner.service
+        provider = service.model_id if service else ("owlvit" if vision and available else None)
+        return dict(available=available, provider=provider, experimental=True)
 
     @app.post("/api/v1/vision/recognize")
     async def photo(request: Request, locale: api.Locale = "zh-CN") -> api.Photo:
-        if not photos.ready(vision):
+        if not vision_available():
             raise HTTPException(503, "vision_unavailable")
         lock = app.state.photo_lock
-        if lock.locked():
+        if lock.locked() or app.state.photo_runner.busy:
             raise HTTPException(429, "vision_busy")
         async with lock:
             try:
                 raw = await asyncio.wait_for(photos.read_limited(request, photos.MAX_BYTES), 20)
             except TimeoutError:
                 raise HTTPException(408, "upload_timeout") from None
-            result = await photos.recognize(raw)
+            result = await app.state.photo_runner.recognize(raw)
         detections = []
-        for det in result["detections"]:
+        for det in asdict(result)["detections"]:
             candidates = [dict(ingredient(c["ingredient_id"], locale), confidence=c["confidence"])
                           for c in det["candidates"] if c["ingredient_id"] in app.state.catalog.names]
             detections.append(dict(bbox=det["bbox"], candidates=candidates,
                                    status=det["status"] if candidates else "UNKNOWN"))
-        return dict(provider="owlvit", experimental=True, detections=detections)
+        return dict(provider=result.model_id, experimental=True, detections=detections)
 
     app.mount("/static", StaticFiles(directory=STATIC), name="static")
     return app
