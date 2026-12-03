@@ -1010,12 +1010,10 @@ Default thresholds: high=0.70, low=0.35, gap=0.10
 
 Only CONFIDENT detections are auto-accepted for recommendation.
 
-### Production Model
+### Experimental Vision Provider
 
-**OWL-ViT** (google/owlvit-base-patch32)
-- License: Apache-2.0
-- Pi 5 latency: ~1.9s per inference
-- Runtime: PyTorch / HuggingFace Transformers
+OWL-ViT remains an optional offline prototype. No model is currently selected for production.
+See docs/recovery/PROJECT_RECOVERY_AUDIT.md for measured Pi performance and model limitations.
 
 ### Vision Vocabulary
 
@@ -1664,16 +1662,5 @@ The system should:
 
 # 32. Immediate Instruction to Codex
 
-The current task is **M0 only**.
-
-Before writing substantial implementation code:
-
-1. Inspect the repository.
-2. Read this entire file.
-3. Propose the concrete M0 implementation plan.
-4. Define the proposed Schema v1 and major enums.
-5. Identify any ambiguities or risks in the domain model.
-6. Verify that the design supports the M0 test scenarios.
-7. Then implement M0 incrementally with tests.
-
-Do not begin work on Vision, Auth, the production frontend, or deployment during M0 unless explicitly instructed.
+The current task is Product Delivery Sprint 01, Phase A. See
+docs/recovery/PRODUCT_SPRINT_01.md for active scope and SPRINT_01_PROGRESS.md for the handoff.

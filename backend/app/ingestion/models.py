@@ -68,6 +68,8 @@ class ParsedIngredientLine:
     name: str
     quantity_text: Optional[str] = None
     optional_marker: bool = False
+    role: Optional[str] = None
+    source_text: str = ""
 
 
 @dataclass
@@ -78,6 +80,14 @@ class ParsedStep:
     instruction: str
 
 
+@dataclass(frozen=True)
+class EquipmentRequirement:
+    equipment_id: str
+    name_zh: str
+    relation: str = "REQUIRED"
+    group: Optional[str] = None
+
+
 @dataclass
 class ParsedRecipe:
     """Structured data extracted from a raw recipe by a source parser."""
@@ -86,6 +96,7 @@ class ParsedRecipe:
     ingredient_lines: list[ParsedIngredientLine] = field(default_factory=list)
     steps: list[ParsedStep] = field(default_factory=list)
     equipment_lines: list[str] = field(default_factory=list)
+    equipment_requirements: list[EquipmentRequirement] = field(default_factory=list)
     description: str = ""
     difficulty_raw: Optional[str] = None
     calories_raw: Optional[str] = None
@@ -105,6 +116,8 @@ class NormalizedIngredient:
     source_name: str
     canonical_ingredient_id: Optional[str] = None
     role: str = "REQUIRED"
+    role_evidence: str = ""
+    source_text: str = ""
     status: NormalizedIngredientStatus = NormalizedIngredientStatus.UNRESOLVED
     quantity_text: Optional[str] = None
     quantity: Optional[float] = None
@@ -140,6 +153,7 @@ class NormalizedRecipe:
     ingredients: list[NormalizedIngredient] = field(default_factory=list)
     steps: list[NormalizedStep] = field(default_factory=list)
     equipment: list[str] = field(default_factory=list)
+    equipment_requirements: list[EquipmentRequirement] = field(default_factory=list)
     description: str = ""
     difficulty: Optional[str] = None
     prep_minutes: Optional[int] = None

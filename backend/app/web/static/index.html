@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CookWhat · 今天做什么</title>
+<link rel="stylesheet" href="/static/style.css"><script defer src="/static/app.js"></script>
+<header><strong>CookWhat</strong><select id="locale" aria-label="Language"><option value="zh-CN">简体中文</option><option value="en">English</option></select></header>
+<main><section class="hero"><h1 data-zh="今天做什么？" data-en="What can I cook?">今天做什么？</h1><p data-zh="选一选手边的食材，看看今晚能做什么。" data-en="Pick the ingredients you have and find something to cook.">选一选手边的食材，看看今晚能做什么。</p></section>
+<div class="layout"><section class="panel"><h2 data-zh="手边的食材" data-en="Your ingredients">手边的食材</h2>
+<form id="search"><label for="food" data-zh="搜索食材" data-en="Search ingredients">搜索食材</label><div class="search"><input id="food" maxlength="128" autocomplete="off" placeholder="番茄、鸡蛋…"><button data-zh="添加" data-en="Add">添加</button></div></form>
+<div id="suggestions" aria-live="polite"></div><div id="chips"></div>
+<details><summary data-zh="调整常备食材、调料和厨具" data-en="Staples, seasonings and equipment">调整常备食材、调料和厨具</summary>
+<fieldset><legend data-zh="常备食材" data-en="Staples">常备食材</legend><div id="staples"></div></fieldset>
+<fieldset><legend data-zh="调料" data-en="Seasonings">调料</legend><select id="profile"><option value="BASIC" data-zh="基础调味" data-en="Basic">基础调味</option><option value="WELL_STOCKED" data-zh="常用调味齐全" data-en="Well-stocked">常用调味齐全</option><option value="CUSTOM" data-zh="自选调料" data-en="Custom">自选调料</option></select><div id="seasonings"></div><label><input id="fewer" type="checkbox"><span data-zh="优先少调料" data-en="Prefer fewer seasonings">优先少调料</span></label></fieldset>
+<fieldset><legend data-zh="厨具" data-en="Equipment">厨具</legend><div id="equipment"></div></fieldset></details>
+<button id="recommend" class="primary" data-zh="查找菜谱" data-en="Find recipes">查找菜谱</button></section>
+<section class="results"><p id="status" role="status"></p><h2 data-zh="现在就能做" data-en="Ready to cook">现在就能做</h2><div id="now"></div><h2 data-zh="补一点就能做" data-en="A few things missing">补一点就能做</h2><div id="near"></div></section></div></main>
+<dialog id="recipe"><form method="dialog"><button data-zh="关闭" data-en="Close">关闭</button></form><article id="detail"></article></dialog>
+</html>

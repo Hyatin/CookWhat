@@ -7,6 +7,7 @@ License: Unlicense
 from __future__ import annotations
 
 import hashlib
+import subprocess
 import re
 from pathlib import Path
 from typing import Optional
@@ -21,6 +22,8 @@ from backend.app.ingestion.models import (
     ParsedStep,
     RawRecipe,
 )
+
+from .howtocook_equipment import split_requirements, method_equipment, _OPTIONAL
 
 # Star characters used for difficulty ratings
 _STAR = "★"
@@ -42,22 +45,6 @@ _CALORIES_RE = re.compile(r"预估卡路里[：:]\s*(\d+)")
 _SERVINGS_RE = re.compile(r"(\d+)\s*人份")
 _SERVINGS_PERSON_RE = re.compile(r"(\d+)\s*个人")
 
-# Equipment keywords → canonical IDs
-_EQUIPMENT_KEYWORDS = {
-    "锅": "wok",
-    "炒锅": "wok",
-    "烤箱": "oven",
-    "空气炸锅": "air_fryer",
-    "微波炉": "microwave",
-    "蒸锅": "steamer",
-    "蒸笼": "steamer",
-    "高压锅": "pressure_cooker",
-    "电饭煲": "rice_cooker",
-    "搅拌机": "blender",
-    "料理机": "blender",
-}
-
-
 class HowToCookImporter:
     """Importer for HowToCook markdown recipes."""
 
@@ -70,7 +57,7 @@ class HowToCookImporter:
     # Directories that contain actual recipe files
     _RECIPE_DIRS = {"dishes"}
 
-    def discover(self, source_path: Path, revision: str = "local") -> list[RawRecipe]:
+    def discover(self, source_path: Path, revision: str | None = None) -> list[RawRecipe]:
         """Walk the source directory and discover recipe markdown files.
 
         Only scans recipe subdirectories (dishes/), skipping root-level
@@ -79,6 +66,12 @@ class HowToCookImporter:
         recipes: list[RawRecipe] = []
         source_path = Path(source_path)
 
+        if revision is None:
+            revision = "local"
+            if (source_path / ".git").exists():
+                revision = subprocess.check_output(
+                    ["git", "-C", str(source_path), "rev-parse", "HEAD"], text=True
+                ).strip()
         for md_path in sorted(source_path.rglob("*.md")):
             rel = md_path.relative_to(source_path)
             parts = rel.parts
@@ -91,8 +84,9 @@ class HowToCookImporter:
             if "template" in parts:
                 continue
 
-            content = md_path.read_text(encoding="utf-8")
-            content_hash = hashlib.sha256(content.encode("utf-8")).hexdigest()[:16]
+            original = md_path.read_bytes()
+            content = original.decode("utf-8")
+            content_hash = hashlib.sha256(original).hexdigest()[:16]
 
             raw_title = self._extract_raw_title(content)
             if not raw_title:
@@ -136,8 +130,12 @@ class HowToCookImporter:
         # Ingredients from 必备原料和工具 section
         ingredient_lines: list[ParsedIngredientLine] = []
         ingredients_section = sections.get("必备原料和工具", "")
-        if ingredients_section:
-            ingredient_lines = self._parse_ingredient_names(ingredients_section)
+        requirements = []
+        for value, group, tools in split_requirements(ingredients_section, self._EQUIPMENT_ONLY):
+            if tools:
+                requirements.extend(tools)
+            else:
+                ingredient_lines.extend(self._parse_ingredient_names(value, group))
 
         # Quantities from 计算 section — merge into ingredient lines
         calc_section = sections.get("计算", "")
@@ -146,7 +144,7 @@ class HowToCookImporter:
             for il in ingredient_lines:
                 # Try to find a matching quantity
                 for name, qty_text in qty_map.items():
-                    if il.name in name or name in il.name:
+                    if il.name == name:
                         il.quantity_text = qty_text
                         break
 
@@ -157,7 +155,12 @@ class HowToCookImporter:
             steps = self._parse_steps(ops_section)
 
         # Equipment detection
-        equipment = self._detect_equipment(content)
+        cookware = {"wok", "pot", "frying_pan", "saucepan", "oven", "steamer", "microwave",
+                    "air_fryer", "rice_cooker", "pressure_cooker", "clay_pot", "steam_oven"}
+        if not any(r.equipment_id in cookware for r in requirements):
+            requirements.extend(method_equipment(ops_section))
+        requirements = list(dict.fromkeys(requirements))
+        equipment = list(dict.fromkeys(r.equipment_id for r in requirements))
 
         # Difficulty
         difficulty_raw = None
@@ -196,6 +199,7 @@ class HowToCookImporter:
             ingredient_lines=ingredient_lines,
             steps=steps,
             equipment_lines=equipment,
+            equipment_requirements=requirements,
             description=description,
             difficulty_raw=difficulty_raw,
             calories_raw=calories_raw,
@@ -242,10 +246,12 @@ class HowToCookImporter:
         # Ingredients
         ingredients: list[NormalizedIngredient] = []
         for il in parsed.ingredient_lines:
-            role = "OPTIONAL" if il.optional_marker else "REQUIRED"
+            role = "OPTIONAL" if il.optional_marker else (il.role or "REQUIRED")
             ingredients.append(NormalizedIngredient(
                 source_name=il.name,
                 role=role,
+                source_text=il.source_text,
+                role_evidence="source_marker" if il.optional_marker or il.role else "",
                 status=NormalizedIngredientStatus.UNRESOLVED,
                 quantity_text=il.quantity_text,
             ))
@@ -265,6 +271,7 @@ class HowToCookImporter:
             ingredients=ingredients,
             steps=steps,
             equipment=parsed.equipment_lines,
+            equipment_requirements=parsed.equipment_requirements,
             description=parsed.description,
             difficulty=difficulty,
             servings=servings,
@@ -432,85 +439,28 @@ class HowToCookImporter:
         return False
 
     @classmethod
-    def _parse_ingredient_names(cls, text: str) -> list[ParsedIngredientLine]:
-        """Parse ingredient names from the 必备原料和工具 section."""
-        lines: list[ParsedIngredientLine] = []
-        for m in _INGREDIENT_RE.finditer(text):
-            raw = m.group(1).strip()
-            optional = "可选" in raw
-            # Remove optional markers
-            name = re.sub(r"[（(]可选[）)]", "", raw).strip()
-            # Remove other parenthetical notes: "干辣椒（不吃辣可以不放）" → "干辣椒"
-            name = re.sub(r"[（(][^）)]*[）)]", "", name).strip()
-            # Remove backticks (both outer and inner)
-            name = name.replace("`", "").strip()
-            # Remove trailing punctuation
-            name = name.rstrip("。，、；：:").strip()
-
-            # Strip quantity/unit from ingredient name.
-            # Patterns: "五花肉 500g", "高筋面粉：400g", "鸡蛋：2 个",
-            #           "龟苓膏粉 25 克", "冷水 120 毫升"
-            name = cls._strip_quantity(name)
-
-            # Handle "name or alt" / "name 或 alt" / "name / alt" — keep first
-            if " or " in name:
-                name = name.split(" or ")[0].strip()
-            if " 或 " in name:
-                name = name.split(" 或 ")[0].strip()
-            # Slash separator: "薄荷汁 10ml / 薄荷粉 10g" → keep first part
-            if " / " in name:
-                name = name.split(" / ")[0].strip()
-                name = cls._strip_quantity(name)  # strip again after split
-            # Slash without spaces (Chinese alternatives): "全脂牛奶/奶油" → keep first
-            # Only split when between CJK characters (not URLs or other contexts)
-            if "/" in name and re.search(r"[一-鿿]/[一-鿿]", name):
-                name = re.split(r"/(?=[一-鿿])", name)[0].strip()
-
-            # Skip empty
-            if not name:
+    def _parse_ingredient_names(cls, raw: str, group: str) -> list[ParsedIngredientLine]:
+        optional = bool(_OPTIONAL.search(raw)) or group == "OPTIONAL"
+        name = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", raw)
+        name = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", name)
+        name = re.sub(r"[（(][^）)]*[）)]", "", name).replace("`", "").replace("**", "")
+        name = re.sub(r"^可选[：:]\s*", "", name).strip("。，、；：: ")
+        # Preserve the source line, including qualifications and alternatives, for review.
+        # When alternatives are named, this variant uses the first stated ingredient.
+        name = re.split(r"\s+or\s+|\s+或\s+|\s+/\s+|(?<=[一-鿿])/(?=[一-鿿])", name)[0]
+        name = re.sub(r"^[\d.]+\s*(?:ml|kg|g|克|毫升|个|只|袋|颗|根|条|把)\s*", "", name)
+        items = []
+        for part in re.split(r"、| \+ |，", name):
+            part = cls._strip_quantity(part.strip())
+            if not part or part in cls._SKIP_ITEMS or any(p.match(part) for p in cls._NOTE_PATTERNS):
                 continue
-
-            # Skip pure quantity descriptions (no real ingredient name)
-            if re.match(r"^[\d.]+\s*(?:g|ml|kg|l|个|只|条|根|片|块|勺|碗|盘|颗|把|棵|斤|两|克|毫升|升)$", name):
-                continue
-
-            # Skip meta items
-            if name in cls._SKIP_ITEMS:
-                continue
-
-            # Strip common prefixes: "必备：", "主料：", "辅料："
-            name = re.sub(r"^(?:必备|主料|辅料|炒料|原料|其他调味料)[：:]\s*", "", name).strip()
-
-            # Strip leading quantity: "2cm 两段葱段" → "葱段", "2 个大碗" → skip
-            name = re.sub(r"^[\d.]+\s*(?:cm|mm)?\s*(?:个|只|条|根|片|块|勺|碗|盘|颗|把|棵|段|瓣|双|包|袋|盒|瓶|罐|块|片|根|条)\s*", "", name).strip()
-
-            # Skip empty after stripping
-            if not name:
-                continue
-
-            # Split compound ingredients FIRST, then check each part
-            # "葱、姜、蒜" or "葱 + 姜 + 蒜 + 料酒" or "葱，姜，蒜"
-            if "、" in name or " + " in name or "，" in name:
-                sep = "、" if "、" in name else (" + " if " + " in name else "，")
-                parts = [p.strip() for p in name.split(sep) if p.strip()]
-                for part in parts:
-                    part = cls._strip_quantity(part)
-                    if part and not cls._should_skip_item(part):
-                        lines.append(ParsedIngredientLine(
-                            name=part,
-                            optional_marker=optional,
-                        ))
-                continue
-
-            # Single item — check if it should be skipped
-            if cls._should_skip_item(name):
-                continue
-
-            lines.append(ParsedIngredientLine(
-                name=name,
-                optional_marker=optional,
+            # A compound line can also contain recognised utensils. Preserve them in
+            # split_requirements rather than classifying an unknown object as food.
+            items.append(ParsedIngredientLine(
+                name=part, source_text=raw, optional_marker=optional, role=group or None,
+                quantity_text=raw if re.search(r"\d", raw) else None,
             ))
-        return lines
+        return items
 
     @staticmethod
     def _parse_quantities(text: str) -> dict[str, str]:
@@ -549,15 +499,6 @@ class HowToCookImporter:
                 ))
 
         return steps
-
-    @staticmethod
-    def _detect_equipment(content: str) -> list[str]:
-        """Detect equipment mentioned in the recipe."""
-        found: list[str] = []
-        for keyword, equip_id in _EQUIPMENT_KEYWORDS.items():
-            if keyword in content and equip_id not in found:
-                found.append(equip_id)
-        return found
 
     @staticmethod
     def _extract_description(content: str) -> str:

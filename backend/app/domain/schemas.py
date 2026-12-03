@@ -59,8 +59,10 @@ class VariantResult:
     equipment_results: list[EquipmentGroupResult] = field(default_factory=list)
     missing_equipment: list[str] = field(default_factory=list)
     quantity_warnings: list[str] = field(default_factory=list)
-    total_minutes: int = 0
-    difficulty: str = ""
+    total_minutes: int | None = None
+    prep_minutes: int | None = None
+    cook_minutes: int | None = None
+    difficulty: str | None = None
     score: float = 0.0
 
 
@@ -89,3 +91,4 @@ class RecommendationRequest:
     user_equipment: list[str] = field(default_factory=list)
     seasoning_preference: SeasoningPreference = SeasoningPreference.NEUTRAL
     locale: str = "zh-CN"
+    excluded_ingredients: list[str] = field(default_factory=list)

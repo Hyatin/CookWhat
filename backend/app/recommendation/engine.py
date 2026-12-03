@@ -1,15 +1,15 @@
 """Main recommendation engine — orchestrates classifier + scorer."""
-from sqlalchemy.orm import Session
+from collections import defaultdict
+
+from sqlalchemy.orm import Session, selectinload
 
 from backend.app.domain.enums import (
     AvailabilityStatus,
     IngredientRole,
-    SeasoningPreference,
 )
 from backend.app.domain.localization import resolve_name
 from backend.app.domain.models import (
     Dish,
-    Equipment,
     Ingredient,
     RecipeEquipment,
     RecipeIngredient,
@@ -27,7 +27,7 @@ from backend.app.recommendation.classifier import (
     classify_variant,
     get_profile_ingredient_ids,
 )
-from backend.app.recommendation.scorer import score_variant
+from backend.app.recommendation.scorer import ranking_key
 
 
 class RecommendationEngine:
@@ -68,6 +68,13 @@ class RecommendationEngine:
             self._profile_map,
         )
 
+        excluded = set(request.excluded_ingredients)
+        excluded.update(i for i, ancestors in self._ancestor_map.items()
+                        if excluded.intersection(ancestors))
+        user_ingredient_ids -= excluded
+        profile_ids -= excluded
+        session_foods = set(request.user_ingredients) - excluded
+
         # Get all active variants with their ingredients and equipment
         variants = (
             self.session.query(RecipeVariant)
@@ -92,7 +99,7 @@ class RecommendationEngine:
             re_by_variant.setdefault(re_item.recipe_id, []).append(re_item)
 
         # Classify each variant
-        variant_results: dict[int, VariantResult] = {}
+        by_dish = defaultdict(list)
         for variant in variants:
             recipe_ingredients = ri_by_variant.get(variant.id, [])
             recipe_equipment = re_by_variant.get(variant.id, [])
@@ -115,6 +122,8 @@ class RecommendationEngine:
                 self._ingredient_map,
                 self._ancestor_map,
                 self._substitution_map,
+                contexts=frozenset({variant.dish_id, variant.variant_type, f"dish:{variant.dish_id}"}),
+                excluded_ids=frozenset(excluded),
             )
 
             # Count seasonings
@@ -123,7 +132,9 @@ class RecommendationEngine:
                 if ri.role == IngredientRole.SEASONING.value
             )
 
-            total_minutes = (variant.prep_minutes or 0) + (variant.cook_minutes or 0)
+            total_minutes = None
+            if variant.prep_minutes is not None and variant.cook_minutes is not None:
+                total_minutes = variant.prep_minutes + variant.cook_minutes
 
             vr = VariantResult(
                 recipe_id=variant.id,
@@ -139,77 +150,33 @@ class RecommendationEngine:
                 equipment_results=equipment_results,
                 missing_equipment=missing_equipment,
                 total_minutes=total_minutes,
+                prep_minutes=variant.prep_minutes, cook_minutes=variant.cook_minutes,
                 difficulty=variant.difficulty,
             )
 
-            # Score
-            vr.score = score_variant(
-                vr, request.seasoning_preference, len(user_ingredient_ids),
-            )
+            # Keep the legacy numeric field as a missing-cost indicator.
+            vr.score = -float(missing_weight)
+            by_dish[variant.dish_id].append(vr)
 
-            variant_results[variant.id] = vr
+        groups = {status: [] for status in AvailabilityStatus}
+        def rank(variant):
+            return ranking_key(variant, request.seasoning_preference, session_foods)
 
-        # Aggregate by dish
-        dishes = self.session.query(Dish).all()
-        dish_map = {d.id: d for d in dishes}
+        for dish in self.session.query(Dish).options(selectinload(Dish.names)):
+            variants = by_dish.get(dish.id, [])
+            for status in AvailabilityStatus:
+                eligible = sorted((v for v in variants if v.availability == status), key=rank)
+                if eligible:
+                    groups[status].append(DishRecommendation(
+                        dish.id, resolve_name(dish.names, locale, dish.id),
+                        status, eligible[0], eligible,
+                    ))
+                    break
 
-        can_cook: list[DishRecommendation] = []
-        add_few: list[DishRecommendation] = []
-        not_avail: list[DishRecommendation] = []
-
-        for dish in dishes:
-            dish_variants = [
-                vr for vr in variant_results.values()
-                if vr.dish_id == dish.id
-            ]
-            if not dish_variants:
-                continue
-
-            # Pick best variant by score among eligible
-            # Separate by availability status
-            can_now = [v for v in dish_variants if v.availability == AvailabilityStatus.CAN_COOK_NOW]
-            near = [v for v in dish_variants if v.availability == AvailabilityStatus.ADD_FEW_INGREDIENTS]
-
-            if can_now:
-                best = max(can_now, key=lambda v: v.score)
-                dish_name = resolve_name(dish.names, locale, dish.id)
-                dr = DishRecommendation(
-                    dish_id=dish.id,
-                    dish_name=dish_name,
-                    availability=AvailabilityStatus.CAN_COOK_NOW,
-                    selected_variant=best,
-                    eligible_variants=can_now,
-                )
-                can_cook.append(dr)
-            elif near:
-                best = max(near, key=lambda v: v.score)
-                dish_name = resolve_name(dish.names, locale, dish.id)
-                dr = DishRecommendation(
-                    dish_id=dish.id,
-                    dish_name=dish_name,
-                    availability=AvailabilityStatus.ADD_FEW_INGREDIENTS,
-                    selected_variant=best,
-                    eligible_variants=near,
-                )
-                add_few.append(dr)
-            else:
-                best = max(dish_variants, key=lambda v: v.score)
-                dish_name = resolve_name(dish.names, locale, dish.id)
-                dr = DishRecommendation(
-                    dish_id=dish.id,
-                    dish_name=dish_name,
-                    availability=AvailabilityStatus.NOT_AVAILABLE,
-                    selected_variant=best,
-                    eligible_variants=dish_variants,
-                )
-                not_avail.append(dr)
-
-        # Sort within groups by score descending
-        can_cook.sort(key=lambda d: d.selected_variant.score, reverse=True)
-        add_few.sort(key=lambda d: d.selected_variant.score, reverse=True)
-
+        for dishes in groups.values():
+            dishes.sort(key=lambda d: rank(d.selected_variant))
         return RecommendationResult(
-            can_cook_now=can_cook,
-            add_few_ingredients=add_few,
-            not_available=not_avail,
+            can_cook_now=groups[AvailabilityStatus.CAN_COOK_NOW],
+            add_few_ingredients=groups[AvailabilityStatus.ADD_FEW_INGREDIENTS],
+            not_available=groups[AvailabilityStatus.NOT_AVAILABLE],
         )

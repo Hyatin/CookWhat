@@ -39,23 +39,16 @@ def build_session():
 
 def resolve_input_names_to_ids(session, names: list[str], locale: str) -> list[str]:
     """Resolve user-entered ingredient names (any locale) to canonical IDs."""
-    ingredients = session.query(Ingredient).all()
-    all_names = session.query(IngredientName).all()
+    from backend.app.domain.ingredient_search import IngredientCatalog
 
-    # Build lookup: name → ingredient_id (case-insensitive)
-    name_lookup: dict[str, str] = {}
-    for n in all_names:
-        name_lookup[n.name.lower()] = n.ingredient_id
-    for ing in ingredients:
-        name_lookup[ing.id.lower()] = ing.id
-
+    catalog = IngredientCatalog(session)
     result = []
     for name in names:
-        key = name.lower()
-        if key in name_lookup:
-            result.append(name_lookup[key])
+        matches = catalog.search(name, locale)
+        if matches["status"] == "exact":
+            result.append(matches["items"][0]["id"])
         else:
-            print(f"  ⚠ 未识别的食材: {name}")
+            print(f"  请确认食材 {name}: " + ", ".join(item["id"] for item in matches["items"]))
     return result
 
 
@@ -112,7 +105,7 @@ def main():
                 sub_names = [s.ingredient_id for s in v.substitutions]
                 sub_info = f"  (替代: {', '.join(sub_names)})"
             print(f"  {i}. {dish.dish_name}")
-            print(f"     {v.difficulty} | {v.total_minutes} 分钟 | {v.seasoning_count} 种调料{sub_info}")
+            print(f"     {v.difficulty} | {str(v.total_minutes) + chr(32) + '分钟' if v.total_minutes is not None else '耗时未知'} | {v.seasoning_count} 种调料{sub_info}")
             if v.missing_seasonings:
                 print(f"     ⚠ 可能缺少: {', '.join(m.ingredient_id for m in v.missing_seasonings)}")
             print()
@@ -126,7 +119,7 @@ def main():
             missing_eq = v.missing_equipment
             all_missing = missing_ids + missing_seasoning_ids
             print(f"  {i}. {dish.dish_name}")
-            print(f"     {v.difficulty} | {v.total_minutes} 分钟 | {v.seasoning_count} 种调料")
+            print(f"     {v.difficulty} | {str(v.total_minutes) + chr(32) + '分钟' if v.total_minutes is not None else '耗时未知'} | {v.seasoning_count} 种调料")
             if all_missing:
                 print(f"     缺少: {', '.join(all_missing)}")
             if missing_eq:

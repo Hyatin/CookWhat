@@ -4,7 +4,7 @@
 
 ## 当前阶段
 
-**M2** — 本地食材视觉识别（OWL-ViT on Raspberry Pi 5）
+**Sprint 01 · Phase A** — 匿名手动 Web MVP。OWL-ViT 是可选的离线实验提供方。
 
 ## 技术栈
 
@@ -12,6 +12,16 @@
 - SQLAlchemy 2.x + SQLite
 - Pydantic 2.x
 - pytest
+
+## 本地网页
+
+```bash
+.venv/bin/python scripts/build_candidate_db.py
+.venv/bin/python -m uvicorn backend.app.web.app:app --host 127.0.0.1 --port 8087
+```
+
+浏览器打开 http://127.0.0.1:8087/。候选库默认在 data/candidates/sprint01-r2/cookwhat.db。
+手动入口仅需项目核心依赖与 pyproject.toml 的 web 依赖组。详见 docs/recovery/SPRINT_01_PROGRESS.md。
 
 ## 快速开始
 
@@ -104,7 +114,7 @@ CookWhat/
 - 幂等发布（重复发布 0 增量）
 - 来源/许可证/内容哈希溯源
 - 113 个测试全通过
-- 101 道 HowToCook 菜谱已发布（覆盖家常菜、海鲜、微波炉、蒸箱等类别）
+- 早期 M1 里程碑曾发布 101 道 HowToCook 菜谱（覆盖家常菜、海鲜、微波炉、蒸箱等类别）
 
 ## 国际化
 
@@ -140,7 +150,7 @@ CookWhat/
 .venv/bin/python scripts/recognize_ingredients.py photo.jpg --model mock
 ```
 
-### Pi 5 性能基准
+### 历史 Pi 5 性能基准（早期配置）
 
 | 模型 | 许可证 | 加载时间 | 推理时间 | 内存 |
 |---|---|---|---|---|

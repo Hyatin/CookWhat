@@ -1,77 +1,24 @@
-"""Deterministic ranking scorer — pure function."""
-from backend.app.domain.enums import (
-    Difficulty,
-    SeasoningPreference,
-    SubstitutionQuality,
-)
-from backend.app.domain.schemas import (
-    EquipmentGroupResult,
-    IngredientMatch,
-    VariantResult,
-)
-from backend.app.recommendation.config import (
-    RANK_DIFFICULTY,
-    RANK_EQUIPMENT_MATCH,
-    RANK_MISSING_WEIGHT,
-    RANK_SEASONING_COUNT_NEUTRAL,
-    RANK_SEASONING_COUNT_PREFER_FEWER,
-    RANK_SUBSTITUTION_PENALTY,
-    RANK_TOTAL_MINUTES,
-    SUBSTITUTION_PENALTY,
-)
-
-DIFFICULTY_SCORE = {
-    Difficulty.EASY.value: 1,
-    Difficulty.NORMAL.value: 2,
-    Difficulty.ADVANCED.value: 3,
-}
+"""Stable lexicographic ordering within a feasibility group."""
+from backend.app.domain.enums import Difficulty, IngredientRole, SeasoningPreference, SubstitutionQuality
+from backend.app.domain.schemas import VariantResult
 
 
-def score_variant(
-    result: VariantResult,
-    seasoning_preference: SeasoningPreference,
-    user_ingredient_count: int,
-) -> float:
-    """Calculate ranking score for a variant. Higher = better."""
-    score = 0.0
-
-    # Missing weight penalty
-    score += result.missing_weight * RANK_MISSING_WEIGHT
-
-    # Substitution penalty
-    for sub in result.substitutions:
-        if sub.substitution_quality:
-            score += SUBSTITUTION_PENALTY.get(sub.substitution_quality, 0) * RANK_SUBSTITUTION_PENALTY
-
-    # Seasoning count
-    if seasoning_preference == SeasoningPreference.PREFER_FEWER:
-        score += result.seasoning_count * RANK_SEASONING_COUNT_PREFER_FEWER
-    else:
-        score += result.seasoning_count * RANK_SEASONING_COUNT_NEUTRAL
-
-    # Difficulty (prefer easier)
-    diff_score = DIFFICULTY_SCORE.get(result.difficulty, 2)
-    score += diff_score * RANK_DIFFICULTY
-
-    # Total minutes (prefer shorter)
-    score += result.total_minutes * RANK_TOTAL_MINUTES
-
-    # Equipment match bonus
-    for er in result.equipment_results:
-        if er.satisfied:
-            score += RANK_EQUIPMENT_MATCH
-
-    # Ingredient utilization: fraction of recipe requirements that are matched
-    # Uses recipe requirement count, NOT user's total ingredient count
-    # This prevents unrelated staples from tanking scores
-    total_recipe_reqs = (
-        len(result.matched_ingredients)
-        + len(result.missing_ingredients)
-        + len(result.substitutions)
+def ranking_key(result: VariantResult, preference: SeasoningPreference, session_foods: set[str]) -> tuple:
+    """Compare the most consequential differences first; time breaks late ties."""
+    qualities = [s.substitution_quality for s in result.substitutions]
+    used = {match.ingredient_id for match in result.matched_ingredients}
+    difficulty = {Difficulty.EASY: 0, Difficulty.NORMAL: 1, Difficulty.ADVANCED: 2}
+    return (
+        sum(m.role == IngredientRole.CORE for m in result.missing_ingredients),
+        result.missing_weight,
+        sum(not group.satisfied for group in result.equipment_results),
+        qualities.count(SubstitutionQuality.ACCEPTABLE),
+        qualities.count(SubstitutionQuality.GOOD),
+        len(qualities),
+        result.seasoning_count if preference == SeasoningPreference.PREFER_FEWER else 0,
+        -len(session_foods & used),
+        difficulty.get(result.difficulty, 3),
+        result.total_minutes is None,
+        result.total_minutes,
+        result.recipe_id,
     )
-    if total_recipe_reqs > 0:
-        matched_count = len(result.matched_ingredients) + len(result.substitutions)
-        utilization = matched_count / total_recipe_reqs
-        score += utilization * 0.5  # mild bonus
-
-    return score
