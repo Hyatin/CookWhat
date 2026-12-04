@@ -18,6 +18,9 @@ class Query(BaseModel):
     seasoning_availability: Literal["BASIC", "WELL_STOCKED", "CUSTOM"] = "BASIC"
     custom_seasonings: IdList = []
     seasoning_preference: Literal["NEUTRAL", "PREFER_FEWER"] = "NEUTRAL"
+    use_saved_kitchen: bool = False
+    max_minutes: Annotated[int, Field(ge=5, le=480)] | None = None
+    filter_difficulty: Literal["EASY", "NORMAL", "ADVANCED"] | None = None
 
 
 class Item(BaseModel):
@@ -93,6 +96,7 @@ class Detail(BaseModel):
     name: str
     variant: str
     servings: int | None
+    requested_servings: int | None = None
     difficulty: str | None
     prep_minutes: int | None
     cook_minutes: int | None

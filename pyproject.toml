@@ -9,7 +9,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-web = ["fastapi==0.165.1", "uvicorn==0.55.0"]
+web = ["fastapi==0.165.1", "uvicorn==0.55.0", "argon2-cffi>=23.1,<26"]
 dev = [
     "pytest>=8.0",
 ]

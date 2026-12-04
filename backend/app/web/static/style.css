@@ -28,3 +28,23 @@ header a{color:var(--muted);text-decoration:none}a{color:var(--accent)}
 .panel,.card,dialog{background:var(--card);border-radius:.75rem}
 button,select{border-radius:calc(var(--radius)*.8)}
 @font-face{font-family:Geist;src:url("fonts/geist-latin.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+[hidden]{display:none!important}
+.account-nav{max-width:1130px;margin:auto;padding:.65rem 1.25rem 0;display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap}
+.account-nav a{padding:.35rem 0;text-decoration:none}
+.account-nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:.25em}
+#signed-in-user{color:var(--muted);overflow-wrap:anywhere}
+.secondary-view{max-width:44rem;margin:1.25rem auto}
+#auth-view{max-width:28rem}
+.secondary-view h1{margin:.1rem 0 .85rem;font-size:1.65rem}
+#auth-form label,#kitchen-form .account-grid label,#filters .account-grid label{display:block}
+#auth-form label{margin:.65rem 0 .2rem}
+.account-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.6rem 1rem;margin:.75rem 0}
+.account-grid select{display:block;width:100%}
+.account-picker-results button,.account-chips button{margin:.35rem .35rem 0 0}
+.favorite-row,.session-staple{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin:.45rem 0}
+#account-feedback:empty{display:none}
+#session-staples h3{margin:.75rem 0 .25rem}
+#filters{margin:0 0 .85rem}
+#password-hint{color:var(--muted);font-size:.875rem}
+input:not([type=checkbox]){background:var(--surface);color:var(--ink)}

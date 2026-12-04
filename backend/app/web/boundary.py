@@ -6,6 +6,8 @@ from time import monotonic
 
 from starlette.responses import JSONResponse
 
+from .accounts import PREFIX, READ, WRITE
+
 
 def normalize_base(value):
     if value in ("", "/"):
@@ -16,9 +18,10 @@ def normalize_base(value):
 
 
 class PublicBoundary:
-    def __init__(self, app, base="", public=False, rate=600, concurrent=8, timeout=12):
+    def __init__(self, app, base="", public=False, rate=600, concurrent=8, timeout=12, account_routes=False):
         self.app = app
         self.base = base
+        self.account_routes = account_routes
         self.public = public
         self.rate = rate
         self.concurrent = concurrent
@@ -43,6 +46,11 @@ class PublicBoundary:
         if self.public:
             if path == "/api/v1/recommendations":
                 methods = {"POST"}
+            elif self.account_routes and path.startswith(PREFIX + "/"):
+                action = path.removeprefix(PREFIX + "/")
+                methods = ({"GET"} if action in READ else set()) | ({"POST"} if action in WRITE else set())
+                if not methods:
+                    return await reject(404, "not_found")
             elif (path in {"/", "/api/v1/health", "/api/v1/ingredients/search",
                            "/api/v1/equipment", "/api/v1/seasoning-profiles"}
                   or path.startswith("/static/") or re.fullmatch(r"/api/v1/recipes/[0-9]+", path)):

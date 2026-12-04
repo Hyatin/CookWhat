@@ -1,14 +1,18 @@
 const el = id => document.getElementById(id);
 const base = document.querySelector('meta[name="cookwhat-base"]').content;
+let savedKitchen = null;
+const excluded = new Set();
 const sharedTheme = window.matchMedia('(prefers-color-scheme: dark)');
 function applyTheme() {
-  const value = localStorage.getItem('theme');
+  const value = savedKitchen?.theme || localStorage.getItem('theme');
   const dark = value === 'dark' || (value !== 'light' && sharedTheme.matches);
   document.documentElement.classList.toggle('dark', dark);
   el('theme').setAttribute('aria-pressed', String(dark));
 }
 el('theme').onclick = () => {
-  localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'light' : 'dark');
+  const value = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+  if (savedKitchen) return changeAppearance({theme: value});
+  localStorage.setItem('theme', value);
   applyTheme();
 };
 sharedTheme.addEventListener('change', applyTheme);
@@ -116,38 +120,65 @@ function cards(id, entries) {
       paragraph(tr('缺厨具','Missing equipment') + ' · ' + g.options.map(i => i.name).join(tr(' 或 ',' or ')), card);
     }
     for (const swap of entry.substitutions) paragraph(
-      swap.available.name + tr(' 可替代 ', ' can replace ') + swap.required.name + ' · ' + swap.quality, card);
+      swap.available.name + tr(' 可替代 ', ' can replace ') + swap.required.name + ' · ' + ({EQUIVALENT:tr('等同','Equivalent'),GOOD:tr('推荐','Good'),ACCEPTABLE:tr('可接受','Acceptable'),CHANGES_RECIPE:tr('会改变菜谱','Changes recipe')}[swap.quality] || swap.quality), card);
     parent.append(card);
   }
 }
+let recommendationGeneration = 0;
 async function recommend() {
+  if (!el('filter-minutes').reportValidity()) return;
+  const request = ++recommendationGeneration;
   el('recommend').disabled = true;
   el('status').textContent = tr('正在查找菜谱…','Finding recipes…');
   try {
     const result = await api('recommendations', {method:'POST', headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({locale:locale(),user_ingredients:[...selected.keys()],staple_ingredients:checked('staples'),
+      body:JSON.stringify({locale:locale(),user_ingredients:[...selected.keys()],
+        use_saved_kitchen:Boolean(savedKitchen), staple_ingredients:savedKitchen ? [] : checked('staples'),
+        excluded_ingredients:[...excluded],
+        max_minutes:el('filter-minutes').valueAsNumber || null, filter_difficulty:el('filter-difficulty').value || null,
         seasoning_availability:el('profile').value,custom_seasonings:checked('seasonings'),
         user_equipment:checked('equipment'),seasoning_preference:el('fewer').checked ? 'PREFER_FEWER' : 'NEUTRAL'})});
+    if (request !== recommendationGeneration) return;
+    el('near-group').hidden = el('filter-ready').checked;
     cards('now', result.can_cook_now);
     cards('near', result.add_few_ingredients);
     el('status').textContent = '';
-  } catch { failure(); }
-  finally { el('recommend').disabled = false; }
+  } catch (error) {
+    if (request === recommendationGeneration) {
+      if (error.message === 'sign_in_required') accountError(error);
+      else failure();
+    }
+  }
+  finally { if (request === recommendationGeneration) el('recommend').disabled = false; }
 }
 async function detail(id) {
   const node = el('detail');
   node.replaceChildren();
   paragraph(tr('正在载入…','Loading…'), node);
-  el('recipe').showModal();
+  if (!el('recipe').open) el('recipe').showModal();
   try {
     const r = await api('recipes/' + id);
     node.replaceChildren();
     paragraph(r.name, node, 'h2');
-    paragraph(metadata(r) + (r.servings ? ' · ' + r.servings + tr(' 人份',' servings') : ''), node);
+    const originalServings = r.servings > 0 ? r.servings : null;
+    const scaling = originalServings && r.requested_servings && r.requested_servings !== originalServings;
+    paragraph(metadata(r) + ' · ' + (originalServings
+      ? originalServings + tr(' 原始人份',' original servings') : tr('原始人份未知','Original servings unknown')), node);
+    if (r.requested_servings) {
+      paragraph(tr('我的默认人数 ', 'My default servings ') + r.requested_servings, node);
+      if (scaling) paragraph(tr('数值数量已换算，文字用量仍为原文。', 'Numeric amounts are scaled. Text amounts remain as written.'), node);
+    }
+    if (savedKitchen) node.append(favoriteButton(id));
     paragraph(tr('食材','Ingredients'), node, 'h3');
     const ul = document.createElement('ul');
-    for (const item of r.ingredients) paragraph([item.name, item.quantity_text ||
-      (item.quantity == null ? '' : [item.quantity,item.unit].filter(Boolean).join(' '))].filter(Boolean).join(' · '), ul, 'li');
+    for (const item of r.ingredients) {
+      const quantity = scaling && item.quantity != null
+        ? new Intl.NumberFormat(locale(), {maximumFractionDigits: 2}).format(item.quantity * r.requested_servings / originalServings)
+        : item.quantity;
+      const amount = scaling && quantity != null ? [quantity, unitName(item.unit)].filter(v => v != null).join(' ')
+        : item.quantity_text || (quantity == null ? '' : [quantity, unitName(item.unit)].filter(v => v != null).join(' '));
+      paragraph([item.name, amount].filter(Boolean).join(' · '), ul, 'li');
+    }
     node.append(ul);
     if (r.equipment.length) paragraph(tr('厨具','Equipment') + ' · ' + names(r.equipment), node);
     paragraph(tr('步骤','Steps'), node, 'h3');
@@ -163,18 +194,29 @@ async function detail(id) {
     }
   } catch { node.replaceChildren(); paragraph(tr('详情载入失败。','Could not load recipe.'), node); }
 }
+function unitName(unit) {
+  const labels = {g:tr('克','g'), kg:tr('千克','kg'), ml:tr('毫升','mL'), l:tr('升','L'),
+    '个':tr('个','pieces'), '瓣':tr('瓣','cloves'), '根':tr('根','pieces'), '片':tr('片','slices'),
+    '勺':tr('勺','spoonfuls'), '杯':tr('杯','cups'), '块':tr('块','pieces'), '段':tr('段','pieces'),
+    piece:tr('个','piece'), tsp:tr('茶匙','tsp'), tbsp:tr('汤匙','tbsp'), clove:tr('瓣','clove')};
+  return labels[unit] ?? unit;
+}
 function localeUI() {
+  document.title = tr('CookWhat · 今天做什么', 'CookWhat · What can I cook?');
   document.documentElement.lang = locale();
   document.querySelectorAll('[data-zh]').forEach(n => { n.textContent = n.dataset[locale() === 'en' ? 'en' : 'zh']; });
+  document.querySelectorAll('[data-aria-zh]').forEach(n => n.setAttribute('aria-label', n.dataset[locale() === 'en' ? 'ariaEn' : 'ariaZh']));
   el('food').placeholder = tr('番茄、鸡蛋…','Tomato, egg…');
 }
 let timer;
 el('food').oninput = () => { clearTimeout(timer); timer = setTimeout(search, 120); };
 el('search').onsubmit = event => { event.preventDefault(); clearTimeout(timer); search(true); };
 el('recommend').onclick = recommend;
+el('apply-filters').onclick = recommend;
 el('profile').onchange = () => { el('seasonings').hidden = el('profile').value !== 'CUSTOM'; };
 el('locale').onchange = async () => {
-  localStorage.setItem('locale', locale() === 'en' ? 'en' : 'zh');
+  if (savedKitchen) await changeAppearance({locale: locale()});
+  else localStorage.setItem('locale', locale() === 'en' ? 'en' : 'zh');
   localeUI();
   try {
     await settings(false);
@@ -217,6 +259,7 @@ function showPhotoCandidates() {
 async function loadVisionStatus() {
   let available = false;
   try { available = (await api('vision/status')).available; } catch {}
+  el('photo-panel').hidden = !available;
   el('photo-inputs').hidden = !available;
   el('vision-state').textContent = available
     ? tr('本地照片识别 · 实验功能', 'Local photo recognition · Experimental')

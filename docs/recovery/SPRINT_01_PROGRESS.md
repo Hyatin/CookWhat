@@ -77,3 +77,15 @@
 - 六张校准图的 NMS 前探针定位到低类别分数。官方输入路径拾回一项甜椒候选，重点漏检类别仍低于图内 0.25。保持已有 ONNX，未触发 WSL 重新导出。Pi warm p95 **4.06 s / 1.16 s**，YOLO‑World 性能继续 PASS。
 - **ZERO_SHOT_VISION_QUALITY_GATE = FAIL**，保持原门槛。**REAL_DOMAIN_VALIDATION_STATUS = PENDING**。两模型保留本地 experimental，视觉研发标为非阻塞并结束本轮实验。生产集成 `ee05e1d` 保留。下一阶段为用户设置和产品完善。
 - 开放词汇、OWL‑ViT、预处理和 VisionService 回归 **28 passed**。
+
+## Phase D · 用户账户、厨设与产品完善
+
+- 基线 `858c4c8`。启用可复用的站点身份存储与 CookWhat 厨设、收藏 API。用户库在独立路径采用事务初始化和可重复迁移。临时验收使用 `/tmp/cw-phase-d.f905Pt/users.sqlite`，候选菜谱库 `data/candidates/sprint01-r2/cookwhat.db` 保持只读，SHA‑256 `6456c0c12ca90e753ce26a9d63d2c3bc6a3b4982db0ea9c6711b613888944be4`。
+- **ACCOUNT_AUTH_GATE = PASS（本地）**。Argon2id、注册登录退出、服务端会话、Cookie 安全属性、登录轮换及账号/连接方限流。HTTPS Origin 的 Secure Cookie 由定向测试验证。
+- **USER_PREFERENCES_GATE = PASS**。保存常备主食、食材、调料配置和自选调料、厨具、人数、菜系、难度、耗时、少调料、语言及主题。验证建议排序保持可用性分组、常备项参与推荐、临时排除及重启恢复。份量换算要求已知原始人份与数值用量。
+- **SESSION_PRIVACY_GATE = PASS（本地）**。匿名拒绝私有读写，两个账户隔离，伪造用户 ID、跨源请求、缺陷 CSRF 值及过期或已注销会话无法读取/写入。客户端凭据未进入 localStorage，浏览器禁读会话 Cookie。临时食材和照片不写入用户库。
+- **FAVORITES_GATE = PASS**。菜谱详情收藏、收藏列表、取消收藏，验证跨账户隔离和重新登录恢复。
+- **PRODUCT_UI_GATE = PASS**。Pi 5 Chromium 在 390 px 和 1280 px 重验注册、登录、退出、厨房设置、推荐、收藏、语言、深浅色、手动匿名流程及无横向溢出。公网视觉入口隐藏。
+- **SUBPATH_COMPATIBILITY_GATE = PASS（应用侧）**。Pi 浏览器访问 `http://127.0.0.1:8096/cook/`，定向测试覆盖根路径、`/cook`、`/cook/` 和剥前缀后的上游路由。启动命令及剩余外层接入契约见 [Phase D 交接](PHASE_D_ACCOUNT_HANDOFF.md)。
+- Mainweb 当前 Supabase admin 身份及 Cookie 剥离代理需要在最终部署验收前统一身份权威、核实管理员授权，并在本地代理联调转发规则。线上服务、代理与正式用户数据未参与本轮。本轮未部署、推送或继续视觉研发。
+- **FULL_REGRESSION_GATE = PASS**。Pi 主机完整离线 pytest 为 **692 passed、12 warnings、124.25 秒**。开发期定向账户及部署回归 6 passed。Phase D 本地开发验收完成，进入最终部署验收准备。

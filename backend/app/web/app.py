@@ -1,4 +1,4 @@
-"""Anonymous local Web application backed by an explicitly selected read-only SQLite DB."""
+"""CookWhat web application with a read-only recipe catalog and optional accounts."""
 import asyncio
 import json
 import os
@@ -6,6 +6,8 @@ from dataclasses import asdict
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Annotated
+
+from backend.app.auth.store import COOKIE, IdentityStore
 
 from fastapi import Depends, FastAPI, HTTPException, Query as Param, Request
 from fastapi.exceptions import RequestValidationError
@@ -17,11 +19,11 @@ from starlette.exceptions import HTTPException as StarletteError
 
 from backend.app.domain.ingredient_search import IngredientCatalog
 from backend.app.domain.localization import resolve_name
-from backend.app.domain.models import Equipment, RecipeVariant, SeasoningProfile
+from backend.app.domain.models import Cuisine, Dish, Equipment, RecipeVariant, SeasoningProfile
 from backend.app.domain.schemas import RecommendationRequest
 from backend.app.recommendation.engine import RecommendationEngine
 from . import contracts as api
-from . import photos
+from . import accounts, photos
 from .boundary import PublicBoundary, normalize_base
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -33,9 +35,15 @@ def problem(code, status):
     return JSONResponse({"error": {"code": code}}, status_code=status)
 
 
-def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=None, base_path="", public=False, vision_model=None):
+def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=None, base_path="", public=False, vision_model=None,
+               user_database: Path | None = None, account_origin: str | None = None):
     base = normalize_base(base_path)
     public = public or bool(base)
+    if user_database and not account_origin:
+        raise ValueError("COOKWHAT_ACCOUNT_ORIGIN is required with COOKWHAT_USER_DB")
+    if user_database and (user_database.resolve() == database.resolve()
+                          or (user_database.exists() and database.exists() and user_database.samefile(database))):
+        raise ValueError("User and recipe databases must be separate files")
     factory = vision_factory or photos.owlvit_service
     if vision_model and vision_factory is None:
         def factory():
@@ -61,6 +69,14 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                     eq.id: {loc: resolve_name(eq.names, loc, eq.id) for loc in ("en", "zh-CN")}
                     for eq in session.query(Equipment).options(selectinload(Equipment.names))
                 }
+                cuisines = session.query(Cuisine).options(selectinload(Cuisine.names)).all()
+                app.state.cuisines = {
+                    c.id: {loc: resolve_name(c.names, loc, c.id) for loc in ("en", "zh-CN")}
+                    for c in cuisines
+                }
+                app.state.cuisine_parents = {c.id: c.parent_id for c in cuisines}
+                app.state.dish_cuisines = dict(session.query(Dish.id, Dish.cuisine_id).all())
+            app.state.identity = IdentityStore(user_database, accounts.KITCHEN_SCHEMA) if user_database else None
             app.state.photo_lock = asyncio.Lock()
             app.state.photo_runner = photos.PhotoRunner(factory)
             yield
@@ -70,6 +86,14 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
     app = FastAPI(title="CookWhat", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None,
                   debug=False, redirect_slashes=False)
     template = (STATIC.parent / "index.html").read_text().replace("{{base_path}}", base).replace("{{home_url}}", "/" if base else "https://hyatin.com/")
+    if user_database:
+        app.include_router(accounts.router(base, account_origin))
+
+    def saved_kitchen(request):
+        identity = app.state.identity
+        account = identity.current(request.cookies.get(COOKIE)) if identity else None
+        return accounts.load_kitchen(identity, account["id"]) if account else None
+
     def db():
         with Session(app.state.engine) as session:
             yield session
@@ -96,7 +120,8 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
     @app.middleware("http")
     async def headers(request: Request, call_next):
         # Bound JSON before FastAPI materializes/validates it, including chunked requests.
-        if request.method == "POST" and request.url.path == "/api/v1/recommendations":
+        if request.method == "POST" and (request.url.path == "/api/v1/recommendations"
+                                         or request.url.path.startswith(accounts.PREFIX + "/")):
             try:
                 request._body = await asyncio.wait_for(photos.read_limited(request, 32 * 1024), 5)
             except TimeoutError:
@@ -135,11 +160,57 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         return [{"id": key, "ingredients": values} for key, values in items.items()]
 
     @app.post("/api/v1/recommendations")
-    def recommend(query: api.Query, session: Session = Depends(db)) -> api.Groups:
+    def recommend(query: api.Query, request: Request, session: Session = Depends(db)) -> api.Groups:
         requested = set(query.user_ingredients + query.staple_ingredients + query.custom_seasonings + query.excluded_ingredients)
         if requested.difference(app.state.catalog.names) or set(query.user_equipment).difference(app.state.tools):
             raise HTTPException(422, "unknown_identifier")
-        result = RecommendationEngine(session).recommend(RecommendationRequest(**query.model_dump()))
+        kitchen = saved_kitchen(request)
+        if query.use_saved_kitchen and not kitchen:
+            raise HTTPException(401, "sign_in_required")
+        params = query.model_dump(exclude={"use_saved_kitchen", "max_minutes", "filter_difficulty"})
+        if kitchen:
+            params.update(
+                staple_ingredients=list(set(kitchen.staple_grains + kitchen.staple_ingredients) & app.state.catalog.names.keys()),
+                custom_seasonings=list(set(kitchen.custom_seasonings) & app.state.catalog.names.keys()),
+                user_equipment=list(set(kitchen.user_equipment) & app.state.tools.keys()),
+                seasoning_availability=kitchen.seasoning_availability,
+                seasoning_preference=kitchen.seasoning_preference,
+            )
+        result = RecommendationEngine(session).recommend(RecommendationRequest(**params))
+
+        def preferred_cuisine(dish_id):
+            cuisine = app.state.dish_cuisines.get(dish_id)
+            seen = set()
+            while cuisine and cuisine not in seen:
+                if cuisine in kitchen.cuisines:
+                    return True
+                seen.add(cuisine)
+                cuisine = app.state.cuisine_parents.get(cuisine)
+            return False
+
+        def preference(dish):
+            variant = dish.selected_variant
+            return (
+                sum(m.role == "CORE" for m in variant.missing_ingredients),
+                variant.missing_weight,
+                sum(not group.satisfied for group in variant.equipment_results),
+                bool(kitchen.cuisines) and not preferred_cuisine(dish.dish_id),
+                kitchen.difficulty != "ANY" and variant.difficulty != kitchen.difficulty,
+                kitchen.preferred_minutes is not None
+                and (variant.total_minutes is None or variant.total_minutes > kitchen.preferred_minutes),
+            )
+
+        def display(dishes):
+            filtered = [
+                d for d in dishes
+                if (not query.filter_difficulty or d.selected_variant.difficulty == query.filter_difficulty)
+                and (query.max_minutes is None or (d.selected_variant.total_minutes is not None
+                     and d.selected_variant.total_minutes <= query.max_minutes))
+            ]
+            if kitchen and (kitchen.cuisines or kitchen.difficulty != "ANY" or kitchen.preferred_minutes):
+                filtered.sort(key=preference)
+            return [card(d) for d in filtered]
+
         def card(dish):
             v = dish.selected_variant
             def food(i):
@@ -153,11 +224,11 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                                                satisfied=g.satisfied) for g in v.equipment_results],
                         substitutions=[dict(required=food(s.matched_by), available=food(s.ingredient_id),
                                             quality=s.substitution_quality) for s in v.substitutions])
-        return {"can_cook_now": [card(d) for d in result.can_cook_now],
-                "add_few_ingredients": [card(d) for d in result.add_few_ingredients]}
+        return {"can_cook_now": display(result.can_cook_now),
+                "add_few_ingredients": display(result.add_few_ingredients)}
 
     @app.api_route("/api/v1/recipes/{recipe_id}", methods=["GET", "HEAD"])
-    def detail(recipe_id: int, locale: api.Locale = "zh-CN", session: Session = Depends(db)) -> api.Detail:
+    def detail(recipe_id: int, request: Request, locale: api.Locale = "zh-CN", session: Session = Depends(db)) -> api.Detail:
         v = session.get(RecipeVariant, recipe_id)
         if not v or v.status != "active":
             raise HTTPException(404, "recipe_not_found")
@@ -169,7 +240,8 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
             return None
         name = resolve_name(v.dish.names, locale, v.dish_id)
         total = None if v.prep_minutes is None or v.cook_minutes is None else v.prep_minutes + v.cook_minutes
-        return dict(recipe_id=v.id, name=name, variant=resolve_name(v.names, locale, v.variant_type),
+        kitchen = saved_kitchen(request)
+        return dict(recipe_id=v.id, name=name, requested_servings=kitchen.servings if kitchen else None, variant=resolve_name(v.names, locale, v.variant_type),
                     servings=v.servings, difficulty=v.difficulty, prep_minutes=v.prep_minutes,
                     cook_minutes=v.cook_minutes, total_minutes=total,
                     ingredients=[dict(ingredient(i.ingredient_id, locale), role=i.role, quantity=i.quantity,
@@ -210,11 +282,13 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         return dict(provider=result.model_id, experimental=True, detections=detections)
 
     app.mount("/static", StaticFiles(directory=STATIC), name="static")
-    app.add_middleware(PublicBoundary, base=base, public=public)
+    app.add_middleware(PublicBoundary, base=base, public=public, account_routes=bool(user_database))
     return app
 
 
 app = create_app(Path(os.getenv("COOKWHAT_RECIPE_DB", CANDIDATE)), os.getenv("COOKWHAT_VISION") == "owlvit",
                  base_path=os.getenv("COOKWHAT_BASE_PATH", ""),
                  public=os.getenv("COOKWHAT_PUBLIC") == "1",
+                 user_database=Path(os.environ["COOKWHAT_USER_DB"]) if os.getenv("COOKWHAT_USER_DB") else None,
+                 account_origin=os.getenv("COOKWHAT_ACCOUNT_ORIGIN"),
                  vision_model=os.getenv("COOKWHAT_YOLO_WORLD_ONNX") if os.getenv("COOKWHAT_VISION") == "yolo-world" else None)
