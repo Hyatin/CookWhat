@@ -7,7 +7,8 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Annotated
 
-from backend.app.auth.store import COOKIE, IdentityStore
+from backend.app.auth.store import IdentityStore
+from backend.app.auth.site import request_account
 
 from fastapi import Depends, FastAPI, HTTPException, Query as Param, Request
 from fastapi.exceptions import RequestValidationError
@@ -36,8 +37,12 @@ def problem(code, status):
 
 
 def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=None, base_path="", public=False, vision_model=None,
-               user_database: Path | None = None, account_origin: str | None = None):
+               user_database: Path | None = None, account_origin: str | None = None, site_key: str | None = None):
     base = normalize_base(base_path)
+    if site_key is not None and (len(site_key) < 32 or not user_database):
+        raise ValueError("Site authentication requires a user database and a strong bridge key")
+    if public and user_database and not site_key:
+        raise ValueError("Public mode requires the Mainweb identity bridge")
     public = public or bool(base)
     if user_database and not account_origin:
         raise ValueError("COOKWHAT_ACCOUNT_ORIGIN is required with COOKWHAT_USER_DB")
@@ -76,7 +81,8 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                 }
                 app.state.cuisine_parents = {c.id: c.parent_id for c in cuisines}
                 app.state.dish_cuisines = dict(session.query(Dish.id, Dish.cuisine_id).all())
-            app.state.identity = IdentityStore(user_database, accounts.KITCHEN_SCHEMA) if user_database else None
+            app.state.site_key = site_key
+            app.state.identity = IdentityStore(user_database, accounts.KITCHEN_SCHEMA, local_auth=not site_key) if user_database else None
             app.state.photo_lock = asyncio.Lock()
             app.state.photo_runner = photos.PhotoRunner(factory)
             yield
@@ -87,11 +93,11 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                   debug=False, redirect_slashes=False)
     template = (STATIC.parent / "index.html").read_text().replace("{{base_path}}", base).replace("{{home_url}}", "/" if base else "https://hyatin.com/")
     if user_database:
-        app.include_router(accounts.router(base, account_origin))
+        app.include_router(accounts.router(base, account_origin, site_mode=bool(site_key)))
 
     def saved_kitchen(request):
         identity = app.state.identity
-        account = identity.current(request.cookies.get(COOKIE)) if identity else None
+        account = request_account(request)
         return accounts.load_kitchen(identity, account["id"]) if account else None
 
     def db():
@@ -291,4 +297,5 @@ app = create_app(Path(os.getenv("COOKWHAT_RECIPE_DB", CANDIDATE)), os.getenv("CO
                  public=os.getenv("COOKWHAT_PUBLIC") == "1",
                  user_database=Path(os.environ["COOKWHAT_USER_DB"]) if os.getenv("COOKWHAT_USER_DB") else None,
                  account_origin=os.getenv("COOKWHAT_ACCOUNT_ORIGIN"),
+                 site_key=os.getenv("COOKWHAT_SITE_KEY"),
                  vision_model=os.getenv("COOKWHAT_YOLO_WORLD_ONNX") if os.getenv("COOKWHAT_VISION") == "yolo-world" else None)

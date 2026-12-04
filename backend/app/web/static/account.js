@@ -1,5 +1,7 @@
 let accountSession = null;
 let accountsAvailable = false;
+let siteAuthority = false;
+let registrationOpen = true;
 let favoriteItems = [];
 let kitchenLabels = new Map();
 let kitchenFoods = {};
@@ -19,6 +21,7 @@ function accountError(error) {
     account_rate_limited: ['尝试过多，请稍后再试。','Too many attempts. Try again later.'],
     invalid_request: ['请检查输入格式。','Check the input format.'],
     unknown_identifier: ['部分设置已从食材库移除，请更新后重试。','Some settings are no longer in the catalog. Update them and retry.'],
+    registration_closed: ['暂未开放公共注册。','Public registration is closed.'],
     csrf_rejected: ['请求验证失败，请刷新页面。','Request verification failed. Reload the page.']
   };
   if (error.message === 'sign_in_required') {
@@ -41,11 +44,12 @@ function accountWrite(action, body) {
 function updateAccountNav() {
   const signedIn = Boolean(accountSession?.username);
   el('account-nav').hidden = !accountsAvailable;
-  for (const id of ['signin-link','register-link']) el(id).hidden = signedIn;
+  el('signin-link').hidden = signedIn;
+  el('register-link').hidden = signedIn || !registrationOpen;
   for (const id of ['kitchen-link','favorites-link','logout']) el(id).hidden = !signedIn;
   el('anonymous-kitchen').hidden = signedIn;
   el('saved-staples').hidden = !signedIn;
-  el('signed-in-user').textContent = accountSession?.username || '';
+  el('signed-in-user').textContent = signedIn && siteAuthority ? tr('站点账户','Site account') : accountSession?.username || '';
 }
 
 function showView() {
@@ -54,14 +58,20 @@ function showView() {
   if (!accountsAvailable) view = 'cook';
   if (!signedIn && ['kitchen','favorites'].includes(view)) view = 'sign-in';
   if (signedIn && ['sign-in','register'].includes(view)) view = 'cook';
+  if (view === 'register' && !registrationOpen) view = 'sign-in';
   const register = view === 'register';
+  el('username-label').textContent = siteAuthority ? tr('电子邮件','Email') : tr('用户名','Username');
+  el('username').type = siteAuthority ? 'email' : 'text';
+  if (siteAuthority) el('username').removeAttribute('pattern');
+  el('username').maxLength = siteAuthority ? 254 : 48;
+  el('password').minLength = siteAuthority && !register ? 1 : 12;
   const auth = register || view === 'sign-in';
   el('auth-view').hidden = !auth;
   el('kitchen-view').hidden = view !== 'kitchen';
   el('favorites-view').hidden = view !== 'favorites';
   el('cook-view').hidden = auth || view === 'kitchen' || view === 'favorites';
   el('password').autocomplete = register ? 'new-password' : 'current-password';
-  el('password-hint').hidden = !register;
+  el('password-hint').hidden = !register || siteAuthority;
   el('auth-title').textContent = register ? tr('创建账户','Create an account') : tr('登录','Sign in');
   el('auth-submit').textContent = el('auth-title').textContent;
   for (const link of el('account-nav').querySelectorAll('a')) {
@@ -301,9 +311,14 @@ el('auth-form').onsubmit = async event => {
   el('auth-submit').disabled = true;
   feedback('正在处理…','Please wait…');
   try {
-    const action = location.hash === '#register' ? 'register' : 'login';
+    const action = location.hash === '#register' && registrationOpen ? 'register' : 'login';
     const info = await accountWrite(action, {username: el('username').value, password: el('password').value});
     el('auth-form').reset();
+    if (info.confirmation_pending) {
+      location.hash = 'sign-in';
+      feedback('请查收验证邮件，再登录。','Check your confirmation email, then sign in.');
+      return;
+    }
     resetPrivateState();
     await restoreAccount(info);
     location.hash = action === 'register' ? 'kitchen' : 'cook';
@@ -333,6 +348,8 @@ async function initAccounts() {
   try {
     const info = await api('account/session');
     accountsAvailable = true;
+    siteAuthority = info.authority === 'supabase';
+    registrationOpen = info.signup !== false;
     await restoreAccount(info);
   } catch (error) {
     if (error.message !== 'not_found' && error.message !== 'route_error') accountError(error);

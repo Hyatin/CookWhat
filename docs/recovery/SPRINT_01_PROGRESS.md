@@ -89,3 +89,15 @@
 - **SUBPATH_COMPATIBILITY_GATE = PASS（应用侧）**。Pi 浏览器访问 `http://127.0.0.1:8096/cook/`，定向测试覆盖根路径、`/cook`、`/cook/` 和剥前缀后的上游路由。启动命令及剩余外层接入契约见 [Phase D 交接](PHASE_D_ACCOUNT_HANDOFF.md)。
 - Mainweb 当前 Supabase admin 身份及 Cookie 剥离代理需要在最终部署验收前统一身份权威、核实管理员授权，并在本地代理联调转发规则。线上服务、代理与正式用户数据未参与本轮。本轮未部署、推送或继续视觉研发。
 - **FULL_REGRESSION_GATE = PASS**。Pi 主机完整离线 pytest 为 **692 passed、12 warnings、124.25 秒**。开发期定向账户及部署回归 6 passed。Phase D 本地开发验收完成，进入最终部署验收准备。
+
+## Phase E · 统一站点身份与发布准备
+
+- 基线 CookWhat `3b1d5f8`，Mainweb `2dbc758`。Mainweb 候选 `480e451` 保存在本地 `phase-e-cookwhat`。线上 Mainweb 构建源 `3d3f88f` 和 CookWhat `ee05e1d` 保留。无推送、部署、线上策略修改或注册开放。
+- **UNIFIED_IDENTITY_GATE = PASS（本地合约）／待真实 Supabase 验证**。Mainweb 服务端验证稳定 UUID、刷新、退出与撤销后拒绝旧 token；两个应用共用一个站点会话。CookWhat 只接收短效签名断言。公开模式拒绝启用本地 Argon2id 密码服务，开发备用保留。暂停身份替身后，匿名推荐实测仍可从 Next 代理访问。
+- **ADMIN_AUTHORIZATION_GATE = BLOCKED（生产）**。仓库现有策略曾授予 authenticated Journal 图片存储权限，旧签名入口缺少管理员校验。候选修复在隔离 PostgreSQL 17 验证了匿名、普通、自我提权、撤销、管理员合法访问，SQL 重复执行通过。真实 Supabase RLS、grants、管理员映射和项目注册状态未取证。生产注册不得开放。
+- **PROXY_SECURITY_GATE = PASS（本地）**。Pi 上实际 Mainweb Next 代理通过 HTTP 测试及 Chromium 390 px/1280 px。验证匿名、普通用户注册和登录、两账户隔离、临时排除、收藏、语言/主题、错误 Origin、CSRF、伪造头及视觉 404。个性化 no-store。隔离生产构建经回环 HTTPS 复验 Secure、HttpOnly、SameSite=Lax、Path=/ 和 __Host- Cookie。真实公网入口仍待验收。
+- **PERSISTENT_STORAGE_GATE = PASS（候选布局）**。生产计划使用专用服务账户、`/var/lib/cookwhat/users.sqlite`（0600）及独立只读候选菜谱。已核对 302 个 active variant ID。真实账号目录尚未创建。
+- **BACKUP_RESTORE_GATE = PASS（本地）**。SQLite 快照、完整性与外键校验、7 日/4 周保留及防覆盖恢复。真实本地业务快照恢复后，两次独立生产模式启动均读取到既有设置和收藏。
+- **SERVICE_READINESS_GATE = PASS（本地配置与运行）**。systemd 候选语法通过。8187 回环隔离运行，无 Torch 或 ONNX Runtime 映射。开机启动、自恢复及实际资源限额待安装后验收。
+- **PRODUCTION_REGRESSION_GATE = PASS（Pi 本地）**。完整离线 pytest **694 passed、12 warnings、135.77 秒**；定向 9 passed；Mainweb TypeScript 和隔离 Next.js 生产构建通过。匿名推荐同输入结果逐字节一致，每路径 30 次。Phase D 直连 p50/p95 **116.45/188.77 ms**，Phase E 直连 **116.52/212.62 ms**，经本地 Next 代理 **148.03/226.73 ms**。
+- **DEPLOYMENT_READY_GATE = BLOCKED**。等待目标 Supabase 权限证据与真实 HTTPS 验收。候选服务、数据路径、环境变量、启动、切换及回滚顺序见 [Phase E 交接](PHASE_E_DEPLOYMENT.md)。

@@ -1,0 +1,34 @@
+[Unit]
+Description=CookWhat 1.0 staging/cutover candidate
+After=network.target
+
+[Service]
+Type=exec
+User=cookwhat
+Group=cookwhat
+StateDirectory=cookwhat
+StateDirectoryMode=0700
+UMask=0077
+WorkingDirectory=/opt/cookwhat/current
+EnvironmentFile=/etc/cookwhat/cookwhat.env
+Environment=COOKWHAT_BASE_PATH=/cook COOKWHAT_PUBLIC=1
+Environment=COOKWHAT_USER_DB=/var/lib/cookwhat/users.sqlite
+Environment=COOKWHAT_RECIPE_DB=/srv/cookwhat/recipes/sprint01-r2.sqlite
+Environment=COOKWHAT_VISION= HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+ExecStartPre=/usr/bin/test -r /srv/cookwhat/recipes/sprint01-r2.sqlite
+ExecStart=/opt/cookwhat/venv/bin/python -m uvicorn backend.app.web.app:app --host 127.0.0.1 --port 8187 --workers 1 --no-proxy-headers --no-server-header --no-access-log --timeout-keep-alive 5 --timeout-graceful-shutdown 15
+TimeoutStopSec=22
+Restart=on-failure
+RestartSec=5
+CPUQuota=150%
+MemoryHigh=256M
+MemoryMax=384M
+TasksMax=64
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

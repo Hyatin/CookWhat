@@ -6,7 +6,8 @@ from urllib.parse import urlsplit
 from fastapi import APIRouter, HTTPException, Request, Response
 from pydantic import BaseModel, ConfigDict, Field
 
-from backend.app.auth.store import COOKIE, SESSION_SECONDS, digest
+from backend.app.auth.store import COOKIE, SESSION_SECONDS
+from backend.app.auth.site import request_account, ensure_site_account
 from .contracts import IdList, Locale
 
 PREFIX = "/api/v1/account"
@@ -61,7 +62,7 @@ def validate_origin(origin):
     return parts.scheme == "https"
 
 
-def router(base, origin):
+def router(base, origin, site_mode=False):
     from backend.app.domain.models import RecipeVariant
     from sqlalchemy.orm import Session
 
@@ -74,8 +75,7 @@ def router(base, origin):
             raise HTTPException(403, "csrf_rejected")
 
     def current(request, required=True):
-        identity = request.app.state.identity
-        account = identity.current(request.cookies.get(COOKIE))
+        account = request_account(request)
         if required and not account:
             raise HTTPException(401, "sign_in_required")
         return account
@@ -83,18 +83,18 @@ def router(base, origin):
     def signed_write(request):
         csrf(request)
         account = current(request)
-        token = request.cookies[COOKIE]
-        expected = digest("csrf:" + token)
+        expected = account["csrf"]
         if not compare_digest(request.headers.get("x-cookwhat-session", "").encode(), expected.encode()):
             raise HTTPException(403, "csrf_rejected")
+        ensure_site_account(request.app.state, account["id"])
         return account["id"]
 
-    def session_info(account, token):
-        return {"username": account["username"], "csrf": digest("csrf:" + token)} if account else {"username": None}
+    def session_info(account):
+        return {"username": account["username"], "csrf": account["csrf"]} if account else {"username": None}
 
     @routes.get("/session")
     def status(request: Request):
-        return session_info(current(request, required=False), request.cookies.get(COOKIE))
+        return session_info(current(request, required=False))
 
     def enter(data, request, response, register):
         csrf(request)
@@ -114,22 +114,24 @@ def router(base, origin):
         token = identity.rotate(account["id"], request.cookies.get(COOKIE))
         response.set_cookie(COOKIE, token, max_age=SESSION_SECONDS, path=cookie_path,
                             httponly=True, secure=secure, samesite="lax")
-        return session_info(account, token)
+        from backend.app.auth.store import digest
+        return session_info({**account, "csrf": digest("csrf:" + token)})
 
-    @routes.post("/register", status_code=201)
-    def register(data: Credentials, request: Request, response: Response):
-        return enter(data, request, response, register=True)
+    if not site_mode:
+        @routes.post("/register", status_code=201)
+        def register(data: Credentials, request: Request, response: Response):
+            return enter(data, request, response, register=True)
 
-    @routes.post("/login")
-    def login(data: Credentials, request: Request, response: Response):
-        return enter(data, request, response, register=False)
+        @routes.post("/login")
+        def login(data: Credentials, request: Request, response: Response):
+            return enter(data, request, response, register=False)
 
-    @routes.post("/logout")
-    def logout(request: Request, response: Response):
-        signed_write(request)
-        request.app.state.identity.revoke(request.cookies.get(COOKIE))
-        response.delete_cookie(COOKIE, path=cookie_path, httponly=True, secure=secure, samesite="lax")
-        return {"username": None}
+        @routes.post("/logout")
+        def logout(request: Request, response: Response):
+            signed_write(request)
+            request.app.state.identity.revoke(request.cookies.get(COOKIE))
+            response.delete_cookie(COOKIE, path=cookie_path, httponly=True, secure=secure, samesite="lax")
+            return {"username": None}
 
     @routes.get("/kitchen")
     def kitchen(request: Request) -> Kitchen:

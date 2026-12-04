@@ -47,7 +47,7 @@ def connection(path):
 
 
 class IdentityStore:
-    def __init__(self, path: Path, application_migration: str = ""):
+    def __init__(self, path: Path, application_migration: str = "", *, local_auth=True):
         self.path = path
         # Create with restrictive permissions before SQLite opens the file.
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -67,9 +67,10 @@ class IdentityStore:
             for statement in application_migration.split(";"):
                 if statement.strip():
                     db.execute(statement)
-        self.hasher = PasswordHasher(time_cost=3, memory_cost=65536, parallelism=1)
-        self.hash_slots = BoundedSemaphore(2)
-        self.dummy = self.hasher.hash(secrets.token_urlsafe())
+        if local_auth:
+            self.hasher = PasswordHasher(time_cost=3, memory_cost=65536, parallelism=1)
+            self.hash_slots = BoundedSemaphore(2)
+            self.dummy = self.hasher.hash(secrets.token_urlsafe())
 
     def connect(self):
         return connection(self.path)
