@@ -1,0 +1,1064 @@
+{
+  "split": "calibration",
+  "selected": "yolo",
+  "manifest_sha256": "af87f7b064fe95e03165481825bcd126036151ef2a1a0add65cd6a4cd26cd901",
+  "script_sha256": "b9a657a7709976288610387f003e48706c7c73265d216dab3aeeb3f74d919d4f",
+  "onnx_sha256": "80ceb012441f12bddcea7f51222fcf4b75c5bfb89f0ae378e55be6a87ebf261e",
+  "variants": {
+    "yolo": {
+      "load_s": 0.21984269200765993,
+      "thresholds": {
+        "bell_pepper": 1.01,
+        "broccoli": 1.01,
+        "carrot": 0.5,
+        "chicken": 1.01,
+        "egg": 1.01,
+        "mushroom": 1.01,
+        "potato": 1.01,
+        "tomato": 1.01,
+        "onion": 1.01,
+        "tofu": 1.01
+      },
+      "calibrated": {
+        "micro": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 21,
+          "precision": 1.0,
+          "recall": 0.045454545454545456,
+          "f1": 0.08695652173913043
+        },
+        "macro_f1": 0.05,
+        "per_class": {
+          "bell_pepper": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3
+          },
+          "broccoli": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "carrot": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "support": 3
+          },
+          "chicken": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "egg": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "mushroom": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "potato": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "tomato": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "onion": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "tofu": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          }
+        },
+        "negatives": 3,
+        "false_positive_images": 0,
+        "multi": 5,
+        "multi_exact": 0,
+        "images_without_acceptance": 17,
+        "images_with_review": 8,
+        "rejected_candidate_fraction": 0.9333333333333333,
+        "review_truth_hits": 2,
+        "load_s": 0.21984269200765993,
+        "first_image_s": 1.0418154509970918,
+        "warm_p50_s": 0.6661376539996127,
+        "warm_p95_s": 0.9338676540064625,
+        "images": [
+          {
+            "path": "data/vision/network_benchmark/images/negative_00.jpg",
+            "truth": [
+              "chicken"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 1.0418154509970918
+          },
+          {
+            "path": "data/vision/network_benchmark/images/broccoli_03.jpg",
+            "truth": [
+              "bell_pepper",
+              "broccoli"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.6174215940118302
+          },
+          {
+            "path": "data/vision/network_benchmark/images/multi_21.jpg",
+            "truth": [
+              "bell_pepper",
+              "broccoli",
+              "carrot",
+              "potato"
+            ],
+            "accepted": [
+              "carrot"
+            ],
+            "review": [
+              "bell_pepper",
+              "onion",
+              "tomato"
+            ],
+            "scores": {
+              "bell_pepper": 0.6663905382156372,
+              "broccoli": 0.0,
+              "carrot": 0.8178022503852844,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.4202391803264618,
+              "onion": 0.2852943539619446,
+              "tofu": 0.0
+            },
+            "seconds": 0.5784201050119009
+          },
+          {
+            "path": "data/vision/network_benchmark/images/multi_19.jpg",
+            "truth": [
+              "bell_pepper",
+              "carrot"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.7618069180025486
+          },
+          {
+            "path": "data/vision/network_benchmark/images/multi_26.jpg",
+            "truth": [
+              "mushroom",
+              "onion"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.7202748749987222
+          },
+          {
+            "path": "data/vision/network_benchmark/images/mushroom_04.jpg",
+            "truth": [
+              "mushroom"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.737497202004306
+          },
+          {
+            "path": "data/vision/network_benchmark/images/egg_02.jpg",
+            "truth": [
+              "egg"
+            ],
+            "accepted": [],
+            "review": [
+              "bell_pepper",
+              "tomato"
+            ],
+            "scores": {
+              "bell_pepper": 0.5075985193252563,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.7075378894805908,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.9338676540064625
+          },
+          {
+            "path": "data/vision/network_benchmark/images/egg_01.jpg",
+            "truth": [
+              "egg"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.8487066209927434
+          },
+          {
+            "path": "data/vision/network_benchmark/images/onion_04.jpg",
+            "truth": [
+              "onion"
+            ],
+            "accepted": [],
+            "review": [
+              "bell_pepper",
+              "tomato"
+            ],
+            "scores": {
+              "bell_pepper": 0.42956656217575073,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.39959561824798584,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.7573314530018251
+          },
+          {
+            "path": "data/vision/network_benchmark/images/tomato_01.jpg",
+            "truth": [
+              "tomato"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.5682585180038586
+          },
+          {
+            "path": "data/vision/network_benchmark/images/multi_22.jpg",
+            "truth": [
+              "carrot",
+              "tomato"
+            ],
+            "accepted": [],
+            "review": [
+              "bell_pepper",
+              "tomato"
+            ],
+            "scores": {
+              "bell_pepper": 0.3565387725830078,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.5659356117248535,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.7254869819880696
+          },
+          {
+            "path": "data/vision/network_benchmark/images/eggplant_02.jpg",
+            "truth": [],
+            "accepted": [],
+            "review": [
+              "bell_pepper"
+            ],
+            "scores": {
+              "bell_pepper": 0.5733840465545654,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.584559722992708
+          },
+          {
+            "path": "data/vision/network_benchmark/images/garlic_03.jpg",
+            "truth": [],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.6249749039998278
+          },
+          {
+            "path": "data/vision/network_benchmark/images/multi_16.jpg",
+            "truth": [],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.6726121960091405
+          },
+          {
+            "path": "data/vision/open_vocab/local-assets/Raw_chicken_thighs.jpg",
+            "truth": [
+              "chicken"
+            ],
+            "accepted": [],
+            "review": [
+              "bell_pepper",
+              "carrot"
+            ],
+            "scores": {
+              "bell_pepper": 0.32330480217933655,
+              "broccoli": 0.0,
+              "carrot": 0.3282371163368225,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.5674812289944384
+          },
+          {
+            "path": "data/vision/open_vocab/local-assets/Kongo_potato_raw.jpg",
+            "truth": [
+              "potato"
+            ],
+            "accepted": [],
+            "review": [
+              "bell_pepper"
+            ],
+            "scores": {
+              "bell_pepper": 0.46836957335472107,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.6009080200019525
+          },
+          {
+            "path": "data/vision/open_vocab/local-assets/Korean_food-Dubu-01.jpg",
+            "truth": [
+              "tofu"
+            ],
+            "accepted": [],
+            "review": [
+              "onion"
+            ],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.48069053888320923,
+              "tofu": 0.0
+            },
+            "seconds": 0.6339279450039612
+          },
+          {
+            "path": "data/vision/open_vocab/local-assets/Tofu_stacked_01.jpg",
+            "truth": [
+              "tofu"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.6661376539996127
+          }
+        ]
+      },
+      "reference": {
+        "micro": {
+          "tp": 3,
+          "fp": 9,
+          "fn": 19,
+          "precision": 0.25,
+          "recall": 0.13636363636363635,
+          "f1": 0.17647058823529413
+        },
+        "macro_f1": 0.10555555555555556,
+        "per_class": {
+          "bell_pepper": {
+            "tp": 1,
+            "fp": 5,
+            "fn": 2,
+            "precision": 0.16666666666666666,
+            "recall": 0.3333333333333333,
+            "f1": 0.2222222222222222,
+            "support": 3
+          },
+          "broccoli": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "carrot": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "support": 3
+          },
+          "chicken": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "egg": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "mushroom": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "potato": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "tomato": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 1,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1": 0.3333333333333333,
+            "support": 2
+          },
+          "onion": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "tofu": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          }
+        },
+        "negatives": 3,
+        "false_positive_images": 1,
+        "multi": 5,
+        "multi_exact": 0,
+        "images_without_acceptance": 11,
+        "images_with_review": 2,
+        "rejected_candidate_fraction": 0.2,
+        "review_truth_hits": 0,
+        "load_s": 0.21984269200765993,
+        "first_image_s": 1.0418154509970918,
+        "warm_p50_s": 0.6661376539996127,
+        "warm_p95_s": 0.9338676540064625,
+        "images": [
+          {
+            "path": "data/vision/network_benchmark/images/negative_00.jpg",
+            "truth": [
+              "chicken"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 1.0418154509970918
+          },
+          {
+            "path": "data/vision/network_benchmark/images/broccoli_03.jpg",
+            "truth": [
+              "bell_pepper",
+              "broccoli"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.6174215940118302
+          },
+          {
+            "path": "data/vision/network_benchmark/images/multi_21.jpg",
+            "truth": [
+              "bell_pepper",
+              "broccoli",
+              "carrot",
+              "potato"
+            ],
+            "accepted": [
+              "bell_pepper",
+              "carrot",
+              "tomato"
+            ],
+            "review": [
+              "onion"
+            ],
+            "scores": {
+              "bell_pepper": 0.6663905382156372,
+              "broccoli": 0.0,
+              "carrot": 0.8178022503852844,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.4202391803264618,
+              "onion": 0.2852943539619446,
+              "tofu": 0.0
+            },
+            "seconds": 0.5784201050119009
+          },
+          {
+            "path": "data/vision/network_benchmark/images/multi_19.jpg",
+            "truth": [
+              "bell_pepper",
+              "carrot"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.7618069180025486
+          },
+          {
+            "path": "data/vision/network_benchmark/images/multi_26.jpg",
+            "truth": [
+              "mushroom",
+              "onion"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.7202748749987222
+          },
+          {
+            "path": "data/vision/network_benchmark/images/mushroom_04.jpg",
+            "truth": [
+              "mushroom"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.737497202004306
+          },
+          {
+            "path": "data/vision/network_benchmark/images/egg_02.jpg",
+            "truth": [
+              "egg"
+            ],
+            "accepted": [
+              "bell_pepper",
+              "tomato"
+            ],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.5075985193252563,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.7075378894805908,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.9338676540064625
+          },
+          {
+            "path": "data/vision/network_benchmark/images/egg_01.jpg",
+            "truth": [
+              "egg"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.8487066209927434
+          },
+          {
+            "path": "data/vision/network_benchmark/images/onion_04.jpg",
+            "truth": [
+              "onion"
+            ],
+            "accepted": [
+              "bell_pepper",
+              "tomato"
+            ],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.42956656217575073,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.39959561824798584,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.7573314530018251
+          },
+          {
+            "path": "data/vision/network_benchmark/images/tomato_01.jpg",
+            "truth": [
+              "tomato"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.5682585180038586
+          },
+          {
+            "path": "data/vision/network_benchmark/images/multi_22.jpg",
+            "truth": [
+              "carrot",
+              "tomato"
+            ],
+            "accepted": [
+              "bell_pepper",
+              "tomato"
+            ],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.3565387725830078,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.5659356117248535,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.7254869819880696
+          },
+          {
+            "path": "data/vision/network_benchmark/images/eggplant_02.jpg",
+            "truth": [],
+            "accepted": [
+              "bell_pepper"
+            ],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.5733840465545654,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.584559722992708
+          },
+          {
+            "path": "data/vision/network_benchmark/images/garlic_03.jpg",
+            "truth": [],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.6249749039998278
+          },
+          {
+            "path": "data/vision/network_benchmark/images/multi_16.jpg",
+            "truth": [],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.6726121960091405
+          },
+          {
+            "path": "data/vision/open_vocab/local-assets/Raw_chicken_thighs.jpg",
+            "truth": [
+              "chicken"
+            ],
+            "accepted": [],
+            "review": [
+              "bell_pepper",
+              "carrot"
+            ],
+            "scores": {
+              "bell_pepper": 0.32330480217933655,
+              "broccoli": 0.0,
+              "carrot": 0.3282371163368225,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.5674812289944384
+          },
+          {
+            "path": "data/vision/open_vocab/local-assets/Kongo_potato_raw.jpg",
+            "truth": [
+              "potato"
+            ],
+            "accepted": [
+              "bell_pepper"
+            ],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.46836957335472107,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.6009080200019525
+          },
+          {
+            "path": "data/vision/open_vocab/local-assets/Korean_food-Dubu-01.jpg",
+            "truth": [
+              "tofu"
+            ],
+            "accepted": [
+              "onion"
+            ],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.48069053888320923,
+              "tofu": 0.0
+            },
+            "seconds": 0.6339279450039612
+          },
+          {
+            "path": "data/vision/open_vocab/local-assets/Tofu_stacked_01.jpg",
+            "truth": [
+              "tofu"
+            ],
+            "accepted": [],
+            "review": [],
+            "scores": {
+              "bell_pepper": 0.0,
+              "broccoli": 0.0,
+              "carrot": 0.0,
+              "chicken": 0.0,
+              "egg": 0.0,
+              "mushroom": 0.0,
+              "potato": 0.0,
+              "tomato": 0.0,
+              "onion": 0.0,
+              "tofu": 0.0
+            },
+            "seconds": 0.6661376539996127
+          }
+        ]
+      }
+    }
+  }
+}

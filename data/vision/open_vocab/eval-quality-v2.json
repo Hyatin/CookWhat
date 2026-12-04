@@ -1,0 +1,585 @@
+[
+  {
+    "path": "data/vision/network_benchmark/images/negative_00.jpg",
+    "labels": [
+      "chicken"
+    ],
+    "sha256": "646d8d9b4f950f7d480922ad0907cd9c30d681df20da06617d2c24b6b193d14d",
+    "scene": "negative_00",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken pieces on a white plate near a kitchen countertop.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Chicken_pieces_on_a_white_plate_near_a_kitchen_countertop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Shixart1985",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/broccoli_03.jpg",
+    "labels": [
+      "broccoli",
+      "bell_pepper"
+    ],
+    "sha256": "06c77ca1c8a3e563c4b46c55e7be99845263b586d2817b83447ec22c099c0d09",
+    "scene": "broccoli_03",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Fresh broccoli.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Fresh_broccoli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Halima Waziri",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_21.jpg",
+    "labels": [
+      "broccoli",
+      "carrot",
+      "potato",
+      "bell_pepper"
+    ],
+    "sha256": "613995bd572bed1df004174f57b24aaf832c1eb2c3206b863572cb6c57b6a587",
+    "scene": "multi_21",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Gemuese 1197.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gemuese_1197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Harald Bischoff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_19.jpg",
+    "labels": [
+      "carrot",
+      "bell_pepper"
+    ],
+    "sha256": "c8717d10cbbaec32c6ec19becc4b9f1fa160d1a3b1d047d1f5d50aea3c1444ac",
+    "scene": "multi_19",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Crudites Platter.JPG",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Crudites_Platter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Phoenixcatering",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_26.jpg",
+    "labels": [
+      "mushroom",
+      "onion"
+    ],
+    "sha256": "689065c71364b04aa3b6d593428b9fdd39ea3151e77cdaceb5f2000d7d1c3b19",
+    "scene": "multi_26",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:My variety of mushrooms after I added them to the sauted onions and garlic. (10392984345).jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/My_variety_of_mushrooms_after_I_added_them_to_the_sauted_onions_and_garlic._%2810392984345%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Kim",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/mushroom_04.jpg",
+    "labels": [
+      "mushroom"
+    ],
+    "sha256": "f34d73a6258f50e478a673e11413a688892a5a357fc19d4d66a05acc8743ae36",
+    "scene": "mushroom_04",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Boletus edulis steinpilz.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Boletus_edulis_steinpilz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Holger Krisp",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/egg_02.jpg",
+    "labels": [
+      "egg"
+    ],
+    "sha256": "7b3415403bf3bb722b39368657e317dc903df948e1590085feb73b3487e6f286",
+    "scene": "egg_02",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Different colored chicken eggs.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Different_colored_chicken_eggs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Charlotte Corbisier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/egg_01.jpg",
+    "labels": [
+      "egg"
+    ],
+    "sha256": "140b9161d5694c1b950b26b9a49569c532caa271698869dd269db9b687977ca3",
+    "scene": "egg_01",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken Egg without Eggshell 5859.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Chicken_Egg_without_Eggshell_5859.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Biswarup Ganguly",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/onion_04.jpg",
+    "labels": [
+      "onion"
+    ],
+    "sha256": "873a3aef5e6976685bee36e8d499a93984cc5625d957d58b1e231ffbff5e67ba",
+    "scene": "onion_04",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Red Onion on White.JPG",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Red_Onion_on_White.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Colin",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/tomato_01.jpg",
+    "labels": [
+      "tomato"
+    ],
+    "sha256": "46f9b36709775257c798b2790f85cdde77f208c1da9536ea25d82e6eb1e1806c",
+    "scene": "tomato_01",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Closeup of an unripe tomato fruit.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Closeup_of_an_unripe_tomato_fruit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "tooony",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_22.jpg",
+    "labels": [
+      "tomato",
+      "carrot"
+    ],
+    "sha256": "cdefc64e463fa1d0590687af4043f84d4f092ced9862bdd3f58320ee948ff2fe",
+    "scene": "multi_22",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Plat de crudités en Provence.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Plat_de_crudit%C3%A9s_en_Provence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "bendukt",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/eggplant_02.jpg",
+    "labels": [],
+    "sha256": "85f15e0e38a588547118b04827a5622601d0c602f5cddbf2c727a0902a7fdba1",
+    "scene": "eggplant_02",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Bitter tomato raw.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bitter_tomato_raw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Tabish Qureshi",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/garlic_03.jpg",
+    "labels": [],
+    "sha256": "c149236fdbdb3209de9fcdd210f882d44f2500f43035345f3152af5b155bbc6c",
+    "scene": "garlic_03",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Garlic.JPG",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Garlic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Challiyan at Malayalam Wikipedia",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_16.jpg",
+    "labels": [],
+    "sha256": "4330497802bdfae2824ecee93ba4eda2fa7826565e1fbc1143b8b40215ef80e8",
+    "scene": "multi_16",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Personalized chalkboard on a kitchen counter next to Mediterranean vegetable pesto sauce ingredients next to a pot cooking on a stove (16085956570).jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Personalized_chalkboard_on_a_kitchen_counter_next_to_Mediterranean_vegetable_pesto_sauce_ingredients_next_to_a_pot_cooking_on_a_stove_%2816085956570%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Personal Creations",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/broccoli_04.jpg",
+    "labels": [
+      "broccoli"
+    ],
+    "sha256": "26c5c5fbad64bf5cf398fb3732cea84fefc1fc5692fe480c47db0106f5969786",
+    "scene": "broccoli_04",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Liat Portal for Foodie Disorder - Broccoli from San Francisco farmers market.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Liat_Portal_for_Foodie_Disorder_-_Broccoli_from_San_Francisco_farmers_market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "HaJunkiyada",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_18.jpg",
+    "labels": [
+      "broccoli",
+      "carrot",
+      "bell_pepper"
+    ],
+    "sha256": "687b421ab7323f0bd1acd96347edeb3821fcbe07019060692340149e0523fa8e",
+    "scene": "multi_18",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:02023 0266 Vegetables of Poland.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/02023_0266_Vegetables_of_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Silar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_02.jpg",
+    "labels": [
+      "carrot",
+      "bell_pepper"
+    ],
+    "sha256": "446188f49848b3242671b64b70297bdf02900e1ecb56ef2a2b0f879598a38168",
+    "scene": "multi_02",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Freshly chopped vegetables on a wooden cutting board.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Freshly_chopped_vegetables_on_a_wooden_cutting_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Shixart1985",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_24.jpg",
+    "labels": [
+      "bell_pepper",
+      "potato"
+    ],
+    "sha256": "f31a12ab7d7faea60c0780bd47efb173e00ead13f158f1f05357a13382f620eb",
+    "scene": "multi_24",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Food basket.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Food_basket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "liz west from Boxborough, MA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/onion_05.jpg",
+    "labels": [
+      "onion"
+    ],
+    "sha256": "bffd3ab0e8bca75336a22ac3b36c22210a0c255e97db8c98a0ebe08736a435dd",
+    "scene": "onion_05",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Red onion bulb.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Red_onion_bulb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Eric Polk",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/pork_belly_02.jpg",
+    "labels": [
+      "onion"
+    ],
+    "sha256": "2935db4756cb64098393351cd4d1b286ff907175293e9a83f06aa7c339984ed3",
+    "scene": "pork_belly_02",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Freshly prepared raw pork belly with red onions and chili peppers.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Freshly_prepared_raw_pork_belly_with_red_onions_and_chili_peppers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Shixart1985",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/egg_05.jpg",
+    "labels": [
+      "egg"
+    ],
+    "sha256": "0ec92abaed2fc96ad6d822e150f2a7088929b6c5a94c00adcff2e0d2bed8dedd",
+    "scene": "egg_05",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Eggs in basket 2020 G1.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Eggs_in_basket_2020_G1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "George Chernilevsky",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/garlic_02.jpg",
+    "labels": [
+      "egg"
+    ],
+    "sha256": "20956255ad50cc2aaf90a54923d25c7856fe715548837a2acc600cb5618379d5",
+    "scene": "garlic_02",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Easter breakfast in Serbia (close-up).jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Easter_breakfast_in_Serbia_%28close-up%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/mushroom_01.jpg",
+    "labels": [
+      "mushroom"
+    ],
+    "sha256": "4367bce0995f75b82bad100f5dc71fd666953edb68ab761e2901ca1c0f559ad3",
+    "scene": "mushroom_01",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:AD2009Sep13 Boletus edulis 01.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/AD2009Sep13_Boletus_edulis_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Bernie",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/multi_25.jpg",
+    "labels": [
+      "mushroom"
+    ],
+    "sha256": "cf4644fab11de9b537bfca4a03e9df412e3965d69f8ca9a31e80a7815d6d4598",
+    "scene": "multi_25",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Mixed mushrooms on toast - Joe's Cafe 2024-04-14.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Mixed_mushrooms_on_toast_-_Joe%27s_Cafe_2024-04-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Andy Li",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/bell_pepper_00.jpg",
+    "labels": [
+      "bell_pepper"
+    ],
+    "sha256": "e4f065056f124af543c15a309c6074508c8bd3f31d45673cbab741e4473b4b53",
+    "scene": "bell_pepper_00",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Baby Bell pepper ''Capsicum annuum'' .jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Baby_Bell_pepper_%27%27Capsicum_annuum%27%27_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/tomato_04.jpg",
+    "labels": [
+      "tomato"
+    ],
+    "sha256": "4ef7567b55e07966913ac1674b4fbff7ec207454526c29175149534e9dc70792",
+    "scene": "tomato_04",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Sad tomato seller.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Sad_tomato_seller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Wilfredor",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/tomato_05.jpg",
+    "labels": [
+      "tomato"
+    ],
+    "sha256": "6bd7baea993288bf3044099b65dbd1ed49bd51fd7d45a891dc70462873cf6241",
+    "scene": "tomato_05",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato fruit and flowers at day 52.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Tomato_fruit_and_flowers_at_day_52.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Dennis Brown",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/beef_01.jpg",
+    "labels": [],
+    "sha256": "be1d29d628038f1857f95bf051f528399afc8d533528d8e296322f059d6f1815",
+    "scene": "beef_01",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Raw Beef Ribeye Slices for Hot Pot.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Raw_Beef_Ribeye_Slices_for_Hot_Pot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Ceeseven",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/eggplant_03.jpg",
+    "labels": [],
+    "sha256": "eef6082f3408a3b1aeb52cb98f100b85b53268d3d557b9870cad516c9f8a400a",
+    "scene": "eggplant_03",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Makheua pro.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Makheua_pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Takeaway",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/scallion_01.jpg",
+    "labels": [],
+    "sha256": "ca5e6aca3196f2e4ceff4e3304aeb8c3aede24fd5342ff75109493393430dca5",
+    "scene": "scallion_01",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Gemüse auf einem Markt in Gallicano 01.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Gem%C3%BCse_auf_einem_Markt_in_Gallicano_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/network_benchmark/images/tofu_05.jpg",
+    "labels": [],
+    "sha256": "ab114a9f3b028beed8c7411255282a8435be9f65bf7a39842a155cc11c263a66",
+    "scene": "tofu_05",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Shrimp cakes (20241011).jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Shrimp_cakes_%2820241011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Fumikas Sagisavas",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/open_vocab/local-assets/Raw_chicken_thighs.jpg",
+    "labels": [
+      "chicken"
+    ],
+    "sha256": "946e96907e5edb58e2f8ed90237cc420faa6cae51cafad96990caa9aa8ab5141",
+    "scene": "Raw_chicken_thighs",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Raw_chicken_thighs.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Raw_chicken_thighs.jpg",
+    "creator": "gran",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/open_vocab/local-assets/Kongo_potato_raw.jpg",
+    "labels": [
+      "potato"
+    ],
+    "sha256": "561caa1aa5f1b1e14758ac66da3cf36da4601ac1e5cf7cd92f2e5067a1bbbc6a",
+    "scene": "Kongo_potato_raw",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Kongo_potato_raw.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Kongo_potato_raw.jpg",
+    "creator": "Tappinen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/open_vocab/local-assets/Korean_food-Dubu-01.jpg",
+    "labels": [
+      "tofu"
+    ],
+    "sha256": "51f119127e16cda325ab2ca19248bc1eec499ce53a0e2bcb219a1e70a278e520",
+    "scene": "Korean_food-Dubu-01",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Korean_food-Dubu-01.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Korean_food-Dubu-01.jpg",
+    "creator": "yearofeats",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/open_vocab/local-assets/Tofu_stacked_01.jpg",
+    "labels": [
+      "tofu"
+    ],
+    "sha256": "446c6d24a5a3b0ed1593b95ed08d34e913f0b599fce80296dfe1ef0358afffbb",
+    "scene": "Tofu_stacked_01",
+    "split": "calibration",
+    "source": "https://commons.wikimedia.org/wiki/File:Tofu_stacked_01.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tofu_stacked_01.jpg",
+    "creator": "Anna Frodesiak",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-author",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/open_vocab/local-assets/Raw_chicken.jpg",
+    "labels": [
+      "chicken"
+    ],
+    "sha256": "87e8a6adda1677cca955bc105a21051a0fd019e2c25c5077cd0b27f817886728",
+    "scene": "Raw_chicken",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Raw_chicken.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Raw_chicken.jpg",
+    "creator": "Bhaskaranaidu",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/open_vocab/local-assets/Raw_broiler_chicken.jpg",
+    "labels": [
+      "chicken"
+    ],
+    "sha256": "3e3f24ceca72845b2501684438fe402ef6f46283495085d0f4ec0499e3ec05a5",
+    "scene": "Raw_broiler_chicken",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Raw_broiler_chicken.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Raw_broiler_chicken.jpg",
+    "creator": "Obasi Ogbeyialu Precious",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/open_vocab/local-assets/초.jpg",
+    "labels": [
+      "tofu"
+    ],
+    "sha256": "20ea6741480151f385599aa49c80b9988d89b2aab64c6831fba1943ca39f9093",
+    "scene": "초",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:%EC%B4%88.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%EC%B4%88.jpg",
+    "creator": "Sarang",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+    "review": "manual_visual_presence"
+  },
+  {
+    "path": "data/vision/open_vocab/local-assets/Fresh_potatoes.jpg",
+    "labels": [
+      "potato",
+      "onion"
+    ],
+    "sha256": "5bc7ecf4ee58d79ff625e6ec57fc0ff2912d357f3220b96c6c7857c8b14b14ae",
+    "scene": "Fresh_potatoes",
+    "split": "test",
+    "source": "https://commons.wikimedia.org/wiki/File:Fresh_potatoes.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Fresh_potatoes.jpg",
+    "creator": "Zainab musa shu’aibu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "review": "manual_visual_presence"
+  }
+]

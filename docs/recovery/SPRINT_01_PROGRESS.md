@@ -69,3 +69,11 @@
 - **PI_INFERENCE_PERFORMANCE_GATE = PASS（YOLO‑World 的 provider warm p95）**。**VISION_PROVIDER_INTEGRATION_GATE = PASS（实验集成，含手动补录）**。**REAL_DOMAIN_VALIDATION_STATUS = PENDING**。原 V2 训练和发布 gate 仍为 FAIL。
 - 关掉浏览器与测试服务后，用同一锁定配置重复测量，42/42 图的 presence 输出完全一致。YOLO‑World 冷启动含首图 **0.894 s**、warm p50/p95 **0.688/0.968 s**、峰值 RSS **352,704 KiB**。OWL‑ViT 对照 **5.30 / 2.99 / 3.30 s** 和 **1,510,784 KiB**。原始逐图输出和校准对照保存在 `data/handoff/open-vocab/`。
 - 实机验收提交标题为 `Validate YOLO-World v2-S on Raspberry Pi`。针对性开放词汇、部署、照片及推荐回归 42 passed（1.79 秒）。
+
+### Phase C · 有限视觉质量优化结案
+
+- 以 `7021c64` 为基线。新校准 18 图、独立测试 21 图，均覆盖 10 类，包含多食材和非目标场景。31 图复用可信本地素材，11 张新增许可图中使用 8 张。场景及资产在两组之间分离，历史 42 张冻结验收集保留。诊断、逐类支持、逐图结果和复现命令见 [视觉质量报告](PHASE_C_QUALITY.md)。
+- 固定配置后的独立集 Precision / Recall / Micro F1 / Macro F1。OWL‑ViT 原提示词 **87.5 / 31.8 / 46.7 / 35.7%**，聚合＋类别阈值 **77.8 / 31.8 / 45.2 / 30.4%**。YOLO‑World 原阈值 **26.7 / 18.2 / 21.6 / 12.1%**，类别阈值 **100.0 / 4.5 / 8.7 / 6.7%**，仅接受一个正确候选。两套校准配置均为多食材完整命中 0/4、非目标误检 0/4，候选拒识率 **69.0% / 95.8%**。
+- 六张校准图的 NMS 前探针定位到低类别分数。官方输入路径拾回一项甜椒候选，重点漏检类别仍低于图内 0.25。保持已有 ONNX，未触发 WSL 重新导出。Pi warm p95 **4.06 s / 1.16 s**，YOLO‑World 性能继续 PASS。
+- **ZERO_SHOT_VISION_QUALITY_GATE = FAIL**，保持原门槛。**REAL_DOMAIN_VALIDATION_STATUS = PENDING**。两模型保留本地 experimental，视觉研发标为非阻塞并结束本轮实验。生产集成 `ee05e1d` 保留。下一阶段为用户设置和产品完善。
+- 开放词汇、OWL‑ViT、预处理和 VisionService 回归 **28 passed**。

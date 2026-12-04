@@ -26,6 +26,7 @@ models/
 # M2: benchmark images (user photos, not committed)
 data/vision/benchmark/images/
 data/vision/network_benchmark/images/
+data/vision/open_vocab/local-assets/
 
 # M2: Open Images cache (large CSV files, not committed)
 data/vision/fixed_detector/cache/

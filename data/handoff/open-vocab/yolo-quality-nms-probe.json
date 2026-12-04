@@ -1,0 +1,382 @@
+[
+  {
+    "path": "data/vision/network_benchmark/images/broccoli_03.jpg",
+    "truth": [
+      "broccoli",
+      "bell_pepper"
+    ],
+    "cookwhat": {
+      "maximum_pre_nms": {
+        "bell_pepper": 0.22522616386413574,
+        "broccoli": 0.07321301102638245,
+        "carrot": 0.0041242241859436035,
+        "chicken": 0.0018132328987121582,
+        "egg": 0.0032247602939605713,
+        "mushroom": 0.013484686613082886,
+        "potato": 0.00866544246673584,
+        "tomato": 0.018152087926864624,
+        "onion": 0.003014504909515381,
+        "tofu": 0.006087064743041992
+      },
+      "post_nms": []
+    },
+    "official_demo": {
+      "maximum_pre_nms": {
+        "bell_pepper": 0.68174147605896,
+        "broccoli": 0.10915514826774597,
+        "carrot": 0.0030934810638427734,
+        "chicken": 0.003092736005783081,
+        "egg": 0.00999113917350769,
+        "mushroom": 0.04937237501144409,
+        "potato": 0.014545172452926636,
+        "tomato": 0.07156053185462952,
+        "onion": 0.010350853204727173,
+        "tofu": 0.0046967267990112305
+      },
+      "post_nms": [
+        {
+          "label": "bell_pepper",
+          "score": 0.68174147605896
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.42911815643310547
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.29316234588623047
+        }
+      ]
+    }
+  },
+  {
+    "path": "data/vision/network_benchmark/images/egg_02.jpg",
+    "truth": [
+      "egg"
+    ],
+    "cookwhat": {
+      "maximum_pre_nms": {
+        "bell_pepper": 0.5075985193252563,
+        "broccoli": 0.00017595291137695312,
+        "carrot": 0.24023684859275818,
+        "chicken": 0.004768103361129761,
+        "egg": 0.0314713716506958,
+        "mushroom": 0.02613651752471924,
+        "potato": 0.08393135666847229,
+        "tomato": 0.7075378894805908,
+        "onion": 0.1070094108581543,
+        "tofu": 0.016246557235717773
+      },
+      "post_nms": [
+        {
+          "label": "tomato",
+          "score": 0.7075378894805908
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.5075985193252563
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.44283628463745117
+        },
+        {
+          "label": "tomato",
+          "score": 0.38382893800735474
+        },
+        {
+          "label": "tomato",
+          "score": 0.3096104860305786
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.2646910548210144
+        }
+      ]
+    },
+    "official_demo": {
+      "maximum_pre_nms": {
+        "bell_pepper": 0.2844119668006897,
+        "broccoli": 0.00015285611152648926,
+        "carrot": 0.17567631602287292,
+        "chicken": 0.0040850043296813965,
+        "egg": 0.029622375965118408,
+        "mushroom": 0.02588069438934326,
+        "potato": 0.05646049976348877,
+        "tomato": 0.4835064709186554,
+        "onion": 0.05246654152870178,
+        "tofu": 0.009467840194702148
+      },
+      "post_nms": [
+        {
+          "label": "tomato",
+          "score": 0.4835064709186554
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.2844119668006897
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.25419121980667114
+        }
+      ]
+    }
+  },
+  {
+    "path": "data/vision/network_benchmark/images/onion_04.jpg",
+    "truth": [
+      "onion"
+    ],
+    "cookwhat": {
+      "maximum_pre_nms": {
+        "bell_pepper": 0.42956656217575073,
+        "broccoli": 1.5974044799804688e-05,
+        "carrot": 0.002316594123840332,
+        "chicken": 0.00046372413635253906,
+        "egg": 0.00540199875831604,
+        "mushroom": 0.01447838544845581,
+        "potato": 0.0030961930751800537,
+        "tomato": 0.39959561824798584,
+        "onion": 0.006680130958557129,
+        "tofu": 7.63237476348877e-05
+      },
+      "post_nms": [
+        {
+          "label": "bell_pepper",
+          "score": 0.42956656217575073
+        },
+        {
+          "label": "tomato",
+          "score": 0.39959561824798584
+        }
+      ]
+    },
+    "official_demo": {
+      "maximum_pre_nms": {
+        "bell_pepper": 0.43133410811424255,
+        "broccoli": 5.5789947509765625e-05,
+        "carrot": 0.001946777105331421,
+        "chicken": 0.0004693567752838135,
+        "egg": 0.007851451635360718,
+        "mushroom": 0.011163085699081421,
+        "potato": 0.001676321029663086,
+        "tomato": 0.33207178115844727,
+        "onion": 0.0030089616775512695,
+        "tofu": 0.0005436837673187256
+      },
+      "post_nms": [
+        {
+          "label": "bell_pepper",
+          "score": 0.43133410811424255
+        },
+        {
+          "label": "tomato",
+          "score": 0.33207178115844727
+        }
+      ]
+    }
+  },
+  {
+    "path": "data/vision/open_vocab/local-assets/Raw_chicken_thighs.jpg",
+    "truth": [
+      "chicken"
+    ],
+    "cookwhat": {
+      "maximum_pre_nms": {
+        "bell_pepper": 0.32330480217933655,
+        "broccoli": 0.0002849698066711426,
+        "carrot": 0.3282371163368225,
+        "chicken": 0.010001391172409058,
+        "egg": 0.016579538583755493,
+        "mushroom": 0.02546870708465576,
+        "potato": 0.004783719778060913,
+        "tomato": 0.11629694700241089,
+        "onion": 0.005517065525054932,
+        "tofu": 0.0279274582862854
+      },
+      "post_nms": [
+        {
+          "label": "carrot",
+          "score": 0.3282371163368225
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.32330480217933655
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.28268393874168396
+        }
+      ]
+    },
+    "official_demo": {
+      "maximum_pre_nms": {
+        "bell_pepper": 0.32761475443840027,
+        "broccoli": 0.000210493803024292,
+        "carrot": 0.3091844320297241,
+        "chicken": 0.009365975856781006,
+        "egg": 0.01466977596282959,
+        "mushroom": 0.026403486728668213,
+        "potato": 0.004579037427902222,
+        "tomato": 0.134098082780838,
+        "onion": 0.005813419818878174,
+        "tofu": 0.026555150747299194
+      },
+      "post_nms": [
+        {
+          "label": "bell_pepper",
+          "score": 0.32761475443840027
+        },
+        {
+          "label": "carrot",
+          "score": 0.3091844320297241
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.29367268085479736
+        }
+      ]
+    }
+  },
+  {
+    "path": "data/vision/open_vocab/local-assets/Kongo_potato_raw.jpg",
+    "truth": [
+      "potato"
+    ],
+    "cookwhat": {
+      "maximum_pre_nms": {
+        "bell_pepper": 0.46836957335472107,
+        "broccoli": 9.924173355102539e-06,
+        "carrot": 0.003980100154876709,
+        "chicken": 0.139847069978714,
+        "egg": 0.0077232420444488525,
+        "mushroom": 0.01252371072769165,
+        "potato": 0.004039674997329712,
+        "tomato": 0.19226419925689697,
+        "onion": 0.00023567676544189453,
+        "tofu": 0.010653704404830933
+      },
+      "post_nms": [
+        {
+          "label": "bell_pepper",
+          "score": 0.46836957335472107
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.3806667625904083
+        }
+      ]
+    },
+    "official_demo": {
+      "maximum_pre_nms": {
+        "bell_pepper": 0.3775585889816284,
+        "broccoli": 5.9604644775390625e-06,
+        "carrot": 0.003109067678451538,
+        "chicken": 0.10771101713180542,
+        "egg": 0.006896287202835083,
+        "mushroom": 0.014578044414520264,
+        "potato": 0.003845691680908203,
+        "tomato": 0.0951012670993805,
+        "onion": 0.00015169382095336914,
+        "tofu": 0.009610652923583984
+      },
+      "post_nms": [
+        {
+          "label": "bell_pepper",
+          "score": 0.3775585889816284
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.36559006571769714
+        }
+      ]
+    }
+  },
+  {
+    "path": "data/vision/open_vocab/local-assets/Korean_food-Dubu-01.jpg",
+    "truth": [
+      "tofu"
+    ],
+    "cookwhat": {
+      "maximum_pre_nms": {
+        "bell_pepper": 0.1257358193397522,
+        "broccoli": 0.00017336010932922363,
+        "carrot": 0.00884157419204712,
+        "chicken": 0.00022855401039123535,
+        "egg": 0.00511518120765686,
+        "mushroom": 0.005973905324935913,
+        "potato": 0.04633602499961853,
+        "tomato": 0.010500997304916382,
+        "onion": 0.48069053888320923,
+        "tofu": 0.07742756605148315
+      },
+      "post_nms": [
+        {
+          "label": "onion",
+          "score": 0.48069053888320923
+        },
+        {
+          "label": "onion",
+          "score": 0.4661710560321808
+        },
+        {
+          "label": "onion",
+          "score": 0.3849686086177826
+        },
+        {
+          "label": "onion",
+          "score": 0.2832409143447876
+        }
+      ]
+    },
+    "official_demo": {
+      "maximum_pre_nms": {
+        "bell_pepper": 0.2691280245780945,
+        "broccoli": 0.00045350193977355957,
+        "carrot": 0.03456848859786987,
+        "chicken": 0.0005213916301727295,
+        "egg": 0.013152331113815308,
+        "mushroom": 0.01787969470024109,
+        "potato": 0.08450624346733093,
+        "tomato": 0.022597789764404297,
+        "onion": 0.6993482708930969,
+        "tofu": 0.06167474389076233
+      },
+      "post_nms": [
+        {
+          "label": "onion",
+          "score": 0.6993482708930969
+        },
+        {
+          "label": "onion",
+          "score": 0.6701292395591736
+        },
+        {
+          "label": "onion",
+          "score": 0.5322171449661255
+        },
+        {
+          "label": "onion",
+          "score": 0.4419277310371399
+        },
+        {
+          "label": "onion",
+          "score": 0.41539114713668823
+        },
+        {
+          "label": "onion",
+          "score": 0.3863459825515747
+        },
+        {
+          "label": "onion",
+          "score": 0.2842743694782257
+        },
+        {
+          "label": "bell_pepper",
+          "score": 0.2691280245780945
+        }
+      ]
+    }
+  }
+]
