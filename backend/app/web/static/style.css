@@ -48,3 +48,12 @@ button,select{border-radius:calc(var(--radius)*.8)}
 #filters{margin:0 0 .85rem}
 #password-hint{color:var(--muted);font-size:.875rem}
 input:not([type=checkbox]){background:var(--surface);color:var(--ink)}
+
+.equipment-group { border-block-start: 1px solid var(--line); padding-block: .45rem; }
+.equipment-group + .equipment-group { margin-top: .15rem; }
+.equipment-group > summary { font-weight: 600; cursor: pointer; }
+.equipment-group > input[type="search"] { margin-block: .5rem; }
+.equipment-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .35rem; }
+.equipment-option { padding: .3rem .5rem; min-width: 0; }
+.equipment-option label { display: flex; align-items: baseline; overflow-wrap: anywhere; }
+.equipment-option details { margin: .25rem 0 0 1.25rem; }

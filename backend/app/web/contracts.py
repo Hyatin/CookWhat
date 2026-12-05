@@ -28,6 +28,12 @@ class Item(BaseModel):
     name: str
 
 
+class EquipmentChoice(Item):
+    category: str
+    parent: str | None = None
+    legacy_only: bool = False
+
+
 class Search(BaseModel):
     status: Literal["exact", "ambiguous", "suggestions", "unknown"]
     items: list[Item]
@@ -57,6 +63,7 @@ class Card(BaseModel):
     dish_id: str
     name: str
     recipe_id: int
+    cuisine: str | None = None
     difficulty: str | None
     total_minutes: int | None
     seasoning_count: int
@@ -76,6 +83,7 @@ class Component(Item):
     quantity: float | None
     unit: str | None
     quantity_text: str | None
+    notes: str | None = None
 
 
 class Source(BaseModel):
@@ -97,12 +105,14 @@ class Detail(BaseModel):
     variant: str
     servings: int | None
     requested_servings: int | None = None
+    cuisine: str | None = None
     difficulty: str | None
     prep_minutes: int | None
     cook_minutes: int | None
     total_minutes: int | None
     ingredients: list[Component]
     steps: list[str]
+    step_tips: list[str | None] = []
     equipment: list[Tool]
     source: Source
 

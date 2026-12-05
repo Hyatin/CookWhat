@@ -142,7 +142,7 @@ function renderStaples() {
   for (const id of ids) {
     const row = document.createElement('div');
     row.className = 'session-staple';
-    const name = kitchenLabels.get(id) || id;
+    const name = kitchenLabels.get(id) || tr('旧食材', 'Legacy ingredient');
     paragraph(name, row, 'span');
     const control = button(excluded.has(id) ? tr('恢复','Restore') : tr('本次排除','Exclude for this session'), () => {
       if (excluded.has(id)) excluded.delete(id);
@@ -200,7 +200,7 @@ function buildKitchenPicker(group, title) {
       if (input.value.trim() !== value) return;
       if (confirm && result.status === 'exact') return pick(result.items[0]);
       for (const item of result.items) {
-        const name = result.status === 'ambiguous' ? item.name + ' · ' + item.id : item.name;
+        const name = item.name;
         suggestions.append(button(name, () => pick(item)));
       }
       if (!result.items.length) paragraph(tr('未找到食材','No ingredients found'), suggestions);
@@ -222,10 +222,10 @@ async function loadKitchenOptions() {
   kitchenLabels = new Map(options.ingredients.map(item => [item.id, item.name]));
   el('kitchen-foods').replaceChildren();
   for (const [group, title] of Object.entries(kitchenGroups)) {
-    kitchenFoods[group] = new Map(savedKitchen[group].map(id => [id, kitchenLabels.get(id) || id]));
+    kitchenFoods[group] = new Map(savedKitchen[group].map(id => [id, kitchenLabels.get(id) || tr('旧食材', 'Legacy ingredient')]));
     buildKitchenPicker(group, title);
   }
-  checks('kitchen-equipment', equipment, savedKitchen.user_equipment);
+  equipmentChecks('kitchen-equipment', equipment, savedKitchen.user_equipment);
   checks('kitchen-cuisines', options.cuisines, savedKitchen.cuisines);
   el('kitchen-profile').value = savedKitchen.seasoning_availability;
   el('kitchen-servings').value = savedKitchen.servings;

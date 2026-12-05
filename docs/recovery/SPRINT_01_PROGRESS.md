@@ -101,3 +101,50 @@
 - **SERVICE_READINESS_GATE = PASS（本地配置与运行）**。systemd 候选语法通过。8187 回环隔离运行，无 Torch 或 ONNX Runtime 映射。开机启动、自恢复及实际资源限额待安装后验收。
 - **PRODUCTION_REGRESSION_GATE = PASS（Pi 本地）**。完整离线 pytest **694 passed、12 warnings、135.77 秒**；定向 9 passed；Mainweb TypeScript 和隔离 Next.js 生产构建通过。匿名推荐同输入结果逐字节一致，每路径 30 次。Phase D 直连 p50/p95 **116.45/188.77 ms**，Phase E 直连 **116.52/212.62 ms**，经本地 Next 代理 **148.03/226.73 ms**。
 - **DEPLOYMENT_READY_GATE = BLOCKED**。等待目标 Supabase 权限证据与真实 HTTPS 验收。候选服务、数据路径、环境变量、启动、切换及回滚顺序见 [Phase E 交接](PHASE_E_DEPLOYMENT.md)。
+
+### Phase E · 真实 Supabase 只读取证
+
+- CookWhat `a92ac2a` 与 Mainweb `480e451`。生产 Mainweb 构建和候选发布配置对应项目 `afzallwkbdoqzadkewdz`。真实 Auth settings 为 `disable_signup=true`。Mainweb 当前开关未设置，候选默认关闭，计划保持 `SITE_AUTH_ALLOW_SIGNUP=0`。
+- **PRODUCTION_SUPABASE_INVENTORY_GATE = BLOCKED**。未找到受授权 PostgreSQL 连接；原库存脚本已核实仅只读。匿名 HEAD 在所有所测类别均为零，无法据此确认 RLS 或权限。
+- **ADMIN_MAPPING_STATUS = UNVERIFIED**。生产映射、grant、函数/视图及 `auth.sessions` 待真实快照。**PUBLIC_SIGNUP_STATUS = CLOSED**（真实 Auth 配置）。
+- **REQUIRED_POLICY_CHANGES = 待核定**。生产源码的服务端签名调用面缺管理员授权，历史 SQL 给 authenticated 广泛的 Journal 图片存储访问。保持注册关闭，候选修复的实际差异等待目录证据。未执行任何变更 SQL。
+- **ROLLBACK_READINESS = PREPARED / SNAPSHOT PENDING**。已补充只读快照、Dashboard 步骤、回滚顺序及普通 JWT 直接 API 验收方案。[真实权限取证交接](PHASE_E_SUPABASE_INVENTORY.md)
+
+### Phase E · 生产权限快照对照
+
+- 已解析 Dashboard CSV 内嵌 JSON（2026-12-04 17:11 UTC）。确认生产 Journal 的 authenticated 管理策略和私有 `journal-images` 的四条对象策略允许任意登录账户操作。两张 Journal 表的 anon/authenticated ACL 过宽。生产尚无管理员映射或 `site_access()`，`auth.sessions` 三列兼容。公共注册保持关闭。
+- 已准备精确迁移、对应回滚和统一只读补查。真实 `rls_auto_enable()` 已确认 SECURITY DEFINER 与宽 EXECUTE，返回类型及触发器绑定尚待补查，同时核对 Storage bucket 策略、操作者权限及暴露 schema。未运行变更 SQL，发布仍待权限修复和验收。[生产修复操作顺序](phase-e-permissions/ORDER.md)
+
+- 最终补查确认 `rls_auto_enable()` 为受限的 `event_trigger`，由启用的 `ensure_rls` 在建表 DDL 后调用。Journal entries 实际为零，Storage 对象计数为零但需从 Dashboard 核实可见性。已收到一个有效格式的本地管理员 UUID 候选，未写入映射。
+- **正式切换待授权**。Exposed schemas 需从 Dashboard 核实，postgres 的 Storage owner USAGE 为 false，实际策略 DDL 支持需经授权探针确认。旧服务端签名入口必须先隔离。默认回滚保留收紧后的权限。[最终维护窗口顺序](phase-e-permissions/ORDER.md)
+
+### Phase E · 正式切换执行准备
+
+- 用户确认生产 Exposed schemas 仅 public/graphql_public，目标桶为空，Storage ALTER POLICY 事务探针成功，管理员归属已核实，公共注册继续关闭。按已核实快照生成了带原子预检的私有最终 SQL，未执行。
+- Mainweb `480e451` 已用真实 Supabase 项目配置独立构建，原线上构建与 unit 已保全。CookWhat `a92ac2a` 与实际 Next 候选已在 8187/8186 回环确认代理 health、注册关闭、匿名推荐、私有接口 401 和视觉 404。回环烟测已停，使用的是临时数据库。
+- **SERVICE_READINESS_GATE = 回环候选 PASS，生产安装 BLOCKED**。主机当前账号执行安装与维护需要交互式 sudo。已准备主机安装、维护隔离和切换命令。真实 Supabase 没有受授权的直接数据库连接，正式事务由 Dashboard 执行。生产权限、管理员、普通用户直连、备份、重启及公网业务仍待验收。未创建测试数据，线上未切换。**DEPLOYMENT_READY_GATE = BLOCKED**。
+
+- 维护首次执行在 `8186/cook/api/v1/health` 预检停止。8187 同样返回 500。已从生产 unit 日志与同 venv ASGI 探针确认 FastAPI 0.165.1 与安装的 OpenTelemetry API 1.46.0 日志调用签名不兼容。单独指定内置 NoOp 日志提供器后探针 200。已准备仅修复 CookWhat 候选的 systemd 环境并复验后进入维护的主机脚本，无须重建或安装依赖。
+- 现场核对旧 Mainweb 仍监听 `*:8000`，未出现维护 drop-in。cloudflared 为 token 管理的 Tunnel，未发现独立 80/443 反向代理监听。旧公网仍为主页 200、`/cook/` 308。正式 SQL 必须等维护脚本确认公网 503 与 8000 仅回环后再在 Dashboard 执行。生产门禁仍 BLOCKED。
+
+- 公网已进入维护，8000 仅回环（用户实测）。首轮正式 SQL 在 DDL 前的 ACL 预检抛出 P0001，事务无法提交。最新 Dashboard 导出与冻结基线逐字段比对，唯一变化为 Storage 的 buckets、objects 上 anon/authenticated 四项 ACL 从 `arwdDxtm` 收窄至 `arwd`。所有者、RLS/FORCE、grantor、其余 ACL 及 Journal ACL 均一致。新私有迁移保留全部预检，使用双向 JSON 集合比较并采用已核实的更窄权限。反向脚本继续保留现行 Storage ACL，无权恢复旧宽 grants。正式迁移及验收仍待 Dashboard 执行。
+
+### Phase E · 公网切换与验收
+
+- 用户确认生产 Supabase v2 已提交，六项只读核验为 true。维护状态及候选健康复核后，切换 Mainweb `480e451` 与 CookWhat `a92ac2a`。公网主页及健康为 200，`/cook/` 308 至 `/cook`，视觉 API 404。8000、8187 和保留的 8087 都只监听回环。旧构建的 7 个服务端动作引用均不在候选的清单中。公共注册保持关闭。
+- **DIRECT_API_RLS_GATE = PASS（生产普通用户）**。真实普通 JWT 与公开 API key 经正样本对照验证公开、非公开链接、私有和草稿读取，普通用户 PATCH/DELETE 不生效，未获授权的图片元数据和对象读取、签名、更新被拒绝。公网公开与非公开详情和签名图片可用，私有/草稿返回 404。
+- **PROXY_SECURITY_GATE、SERVICE_READINESS_GATE、BACKUP_RESTORE_GATE = PASS（生产覆盖项）**。公网 HTTPS 核对 Cookie、Origin、CSRF、未登录与普通用户管理员拒绝。Chromium 390px/1280px 验证推荐、普通账号、语言、深浅色、设置及收藏。CookWhat 重启后界面读取原有设置和收藏。实际备份恢复到隔离文件并读取同一测试数据。主机服务 active，无 failed unit，定时器 enabled/active，清理后备份成功。快速在主题写入期间点退出曾出现过期提示，等待主题保存完成后退出通过。
+- 清理完成。仅删除本轮临时普通账号、4 篇测试文章、2 张图片及关联记录、CookWhat 用户数据，复查 Supabase 对象与记录已不存在，刷新清理后备份。
+- **DEPLOYMENT_READY_GATE = PENDING**。候选已恢复公网服务，真实已授权管理员的正向登录/管理和与普通用户的双账户隔离尚待操作者回报。未使用管理员凭据或模拟管理员。 [生产部署记录](PHASE_E_DEPLOYMENT.md)
+
+### CookWhat 1.0.1 · 双语与厨具修复
+
+- 本地版本化候选保留 302 个 active RecipeVariant ID，103 个旧厨具 ID 均有映射。新增六组厨房设置，推荐仍检查独立规格和数量。无生产变更。
+- 某些离线初稿错译食材、时长和烹饪操作。候选只写入可核对译文及规则可转换的数量。英文尚缺 271 个 active Dish、280 个 active RecipeVariant 名称、354 种食材和 2618 条制作步骤，发布阻塞。
+- Chromium 390px/1280px 本地流程通过，定向 11 项和完整回归 696 项通过。厨具规范化、旧用户设置兼容和推荐回归通过。UI 静态扫描及主要浏览器流程通过，菜谱覆盖与本体覆盖未过。 [覆盖报告和增量部署准备](COOKWHAT_1_0_1.md)
+
+- **1.0.1 RC2 翻译断点**。Codex 直接翻译并保存前 22 个 active 变体，续做从 ID 23 开始。食材名称 450/450、菜名 22/291、变体名 24/302、制作步骤 146/2641、原文数量 1223/1698、步骤提示 2/2、备注 19/19。源文哈希、数字和菜谱结构检查通过。仍缺英文内容，完整 API、回归、浏览器及部署验收待译文完成。 [RC2 断点和重建命令](COOKWHAT_1_0_1.md#rc2-翻译断点)
+
+## 1.0.1 本地交付门禁
+
+全量中英文目录、稳定菜谱 ID、旧厨具 ID、回归以及 Chromium 桌面和移动端验收已通过。正式切换和公网验收待执行。 [1.0.1 验收记录](COOKWHAT_1_0_1.md)

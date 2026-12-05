@@ -1,0 +1,355 @@
+{"section": "ingredients", "id": "all_purpose_flour", "source_sha256": "8e30aa3ab7fa7d3d4c55845009e33eb4043895dd4642592db60f866ec5f76ce8", "en": "All-purpose flour", "review": "codex_semantic"}
+{"section": "ingredients", "id": "american_ginseng", "source_sha256": "6ba133941d4ce265397d605c1110c68e386bf6c6cf48d17862980b4ec4f8b8ab", "en": "American ginseng", "review": "codex_semantic"}
+{"section": "ingredients", "id": "angelica", "source_sha256": "c274c260deeb4cbedaad6e359aaa936330527ae5a560dc02074aba59ad565325", "en": "Dahurian angelica root", "review": "codex_semantic"}
+{"section": "ingredients", "id": "bacon", "source_sha256": "06930b2fa5f101d8629ff917155888cb2c7419409792be7a419dbe4a137299dc", "en": "Bacon", "review": "codex_semantic"}
+{"section": "ingredients", "id": "baking_powder", "source_sha256": "ee0ae02bf7086a70bf671836d749fa47901bc60de89db41ca0d346f879f8ecec", "en": "Baking powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "baking_soda", "source_sha256": "1f7f09941721c385622aa1bbf1f42b9fda6854ddf1947c9ee73c7aa978d3e383", "en": "Baking soda", "review": "codex_semantic"}
+{"section": "ingredients", "id": "bean_sprout", "source_sha256": "468ebeb79e77a3f0b6fc7550d874985927195698f0b5e6ea368e1162283cb5c6", "en": "Bean sprouts", "review": "codex_semantic"}
+{"section": "ingredients", "id": "bird_eye_chili", "source_sha256": "904d89c897ab5eed5e1e1d29fbd32b78055833dc09e58ce28022f8568a6dfa8d", "en": "Bird's-eye chili", "review": "codex_semantic"}
+{"section": "ingredients", "id": "bitter_gourd", "source_sha256": "e45e538515ff56d698aa6bfe526076dd10d2fe54796df5d68b22af3cd7b9393f", "en": "Bitter melon", "review": "codex_semantic"}
+{"section": "ingredients", "id": "black_tea", "source_sha256": "252a9a8f569801e870ae3abcd55bcd3d72b275ca956b7107517f5388ed671668", "en": "Black tea", "review": "codex_semantic"}
+{"section": "ingredients", "id": "black_vinegar", "source_sha256": "ae625355eb60d4d76593fb5a80c6cfbec72142f4f1ef1a480a992ec94612dcbb", "en": "Chinese black vinegar", "review": "codex_semantic"}
+{"section": "ingredients", "id": "bowl", "source_sha256": "41bb76350c7ec2d811b5644079090545ace0e0410385265d5009a3398196692e", "en": "Bowl", "review": "codex_semantic"}
+{"section": "ingredients", "id": "bread_crumb", "source_sha256": "9222a92146d30fcae2416f40282e561de6646260812f53298f2edca2a955ccc5", "en": "Breadcrumbs", "review": "codex_semantic"}
+{"section": "ingredients", "id": "cardamom", "source_sha256": "3e8ef1fb9296cc515d1a7a4f5aa64373566d42643527ebc42c6431d294bfb6ae", "en": "Cardamom", "review": "codex_semantic"}
+{"section": "ingredients", "id": "cashew", "source_sha256": "29ffcbc62ecbe3ec76d882e03a2ac8cb23954e5fda9d130d9a35b9723d246abb", "en": "Cashews", "review": "codex_semantic"}
+{"section": "ingredients", "id": "cauliflower", "source_sha256": "aca879d2c81b3aaeffa3c266272c45c2f8f14f438bd5cacd1f381b0fc42db053", "en": "Cauliflower", "review": "codex_semantic"}
+{"section": "ingredients", "id": "century_egg", "source_sha256": "8100d441c862673a8c859cf550a14d9a7ed8e291580e0dfe096f701e2d684fac", "en": "Century egg", "review": "codex_semantic"}
+{"section": "ingredients", "id": "chia_seed", "source_sha256": "bfb80c738b56cc1c76dfe948b986ecab6c2368da39444e1192b35295c485a814", "en": "Chia seeds", "review": "codex_semantic"}
+{"section": "ingredients", "id": "chicken_feet", "source_sha256": "26b5c2ec669a7e126a225a0ffae1b33a8d86251eb9c6d6dd780f187a521f0e0a", "en": "Chicken feet", "review": "codex_semantic"}
+{"section": "ingredients", "id": "chicken_thigh", "source_sha256": "0e0fff3a53ddb78cdbdb0372bf6df1bcbfaaff375783f26b4ce92c5732ca101e", "en": "Chicken thigh meat", "review": "codex_semantic"}
+{"section": "ingredients", "id": "chili_crisp", "source_sha256": "faec61698665f78a151b85a0ec75710bca0d00e332af1b15ccc3b770ccc59c44", "en": "Chili crisp", "review": "codex_semantic"}
+{"section": "ingredients", "id": "chili_oil", "source_sha256": "c580d41a6a859cea90b8494bfc31dc40af4aac5cfccc573614599f0705332f71", "en": "Chili oil", "review": "codex_semantic"}
+{"section": "ingredients", "id": "chili_powder", "source_sha256": "be396e27697b887878ecaa9c4d25c9f3eb012c879bed3dd811ee9255740c1b19", "en": "Chili powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "chives", "source_sha256": "42a2a51c9c8280598b8727056bfdffeb9502d19db2810a6b460455b280f64cde", "en": "Garlic chives", "review": "codex_semantic"}
+{"section": "ingredients", "id": "cilantro", "source_sha256": "9d1e11e8cba926ec6f179e27f83d6ec4ce1f78af453a8894461d04143bad5797", "en": "Cilantro", "review": "codex_semantic"}
+{"section": "ingredients", "id": "clove", "source_sha256": "73c484b4ebc7fb1c5ddfa33ff2d2b9578e6fe8d4977ac9b49b6b9b75e56a89a1", "en": "Cloves", "review": "codex_semantic"}
+{"section": "ingredients", "id": "cocoa_powder", "source_sha256": "ee6102b7d96da3e6b23204e71910be2ac60999ddb7ecfd28ed70b56636142e77", "en": "Cocoa powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "coconut_milk", "source_sha256": "d7741fb66511732920e6f79f8a0cb57fe59045f2ca1c987c6de6b7a184ad4bee", "en": "Coconut milk", "review": "codex_semantic"}
+{"section": "ingredients", "id": "corn", "source_sha256": "dfa4670a83c67131626d754c860231e8d57cc594558b33af871e7e0f81d3edea", "en": "Corn", "review": "codex_semantic"}
+{"section": "ingredients", "id": "crab", "source_sha256": "3efc0d87f78ee2635073c6038d073c6b6765bd7c4a4fda563cdc5d141972572c", "en": "Crab", "review": "codex_semantic"}
+{"section": "ingredients", "id": "crawfish", "source_sha256": "3ee69fe9792817d006fb83f5d89523c0f6af99905396a9c3b13abf94df7d6fc1", "en": "Crayfish", "review": "codex_semantic"}
+{"section": "ingredients", "id": "dendrobium", "source_sha256": "18a578fb6c3c494032ddb0e252c1bc49cb013c5f66d66d5e79676e0875fcf18d", "en": "Dendrobium", "review": "codex_semantic"}
+{"section": "ingredients", "id": "dried_mushroom", "source_sha256": "b93dc311784937a63dc865e85594af31801b0519cb8991df0b9c2318565ef8fb", "en": "Dried mushrooms", "review": "codex_semantic"}
+{"section": "ingredients", "id": "dried_shrimp", "source_sha256": "7380b445c20b029347869f39ec264b74cbc71554c1cd4e8252d7d53e3d3353b8", "en": "Dried shrimp", "review": "codex_semantic"}
+{"section": "ingredients", "id": "dried_tangerine", "source_sha256": "36e177145c0eeebafb80308c036bcb55eefc7844420af9aee7c17322afa492a0", "en": "Dried mandarin peel", "review": "codex_semantic"}
+{"section": "ingredients", "id": "duck", "source_sha256": "5dd8f72742349ce7f19d6a0262106aae0b45414dce586c90782ed8c5e6cb72e8", "en": "Duck meat", "review": "codex_semantic"}
+{"section": "ingredients", "id": "eel", "source_sha256": "1d3286290cbf48bce494528504833e6d4ef23086001b30172f68539e93faf6fc", "en": "Eel", "review": "codex_semantic"}
+{"section": "ingredients", "id": "eggplant", "source_sha256": "8ac7c1f48e3134b0a57c06c58c09776d962960f617504edaaca52ff6ed1c90fc", "en": "Eggplant", "review": "codex_semantic"}
+{"section": "ingredients", "id": "enoki", "source_sha256": "af4bcb71c8d355840937e28c1cdd2970ad59055d93e9e7b99e22751961e08cd4", "en": "Enoki mushrooms", "review": "codex_semantic"}
+{"section": "ingredients", "id": "fennel", "source_sha256": "d7582290390333afe7fdaf5826dc387f520c31cfa99dacef02ee38f7f4d4aa3c", "en": "Fennel", "review": "codex_semantic"}
+{"section": "ingredients", "id": "fermented_bean_paste", "source_sha256": "b08e95648af5a919063ed1b382ccbc9a911f0052c84e9a9b2ed7eeae96f441ba", "en": "Doubanjiang fermented bean paste", "review": "codex_semantic"}
+{"section": "ingredients", "id": "fermented_black_bean", "source_sha256": "9322fd0aa9a4f884e571f72ee5bd9916ec77c654b63bd9d39784d1dd9389098d", "en": "Fermented black beans", "review": "codex_semantic"}
+{"section": "ingredients", "id": "fish", "source_sha256": "ac3069de682490aca2ec37da510a284281ac3f741456b22ef5432f3e988c3083", "en": "Fish", "review": "codex_semantic"}
+{"section": "ingredients", "id": "five_spice", "source_sha256": "4d54e48615705101b501937fe054676a56b238bb124a9f7f2ce4c3193e5c811a", "en": "Chinese five-spice powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "fried_rice", "source_sha256": "a3fb9bc3abb90f1f96a2c0c8a941d129b90862247cdad317f12443ee890aae83", "en": "Fried rice", "review": "codex_semantic"}
+{"section": "ingredients", "id": "garam_masala", "source_sha256": "ea69890d06e480fbdd3de8ed8ad4787f8a67927b387e311d7b80a1eaf5cf7707", "en": "Garam masala", "review": "codex_semantic"}
+{"section": "ingredients", "id": "garlic_scape", "source_sha256": "255f015c67346ad6f01c50727cf201f6e1b5433c540132afc6d999f919a72baf", "en": "Garlic scapes", "review": "codex_semantic"}
+{"section": "ingredients", "id": "gin", "source_sha256": "d6f0b590311238f0889794b933b895a421159e88effb4c6574abfd2bb23e50af", "en": "Gin", "review": "codex_semantic"}
+{"section": "ingredients", "id": "glutinous_flour", "source_sha256": "7671a4dec96517da74c0d38e9374036352bfa2bd2f760cf25222aae38fba6819", "en": "Glutinous rice flour", "review": "codex_semantic"}
+{"section": "ingredients", "id": "glutinous_rice", "source_sha256": "be5e4cd867092013fc1104f4c2987768f28b114395da64547e557a1504903179", "en": "Glutinous rice", "review": "codex_semantic"}
+{"section": "ingredients", "id": "grapefruit", "source_sha256": "bfe102d0b122245f4406e2986840bbbe180107347cd7a67925bb3cf9a8a75b94", "en": "Grapefruit", "review": "codex_semantic"}
+{"section": "ingredients", "id": "ham", "source_sha256": "b399c827c559aeebcd8f715a6eda22caba29da8005f205be0150d8de036f62e9", "en": "Ham", "review": "codex_semantic"}
+{"section": "ingredients", "id": "honey", "source_sha256": "7b026c56a42424b633cc40b6283f0d70ff083ce5d2507a64ce1f485c7f2c4ed1", "en": "Honey", "review": "codex_semantic"}
+{"section": "ingredients", "id": "hotpot_base", "source_sha256": "d2186bbe63bff9c15a88c06e38198d1ee2a34a924c2a4c864c360387e270605b", "en": "Hot pot soup base", "review": "codex_semantic"}
+{"section": "ingredients", "id": "ice", "source_sha256": "10fa48e819f739084ee1336b6bd8a43845786cfc829ebcc389789da0aa700efe", "en": "Ice cubes", "review": "codex_semantic"}
+{"section": "ingredients", "id": "job_tears", "source_sha256": "ae7526f8f0f91be84123e831505e895cd377078c9c4ac7b571ad84e2a5ec703f", "en": "Job's tears", "review": "codex_semantic"}
+{"section": "ingredients", "id": "lamb", "source_sha256": "e2fd6979c0a125f8e46a94fedd12d9cea1523b555f915c53497d765262f70872", "en": "Lamb", "review": "codex_semantic"}
+{"section": "ingredients", "id": "lemon", "source_sha256": "2e2eadd9e41c4e05d19cd948fc349eab6f86200635c2cbf2a17c94d44e0e143b", "en": "Lemon", "review": "codex_semantic"}
+{"section": "ingredients", "id": "lettuce", "source_sha256": "9a5267bf4b3a8a82e53017a47dbb16bcb05818e074f56c9b0a5714f84684490b", "en": "Lettuce", "review": "codex_semantic"}
+{"section": "ingredients", "id": "longan", "source_sha256": "4ac0b6e8ac0a9149816d4c2a67bc3358d936e0e5bd697319c4806502a7af824c", "en": "Longan", "review": "codex_semantic"}
+{"section": "ingredients", "id": "lotus_root", "source_sha256": "74a93f5f0f9518d33dcfe8613b5e162a38fd90ae5d99f3926333fd12df283cf6", "en": "Lotus root", "review": "codex_semantic"}
+{"section": "ingredients", "id": "lotus_seed", "source_sha256": "f7d6f172cb4a8d1a8f7513ee94c7b6bbf1cf5c8c643182ebbb1b9ab472704e9b", "en": "Lotus seeds", "review": "codex_semantic"}
+{"section": "ingredients", "id": "mandarin_fish", "source_sha256": "2567362ab6d6825c07a5655224755634bf6f502f7ea8179013bdb25deb212cad", "en": "Mandarin fish", "review": "codex_semantic"}
+{"section": "ingredients", "id": "mango", "source_sha256": "b8246e4fd8938af74519bafeeb62c630db3619f9cf923fa1d7f478927c0c0a98", "en": "Mango", "review": "codex_semantic"}
+{"section": "ingredients", "id": "mayonnaise", "source_sha256": "6c413576f577a4f09690e8716b6517e85f8a676d21c49336dab631c580021e31", "en": "Mayonnaise", "review": "codex_semantic"}
+{"section": "ingredients", "id": "meat", "source_sha256": "cd6afb54664e703d8c8c5a43af7adfa0239b1df3e88db7fd9c0106e6945a76ed", "en": "Meat", "review": "codex_semantic"}
+{"section": "ingredients", "id": "millet", "source_sha256": "522d3edeb64a7ca45f5ea6757140aa4e8d95ab73179fe7d290c347e4662ecb74", "en": "Millet", "review": "codex_semantic"}
+{"section": "ingredients", "id": "mung_bean", "source_sha256": "0a20942cfb4ce796ae3afd3f38f6eca04763d9b176a2881271d3e68770932870", "en": "Mung beans", "review": "codex_semantic"}
+{"section": "ingredients", "id": "nfc 橙汁", "source_sha256": "dfb02aff5036084d87e7f930599efd09e14f40e6e1e2bd62d3e7946eead5da42", "en": "Not-from-concentrate orange juice", "review": "codex_semantic"}
+{"section": "ingredients", "id": "oat", "source_sha256": "f45d561296963c4abb18067cbe0d5950bde38cd530a540def3b3fc601471ea93", "en": "Oats", "review": "codex_semantic"}
+{"section": "ingredients", "id": "ophiopogon", "source_sha256": "ac5ca1d6df4358286d916de1b1f2613ea7a53dc5e7cb679c3e75175b35c1a2ea", "en": "Ophiopogon root", "review": "codex_semantic"}
+{"section": "ingredients", "id": "oyster", "source_sha256": "0fc2bf0eddb73cad20f2d5c61d98a90a782063fafd89d1ab6a24b9c20ef34846", "en": "Oysters", "review": "codex_semantic"}
+{"section": "ingredients", "id": "parsley", "source_sha256": "787b9e7193e64fcc2e69a389440b9e1abaa6f2a0f8919425d751e38ca94a3f8a", "en": "Parsley", "review": "codex_semantic"}
+{"section": "ingredients", "id": "pasta", "source_sha256": "feac78dd0a0cae20f417628185dba0e8befed5700e8575002c7204002d481ac9", "en": "Pasta", "review": "codex_semantic"}
+{"section": "ingredients", "id": "pepper_flake", "source_sha256": "51d9f6b7bfaeec19f12bf00b0e129d81a2cef213bd40be25b82e53f7063ad85c", "en": "Crushed chili flakes", "review": "codex_semantic"}
+{"section": "ingredients", "id": "pepper_oil", "source_sha256": "05faa0be688b294f46c409cab4f955cf08d54aaf2dbc759422c961e8fe2445bc", "en": "Sichuan pepper oil", "review": "codex_semantic"}
+{"section": "ingredients", "id": "pickled_cabbage", "source_sha256": "0289200c7e5e622693db4f3a7d2270554fab9b93543c28779c7bba601a3d32f9", "en": "Sour pickled cabbage", "review": "codex_semantic"}
+{"section": "ingredients", "id": "pickled_chili", "source_sha256": "8ed29946b4e48989c0bc3f27c544aabf6fa1faac54cab4ee627e598b79691ec1", "en": "Pickled chilies", "review": "codex_semantic"}
+{"section": "ingredients", "id": "pig_trotter", "source_sha256": "1a9d5484225b41b63ad535d9adb4cf624fa6a6506db3cb06977bab704b9dc830", "en": "Pork trotters", "review": "codex_semantic"}
+{"section": "ingredients", "id": "pigeon", "source_sha256": "663bd348eb0694f71690401e4ff058b5c834fd78ddcee8e3608e58a27c03f0d9", "en": "Pigeon meat", "review": "codex_semantic"}
+{"section": "ingredients", "id": "plate", "source_sha256": "301ff66e9a58fb24e7e24c5ca9515056bd390bc6be2457aedb68d5f23d1ec1c0", "en": "Dinner plate", "review": "codex_semantic"}
+{"section": "ingredients", "id": "polygonatum", "source_sha256": "e6be25002f5052a30019beb5212298724bbf3427c412d9d05280ec4c35a1d822", "en": "Solomon's seal rhizome", "review": "codex_semantic"}
+{"section": "ingredients", "id": "pork_loin", "source_sha256": "53fc41baa1352eab9ce1ce346da20f3958a788e37aedb5ef2ffe4185ae508784", "en": "Pork tenderloin", "review": "codex_semantic"}
+{"section": "ingredients", "id": "pot", "source_sha256": "fe4a9e1f00d5995330e16990e943e8e635194af74f00ff61a44530767bc79715", "en": "Cooking pot", "review": "codex_semantic"}
+{"section": "ingredients", "id": "pumpkin", "source_sha256": "85bc0873e2450c0bc4ab3a962322c727d02c4c8f27d9695675b504ea32757620", "en": "Pumpkin", "review": "codex_semantic"}
+{"section": "ingredients", "id": "rabbit", "source_sha256": "560299c45a86544bf4011aafb6343b848c92cf74d75a826df827111f79a45bbe", "en": "Rabbit meat", "review": "codex_semantic"}
+{"section": "ingredients", "id": "raisin", "source_sha256": "b597151f9e9cb7ee3887b984f546ed93713c37b65514e75ac0c60e104328655a", "en": "Raisins", "review": "codex_semantic"}
+{"section": "ingredients", "id": "razor_clam", "source_sha256": "27229beefc6700f833ea76ce3011d6409ad1c7aaa5a331723906e80dc204884e", "en": "Razor clams", "review": "codex_semantic"}
+{"section": "ingredients", "id": "red_bean", "source_sha256": "e9e73aa2dd8c70bc2f20a4d30eb69e61d7a112d7cb34ac74dec1ac9aa9400056", "en": "Red adzuki beans", "review": "codex_semantic"}
+{"section": "ingredients", "id": "red_pepper", "source_sha256": "df20c6fe0c8700f106285e33f3af24ab69501aeffe97cea5ce823d2f83cc84ca", "en": "Red pepper", "review": "codex_semantic"}
+{"section": "ingredients", "id": "rice_noodle", "source_sha256": "4a9fd6fedd322c3ba5ea224975b0fc864b28183604ae49d507f64186f22b0d19", "en": "Rice noodles", "review": "codex_semantic"}
+{"section": "ingredients", "id": "rock_sugar", "source_sha256": "80445df157f1e9be42d019a229db876a7a5cebe1fcce7e144c4563b8a1c2aca0", "en": "Rock sugar", "review": "codex_semantic"}
+{"section": "ingredients", "id": "rum", "source_sha256": "67b74e6731437e2bd43e652bb64b6dc9e6bd185eea84f056417e163bfe3b11af", "en": "Rum", "review": "codex_semantic"}
+{"section": "ingredients", "id": "sausage", "source_sha256": "8fa7820b4c6672108e8ebcce35779d0eac34fd414a543356deb15111367e6387", "en": "Sausage", "review": "codex_semantic"}
+{"section": "ingredients", "id": "sesame", "source_sha256": "e0df14af49c71df3b3a8359a9bc1a284558db8ea09bafc9ce8efdfe96f0901b2", "en": "Sesame seeds", "review": "codex_semantic"}
+{"section": "ingredients", "id": "shiitake", "source_sha256": "2d7fe74d093b5907ce0af9e6a3592ddc04e56234f269af9b1bdae384ede83578", "en": "Shiitake mushrooms", "review": "codex_semantic"}
+{"section": "ingredients", "id": "shrimp", "source_sha256": "86902fa0e945aac81dbc77d650c7fbbafff3ef0ba850751763a1b4c4bf83fdb7", "en": "Shrimp", "review": "codex_semantic"}
+{"section": "ingredients", "id": "silken_tofu", "source_sha256": "92ae187c1daf69fd855dbdae1626db7ad815b4a486d2e4d98b03d4cdf0d46a7c", "en": "Silken tofu", "review": "codex_semantic"}
+{"section": "ingredients", "id": "soda_water", "source_sha256": "f803c41be23b814e483a6f01222d4c6f6b6864d863a79c1ea30a7d6e85cf0e40", "en": "Soda water", "review": "codex_semantic"}
+{"section": "ingredients", "id": "spinach", "source_sha256": "2babb323b7140a333c3ea118812e0956d3e8e36f5b2b5d9b31cec408f2e40b27", "en": "Spinach", "review": "codex_semantic"}
+{"section": "ingredients", "id": "steamed_fish_soy", "source_sha256": "e51497bc16f2fa1e7dc649f2e7cbc702288d5f2a912ad5ff62b9182fa4d0e55c", "en": "Seasoned soy sauce for steamed fish", "review": "codex_semantic"}
+{"section": "ingredients", "id": "strawberry", "source_sha256": "c76f6a79f6dbcf632fa5db9ee437d81bf3a30ef827cb5059e2cd75e733bf6ccf", "en": "Strawberries", "review": "codex_semantic"}
+{"section": "ingredients", "id": "tahini", "source_sha256": "be783e4dc068e18aef8fff7397a2009958fb70a1f716a2a71e59ff09159e563b", "en": "Sesame paste", "review": "codex_semantic"}
+{"section": "ingredients", "id": "taro", "source_sha256": "a25211ce5c8122489e6ee3cdf90717b645bb90cc947d4ea96686bd10a6faa568", "en": "Taro", "review": "codex_semantic"}
+{"section": "ingredients", "id": "tofu_sheet", "source_sha256": "360f65675273434e4c908eea8a004b628f32773dbc2fa91293c257e0bdfbc3da", "en": "Tofu sheets", "review": "codex_semantic"}
+{"section": "ingredients", "id": "turmeric", "source_sha256": "013b2f8c5b8b12946c37d47ed1aaf53b90726fad757b73c90c2ef24f8c402386", "en": "Turmeric", "review": "codex_semantic"}
+{"section": "ingredients", "id": "vanilla_extract", "source_sha256": "f19188ec1755fb05385a763f7d910073ae786d0f2813088906564c8d2d2c2c7e", "en": "Vanilla extract", "review": "codex_semantic"}
+{"section": "ingredients", "id": "vegetable", "source_sha256": "eb8380a9846591aff573ed3927f70424b8943e9c293bd6b67fe3f259134154ab", "en": "Vegetables", "review": "codex_semantic"}
+{"section": "ingredients", "id": "wasabi", "source_sha256": "dc495a09e9be47cbc492a823904e14d4dba71ce13283f7e1186b34ba98c8df8b", "en": "Wasabi paste", "review": "codex_semantic"}
+{"section": "ingredients", "id": "water_spinach", "source_sha256": "a6f353d104357ee487037f95030b8a619e35e084071b1fcc2de7800e3f25b2d8", "en": "Water spinach", "review": "codex_semantic"}
+{"section": "ingredients", "id": "white_pepper", "source_sha256": "19d6d44f34693432c46b19286cae8a8ce1d6fb087bbc282d5ca242f79b6c8134", "en": "White pepper", "review": "codex_semantic"}
+{"section": "ingredients", "id": "white_radish", "source_sha256": "e343a434416e33699bc73affa7d27ce8378287fd4b58f946523c3ad5c2f62ddb", "en": "Daikon radish", "review": "codex_semantic"}
+{"section": "ingredients", "id": "wild_chili", "source_sha256": "1aa678b2be15adfb43090cd4052c1278e0a16a91f8223204df8501da0ed84f7d", "en": "Wild mountain chili", "review": "codex_semantic"}
+{"section": "ingredients", "id": "wine", "source_sha256": "05f2ca8d331ee7817cb5d619f4d55572bbb321c2c777e454be6891494bc95794", "en": "Grape wine", "review": "codex_semantic"}
+{"section": "ingredients", "id": "winter_melon", "source_sha256": "4404ea8981d2fc026f0968e2adfb669bf67ddd2da3a03e6796a6f6548790e8a3", "en": "Winter melon", "review": "codex_semantic"}
+{"section": "ingredients", "id": "wolfberry", "source_sha256": "28ae6634555cc22ce32e8c140d6a667b28c839e696824155c0e76a489e36ce4b", "en": "Goji berries", "review": "codex_semantic"}
+{"section": "ingredients", "id": "yam", "source_sha256": "714304a5fe9d6555d5696b96a8bd4527872c88d7c09710376357a24febc95eae", "en": "Chinese yam", "review": "codex_semantic"}
+{"section": "ingredients", "id": "yogurt", "source_sha256": "9af9bd8ab9c684ed365e438b6e2ef7e44d80a9e061e43543a8377d7b6cfff760", "en": "Yogurt", "review": "codex_semantic"}
+{"section": "ingredients", "id": "zucchini", "source_sha256": "e9666eb42587baa223d23a5d19507f54397eb558c8be65163e6c088601437650", "en": "Zucchini", "review": "codex_semantic"}
+{"section": "ingredients", "id": "中筋面粉", "source_sha256": "8e30aa3ab7fa7d3d4c55845009e33eb4043895dd4642592db60f866ec5f76ce8", "en": "Medium-gluten wheat flour", "review": "codex_semantic"}
+{"section": "ingredients", "id": "乌枣", "source_sha256": "6e2d29ed28124f54b4ae18e266e90ce3376fb1e3f17f092d5008f31d6c5f7110", "en": "Dried black jujubes", "review": "codex_semantic"}
+{"section": "ingredients", "id": "乌梅", "source_sha256": "075c1967487855379b6e2da2bafad60305fba6e4ed26a3646c2f4687f8e67317", "en": "Smoked sour plums", "review": "codex_semantic"}
+{"section": "ingredients", "id": "五花肉条", "source_sha256": "fa2a0476cd9900e34f2d03b3d5f9368448000572cf7f6fdcb8a2f008022bf0af", "en": "Pork belly strips", "review": "codex_semantic"}
+{"section": "ingredients", "id": "五花肉薄片", "source_sha256": "648475e8bcf99e704ed8847654a957e9064b04a996049ce5f9594b863a4b47e5", "en": "Thinly sliced pork belly", "review": "codex_semantic"}
+{"section": "ingredients", "id": "伏特加", "source_sha256": "936b913dcb1f27dbee46a97574310aa298d979e5c981016503a536df039379e4", "en": "Vodka", "review": "codex_semantic"}
+{"section": "ingredients", "id": "低筋面粉", "source_sha256": "310604136757ec38e997cea7984ca63389ae59e283dd73c9009733aeb3dbc6f7", "en": "Cake flour", "review": "codex_semantic"}
+{"section": "ingredients", "id": "低筋面粉或普通面粉", "source_sha256": "7527952b39fc3ebf247d8ad9c48bf79495d1a85057a87ef3950093a42746fb54", "en": "Cake flour or regular flour", "review": "codex_semantic"}
+{"section": "ingredients", "id": "俄式酸黄瓜汁", "source_sha256": "350e95bd136902cc84c968e85153bace1a2c28e2c30c725c64784c96b4bc13e2", "en": "Russian-style pickle brine", "review": "codex_semantic"}
+{"section": "ingredients", "id": "保鲜膜或微波炉专用盖", "source_sha256": "935e4e85e5e4924d9ff1e74cebb0f6efc7501f12add45e78e3b1aa271d5c195f", "en": "Plastic wrap or microwave-safe lid", "review": "codex_semantic"}
+{"section": "ingredients", "id": "全脂奶粉", "source_sha256": "b7177925f2603fa882c84d7b56c2fa2cd324a541ea4e07f3360046a98a95bfc9", "en": "Whole milk powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "八角", "source_sha256": "fb82c4b4663beaa97378c9adaf54db6570a3d07a21aac7e6bb3d3ca88fa9db6a", "en": "Star anise", "review": "codex_semantic"}
+{"section": "ingredients", "id": "冰箱", "source_sha256": "f8781a5f97ced96e1bba74608c3c9566a315c613d6ba92fe6022cb79e842c4d0", "en": "Refrigerator", "review": "codex_semantic"}
+{"section": "ingredients", "id": "冰粉籽", "source_sha256": "b263adc4bef7cb6d9ec9e201d74f7d60f4d1e3e093e383da3ae27c75f74640f9", "en": "Ice jelly seeds", "review": "codex_semantic"}
+{"section": "ingredients", "id": "冷冻去皮基围虾", "source_sha256": "98ab8eacfe414d97706c3bdb205b6da60fdd12653c0588a3a13d83664d34cbed", "en": "Frozen peeled sand shrimp", "review": "codex_semantic"}
+{"section": "ingredients", "id": "冷冻花卷", "source_sha256": "7c59920695bcc97c32d7b223f2bf0c6c0f918e1e5b844a69128916c437888384", "en": "Frozen steamed flower rolls", "review": "codex_semantic"}
+{"section": "ingredients", "id": "凉白开", "source_sha256": "ac95e7d411f39cefc05cc139a6a45e12a64c3b2a692605c67b987c0c666ca7b0", "en": "Boiled and cooled water", "review": "codex_semantic"}
+{"section": "ingredients", "id": "凉皮", "source_sha256": "b3f06acf987560218e7d43ad7f23eccf5b049f0f424d51cd03e30a588e97a2e3", "en": "Liangpi cold noodles", "review": "codex_semantic"}
+{"section": "ingredients", "id": "凤尾", "source_sha256": "f4a7e09f52cc6eca328054e5d1826132f35563d85ddec6f605957ba0b1068275", "en": "Celtuce tops (fengwei)", "review": "codex_semantic"}
+{"section": "ingredients", "id": "凤梨", "source_sha256": "12462b8e15f02e202fcb6d7f50d0d6d4bcef0d103c920587836c30d1fc0d8a62", "en": "Pineapple", "review": "codex_semantic"}
+{"section": "ingredients", "id": "分可控火候微波炉或不可控火候微波炉", "source_sha256": "74f4b6b533d3d7b13c647d315bfb844f89ee8e32789afffad2054b1af0f1308a", "en": "Microwave with or without adjustable power", "review": "codex_semantic"}
+{"section": "ingredients", "id": "剁椒", "source_sha256": "0eb82505a81bb0cf95b62267a7834ad97ae6dbc8569a8a2a68a63ffda228a343", "en": "Chopped pickled chilies", "review": "codex_semantic"}
+{"section": "ingredients", "id": "剑骨鱼", "source_sha256": "226029f845d5cf65b8dd52a6a01fabb2757394206d055f8a8dff9edff98981f6", "en": "Jian-gu fish", "review": "codex_semantic"}
+{"section": "ingredients", "id": "十三香", "source_sha256": "87df12710e90f9aebba2fa6e651274bcb3e7fe742bb835099a3640494e388e64", "en": "Thirteen-spice seasoning", "review": "codex_semantic"}
+{"section": "ingredients", "id": "午餐肉", "source_sha256": "580a9b7f5294cd634f3085df01b4330a895f91d67fadaa049bec445e4c6ccb5c", "en": "Luncheon meat", "review": "codex_semantic"}
+{"section": "ingredients", "id": "卤料包", "source_sha256": "efac9b3b1f5f866ae586d49d32377b75d1a975b81a2cba8aae057479589e40e8", "en": "Braising spice sachet", "review": "codex_semantic"}
+{"section": "ingredients", "id": "去壳核桃", "source_sha256": "7e4378078eb4bf849a91b6d45e55ec0de08a223802ab46ef89e6e3fa0086dffb", "en": "Shelled walnuts", "review": "codex_semantic"}
+{"section": "ingredients", "id": "去心莲子", "source_sha256": "94ca68b2bfa008dab9dfb902c1178951c5018eea3897344afb894752da9049de", "en": "Lotus seeds with germs removed", "review": "codex_semantic"}
+{"section": "ingredients", "id": "可口可乐", "source_sha256": "9380dd619b0b6e87c80dca87ea16abba5b5e248620a5b3a935f8a7c37d25194a", "en": "Coca-Cola", "review": "codex_semantic"}
+{"section": "ingredients", "id": "吉利丁", "source_sha256": "a76f0d3014543252e15212e4e6a9d3fb16ccb9d1546f4f5eaaf95b0dd3b7113a", "en": "Gelatin", "review": "codex_semantic"}
+{"section": "ingredients", "id": "吉士粉", "source_sha256": "31ff9ab7faeb6cddfe50a370dabd08bf3b4b2153fab8d2eb7f0a39f97fdd20e2", "en": "Custard powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "咖啡液", "source_sha256": "630a92af0bc5d791c350c9077656045c571d7f7404d5c893c7dfd7aa9944e693", "en": "Brewed coffee", "review": "codex_semantic"}
+{"section": "ingredients", "id": "咸肉", "source_sha256": "328acea66f677f3d329a7c53cb4d57c0207ea2e1824aac68af37b4da9a5b0a7d", "en": "Salt-cured pork", "review": "codex_semantic"}
+{"section": "ingredients", "id": "商芝", "source_sha256": "9f903b89ef128ba0cbf58e05cf104b9e02a5df96c8c7141167c035fc6593367c", "en": "Shangzhi fern", "review": "codex_semantic"}
+{"section": "ingredients", "id": "啤酒", "source_sha256": "6ce042f4036c671bfde1bcf8d4effc332bfef92ce80d355a361e8353cbbbd2b0", "en": "Beer", "review": "codex_semantic"}
+{"section": "ingredients", "id": "土豆干粉条", "source_sha256": "aca7c597c68a46921b1e843dbd698569843742fe13268121292b78f000938df6", "en": "Dried potato starch noodles", "review": "codex_semantic"}
+{"section": "ingredients", "id": "塑料盘或塑料盆", "source_sha256": "c6d19927a1fa427bf0736d591459309affc5dcefd3c8a2d0a79c4dcd7e9b4165", "en": "Plastic plate or basin", "review": "codex_semantic"}
+{"section": "ingredients", "id": "塔塔粉", "source_sha256": "06f0ce1375685d46b147779e9fd3d677d29bba6ebdd2c9b50497e08d0cb3e274", "en": "Cream of tartar", "review": "codex_semantic"}
+{"section": "ingredients", "id": "大排", "source_sha256": "bd846cbbd1ccdb6615067956487303a44ee9f2fbaa9a8cef45d4033a13bf6137", "en": "Pork loin chop", "review": "codex_semantic"}
+{"section": "ingredients", "id": "大葱葱白", "source_sha256": "973d3d8971b40e8af03dbd6692edb6be7f682aa0abcc98c1a3760caa7bcc1226", "en": "Chinese leek whites", "review": "codex_semantic"}
+{"section": "ingredients", "id": "大鸡腿", "source_sha256": "c26dfe5dbee2e113ebb719bd3e0f07742cbf0ec67402a2efd144d7c92185ef94", "en": "Large chicken leg", "review": "codex_semantic"}
+{"section": "ingredients", "id": "奶油奶酪", "source_sha256": "d3f24f45bda00767ecafb71862367dcbb306715d4ae4e457f20a930cc2f34594", "en": "Cream cheese", "review": "codex_semantic"}
+{"section": "ingredients", "id": "姜", "source_sha256": "02f183bb9133100629bc52939a7d8e3f0ea1d990d8e642df5475691b93e9ac17", "en": "Fresh ginger", "review": "codex_semantic"}
+{"section": "ingredients", "id": "姜蒜", "source_sha256": "6eb9d8764ea7a1d7e2fbaa6492f0a02189cc78aafcb48b8fcc21b2c500cd0779", "en": "Ginger and garlic", "review": "codex_semantic"}
+{"section": "ingredients", "id": "孜然", "source_sha256": "e778fe9b247b31dd04bbd3d4b580cad661cea67f5b9dc9f4e88e7c4ea4372088", "en": "Cumin", "review": "codex_semantic"}
+{"section": "ingredients", "id": "孜然粒", "source_sha256": "4e6f2e08b1e541319eb59c781b81bb295ad6dd883723a2e57052df6cf4a7ba5e", "en": "Cumin seeds", "review": "codex_semantic"}
+{"section": "ingredients", "id": "安琪干酵母粉", "source_sha256": "fb441ddd65c4d5c6e1e8d6b61a72842349ddbed8bab323280eebbda99c259e54", "en": "Angel dry yeast", "review": "codex_semantic"}
+{"section": "ingredients", "id": "山奈", "source_sha256": "ff08714e8017bb870af5eaed61eb38d3224f05aa8534320305ef69ef6e860cee", "en": "Sand ginger", "review": "codex_semantic"}
+{"section": "ingredients", "id": "山楂片", "source_sha256": "677de2c06dc5f42cd343a7cee20889955eade2d8312a183235cbb199e296e2d8", "en": "Hawthorn slices", "review": "codex_semantic"}
+{"section": "ingredients", "id": "巧克力", "source_sha256": "73b9e5c79733621338d99408f01880debfb4c44ac903d320552ae3fa7d6007e8", "en": "Chocolate", "review": "codex_semantic"}
+{"section": "ingredients", "id": "带皮", "source_sha256": "f3f3dfc7f6c0ddcb51062948ac97cfcd9866216279eab1ed9ca4ac4412b3a76f", "en": "Skin-on", "review": "codex_semantic"}
+{"section": "ingredients", "id": "带皮猪五花肉", "source_sha256": "81a8ff6bb0c93aa940af33fcd866e312af69dbda71e56f4701c7ad36bf4b876d", "en": "Skin-on pork belly", "review": "codex_semantic"}
+{"section": "ingredients", "id": "带皮羊排肉", "source_sha256": "141f7e26e63c67be88c670a190c1f976b19a6a0d2544ba40ad3d13b78d253257", "en": "Skin-on lamb rib meat", "review": "codex_semantic"}
+{"section": "ingredients", "id": "干桂花", "source_sha256": "643a404dec5dcd6c655d73883801cc19555eacd12c6a6f375f37565638bbe7fb", "en": "Dried osmanthus flowers", "review": "codex_semantic"}
+{"section": "ingredients", "id": "干面条", "source_sha256": "4a07eedbce5f50f11a9706e779fe77e1cb1b2899a9d9f1fed41f60a904b3bbac", "en": "Dried wheat noodles", "review": "codex_semantic"}
+{"section": "ingredients", "id": "年糕", "source_sha256": "370cd9f46522afa6936517ea4b2edf536ffbe5e4168c57f6f13f9340c65f9533", "en": "Nian gao rice cakes", "review": "codex_semantic"}
+{"section": "ingredients", "id": "意式猪肉香肠", "source_sha256": "8309618431551756bb090811b7c307f8d740ed3547955851919e9a4033ca6a19", "en": "Italian pork sausage", "review": "codex_semantic"}
+{"section": "ingredients", "id": "手抓饼皮", "source_sha256": "7726f35b29faf223394dbe622a4557d142a3f5a85d73f183bc12365688a0600b", "en": "Shouzhua bing pancake sheet", "review": "codex_semantic"}
+{"section": "ingredients", "id": "摊鸡蛋皮", "source_sha256": "5ccba1f9906d76a2970fc0120899ad2fa17d9552c8e0f91450b183366d1ea6a8", "en": "Thin cooked egg sheet", "review": "codex_semantic"}
+{"section": "ingredients", "id": "料酒或啤酒", "source_sha256": "0908fef67ed8486d5d52926f724bc119c6c83fb9a87b4964712840d9813762a9", "en": "Cooking wine or beer", "review": "codex_semantic"}
+{"section": "ingredients", "id": "料酒或者黄酒", "source_sha256": "148470213910442dee117f9209f59f195e07b0d99e534340fb99aeac642e41d9", "en": "Cooking wine or huangjiu", "review": "codex_semantic"}
+{"section": "ingredients", "id": "新奥尔良烤翅调料", "source_sha256": "5665b1baa9f842a3a415fd1969bc99bf7e3720788529694349db1d62b957789c", "en": "New Orleans-style wing seasoning", "review": "codex_semantic"}
+{"section": "ingredients", "id": "新鲜玉米", "source_sha256": "08f055bdeb91dcb580b3964cecff7a5aa92f814fe50264e3d0ac72bda2f49219", "en": "Fresh corn", "review": "codex_semantic"}
+{"section": "ingredients", "id": "新鲜菜心", "source_sha256": "6d8cfd1ae07a4c7d26ee47d9ef5cfcdbb2746fe0db7ab45fd7e3d704bd5f791b", "en": "Fresh choy sum", "review": "codex_semantic"}
+{"section": "ingredients", "id": "方便面", "source_sha256": "ed7d6da2eb335344db23a6b355071a3c74930a89142939452b0487fc6f479dd0", "en": "Instant noodles", "review": "codex_semantic"}
+{"section": "ingredients", "id": "方形吐司片", "source_sha256": "075e8591ea718dbb85fa04bfdd8fdfa73900115d47dc5129701c5b00648fe60b", "en": "Square slices of sandwich bread", "review": "codex_semantic"}
+{"section": "ingredients", "id": "日式味淋", "source_sha256": "b209ba2ca023b37876eb5ec25f1adb91abd3399e77c5d858d629cfde54afd6db", "en": "Japanese mirin", "review": "codex_semantic"}
+{"section": "ingredients", "id": "昂刺鱼或者沙光鱼", "source_sha256": "7aa8d92ae01d3e7e114143a472cd5ebb65f28d81fb05952c7d43d1ee1a4c9a6c", "en": "Yellow catfish or shaguang goby", "review": "codex_semantic"}
+{"section": "ingredients", "id": "昆布酱油", "source_sha256": "5e97c78db881a634e8559dadd2d0a06c67e342ffe3c0132431dd1d382095c509", "en": "Kombu soy sauce", "review": "codex_semantic"}
+{"section": "ingredients", "id": "朝天椒", "source_sha256": "2952c64b6958c39bc043668303ce9ceaeb513b986a9eedb60cd32ebc77a672dd", "en": "Facing-heaven chilies", "review": "codex_semantic"}
+{"section": "ingredients", "id": "木耳", "source_sha256": "deb9acd8cdce75ecb8cbc11e369fb5e98fe054ecb2af1078d3321be71cbfe574", "en": "Wood ear mushrooms", "review": "codex_semantic"}
+{"section": "ingredients", "id": "未过期的一袋速冻水饺", "source_sha256": "931b80ccf158bd7b963aaf62f5470f1af89dc5154226ee9721b45b3b70f6a032", "en": "One in-date bag of frozen dumplings", "review": "codex_semantic"}
+{"section": "ingredients", "id": "未过期的一袋速冻馄饨", "source_sha256": "d3927f0879a91bbdd3e8729c192480db44830063bc2e19d416d71b37bfa48836", "en": "One in-date bag of frozen wontons", "review": "codex_semantic"}
+{"section": "ingredients", "id": "果蜜", "source_sha256": "3dc9574a935933e2a8cc55512de7ad498adbc71ad3d1cc33f1537adbbdd99066", "en": "Fruit nectar", "review": "codex_semantic"}
+{"section": "ingredients", "id": "果酱", "source_sha256": "0a6a7439ce266e3c4a13ff24f33cd14f9a653251f9f1ec0b3ac90e1704e9f3cc", "en": "Fruit jam", "review": "codex_semantic"}
+{"section": "ingredients", "id": "枫糖浆", "source_sha256": "afda6b27875cecbef85c67c0739919ceff46dbc094fd11216d32f87df8ad2e30", "en": "Maple syrup", "review": "codex_semantic"}
+{"section": "ingredients", "id": "栗子", "source_sha256": "10cb79937328a13cd9f767f6f7656bb874cc5022b63e23a7278dd5fb680a47e9", "en": "Chestnuts", "review": "codex_semantic"}
+{"section": "ingredients", "id": "桂林辣椒酱", "source_sha256": "27d8570f1d31b55be0adb1b6eafcc020fde93942932f1fdd0a1ef39c8d120461", "en": "Guilin chili sauce", "review": "codex_semantic"}
+{"section": "ingredients", "id": "梅头猪肉", "source_sha256": "7b66b89456fe342ce06d36066d88f8e7daf404b6134e1f990d731dbecda84397", "en": "Pork collar", "review": "codex_semantic"}
+{"section": "ingredients", "id": "梅菜", "source_sha256": "751be0e46f2ef1aeaed76528ad5782c5f10b67b4f8e35214cf7c49690e3572c0", "en": "Preserved mustard greens", "review": "codex_semantic"}
+{"section": "ingredients", "id": "棉花糖", "source_sha256": "70e047de52d53f77bb4c7b43c40009d25b84b31ced63d7bcf0e6e17381d17bfa", "en": "Marshmallows", "review": "codex_semantic"}
+{"section": "ingredients", "id": "椒盐粉", "source_sha256": "ad773243e76eb743165d8503388af01c01423624140f307411229099c17a8c83", "en": "Salt-and-pepper seasoning powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "模具或碗", "source_sha256": "b4b0c40bdaa4d76cd70f257b7e7e9ded5d248c3914469f045e1d55838a2b928c", "en": "Mold or bowl", "review": "codex_semantic"}
+{"section": "ingredients", "id": "橄榄菜", "source_sha256": "14b743e2ebbb442b51d97c7b759c6764cc26535b7f6d1f29d5153009d22d2f0f", "en": "Chinese olive and mustard greens preserve", "review": "codex_semantic"}
+{"section": "ingredients", "id": "橙味甜酒", "source_sha256": "09d157f771838539be03d67d0d6d5f979ba8c2d3bb1373048a9ceec0717f939f", "en": "Orange liqueur", "review": "codex_semantic"}
+{"section": "ingredients", "id": "毛豆", "source_sha256": "a620962e36d0ece269055bdddafee78d25b480b36501fb00b0f65398f5eb41b4", "en": "Edamame", "review": "codex_semantic"}
+{"section": "ingredients", "id": "水浸金枪鱼罐头", "source_sha256": "182c76e4255d2b9d01cf0a3fd239db591e967f3fbd5d82e7019bde8ee3a0f199", "en": "Water-packed canned tuna", "review": "codex_semantic"}
+{"section": "ingredients", "id": "水淀粉", "source_sha256": "07b773f18da990e00c724031a009095144a49a52b95b3b66ef79768b9178ccba", "en": "Starch slurry", "review": "codex_semantic"}
+{"section": "ingredients", "id": "汤力水", "source_sha256": "4a05d92a7503dabc721d4dd019e93ebcb31ab8c065a688f3dd5a2816c5bd0de8", "en": "Tonic water", "review": "codex_semantic"}
+{"section": "ingredients", "id": "波旁威士忌", "source_sha256": "9c2a0220647ac2f3809c08ff6922f6671d2570574997579bf7325c3f56ec775e", "en": "Bourbon whiskey", "review": "codex_semantic"}
+{"section": "ingredients", "id": "洋葱粉", "source_sha256": "e3fe93a19659a7c92c0d789f401e290770a301f1d1b711bcbfba668563f6756c", "en": "Onion powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "海参", "source_sha256": "a9ce1833a8735bdd547a35721563d24ea79347ef3f4b17bc07994d412426beb1", "en": "Sea cucumber", "review": "codex_semantic"}
+{"section": "ingredients", "id": "海虾", "source_sha256": "de2c5f68fab02c120f01b83860560800249f495be85fd9b4ecc12eb3944038f7", "en": "Sea shrimp", "review": "codex_semantic"}
+{"section": "ingredients", "id": "淡奶油", "source_sha256": "b7e62f4a72d712bd9d832d6e48b5df495e4770db75f3d08d7ca2b1c53507fcf6", "en": "Whipping cream", "review": "codex_semantic"}
+{"section": "ingredients", "id": "混合坚果", "source_sha256": "078578db4ad97e4e2db474038ddab95de7b6d35a75cafbc11492684dbe4df7bf", "en": "Mixed nuts", "review": "codex_semantic"}
+{"section": "ingredients", "id": "清水", "source_sha256": "c8ae978f0f5a869ec296d21ed87ac898e1011a026306dddbdf2f04336d25a2de", "en": "Plain water", "review": "codex_semantic"}
+{"section": "ingredients", "id": "温水", "source_sha256": "25a1b9368b1ac43a41baaf096cc0ba18a69738e6aa70d9a347318b0890569cf0", "en": "Warm water", "review": "codex_semantic"}
+{"section": "ingredients", "id": "火锅牛肉卷", "source_sha256": "9ff503700ca6b68d212cb3812e678e04358df839d7978fc5bc87b4a94b2c0b3b", "en": "Rolled sliced beef for hot pot", "review": "codex_semantic"}
+{"section": "ingredients", "id": "炒料：盐", "source_sha256": "4020a220e7f13e3e023af15a8d6bf95dcc50f108c786d275824e68a6b3dcc7f1", "en": "Salt for stir-frying the seasonings", "review": "codex_semantic"}
+{"section": "ingredients", "id": "炒河粉", "source_sha256": "f131ff0111c7102fd29b07dd3439bb96aab148b26daa86626427c86b7b936c57", "en": "Stir-fried flat rice noodles", "review": "codex_semantic"}
+{"section": "ingredients", "id": "炒锅", "source_sha256": "31747dacc10c49400c887a80d86bae62164ca20f69efc4628e53f9dac3d079a0", "en": "Wok", "review": "codex_semantic"}
+{"section": "ingredients", "id": "炼乳", "source_sha256": "89b5e5a6aeb3723ee21fc63c97b70bc0f0fa28d7ffe524b992e0a85c48fce572", "en": "Sweetened condensed milk", "review": "codex_semantic"}
+{"section": "ingredients", "id": "烧烤撒料", "source_sha256": "5df7d7a57e43de035717f426c9c53892bc4895ddfa4ce1cd3dcc47a6cc194212", "en": "Barbecue seasoning sprinkle", "review": "codex_semantic"}
+{"section": "ingredients", "id": "熟松子仁", "source_sha256": "4defae1c40c8e544eff84ec294db623fb4fe25b3ae75b85ef063868043ccd699", "en": "Cooked pine nut kernels", "review": "codex_semantic"}
+{"section": "ingredients", "id": "熟猪油", "source_sha256": "566ad2bda73a7dc2b60792390e53f003fbec07781a2b983e8a4f13f80336d400", "en": "Rendered lard", "review": "codex_semantic"}
+{"section": "ingredients", "id": "熟花生", "source_sha256": "4cad823c8c962acc8b855062a938c1ffc1b2a0e26470e04f8717a850dabaff92", "en": "Cooked peanuts", "review": "codex_semantic"}
+{"section": "ingredients", "id": "牛奶或淡奶油或炼乳或奶粉", "source_sha256": "771b180c4be3e28e2cae70f79602176a51113c05930b678ba7bc3e7816f6df29", "en": "Milk, whipping cream, condensed milk, or milk powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "牛柳或牛肩肉", "source_sha256": "0d04732097ed5b53382b94d5ec0ec2204f4b8d2e508dd16a4c814fd8d40f52dd", "en": "Beef tenderloin or shoulder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "牛肉末", "source_sha256": "e3e77bf7e4493fe4307f890a31fff1a9fd8e33861035acd8d7fc1461fba7e6c4", "en": "Ground beef", "review": "codex_semantic"}
+{"section": "ingredients", "id": "牛腱子", "source_sha256": "52646077005470655b97d9fdedfaa1c397d03fe4f9529a6e51a9064444d07653", "en": "Beef shank", "review": "codex_semantic"}
+{"section": "ingredients", "id": "牛里脊", "source_sha256": "01937554a1aabb66c393bd1caca401b74f8f4f9e90a1f8adeb79cd19cf8f94c7", "en": "Beef tenderloin", "review": "codex_semantic"}
+{"section": "ingredients", "id": "猪前肘", "source_sha256": "65ca740481fe404e7829ecf6b4e97ac5e224e626d38f4c292db131026173f701", "en": "Front pork hock", "review": "codex_semantic"}
+{"section": "ingredients", "id": "猪皮", "source_sha256": "3b60a0a23bcc7ca9cc9f040d515826facb2860ab426c704f8a1ea59094a61573", "en": "Pork skin", "review": "codex_semantic"}
+{"section": "ingredients", "id": "猪肉片", "source_sha256": "ca0252d80db0471c93504bc4ccff414776a9037e0a82ed57f1c21e9ae78379dc", "en": "Sliced pork", "review": "codex_semantic"}
+{"section": "ingredients", "id": "猪通脊肉", "source_sha256": "62cb4d72b3e839962ea019f76e817623eadac12c986c952cb2fe2c7f3f5c51cf", "en": "Boneless pork loin", "review": "codex_semantic"}
+{"section": "ingredients", "id": "瓠瓜", "source_sha256": "4bfbd52ae7f747bba9590840f063821277eb171dd773bc5117ad763b8c9f8a3e", "en": "Bottle gourd", "review": "codex_semantic"}
+{"section": "ingredients", "id": "甘草", "source_sha256": "171f756a383a6c41ef8cd383f89ea87380fd3e7c5e8f150a9054d7a588a410f1", "en": "Licorice root", "review": "codex_semantic"}
+{"section": "ingredients", "id": "甘露咖啡酒", "source_sha256": "d23c199650b7a2f4fd61dc7efdc9099338465161b355739c2eb41fb842c4a992", "en": "Kahlúa coffee liqueur", "review": "codex_semantic"}
+{"section": "ingredients", "id": "甜椒粉", "source_sha256": "fbd2b09c2ba78e7bc62d7a45e215a06752f7fa48b886c8b876327695c5f46659", "en": "Sweet paprika", "review": "codex_semantic"}
+{"section": "ingredients", "id": "生花生", "source_sha256": "0e4c233a4c0607a719b550b19d52ac48b73d3b73919a1fd797dfcf94455f2f6b", "en": "Raw peanuts", "review": "codex_semantic"}
+{"section": "ingredients", "id": "生鸡肝", "source_sha256": "847edfd26dc06559f6a46ee1f22358bcebce122800002c314c8c41d3012c626f", "en": "Raw chicken liver", "review": "codex_semantic"}
+{"section": "ingredients", "id": "白朗姆酒", "source_sha256": "617a53b4e660a3246a452ac97507af25e60398694adcf24d95021cc1ea325bf9", "en": "White rum", "review": "codex_semantic"}
+{"section": "ingredients", "id": "白玉菇", "source_sha256": "f7d591fa1f5601192377440ee4c4601ff5101dc0c55589d18469c5b3d9cc4ffb", "en": "White beech mushrooms", "review": "codex_semantic"}
+{"section": "ingredients", "id": "白糖或红糖", "source_sha256": "dc55765125202187170adf84d17a2c0aa1061d5b558c32a1d1bf1c49498b7069", "en": "White or brown sugar", "review": "codex_semantic"}
+{"section": "ingredients", "id": "白芸豆", "source_sha256": "899ff46eeca1bbb8d9c7074649f1f6316ec33343c4002753d3ceca8948e8b2e4", "en": "White kidney beans", "review": "codex_semantic"}
+{"section": "ingredients", "id": "白菜心", "source_sha256": "586d3559c7684f051cb7a37b5502035cad63cb9133283655042daf20800363f0", "en": "Napa cabbage heart", "review": "codex_semantic"}
+{"section": "ingredients", "id": "白蔻", "source_sha256": "ccb2ee3efaf29ab307b440b8976edc345410058735fdf007b4af315026ca56c9", "en": "White cardamom", "review": "codex_semantic"}
+{"section": "ingredients", "id": "白蘑菇", "source_sha256": "759f5daf0a01f14497b74255a64138b7651347fdf9ec5d18adb99493ab3ad7d6", "en": "White mushrooms", "review": "codex_semantic"}
+{"section": "ingredients", "id": "白酒", "source_sha256": "78e07efce8ca046218226dcfb1f26b266fb832b09190f28bbc6fdd7342e9bcaa", "en": "Baijiu", "review": "codex_semantic"}
+{"section": "ingredients", "id": "白醋", "source_sha256": "4efe95ac94c449fb108030da10d212a9c3e9d6bb8c76eb36a76166db57785f1b", "en": "White vinegar", "review": "codex_semantic"}
+{"section": "ingredients", "id": "白鱔", "source_sha256": "cdb4a57e3c5eaf5151989165cbc8b94acdd1bb58671b7da26c83a1c5bc3d5576", "en": "White eel", "review": "codex_semantic"}
+{"section": "ingredients", "id": "百利甜酒", "source_sha256": "90f9439690a2ad8a4423146b4f5012df6a135a2e8762701a163cf60bafcc0ba1", "en": "Baileys Irish Cream", "review": "codex_semantic"}
+{"section": "ingredients", "id": "百味来拿坡里意面酱", "source_sha256": "bf869cb5d401007d04a189fe62976b0449b7a512738948a8540457e25f96d884", "en": "Barilla Napoletana pasta sauce", "review": "codex_semantic"}
+{"section": "ingredients", "id": "盆", "source_sha256": "6d41329145a61b516dd228f0cdcf6d3739a94c4dad8e12e879b84a4c98a1c3c0", "en": "Basin", "review": "codex_semantic"}
+{"section": "ingredients", "id": "盐焗鸡粉", "source_sha256": "5dba143890ac5543966bad953e69444121f141a0991891a4b07d93e048504894", "en": "Salt-baked chicken seasoning", "review": "codex_semantic"}
+{"section": "ingredients", "id": "筷子或牙签", "source_sha256": "ef6644a977b1384273ccc1188ec280df35909d9b77cf7e80aee2699c6e8eec2b", "en": "Chopsticks or toothpick", "review": "codex_semantic"}
+{"section": "ingredients", "id": "粘米粉", "source_sha256": "d3f8582f11d960d134daa1d9e37e5ead8ae15915a2231502235213986331369a", "en": "Non-glutinous rice flour", "review": "codex_semantic"}
+{"section": "ingredients", "id": "糍粑", "source_sha256": "a309d81b96b04f076e8b74bf789f0bd95dae5bda39d74cc19a9ca533b432ee11", "en": "Ciba pounded glutinous rice cake", "review": "codex_semantic"}
+{"section": "ingredients", "id": "糍粑辣椒", "source_sha256": "388e3ede2ece2f930d6c22ef3e52be4741a8cd693416645276d3773cd81e44ab", "en": "Ciba chili paste", "review": "codex_semantic"}
+{"section": "ingredients", "id": "红柚果肉", "source_sha256": "b484fa723ee2a0f612183b48011f6935183140b03763e05f788280f3770f0eda", "en": "Red pomelo flesh", "review": "codex_semantic"}
+{"section": "ingredients", "id": "红石榴糖浆", "source_sha256": "7dc18bf3c8a263df69f3b000db9387a87d2911810dc779fccfa33d7f6a6d3926", "en": "Grenadine", "review": "codex_semantic"}
+{"section": "ingredients", "id": "红腐乳", "source_sha256": "12f213cf59e49ba3ec1aa40e1f4e54c0e1ea1784cf852a1dc5cf5de9e671a57f", "en": "Red fermented bean curd", "review": "codex_semantic"}
+{"section": "ingredients", "id": "红腰豆", "source_sha256": "e16db1f7872391ccca24b0c3b849b2d5b506e268174fe37b9d42c74492967d18", "en": "Red kidney beans", "review": "codex_semantic"}
+{"section": "ingredients", "id": "红豆腐乳", "source_sha256": "0055965bbf4c88fdacdf389f263c01cb9aed0be4f063a7ce6a564b2a956369e0", "en": "Red-fermented tofu curd", "review": "codex_semantic"}
+{"section": "ingredients", "id": "红豆蔻", "source_sha256": "4c7292e4b600284ce5ebfaebeaab2946e03eec5f52f840192af72cd52240c11a", "en": "Red cardamom", "review": "codex_semantic"}
+{"section": "ingredients", "id": "美人辣", "source_sha256": "ec961ef4dbaf90530534f01853a2310f25aa04480a65c41c464e5dfeacc81cdf", "en": "Meiren chili", "review": "codex_semantic"}
+{"section": "ingredients", "id": "耙耙柑", "source_sha256": "fab81d04dabad323d7f388f5ed8ea54c9ed8bcde120acf1ab1dbf419aa334d2f", "en": "Baba mandarin", "review": "codex_semantic"}
+{"section": "ingredients", "id": "肉桂皮", "source_sha256": "22e7da7251cb7cb11550eab70e59df2e93154dca9876b031c7da11a28e7ba7b9", "en": "Cinnamon bark", "review": "codex_semantic"}
+{"section": "ingredients", "id": "肉类", "source_sha256": "cd6afb54664e703d8c8c5a43af7adfa0239b1df3e88db7fd9c0106e6945a76ed", "en": "Meat category", "review": "codex_semantic"}
+{"section": "ingredients", "id": "肥牛卷", "source_sha256": "8c33af60ec8f632b40ace569cff25b1627957eda775881737243c795ab6239e9", "en": "Rolled sliced fatty beef", "review": "codex_semantic"}
+{"section": "ingredients", "id": "芝麻粒", "source_sha256": "911392c7a0ef5f3386159d40fd5b7bd464110c92ef3b4a98e4ff8b28f3a1d431", "en": "Whole sesame seeds", "review": "codex_semantic"}
+{"section": "ingredients", "id": "花椒", "source_sha256": "a5d0316d191cf7834b675937799524d5e9bdbbcc6c6d84e5d2ef0cb43ca0f702", "en": "Sichuan peppercorns", "review": "codex_semantic"}
+{"section": "ingredients", "id": "花椰菜", "source_sha256": "aca879d2c81b3aaeffa3c266272c45c2f8f14f438bd5cacd1f381b0fc42db053", "en": "Cauliflower florets", "review": "codex_semantic"}
+{"section": "ingredients", "id": "花生油", "source_sha256": "5b48dcb398f1593464327f83ff6214d4a669b886e8ec2a0362625b220034f6f9", "en": "Peanut oil", "review": "codex_semantic"}
+{"section": "ingredients", "id": "芹菜段", "source_sha256": "0d5ac572096c8a441b5f0a9f2ffc8daf9e74d2f42d42eda4204a31ce8e03617f", "en": "Celery segments", "review": "codex_semantic"}
+{"section": "ingredients", "id": "茉莉绿茶", "source_sha256": "679ebae325949cb54e11ad049da73728fda2c3f6eea9024dbd31945c8e7b531d", "en": "Jasmine green tea", "review": "codex_semantic"}
+{"section": "ingredients", "id": "荞麦面", "source_sha256": "7d770aae91c08bcfbf68fb29e2822314793e91e5fc498b2cac47c9d30343a9f7", "en": "Buckwheat noodles", "review": "codex_semantic"}
+{"section": "ingredients", "id": "荷兰豆", "source_sha256": "f530ae90343a12a389970d38e383cbe990016a4025ccbc00f8f966a04d37672d", "en": "Snow peas", "review": "codex_semantic"}
+{"section": "ingredients", "id": "莴笋叶", "source_sha256": "e28163c60fffab339da89de801110782bc99ed06f5930b313c4a7f020d670b7c", "en": "Celtuce leaves", "review": "codex_semantic"}
+{"section": "ingredients", "id": "菜籽油", "source_sha256": "aa59aa8e8a7eecb87d757041f097d21582ba70851f2b2a9c047d27caab963f4e", "en": "Rapeseed oil", "review": "codex_semantic"}
+{"section": "ingredients", "id": "菜籽油或花生油", "source_sha256": "5a4cd0172b42fa32fe18e1ba197e3170e43ef007679fa883d8a1cfb51d82de8e", "en": "Rapeseed or peanut oil", "review": "codex_semantic"}
+{"section": "ingredients", "id": "菠萝汁", "source_sha256": "02880f3bb60f61861be80d9c71a959fab03981033558ef46917c149ca1d008ea", "en": "Pineapple juice", "review": "codex_semantic"}
+{"section": "ingredients", "id": "葱", "source_sha256": "16e853fdba34b3a75fe279d06c3d74482df953cd198e4458ee97770407494537", "en": "Green onion", "review": "codex_semantic"}
+{"section": "ingredients", "id": "葱姜末", "source_sha256": "62f161c525d06bf0b086ac57e5be9047845e38a112dbe746c23fd1892f9ce8d0", "en": "Minced scallion and ginger", "review": "codex_semantic"}
+{"section": "ingredients", "id": "葱姜水", "source_sha256": "025cc62d189c9a53a65493c98279c6bfdf603fefa1c20daec4b54f6154bbc0d0", "en": "Scallion and ginger water", "review": "codex_semantic"}
+{"section": "ingredients", "id": "葱姜蒜", "source_sha256": "712c4f605654629e39b94a5e165dd0aac5d73b83e5de8b606ab19729b6474e41", "en": "Scallion, ginger, and garlic", "review": "codex_semantic"}
+{"section": "ingredients", "id": "葱结", "source_sha256": "dc7812f05819c1e207e8ad1bdfb62e0015efb41e42e620989cd11db3d40b6afe", "en": "Knotted scallion", "review": "codex_semantic"}
+{"section": "ingredients", "id": "葱花或其他配料", "source_sha256": "908a94d24181336037f606f8433ef9cb79be4e7da888ff2b4a606d92f61ed8b3", "en": "Chopped scallions or other toppings", "review": "codex_semantic"}
+{"section": "ingredients", "id": "蒜", "source_sha256": "ad335111628f08a1d60a623c82ccc4d588a121852ad640e139c3b4bec13046d4", "en": "Fresh garlic", "review": "codex_semantic"}
+{"section": "ingredients", "id": "蒜蓉酱", "source_sha256": "20336a63b9d53a8a7f1798046a6e4c774a25c3a37ba6335ac553607fe8c893b5", "en": "Garlic paste sauce", "review": "codex_semantic"}
+{"section": "ingredients", "id": "蒲烧汁", "source_sha256": "6eb7a5efe302580507b130440bca13da9573336f12cc575a62872581e5809445", "en": "Kabayaki sauce", "review": "codex_semantic"}
+{"section": "ingredients", "id": "蒸肉米粉", "source_sha256": "c7e9c3de51be0f94834f825e9a3e2c1491a218ff8ce80c5db2771bfb7ac1e5c9", "en": "Rice powder for steaming meat", "review": "codex_semantic"}
+{"section": "ingredients", "id": "蒸肉粉", "source_sha256": "968b12af700aeaf968a8f94848b1ded1c2b06189df2415b83dd733d9347ffc87", "en": "Seasoned steaming powder for meat", "review": "codex_semantic"}
+{"section": "ingredients", "id": "蓝橙力娇酒", "source_sha256": "f28b766816c8faba9071e958b78c08097b748afe9e0634f52e2385c246dbcfa6", "en": "Blue curaçao", "review": "codex_semantic"}
+{"section": "ingredients", "id": "蕃茄酱", "source_sha256": "2069144401bf1f88e7b85531cd5aedbec98e4f3519b63707c3f8361710db4213", "en": "Tomato ketchup", "review": "codex_semantic"}
+{"section": "ingredients", "id": "薄荷叶", "source_sha256": "c36a6d267f063b600fa7c833536150a196ed700030c99628fb1d6520b3a503c2", "en": "Mint leaves", "review": "codex_semantic"}
+{"section": "ingredients", "id": "蟹味菇", "source_sha256": "34a0cf8d3ca2fcec999fc79b436db5ad201eebfd9e6cb78ef778a79e6651881b", "en": "Brown beech mushrooms", "review": "codex_semantic"}
+{"section": "ingredients", "id": "血肠", "source_sha256": "d6a5190eb6541bd445452d26edbabc6dda31c9102e51e3094d6bb7cad6c4ee01", "en": "Blood sausage", "review": "codex_semantic"}
+{"section": "ingredients", "id": "话梅", "source_sha256": "b30ca54cca0dfdefe7cc9008a08bec2a8d0863506791eabe5862134f7cbd8c2d", "en": "Preserved salted plums", "review": "codex_semantic"}
+{"section": "ingredients", "id": "豆瓣", "source_sha256": "d442cd087c0f307ca189c278ca5468caf4caf1f86f80c2c203d512596f4b84d6", "en": "Douban bean paste", "review": "codex_semantic"}
+{"section": "ingredients", "id": "豆蔻", "source_sha256": "3e8ef1fb9296cc515d1a7a4f5aa64373566d42643527ebc42c6431d294bfb6ae", "en": "Doukou cardamom", "review": "codex_semantic"}
+{"section": "ingredients", "id": "豉油调味汁", "source_sha256": "57b0ec3738fb1f9c8293444bd04cd78c5ccfa55e582b5c5609d3e2c0aaf86372", "en": "Seasoned soy sauce", "review": "codex_semantic"}
+{"section": "ingredients", "id": "豌豆", "source_sha256": "3d6229ff65c65d97d6999159da46e931330f917967195cb8f2a1608e3671ea1e", "en": "Peas", "review": "codex_semantic"}
+{"section": "ingredients", "id": "豌豆淀粉", "source_sha256": "723267f51880dfdb0f462500e350443f234fabdd8b9a4e22f5e047133f61e1c8", "en": "Pea starch", "review": "codex_semantic"}
+{"section": "ingredients", "id": "赤藓糖醇", "source_sha256": "969c542e6d5126932c0990405a4850dc1f3d1acab8cab78c2a9cacc30699188f", "en": "Erythritol", "review": "codex_semantic"}
+{"section": "ingredients", "id": "辣椒油", "source_sha256": "c580d41a6a859cea90b8494bfc31dc40af4aac5cfccc573614599f0705332f71", "en": "Chili-infused oil", "review": "codex_semantic"}
+{"section": "ingredients", "id": "辣椒粉", "source_sha256": "be396e27697b887878ecaa9c4d25c9f3eb012c879bed3dd811ee9255740c1b19", "en": "Ground dried chili", "review": "codex_semantic"}
+{"section": "ingredients", "id": "辣椒面", "source_sha256": "1c928d71fb0a41aa3e20c3f4874c305a5ea65e48d2672e8d50351471da1d56ae", "en": "Ground chili flakes", "review": "codex_semantic"}
+{"section": "ingredients", "id": "辣香肠或午餐肉", "source_sha256": "7e9325009dff900e81d51fba337f7cd8831afc542f63a1bda4d2460392849e8a", "en": "Spicy sausage or luncheon meat", "review": "codex_semantic"}
+{"section": "ingredients", "id": "速冻汤圆", "source_sha256": "802f40cd0b61ee772b877d47bd077dc04c4631d4814e47054b84a37c311353c7", "en": "Frozen tangyuan rice balls", "review": "codex_semantic"}
+{"section": "ingredients", "id": "酒糟", "source_sha256": "de996e15966c9891b94d9fc4cf6837f683088d84a126e963ad5fc969a3164682", "en": "Fermented grain lees", "review": "codex_semantic"}
+{"section": "ingredients", "id": "酥油或黄油", "source_sha256": "8b3288e9449a93816c21ec9c0d055a6d845dcd9997642c2c23dc9fb35e43fc84", "en": "Ghee or butter", "review": "codex_semantic"}
+{"section": "ingredients", "id": "酵母粉", "source_sha256": "8ed16da30b6b117b3a1ea25b838669fa7d21a2801c64b80b059447708962be86", "en": "Powdered yeast", "review": "codex_semantic"}
+{"section": "ingredients", "id": "酸奶", "source_sha256": "9af9bd8ab9c684ed365e438b6e2ef7e44d80a9e061e43543a8377d7b6cfff760", "en": "Cultured yogurt", "review": "codex_semantic"}
+{"section": "ingredients", "id": "酸梅晶固体饮料", "source_sha256": "1e2d9344f1da91e3192e6b5ead53a8c79af171c3b6632558fe696a5624449ed2", "en": "Instant sour plum drink powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "醪糟", "source_sha256": "f377dba62075b596e81ecf968164033a8b06d77f74109b6e7c059092341ab42c", "en": "Sweet fermented rice", "review": "codex_semantic"}
+{"section": "ingredients", "id": "银耳", "source_sha256": "60cb292010d1b8727f2232c2950511c5ce1641635c101da89765f898ff267b70", "en": "Snow fungus", "review": "codex_semantic"}
+{"section": "ingredients", "id": "长条青椒", "source_sha256": "a0a95b96f4fad241b4e05243894cbfe08f523b62cd994d6f25392ede3afb5b79", "en": "Long green chili pepper", "review": "codex_semantic"}
+{"section": "ingredients", "id": "雪碧", "source_sha256": "3e2515ddd3c05311fa36261f5e1dc0866065672404a56e58b87daa3abeab687f", "en": "Sprite", "review": "codex_semantic"}
+{"section": "ingredients", "id": "青红椒", "source_sha256": "d83c67b1fe7323485014c39c23e64179a5c13276bdd64f7852ddd655a93bcdfb", "en": "Green and red peppers", "review": "codex_semantic"}
+{"section": "ingredients", "id": "青茄子", "source_sha256": "cbe07052d1ae57d1ad59ebd3c4a8f5d15ae8b53ed15a1b24c2882b6bd8c37e08", "en": "Green eggplant", "review": "codex_semantic"}
+{"section": "ingredients", "id": "面筋", "source_sha256": "85c38af26eb45950af2aa022f24c4b5ba2cbe0cc74a6169cfc4b735a84210d67", "en": "Wheat gluten", "review": "codex_semantic"}
+{"section": "ingredients", "id": "韩式辣酱", "source_sha256": "26d9f90f3845502add5df306739b61020d03e0b7681a8cf45a3df8cc0bf57fb0", "en": "Korean chili paste (gochujang)", "review": "codex_semantic"}
+{"section": "ingredients", "id": "韩式酱油", "source_sha256": "fa13d946dad09bae9e2820760932201b61f2bb1ebc15ce2be8af67a9a93f0a7b", "en": "Korean soy sauce", "review": "codex_semantic"}
+{"section": "ingredients", "id": "食用植物油", "source_sha256": "56ada2287dd3dcd1e743e234937966460b6b63f8c4e5ae27b47cd7c5e74c2418", "en": "Edible vegetable oil", "review": "codex_semantic"}
+{"section": "ingredients", "id": "饺子", "source_sha256": "f00ffdf5cd1b6828afc251b66a46dcb57fe384d478947334b85bdb7c2a131abb", "en": "Jiaozi dumplings", "review": "codex_semantic"}
+{"section": "ingredients", "id": "饼干", "source_sha256": "56ad9259e3e1c67d7cc17c5549aa126a29412ef99d108a95205fc8e6c302e2e3", "en": "Biscuits", "review": "codex_semantic"}
+{"section": "ingredients", "id": "馒头", "source_sha256": "04e9839104379d3b14dd17402f6f9b00d691e6fb37a6b9ff73e3a232bd8d03fb", "en": "Mantou steamed buns", "review": "codex_semantic"}
+{"section": "ingredients", "id": "香叶", "source_sha256": "04201d28c5e1968f6da894e155f8551d3210d7869f9d068ddb7b396d83dc9f9f", "en": "Bay leaves", "review": "codex_semantic"}
+{"section": "ingredients", "id": "香菜", "source_sha256": "9d1e11e8cba926ec6f179e27f83d6ec4ce1f78af453a8894461d04143bad5797", "en": "Coriander leaves", "review": "codex_semantic"}
+{"section": "ingredients", "id": "高压锅", "source_sha256": "247f54f2091500db9101d1df8c09f537dac959660eb676e747c3796c06aa74b6", "en": "Pressure cooker", "review": "codex_semantic"}
+{"section": "ingredients", "id": "高汤", "source_sha256": "d322e0383594db20e6099c5495b2673632d94d96d94dedf29e4bafb2a31ed77b", "en": "Cooking stock", "review": "codex_semantic"}
+{"section": "ingredients", "id": "高筋或中筋面粉", "source_sha256": "2517392822de92d8a1fdb5c02bb621667de79c14caea8880d0fe4d1250cfeb0f", "en": "Bread flour or all-purpose flour", "review": "codex_semantic"}
+{"section": "ingredients", "id": "高筋面粉", "source_sha256": "68247edb8b5674524ec3898822d318c70f1247d82b4762de45af7dbf00922ba4", "en": "Bread flour", "review": "codex_semantic"}
+{"section": "ingredients", "id": "魔芋粉", "source_sha256": "b029b03ad82f3c8638c32c5a319ef4bd5b67bfa1fe36384b2ab96d37ae3c7fe3", "en": "Konjac powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "鲜面条", "source_sha256": "ef7808d446909e58a8bbcb609ba7166cdd059fa75f085fe805b2690cc16ef19e", "en": "Fresh noodles", "review": "codex_semantic"}
+{"section": "ingredients", "id": "鸡", "source_sha256": "6d93a4fb838143c582ed1333e0e304c70ef5f407bf76b366560dee04f48a421e", "en": "Whole chicken", "review": "codex_semantic"}
+{"section": "ingredients", "id": "鸡全翅", "source_sha256": "ee7e4954294e0391d416f470d2ec00c5efcbfc00d7dcb0fa8b83348c3ef5e7ef", "en": "Whole chicken wings", "review": "codex_semantic"}
+{"section": "ingredients", "id": "鸡精", "source_sha256": "c7140fb9ba8c2630bbe70a5339038a984492281425fd34564a98cee26bd4daec", "en": "Chicken bouillon powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "鸡翅中", "source_sha256": "c2df4c70eae5103950fe0084aca1e163462e6977aa5b290c2c5ef9f0de35d814", "en": "Chicken wing flats", "review": "codex_semantic"}
+{"section": "ingredients", "id": "鸭子", "source_sha256": "a2b1abc5a1cbc9672dc56023c1af90f749974090ca27e3e767685a1f96a7e97d", "en": "Whole duck", "review": "codex_semantic"}
+{"section": "ingredients", "id": "鹰嘴豆粉", "source_sha256": "5510be772119515675c89ef6878675d9ba211aa9ed3ecf33728737379978bbf0", "en": "Chickpea flour", "review": "codex_semantic"}
+{"section": "ingredients", "id": "麻辣鲜", "source_sha256": "0f8d11567390baeca8d0a1b00a93b612806524d2b1b2e56cb581a3ebd3eb094e", "en": "Malaxian seasoning", "review": "codex_semantic"}
+{"section": "ingredients", "id": "黄冰糖", "source_sha256": "97b7384bc028a9c4dd3bb48296acfa059124d57dbc728731a194684371509105", "en": "Yellow rock sugar", "review": "codex_semantic"}
+{"section": "ingredients", "id": "黄油", "source_sha256": "2aef3d11527dea4681213d17ba41fa6a2027edd8c93b81a6923edfa8d288e743", "en": "Butter", "review": "codex_semantic"}
+{"section": "ingredients", "id": "黄油或玉米油", "source_sha256": "01150a5e6e78ce6eed1f42809f6214c341527d7e31ca5abf3f7d89fc37f90a36", "en": "Butter or corn oil", "review": "codex_semantic"}
+{"section": "ingredients", "id": "黄瓜", "source_sha256": "e1337e15ca73d20d5ce762fa72572198295339a3a6e30f6956c6f872fd7f3e51", "en": "Cucumber", "review": "codex_semantic"}
+{"section": "ingredients", "id": "黄豆", "source_sha256": "571f79710d2520944fc200dcf502734d4ec77caf3ce8dee62897d207bd9b910e", "en": "Soybeans", "review": "codex_semantic"}
+{"section": "ingredients", "id": "黄酒", "source_sha256": "5e624948dc1193870fa3cf24438dd659a237959122c808832ad6519ac0240795", "en": "Huangjiu rice wine", "review": "codex_semantic"}
+{"section": "ingredients", "id": "黑椒", "source_sha256": "70154ba128801cba5a4ad7f43295113f05e1b124111f55a1af028bdb3993281c", "en": "Black pepper", "review": "codex_semantic"}
+{"section": "ingredients", "id": "黑米", "source_sha256": "f83ab5818980d6e80deba923d04a0c942635820eda51bc42b00b21b75850c30c", "en": "Black rice", "review": "codex_semantic"}
+{"section": "ingredients", "id": "黑鳕鱼", "source_sha256": "84078ba85ba1b238e9ca319d0602f8e45380c14b6417edd20803b27f12ac1d44", "en": "Black cod", "review": "codex_semantic"}
+{"section": "ingredients", "id": "黔式腊肠", "source_sha256": "6ae7e707a7fbc434057bb8fd8f3938a154ec3249b53dc32896841b270a231977", "en": "Guizhou cured sausage", "review": "codex_semantic"}
+{"section": "ingredients", "id": "龙舌兰酒", "source_sha256": "3cf03f3ca8f0882b39cc3a31145e0990808674a19e28e44b1b5b6a21acf1a952", "en": "Tequila", "review": "codex_semantic"}
+{"section": "ingredients", "id": "龟苓膏粉", "source_sha256": "4efc40efd1fee5b2fde531842747fc7a18befe65dbe6c21fe344c68a660cef57", "en": "Guilinggao jelly powder", "review": "codex_semantic"}
+{"section": "ingredients", "id": "茄汁", "source_sha256": "7a3680b0dd56245e0915f53f628f27df3db7c28d17677e0182c096d773a04ce2", "en": "Tomato ketchup (kechap)", "review": "codex_semantic"}

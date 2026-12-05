@@ -9,6 +9,7 @@ from pydantic import BaseModel, ConfigDict, Field
 from backend.app.auth.store import COOKIE, SESSION_SECONDS
 from backend.app.auth.site import request_account, ensure_site_account
 from .contracts import IdList, Locale
+from .localized import label
 
 PREFIX = "/api/v1/account"
 READ = {"session", "kitchen", "favorites", "options"}
@@ -136,7 +137,9 @@ def router(base, origin, site_mode=False):
     @routes.get("/kitchen")
     def kitchen(request: Request) -> Kitchen:
         account = current(request)
-        return load_kitchen(request.app.state.identity, account["id"])
+        state = request.app.state
+        data = load_kitchen(state.identity, account["id"])
+        return data.model_copy(update={"user_equipment": state.tools.selection(data.user_equipment)})
 
     @routes.get("/options")
     def options(request: Request, locale: Locale = "zh-CN"):
@@ -145,7 +148,7 @@ def router(base, origin, site_mode=False):
         saved = load_kitchen(state.identity, account["id"])
         ids = sorted(set(saved.staple_grains + saved.staple_ingredients + saved.custom_seasonings))
         return {
-            "ingredients": [{"id": i, "name": state.catalog.label(i, locale)} for i in ids],
+            "ingredients": [{"id": i, "name": label(state.catalog.label(i, locale), locale)} for i in ids],
             "cuisines": [{"id": i, "name": labels[locale]} for i, labels in state.cuisines.items()],
         }
 
@@ -154,7 +157,7 @@ def router(base, origin, site_mode=False):
         account_id = signed_write(request)
         state = request.app.state
         foods = set(data.staple_grains + data.staple_ingredients + data.custom_seasonings)
-        if (foods.difference(state.catalog.names) or set(data.user_equipment).difference(state.tools)
+        if (foods.difference(state.catalog.names) or not state.tools.valid(data.user_equipment)
                 or set(data.cuisines).difference(state.cuisines)):
             raise HTTPException(422, "unknown_identifier")
         with state.identity.connect() as db:
@@ -174,7 +177,7 @@ def router(base, origin, site_mode=False):
         with Session(request.app.state.engine) as recipes:
             variants = recipes.query(RecipeVariant).filter(
                 RecipeVariant.id.in_(ids), RecipeVariant.status == "active").order_by(RecipeVariant.id)
-            return [{"recipe_id": v.id, "name": resolve_name(v.dish.names, locale, v.dish_id)} for v in variants]
+            return [{"recipe_id": v.id, "name": label(resolve_name(v.dish.names, locale, v.dish_id), locale)} for v in variants]
 
     @routes.post("/favorites")
     def favorite(data: Favorite, request: Request):

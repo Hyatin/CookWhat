@@ -19,12 +19,13 @@ from sqlalchemy.orm import Session, selectinload
 from starlette.exceptions import HTTPException as StarletteError
 
 from backend.app.domain.ingredient_search import IngredientCatalog
+from backend.app.domain.equipment_catalog import EquipmentCatalog
 from backend.app.domain.localization import resolve_name
 from backend.app.domain.models import Cuisine, Dish, Equipment, RecipeVariant, SeasoningProfile
 from backend.app.domain.schemas import RecommendationRequest
 from backend.app.recommendation.engine import RecommendationEngine
 from . import contracts as api
-from . import accounts, photos
+from . import accounts, localized, photos
 from .boundary import PublicBoundary, normalize_base
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -70,10 +71,9 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         try:
             with Session(engine) as session:
                 app.state.catalog = IngredientCatalog(session)
-                app.state.tools = {
-                    eq.id: {loc: resolve_name(eq.names, loc, eq.id) for loc in ("en", "zh-CN")}
-                    for eq in session.query(Equipment).options(selectinload(Equipment.names))
-                }
+                app.state.tools = EquipmentCatalog(
+                    session.query(Equipment).options(selectinload(Equipment.names)).all()
+                )
                 cuisines = session.query(Cuisine).options(selectinload(Cuisine.names)).all()
                 app.state.cuisines = {
                     c.id: {loc: resolve_name(c.names, loc, c.id) for loc in ("en", "zh-CN")}
@@ -105,10 +105,10 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
             yield session
 
     def ingredient(identifier, locale):
-        return {"id": identifier, "name": app.state.catalog.label(identifier, locale)}
+        return {"id": identifier, "name": localized.label(app.state.catalog.label(identifier, locale), locale)}
 
     def tool(identifier, locale):
-        return {"id": identifier, "name": app.state.tools[identifier][locale]}
+        return {"id": identifier, "name": app.state.tools.label(identifier, locale)}
 
     @app.exception_handler(StarletteError)
     async def http_error(request, exc):
@@ -152,11 +152,12 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
 
     @app.api_route("/api/v1/ingredients/search", methods=["GET", "HEAD"])
     def search(q: Annotated[str, Param(max_length=128)] = "", locale: api.Locale = "zh-CN") -> api.Search:
-        return app.state.catalog.search(q, locale)
+        result = app.state.catalog.search(q, locale)
+        return {**result, "items": [ingredient(item["id"], locale) for item in result["items"]]}
 
     @app.api_route("/api/v1/equipment", methods=["GET", "HEAD"])
-    def equipment(locale: api.Locale = "zh-CN") -> list[api.Item]:
-        return [tool(i, locale) for i in sorted(app.state.tools)]
+    def equipment(locale: api.Locale = "zh-CN") -> list[api.EquipmentChoice]:
+        return app.state.tools.choices(locale)
 
     @app.api_route("/api/v1/seasoning-profiles", methods=["GET", "HEAD"])
     def profiles(locale: api.Locale = "zh-CN", session: Session = Depends(db)) -> list[api.Profile]:
@@ -168,7 +169,7 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
     @app.post("/api/v1/recommendations")
     def recommend(query: api.Query, request: Request, session: Session = Depends(db)) -> api.Groups:
         requested = set(query.user_ingredients + query.staple_ingredients + query.custom_seasonings + query.excluded_ingredients)
-        if requested.difference(app.state.catalog.names) or set(query.user_equipment).difference(app.state.tools):
+        if requested.difference(app.state.catalog.names) or not app.state.tools.valid(query.user_equipment):
             raise HTTPException(422, "unknown_identifier")
         kitchen = saved_kitchen(request)
         if query.use_saved_kitchen and not kitchen:
@@ -178,10 +179,11 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
             params.update(
                 staple_ingredients=list(set(kitchen.staple_grains + kitchen.staple_ingredients) & app.state.catalog.names.keys()),
                 custom_seasonings=list(set(kitchen.custom_seasonings) & app.state.catalog.names.keys()),
-                user_equipment=list(set(kitchen.user_equipment) & app.state.tools.keys()),
+                user_equipment=kitchen.user_equipment,
                 seasoning_availability=kitchen.seasoning_availability,
                 seasoning_preference=kitchen.seasoning_preference,
             )
+        params["user_equipment"] = app.state.tools.expand(params["user_equipment"])
         result = RecommendationEngine(session).recommend(RecommendationRequest(**params))
 
         def preferred_cuisine(dish_id):
@@ -223,7 +225,8 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                 return ingredient(i, query.locale)
             missed = [dict(food(m.ingredient_id), role=m.role) for m in v.missing_ingredients]
             missed.extend(dict(food(m.ingredient_id), role="SEASONING") for m in v.missing_seasonings)
-            return dict(dish_id=dish.dish_id, name=dish.dish_name, recipe_id=v.recipe_id,
+            return dict(dish_id=dish.dish_id, name=localized.label(dish.dish_name, query.locale), recipe_id=v.recipe_id,
+                        cuisine=app.state.cuisines.get(app.state.dish_cuisines.get(dish.dish_id), {}).get(query.locale),
                         difficulty=v.difficulty, total_minutes=v.total_minutes, seasoning_count=v.seasoning_count,
                         missing_weight=v.missing_weight, missing=missed,
                         equipment_groups=[dict(options=[tool(i, query.locale) for i in g.required_ids],
@@ -239,24 +242,29 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         if not v or v.status != "active":
             raise HTTPException(404, "recipe_not_found")
         def translation(records, field):
-            for loc in (locale, "zh-CN"):
-                for entry in records:
-                    if entry.locale == loc and getattr(entry, field):
-                        return getattr(entry, field)
-            return None
-        name = resolve_name(v.dish.names, locale, v.dish_id)
+            return localized.recipe_text(records, field, locale)
+
+        name = localized.label(resolve_name(v.dish.names, locale, v.dish_id), locale)
+        fallback_variant = localized.VARIANT_LABELS.get(v.variant_type, ("菜谱版本", "Recipe version"))[locale == "en"]
+        variant = localized.label(resolve_name(v.names, locale, ""), locale, fallback_variant)
+        steps = sorted(v.steps, key=lambda x: x.step_number)
+        attribution = v.source.attribution if v.source else None
+        if locale == "en" and attribution == "HowToCook (程序员做饭指南) by Anduin2017":
+            attribution = "HowToCook (A Programmer’s Guide to Cooking) by Anduin2017"
         total = None if v.prep_minutes is None or v.cook_minutes is None else v.prep_minutes + v.cook_minutes
         kitchen = saved_kitchen(request)
-        return dict(recipe_id=v.id, name=name, requested_servings=kitchen.servings if kitchen else None, variant=resolve_name(v.names, locale, v.variant_type),
+        return dict(recipe_id=v.id, name=name, requested_servings=kitchen.servings if kitchen else None, variant=variant, cuisine=app.state.cuisines.get(v.dish.cuisine_id, {}).get(locale),
                     servings=v.servings, difficulty=v.difficulty, prep_minutes=v.prep_minutes,
                     cook_minutes=v.cook_minutes, total_minutes=total,
                     ingredients=[dict(ingredient(i.ingredient_id, locale), role=i.role, quantity=i.quantity,
-                                      unit=i.unit, quantity_text=translation(i.texts, "quantity_text"))
+                                      unit=i.unit, quantity_text=translation(i.texts, "quantity_text"),
+                                      notes=translation(i.texts, "notes"))
                                  for i in sorted(v.recipe_ingredients, key=lambda x:x.sort_order)],
-                    steps=[translation(step.texts, "instruction") or "" for step in sorted(v.steps, key=lambda x:x.step_number)],
+                    steps=[translation(step.texts, "instruction") or "" for step in steps],
+                    step_tips=[translation(step.texts, "tips") for step in steps],
                     equipment=[dict(tool(e.equipment_id, locale), relation=e.relation, group=e.requirement_group)
                                for e in v.recipe_equipment],
-                    source=dict(name=v.source.name if v.source else "CookWhat", attribution=v.source.attribution if v.source else None,
+                    source=dict(name=v.source.name if v.source else "CookWhat", attribution=attribution,
                                 license=v.source.license if v.source else None, url=v.source_url, revision=v.source_revision))
 
     @app.get("/api/v1/vision/status")

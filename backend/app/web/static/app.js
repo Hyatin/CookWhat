@@ -68,7 +68,7 @@ async function search(confirm = false) {
     el('suggestions').replaceChildren();
     if (!results.items.length) paragraph(tr('未找到食材', 'No ingredients found'), el('suggestions'));
     for (const item of results.items) {
-      el('suggestions').append(button(item.name + (results.status === 'ambiguous' ? ' · ' + item.id : ''), () => add(item)));
+      el('suggestions').append(button(item.name, () => add(item)));
     }
   } catch { failure(); }
 }
@@ -84,12 +84,87 @@ function checks(id, items, defaults = []) {
     el(id).append(label);
   }
 }
+function equipmentChecks(id, options, defaults) {
+  const panel = el(id);
+  panel.replaceChildren();
+  const previous = new Set(defaults);
+  const groups = new Map();
+  for (const option of options) {
+    if (option.legacy_only && !previous.has(option.id)) continue;
+    if (!groups.has(option.category)) groups.set(option.category, []);
+    groups.get(option.category).push(option);
+  }
+  for (const [category, items] of groups) {
+    const group = document.createElement('details');
+    group.className = 'equipment-group';
+    group.open = panel.childElementCount === 0;
+    const summary = document.createElement('summary');
+    const filter = document.createElement('input');
+    filter.type = 'search';
+    filter.placeholder = tr('搜索本组厨具', 'Search this group');
+    filter.setAttribute('aria-label', filter.placeholder + ' · ' + category);
+    const empty = document.createElement('p');
+    empty.textContent = tr('未找到厨具。', 'No matching tools.');
+    empty.hidden = true;
+    const list = document.createElement('div');
+    list.className = 'equipment-options';
+    const rows = new Map();
+    function checkbox(item, container) {
+      const label = document.createElement('label');
+      const control = document.createElement('input');
+      control.type = 'checkbox';
+      control.value = item.id;
+      control.checked = previous.has(item.id);
+      if (item.parent) {
+        const parent = items.find(candidate => candidate.id === item.parent);
+        if (parent) control.setAttribute('aria-label', parent.name + ' · ' + item.name);
+      }
+      label.append(control, item.name);
+      container.append(label);
+    }
+    for (const item of items.filter(option => !option.parent)) {
+      const row = document.createElement('div');
+      row.className = 'equipment-option';
+      rows.set(item, row);
+      checkbox(item, row);
+      const features = items.filter(option => option.parent === item.id);
+      if (features.length) {
+        const details = document.createElement('details');
+        const title = document.createElement('summary');
+        title.textContent = tr('规格与数量', 'Specifications and quantities');
+        details.append(title);
+        details.open = features.some(feature => previous.has(feature.id));
+        for (const feature of features) checkbox(feature, details);
+        row.append(details);
+      }
+      list.append(row);
+    }
+    function count() {
+      const selected = new Set([...list.querySelectorAll('input:checked')].map(control =>
+        items.find(item => item.id === control.value)?.parent || control.value));
+      summary.textContent = category + ' · ' + tr('已选 ', 'Selected ') + selected.size;
+    }
+    filter.addEventListener('input', () => {
+      const term = filter.value.trim().toLocaleLowerCase();
+      for (const [item, row] of rows) {
+        row.hidden = ![item, ...items.filter(option => option.parent === item.id)]
+          .some(option => option.name.toLocaleLowerCase().includes(term));
+        if (term && !row.hidden && row.querySelector('details')) row.querySelector('details').open = true;
+      }
+      empty.hidden = [...rows.values()].some(row => !row.hidden);
+    });
+    list.addEventListener('change', count);
+    group.append(summary, filter, empty, list);
+    count();
+    panel.append(group);
+  }
+}
 async function settings(initial) {
   const defaults = initial ? ['wok','saucepan','frying_pan'] : checked('equipment');
   const staples = checked('staples'), custom = checked('seasonings');
   const [tools, profiles, foods] = await Promise.all([api('equipment'), api('seasoning-profiles'),
     Promise.all(['rice','flour','egg','pasta'].map(id => api('ingredients/search?q=' + id)))]);
-  checks('equipment', tools, defaults);
+  equipmentChecks('equipment', tools, defaults);
   checks('staples', foods.flatMap(r => r.status === 'exact' ? r.items : []), staples);
   const items = new Map(profiles.flatMap(p => p.ingredients).map(i => [i.id, i]));
   checks('seasonings', [...items.values()], custom);
@@ -98,9 +173,9 @@ async function settings(initial) {
 function metadata(r) {
   const difficulty = {EASY:tr('简单','Easy'),NORMAL:tr('普通','Normal'),ADVANCED:tr('进阶','Advanced')};
   return [r.total_minutes == null ? tr('耗时未知','Time unknown') : r.total_minutes + tr(' 分钟',' min'),
-    difficulty[r.difficulty]].filter(Boolean).join(' · ');
+    difficulty[r.difficulty], r.cuisine].filter(Boolean).join(' · ');
 }
-const names = items => items.map(i => i.name).join('、');
+const names = items => items.map(i => i.name).join(tr('、', ', '));
 function cards(id, entries) {
   const parent = el(id);
   parent.replaceChildren();
@@ -160,6 +235,7 @@ async function detail(id) {
     const r = await api('recipes/' + id);
     node.replaceChildren();
     paragraph(r.name, node, 'h2');
+    if (r.variant && r.variant !== r.name) paragraph(r.variant, node);
     const originalServings = r.servings > 0 ? r.servings : null;
     const scaling = originalServings && r.requested_servings && r.requested_servings !== originalServings;
     paragraph(metadata(r) + ' · ' + (originalServings
@@ -177,13 +253,25 @@ async function detail(id) {
         : item.quantity;
       const amount = scaling && quantity != null ? [quantity, unitName(item.unit)].filter(v => v != null).join(' ')
         : item.quantity_text || (quantity == null ? '' : [quantity, unitName(item.unit)].filter(v => v != null).join(' '));
-      paragraph([item.name, amount].filter(Boolean).join(' · '), ul, 'li');
+      paragraph([item.name, amount, item.notes].filter(Boolean).join(' · '), ul, 'li');
     }
     node.append(ul);
-    if (r.equipment.length) paragraph(tr('厨具','Equipment') + ' · ' + names(r.equipment), node);
+    if (r.equipment.length) {
+      paragraph(tr('厨具','Equipment'), node, 'h3');
+      const tools = document.createElement('ul');
+      const relations = {REQUIRED:tr('必需','Required'), PREFERRED:tr('建议','Preferred'), ALTERNATIVE:tr('可替换','Alternative')};
+      for (const item of r.equipment) paragraph(item.name + (relations[item.relation]
+        ? ' · ' + relations[item.relation] : ''), tools, 'li');
+      node.append(tools);
+    }
     paragraph(tr('步骤','Steps'), node, 'h3');
     const ol = document.createElement('ol');
-    r.steps.forEach(step => paragraph(step, ol, 'li'));
+    r.steps.forEach((step, index) => {
+      const row = document.createElement('li');
+      row.textContent = step;
+      if (r.step_tips?.[index]) paragraph(r.step_tips[index], row);
+      ol.append(row);
+    });
     node.append(ol);
     paragraph([r.source.attribution || r.source.name,r.source.license].filter(Boolean).join(' · '), node);
     if (r.source.url && /^https:\/\//.test(r.source.url)) {
@@ -197,9 +285,9 @@ async function detail(id) {
 function unitName(unit) {
   const labels = {g:tr('克','g'), kg:tr('千克','kg'), ml:tr('毫升','mL'), l:tr('升','L'),
     '个':tr('个','pieces'), '瓣':tr('瓣','cloves'), '根':tr('根','pieces'), '片':tr('片','slices'),
-    '勺':tr('勺','spoonfuls'), '杯':tr('杯','cups'), '块':tr('块','pieces'), '段':tr('段','pieces'),
+    '碗':tr('碗','bowls'), '棵':tr('棵','plants'), '小段':tr('小段','short pieces'), '勺':tr('勺','spoonfuls'), '杯':tr('杯','cups'), '块':tr('块','pieces'), '段':tr('段','pieces'),
     piece:tr('个','piece'), tsp:tr('茶匙','tsp'), tbsp:tr('汤匙','tbsp'), clove:tr('瓣','clove')};
-  return labels[unit] ?? unit;
+  return unit ? labels[unit] ?? tr('单位待确认','Unit unverified') : null;
 }
 function localeUI() {
   document.title = tr('CookWhat · 今天做什么', 'CookWhat · What can I cook?');
@@ -226,10 +314,14 @@ el('locale').onchange = async () => {
     }
     chips();
     if (el('now').childElementCount || el('near').childElementCount) recommend();
+    else showInitialStatus();
   } catch { failure(); }
 };
+function showInitialStatus() {
+  el('status').textContent = tr('添加食材后，查找适合你的菜谱。','Add ingredients to start finding recipes.');
+}
 localeUI();
-el('status').textContent = tr('添加食材后，查找适合你的菜谱。','Add ingredients to start finding recipes.');
+showInitialStatus();
 settings(true).catch(failure);
 
 const photoCandidates = new Map();
