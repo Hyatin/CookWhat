@@ -26,6 +26,10 @@
 - Chromium 在 390px 和 1280px 验证匿名推荐、登录与退出、语言、深浅色、保存及恢复厨房设置、排除常备食材、收藏和取消收藏。注册流程仅在隔离本地测试实例验证。
 - 64 对模板标签和 89 对 JavaScript 字面量通过静态检查，账户脚本的动态调用由 Chromium 流程覆盖。
 
-## 生产状态
+## 生产发布与验收
 
-等待交互式 sudo 执行增量切换。发布前使用现有备份服务创建一致用户库快照，保留原应用链接和原菜谱文件。切换仅加入 CookWhat 菜谱库和源码，复用现有用户数据库、服务及备份定时器。Mainweb 和 Supabase 策略继续使用现有配置，公共注册和视觉识别继续关闭。生产切换与真实公网登录、收藏和回读需要另行记录实际结果。
+2026-12-05 00:19 UTC 已部署 CookWhat 1.0.1，源码提交 `c69874c`。生产源码位于 `/opt/cookwhat/releases/c69874c`，只读菜谱库位于 `/srv/cookwhat/recipes/1.0.1.sqlite`。Mainweb 的运行目录仍为 `/opt/mainweb/phase-e-480e451`。现有 CookWhat systemd 单元、OpenTelemetry 兼容配置和备份定时器继续运行。发布仅新增菜谱路径的 systemd 配置，复用现有依赖和用户库。
+
+- 切换前由现有备份服务创建 `daily-2026-12-05.sqlite`，权限 0600。原源码 `/opt/cookwhat/releases/a92ac2a` 与原菜谱 `/srv/cookwhat/recipes/sprint01-r2.sqlite` 保留。回滚时移出 `95-recipe-db-1.0.1.conf`，原子恢复 `/opt/cookwhat/current` 指向原源码，运行 `systemctl daemon-reload` 后重启 `cookwhat-v1.service`。
+- 真实 HTTPS 验证主页、CookWhat 入口、健康检查、中英文详情、推荐、厨具、登录、会话 Cookie、厨房设置持久化、双语收藏、取消收藏和登出。通过独立普通测试账户执行写入与回读，并验证该账户及其业务记录已清理。
+- 公共注册和视觉识别保持关闭。Supabase 注册禁用已通过公开配置接口核实。现有账户、收藏、厨房设置和 Supabase 安全策略保留。
