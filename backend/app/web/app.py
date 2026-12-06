@@ -200,9 +200,11 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         def preference(dish):
             variant = dish.selected_variant
             return (
-                sum(m.role == "CORE" for m in variant.missing_ingredients),
-                variant.missing_weight,
-                sum(not group.satisfied for group in variant.equipment_results),
+                variant.component,
+                -variant.primary_matches,
+                variant.primary_missing,
+                -variant.exact_primary_matches,
+                variant.ordinary_missing,
                 bool(kitchen.cuisines) and not preferred_cuisine(dish.dish_id),
                 kitchen.difficulty != "ANY" and variant.difficulty != kitchen.difficulty,
                 kitchen.preferred_minutes is not None
@@ -224,7 +226,8 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
             v = dish.selected_variant
             def food(i):
                 return ingredient(i, query.locale)
-            missed = [dict(food(m.ingredient_id), role=m.role) for m in v.missing_ingredients]
+            missed = [dict(food(m.ingredient_id), role="CORE" if m.ingredient_id in v.missing_primary_ids else m.role)
+                      for m in v.missing_ingredients]
             missed.extend(dict(food(m.ingredient_id), role="SEASONING") for m in v.missing_seasonings)
             return dict(dish_id=dish.dish_id, name=localized.label(dish.dish_name, query.locale), recipe_id=v.recipe_id,
                         cuisine=app.state.cuisines.get(app.state.dish_cuisines.get(dish.dish_id), {}).get(query.locale),

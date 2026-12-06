@@ -592,3 +592,38 @@ class TestEdgeCases:
         assert "sichuan_peppercorn" in all_missing, (
             f"sichuan_peppercorn not in missing: {all_missing}"
         )
+
+
+def test_pantry_items_do_not_anchor_recommendations(engine):
+    result = engine.recommend(RecommendationRequest(["salt", "cooking_oil"]), include_unavailable=False)
+    assert not result.can_cook_now
+    assert not result.add_few_ingredients
+
+
+def test_seasoning_shortfall_keeps_relevant_stew_visible(engine):
+    result = engine.recommend(RecommendationRequest(
+        ["potato", "beef"], seasoning_availability="CUSTOM", user_equipment=["pot"],
+    ), include_unavailable=False)
+    dish = _find_dish(result, "potato_beef_stew")
+    assert dish.availability == AvailabilityStatus.ADD_FEW_INGREDIENTS
+    assert dish.selected_variant.primary_matches == 2
+    assert not dish.selected_variant.missing_ingredients
+    assert dish.selected_variant.missing_seasonings
+
+
+def test_raw_cuts_match_generic_meat_but_not_siblings_or_cured_products():
+    from backend.app.domain.models import Ingredient
+    from backend.app.recommendation.classifier import build_ancestor_map
+    from backend.app.recommendation.relevance import selected_matches
+
+    parents = {"pork": None, "pork_loin": None, "pork_belly": "pork", "pancetta": "pork"}
+    ingredients = {key: Ingredient(id=key, parent_id=parent) for key, parent in parents.items()}
+    ancestors = build_ancestor_map(ingredients)
+    assert ancestors["pork_loin"] == ["pork"]
+    assert not ancestors["pancetta"]
+    matches, near = selected_matches({"pork"}, ancestors)
+    assert matches["pork_belly"] == {"pork"} and "pork_belly" in near
+    assert "pancetta" not in matches
+    matches, _ = selected_matches({"pork_loin"}, ancestors)
+    assert matches["pork"] == {"pork_loin"}
+    assert "pork_belly" not in matches

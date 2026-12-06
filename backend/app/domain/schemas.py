@@ -64,6 +64,12 @@ class VariantResult:
     cook_minutes: int | None = None
     difficulty: str | None = None
     score: float = 0.0
+    primary_matches: int = 0
+    exact_primary_matches: int = 0
+    component: bool = False
+    primary_missing: int = 0
+    missing_primary_ids: frozenset[str] = frozenset()
+    ordinary_missing: int = 0
 
 
 @dataclass

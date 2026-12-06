@@ -176,14 +176,20 @@ def test_preferences_rank_available_dishes_without_changing_availability(databas
             def ids(result):
                 return [card["dish_id"] for card in result.json()["can_cook_now"]]
             original = ids(await web.post(PREFIX + "/recommendations", json=request))
-            assert original.index("tomato_scrambled_eggs") < original.index("aglio_e_olio")
+            assert original[0] == "tomato_scrambled_eggs"
+            assert "aglio_e_olio" not in original
+            saved = await web.post(PREFIX + "/account/kitchen", headers=signed(token), json=staples)
+            assert saved.status_code == 200
+            ranked = ids(await web.post(PREFIX + "/recommendations", json=request))
+            assert ranked[0] == "tomato_scrambled_eggs"
+            assert set(ranked) == set(original)
             saved = await web.post(PREFIX + "/account/kitchen", headers=signed(token),
                                    json={**staples, "cuisines": ["italian"]})
             assert saved.status_code == 200
-            ranked = ids(await web.post(PREFIX + "/recommendations", json=request))
-            assert set(ranked) == set(original)
-            assert ranked.index("aglio_e_olio") < ranked.index("tomato_scrambled_eggs")
+            preferred = ids(await web.post(PREFIX + "/recommendations", json=request))
+            assert preferred[0] == "tomato_scrambled_eggs"
+            assert set(preferred) == set(original)
             filtered = ids(await web.post(PREFIX + "/recommendations",
                                           json={**request, "filter_difficulty": "ADVANCED"}))
-            assert "aglio_e_olio" not in filtered
+            assert "tomato_scrambled_eggs" not in filtered
     asyncio.run(verify())

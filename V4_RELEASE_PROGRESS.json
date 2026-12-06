@@ -902,5 +902,27 @@
       "api_check": "data/staging/v4-editorial/accept-api.py",
       "http_check": "data/staging/v4-editorial/deployment/check-http.py"
     }
+  },
+  "recommendation_1_2_1": {
+    "status": "candidate_verified",
+    "production_changed": false,
+    "production_catalog": "/srv/cookwhat/recipes/1.2.0.sqlite",
+    "production_catalog_sha256": "8b2ebd67d0aa7157ef73327ad7716a040c999001ef38b8eaaf7563a8a9a556c4",
+    "production_before": "data/staging/v4.1-relevance/production-before.json",
+    "role_audit": "data/staging/v4.1-relevance/role-audit.json",
+    "candidate_top10": "data/staging/v4.1-relevance/candidate-top10.json",
+    "matrix_cases": 24,
+    "serial_http": {
+      "requests": 24,
+      "p50_ms": 53.16,
+      "p95_ms": 75.79
+    },
+    "concurrent_4_http": {
+      "requests": 24,
+      "p50_ms": 219.88,
+      "p95_ms": 268.41
+    },
+    "runbook": "PYTHONPATH=. python scripts/verify_home_recommendations.py /srv/cookwhat/recipes/1.2.0.sqlite /tmp/cookwhat-home-top10.json",
+    "household_gap_list": "docs/COOKWHAT_1_2_1_HOUSEHOLD_RECIPE_GAPS.md"
   }
 }
