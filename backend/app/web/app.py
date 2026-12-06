@@ -71,6 +71,7 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         try:
             with Session(engine) as session:
                 app.state.catalog = IngredientCatalog(session)
+                app.state.recommendations = RecommendationEngine.from_readonly_catalog(session)
                 app.state.tools = EquipmentCatalog(
                     session.query(Equipment).options(selectinload(Equipment.names)).all()
                 )
@@ -167,7 +168,7 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         return [{"id": key, "ingredients": values} for key, values in items.items()]
 
     @app.post("/api/v1/recommendations")
-    def recommend(query: api.Query, request: Request, session: Session = Depends(db)) -> api.Groups:
+    def recommend(query: api.Query, request: Request) -> api.Groups:
         requested = set(query.user_ingredients + query.staple_ingredients + query.custom_seasonings + query.excluded_ingredients)
         if requested.difference(app.state.catalog.names) or not app.state.tools.valid(query.user_equipment):
             raise HTTPException(422, "unknown_identifier")
@@ -184,7 +185,7 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                 seasoning_preference=kitchen.seasoning_preference,
             )
         params["user_equipment"] = app.state.tools.expand(params["user_equipment"])
-        result = RecommendationEngine(session).recommend(RecommendationRequest(**params))
+        result = app.state.recommendations.recommend(RecommendationRequest(**params), include_unavailable=False)
 
         def preferred_cuisine(dish_id):
             cuisine = app.state.dish_cuisines.get(dish_id)

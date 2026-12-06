@@ -1,0 +1,107 @@
+{
+  "v4a-40a9d63ad3bcb364d6b3": {
+    "source_sha256": "502fda646f81efbd881b5d7e0244f4f9e722413f74a4a1409038227b5cd4a05a",
+    "review_basis": "Compared both languages, plausible amounts for two servings, complete ingredient use, equipment and seasoning roles, and label-dependent allergens. Time remains an editorial range.",
+    "cuisine": "chinese_home",
+    "steps": [
+      {
+        "order": 1,
+        "phase": "prep",
+        "duration_min_range": [
+          5,
+          10
+        ],
+        "text_zh": "洗净西兰花，切成小朵；茎削皮切薄片。",
+        "text_en": "Wash the broccoli and cut it into small florets. Peel and thinly slice the stem.",
+        "ingredient_refs": [
+          "i1"
+        ],
+        "phase_zh": "准备",
+        "phase_en": "Preparation"
+      },
+      {
+        "order": 2,
+        "phase": "cook",
+        "duration_min_range": [
+          4,
+          7
+        ],
+        "text_zh": "沸水煮至梗可穿透，沥干冷却。",
+        "text_en": "Boil until stems tender, drain and cool.",
+        "ingredient_refs": [
+          "i1"
+        ],
+        "phase_zh": "烹饪",
+        "phase_en": "Cooking"
+      },
+      {
+        "order": 3,
+        "phase": "cook",
+        "duration_min_range": [
+          3,
+          5
+        ],
+        "text_zh": "大蒜切末，与生抽、米醋和芝麻油混合。",
+        "text_en": "Mince the garlic and mix it with the light soy sauce, rice vinegar and sesame oil.",
+        "ingredient_refs": [
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "phase_zh": "烹饪",
+        "phase_en": "Cooking"
+      },
+      {
+        "order": 4,
+        "phase": "finish",
+        "duration_min_range": [
+          2,
+          5
+        ],
+        "text_zh": "将调味汁与处理后的食材拌匀，立即吃或加盖冷藏；不要久置室温。",
+        "text_en": "Toss dressing with prepared ingredients, serve immediately or refrigerate covered; do not hold at room temperature.",
+        "ingredient_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "phase_zh": "收尾",
+        "phase_en": "Finishing"
+      }
+    ],
+    "equipment_ids": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "ingredients": {
+      "i1": "broccoli",
+      "i2": "garlic",
+      "i3": "light_soy_sauce",
+      "i4": "sesame_oil",
+      "i5": "rice_vinegar"
+    },
+    "new_ingredients": {
+      "rice_vinegar": {
+        "zh": "米醋",
+        "en": "Rice vinegar",
+        "parent": "vinegar",
+        "review_date": "2026-12-06",
+        "nl": [
+          "rijstazijn"
+        ]
+      }
+    },
+    "roles": {
+      "i2": "SEASONING",
+      "i3": "SEASONING",
+      "i4": "SEASONING",
+      "i5": "SEASONING"
+    },
+    "notes_zh": "家常凉拌西兰花，约 14–27 分钟，为编辑估计，未经试做。含大豆、芝麻。生抽可能含小麦，米醋可能含亚硫酸盐，请核对包装标签。",
+    "notes_en": "Home-style dressed broccoli. Estimated time 14–27 minutes. This recipe has not been kitchen-tested. Contains soy and sesame. Light soy sauce may contain wheat and rice vinegar may contain sulfites. Check the package labels."
+  }
+}
