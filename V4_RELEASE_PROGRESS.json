@@ -3,7 +3,8 @@
   "base_git_sha": "f675cfd1d7cef0b7dd923aebedb15a9f34d412b6",
   "inputs": {
     "CookWhat_V4D_304_New_2575_Cumulative_Bilingual_Recipes.zip": "c235f055b0e7868dbad8c4dfceec36a1e088d348e4ee029c38ed9268210e6c71",
-    "CookWhat_V4_Working_Checkpoint.zip": "239bb5c0e5b6a2cc631840c162b6b66b2a3dccd58a617e6c75aee0ae7ba81d0e"
+    "CookWhat_V4_Working_Checkpoint.zip": "239bb5c0e5b6a2cc631840c162b6b66b2a3dccd58a617e6c75aee0ae7ba81d0e",
+    "cumulative_recipe_drafts_zh_en.jsonl": "c84c64081f61879632a25a6de53f9e6d6f78d23a376491ed280f4262f96a885b"
   },
   "artifacts": {
     "root": "data/staging/v4-release",
@@ -17,7 +18,15 @@
     "production_backup": "data/staging/v4-release/production-baseline",
     "public_http": "data/staging/v4-release/public-http.log",
     "sql_plans": "data/staging/v4-release/query-plans.txt",
-    "timing_provenance": "data/staging/v4-release/checkpoint/timing_and_allergen_provenance.jsonl"
+    "timing_provenance": "data/staging/v4-release/checkpoint/timing_and_allergen_provenance.jsonl",
+    "localization_review": "data/staging/v4-release/localization-review.jsonl",
+    "browser_public": "data/staging/v4-release/browser-public.json",
+    "browser_candidate": "data/staging/v4-release/browser-candidate.json",
+    "performance": "data/staging/v4-release/benchmark-836/report.json",
+    "regression_tests": "data/staging/v4-release/tests-release.log",
+    "review_approvals": "data/i18n/v4-reviewed-recipes.json",
+    "catalog_replay_report": "data/staging/v4-release/replay-from-candidate/build-report.json",
+    "browser_test_driver": "data/staging/v4-release/chromium-smoke.mjs"
   },
   "completed": [
     "verified_both_archive_manifests",
@@ -25,7 +34,14 @@
     "production_catalog_and_readable_service_configs_backed_up",
     "all_provided_drafts_and_ingredient_candidates_triaged",
     "append_only_candidate_built_and_checked",
-    "verified_public_anonymous_http_endpoints"
+    "verified_public_anonymous_http_endpoints",
+    "verified_pi5_real_catalog_and_synthetic_scaling",
+    "verified_anonymous_public_chromium_flow",
+    "replayed_checkpoint_and_reviewed_import_without_row_changes",
+    "verified_bilingual_row_presence",
+    "verified_final_candidate_chromium_flow",
+    "verified_candidate_rebuild_logically_identical",
+    "passed_44_recommendation_web_catalog_equipment_and_account_tests"
   ],
   "production": {
     "recipe_db": "/srv/cookwhat/recipes/1.0.1.sqlite",
@@ -34,23 +50,213 @@
     "configured_release_git_sha": "c69874c9703d53960f0cf45ad40d595850f35eaf",
     "active_recipes": 302,
     "catalog_sha256": "261616f8f30234d14f564d6280488a9650804e5846401fd8fb89323385709284",
-    "mainweb_working_directory": "/opt/mainweb/phase-e-480e451"
+    "mainweb_working_directory": "/opt/mainweb/phase-e-480e451",
+    "active_dishes": 291,
+    "catalog_backup_sha256": "8291ebf1648e8d88a5f8486f7458de4ea545ba0704d81099aba964dd2db4b73d",
+    "user_db_touched": false,
+    "backup_timer_last_trigger": "2026-12-06T04:33:03+01:00",
+    "rollback": {
+      "app": "/opt/cookwhat/releases/c69874c",
+      "catalog": "/srv/cookwhat/recipes/1.0.1.sqlite",
+      "configuration_backup": "data/staging/v4-release/production-baseline"
+    }
   },
   "pending": {
-    "semantic_recipe_reviews": 2046,
+    "semantic_recipe_reviews": 2043,
     "inheritance_release_review": 528,
     "ingredient_ambiguous": 122,
     "ingredient_unmapped": 1408,
     "system_wide_bilingual_semantic_review": true,
     "user_db_backup_and_verification": true,
-    "performance": true,
-    "browser_e2e": true,
+    "performance": "synthetic 5000 and 10000 at concurrency 4 exceeded 500 ms in final runs",
+    "browser_e2e": "authenticated live favorites and kitchen persistence unverified",
     "production_release": true
   },
   "v3_catalog_sha256": "f78f6d4930cf4fb43be00a5e685c51cf70127435c5100b1200d3a1c20049f290",
   "blocked": {
     "user_database": "/var/lib/cookwhat is unreadable from the current user; sudo -n requires a password",
-    "release": "full editorial, user database, product and performance gates required before cutover"
+    "release": "unresolved editorial and ontology reviews, absent production user backup verification, and outstanding authenticated public gates"
   },
-  "resume_command": "python scripts/build_v4_release.py data/staging/v4-release/production-baseline/catalog.sqlite data/candidates/union-v3/cookwhat-union-v3.sqlite data/staging/v4-release/cumulative data/staging/v4-release/checkpoint data/staging/v4-release --approvals data/i18n/v4-reviewed-recipes.json"
+  "resume_command": "python scripts/build_v4_release.py data/staging/v4-release/production-baseline/catalog.sqlite data/candidates/union-v3/cookwhat-union-v3.sqlite data/staging/v4-release/cumulative data/staging/v4-release/checkpoint data/staging/v4-release --approvals data/i18n/v4-reviewed-recipes.json",
+  "candidate": {
+    "draft_decisions": {
+      "existing_v3_retained": 528,
+      "quarantined": 2043,
+      "revised_and_added": 4
+    },
+    "risk_counts": {
+      "elevated": 2009,
+      "standard": 566
+    },
+    "ingredient_decisions": {
+      "matched_bilingual_exact": 156,
+      "unmapped": 1408,
+      "ambiguous_or_single_locale": 122
+    },
+    "checkpoint_changes": {
+      "dish_names": 4,
+      "recipe_variant_names": 3,
+      "ingredient_names": 0,
+      "cuisine_names": 0,
+      "equipment_names": 93,
+      "recipe_step_texts": 56,
+      "recipe_ingredient_texts": 28,
+      "step_duration": 2596
+    },
+    "candidate_active": 836,
+    "canonical_ingredients": 482,
+    "integrity": "ok",
+    "foreign_key_errors": 0,
+    "production_rows_preserved": true,
+    "release_approved": false,
+    "idempotency_replay_writes": 0,
+    "bilingual_row_coverage": {
+      "dish_names": {
+        "owners": 829,
+        "owners_with_both_locales": 829,
+        "flags": {}
+      },
+      "recipe_variant_names": {
+        "owners": 839,
+        "owners_with_both_locales": 839,
+        "flags": {}
+      },
+      "ingredient_names": {
+        "owners": 482,
+        "owners_with_both_locales": 482,
+        "flags": {}
+      },
+      "cuisine_names": {
+        "owners": 12,
+        "owners_with_both_locales": 12,
+        "flags": {}
+      },
+      "equipment_names": {
+        "owners": 103,
+        "owners_with_both_locales": 103,
+        "flags": {
+          "chinese_label_or_step_without_han": 2
+        }
+      },
+      "recipe_step_texts": {
+        "owners": 5315,
+        "owners_with_both_locales": 5315,
+        "flags": {}
+      },
+      "recipe_ingredient_texts": {
+        "owners": 6739,
+        "owners_with_both_locales": 6739,
+        "flags": {}
+      }
+    },
+    "active_dishes": 825,
+    "candidate_sha256": "31bdf61bfa1bca3e9d67a99023bd9ec9c253465acf3c7b66ee7ec2b2edaa7eed",
+    "net_dishes_vs_production": 534,
+    "net_variants_vs_production": 534,
+    "inherited_active_without_source_metadata": 20,
+    "active_production_release_approved": false
+  },
+  "quarantine_reasons": {
+    "ingredient_mapping_review": 2037,
+    "semantic_review_required": 2043,
+    "ingredient_label_differs_from_catalog": 106,
+    "equipment_mapping_review": 2043,
+    "dish_or_variant_similarity_review": 88,
+    "printed_numbers_differ": 99,
+    "unused_ref": 712,
+    "ingredient_reference_review": 1111,
+    "missing_core": 13
+  },
+  "performance": {
+    "baseline": [
+      {
+        "concurrency": 1,
+        "p50_ms": 342.73,
+        "p95_ms": 370.57,
+        "p99_ms": 374.5,
+        "errors_or_mismatches": 0,
+        "cpu_percent_of_one_core": 100.0,
+        "process_peak_rss_kib": 104560,
+        "sql_statements": 216
+      },
+      {
+        "concurrency": 4,
+        "p50_ms": 2053.37,
+        "p95_ms": 2204.21,
+        "p99_ms": 2253.58,
+        "errors_or_mismatches": 0,
+        "cpu_percent_of_one_core": 162.2,
+        "process_peak_rss_kib": 172160,
+        "sql_statements": 216
+      }
+    ],
+    "candidate": [
+      {
+        "concurrency": 1,
+        "p50_ms": 23.31,
+        "p95_ms": 24.07,
+        "p99_ms": 24.25,
+        "errors_or_mismatches": 0,
+        "cpu_percent_of_one_core": 101.0,
+        "process_peak_rss_kib": 172160,
+        "sql_statements": 0
+      },
+      {
+        "concurrency": 4,
+        "p50_ms": 85.21,
+        "p95_ms": 94.12,
+        "p99_ms": 124.31,
+        "errors_or_mismatches": 0,
+        "cpu_percent_of_one_core": 101.0,
+        "process_peak_rss_kib": 172160,
+        "sql_statements": 0
+      }
+    ],
+    "5000": [
+      {
+        "concurrency": 1,
+        "p50_ms": 118.89,
+        "p95_ms": 130.4,
+        "p99_ms": 468.81,
+        "errors_or_mismatches": 0,
+        "cpu_percent_of_one_core": 100.0,
+        "process_peak_rss_kib": 248592,
+        "sql_statements": 0
+      },
+      {
+        "concurrency": 4,
+        "p50_ms": 465.68,
+        "p95_ms": 993.74,
+        "p99_ms": 997.59,
+        "errors_or_mismatches": 0,
+        "cpu_percent_of_one_core": 100.7,
+        "process_peak_rss_kib": 358960,
+        "sql_statements": 0
+      }
+    ],
+    "10000": [
+      {
+        "concurrency": 1,
+        "p50_ms": 243.99,
+        "p95_ms": 258.15,
+        "p99_ms": 1170.33,
+        "errors_or_mismatches": 0,
+        "cpu_percent_of_one_core": 100.1,
+        "process_peak_rss_kib": 564416,
+        "sql_statements": 0
+      },
+      {
+        "concurrency": 4,
+        "p50_ms": 912.52,
+        "p95_ms": 1148.41,
+        "p99_ms": 1153.49,
+        "errors_or_mismatches": 0,
+        "cpu_percent_of_one_core": 99.7,
+        "process_peak_rss_kib": 779280,
+        "sql_statements": 0
+      }
+    ]
+  },
+  "benchmark_context": "Raspberry Pi 5 Model B Rev 1.1; FastAPI TestClient in process; 24 timed requests per cell; peak RSS cumulative per process; final 836-variant catalog supplied for scale tests.",
+  "future_package_example": "python scripts/build_v4_release.py BASE.sqlite - PACKAGE_DIR - OUTPUT_DIR --approvals APPROVALS.json"
 }

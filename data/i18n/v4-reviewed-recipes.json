@@ -103,5 +103,320 @@
     },
     "notes_zh": "家常凉拌西兰花，约 14–27 分钟，为编辑估计，未经试做。含大豆、芝麻。生抽可能含小麦，米醋可能含亚硫酸盐，请核对包装标签。",
     "notes_en": "Home-style dressed broccoli. Estimated time 14–27 minutes. This recipe has not been kitchen-tested. Contains soy and sesame. Light soy sauce may contain wheat and rice vinegar may contain sulfites. Check the package labels."
+  },
+  "v4a-deb8ba4d1963b79482bb": {
+    "source_sha256": "88fe3a3f67b7b8f59a54498715d0b8f98a3fdcd91e453a7ab8b91038afb1fb41",
+    "review_basis": "Checked both languages, distinct main ingredient and flavor, quantities for two servings, step references, doneness and chilling, and label-dependent allergens.",
+    "cuisine": "chinese_home",
+    "steps": [
+      {
+        "order": 1,
+        "phase": "prep",
+        "duration_min_range": [
+          5,
+          10
+        ],
+        "text_zh": "将莲藕洗净去皮，切成约3毫米薄片。",
+        "text_en": "Wash and peel the lotus root, then slice it about 3 mm thick.",
+        "ingredient_refs": [
+          "i1"
+        ],
+        "phase_zh": "准备",
+        "phase_en": "Preparation"
+      },
+      {
+        "order": 2,
+        "phase": "cook",
+        "duration_min_range": [
+          4,
+          7
+        ],
+        "text_zh": "沸水煮藕片至全熟仍脆，沥水过凉开水。",
+        "text_en": "Boil lotus slices until cooked but crisp, drain and cool in cooled boiled water.",
+        "ingredient_refs": [
+          "i1"
+        ],
+        "phase_zh": "烹饪",
+        "phase_en": "Cooking"
+      },
+      {
+        "order": 3,
+        "phase": "cook",
+        "duration_min_range": [
+          3,
+          5
+        ],
+        "text_zh": "糖盐溶于醋，入芝麻油。",
+        "text_en": "Dissolve sugar and salt in vinegar and add sesame oil.",
+        "ingredient_refs": [
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "phase_zh": "烹饪",
+        "phase_en": "Cooking"
+      },
+      {
+        "order": 4,
+        "phase": "finish",
+        "duration_min_range": [
+          2,
+          5
+        ],
+        "text_zh": "将调味汁与处理后的食材拌匀，立即吃或加盖冷藏；不要久置室温。",
+        "text_en": "Toss dressing with prepared ingredients, serve immediately or refrigerate covered; do not hold at room temperature.",
+        "ingredient_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "phase_zh": "收尾",
+        "phase_en": "Finishing"
+      }
+    ],
+    "equipment_ids": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "ingredients": {
+      "i1": "lotus_root",
+      "i2": "rice_vinegar",
+      "i3": "sugar",
+      "i4": "sesame_oil",
+      "i5": "salt"
+    },
+    "new_ingredients": {
+      "rice_vinegar": {
+        "zh": "米醋",
+        "en": "Rice vinegar",
+        "parent": "vinegar",
+        "review_date": "2026-12-06",
+        "nl": [
+          "rijstazijn"
+        ]
+      }
+    },
+    "roles": {
+      "i2": "SEASONING",
+      "i3": "SEASONING",
+      "i4": "SEASONING",
+      "i5": "SEASONING"
+    },
+    "notes_zh": "家常凉拌藕片，约 14–27 分钟，为编辑估计，未经试做。含芝麻。米醋可能含亚硫酸盐，请核对包装标签。",
+    "notes_en": "Home-style cold lotus root salad. Estimated time 14–27 minutes. This recipe has not been kitchen-tested. Contains sesame. Rice vinegar may contain sulfites. Check the package label."
+  },
+  "v4a-2be625e98e27e53fcc36": {
+    "source_sha256": "6aafef65a71c4d2ed2b4b4dd030c7c647bc842bf1994102c1a1a05ad451a77a7",
+    "review_basis": "Checked both languages, distinct main ingredient and flavor, quantities for two servings, step references, doneness and chilling, and label-dependent allergens.",
+    "cuisine": "chinese_home",
+    "steps": [
+      {
+        "order": 1,
+        "phase": "prep",
+        "duration_min_range": [
+          5,
+          10
+        ],
+        "text_zh": "将莴笋茎洗净，削去厚皮和老纤维，再切成细丝。",
+        "text_en": "Wash the celtuce stem, remove the thick peel and tough fibers, then shred.",
+        "ingredient_refs": [
+          "i1"
+        ],
+        "phase_zh": "准备",
+        "phase_en": "Preparation"
+      },
+      {
+        "order": 2,
+        "phase": "cook",
+        "duration_min_range": [
+          2,
+          3
+        ],
+        "text_zh": "用沸水短煮至莴笋熟脆，沥干冷却。",
+        "text_en": "Briefly boil until tender-crisp, drain and cool.",
+        "ingredient_refs": [
+          "i1"
+        ],
+        "phase_zh": "烹饪",
+        "phase_en": "Cooking"
+      },
+      {
+        "order": 3,
+        "phase": "cook",
+        "duration_min_range": [
+          3,
+          5
+        ],
+        "text_zh": "将米醋、白糖、盐和芝麻油搅匀。",
+        "text_en": "Mix the rice vinegar, white sugar, salt and sesame oil.",
+        "ingredient_refs": [
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "phase_zh": "烹饪",
+        "phase_en": "Cooking"
+      },
+      {
+        "order": 4,
+        "phase": "finish",
+        "duration_min_range": [
+          2,
+          5
+        ],
+        "text_zh": "将调味汁与处理后的食材拌匀，立即吃或加盖冷藏；不要久置室温。",
+        "text_en": "Toss dressing with prepared ingredients, serve immediately or refrigerate covered; do not hold at room temperature.",
+        "ingredient_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "phase_zh": "收尾",
+        "phase_en": "Finishing"
+      }
+    ],
+    "equipment_ids": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "ingredients": {
+      "i1": "ingredient-2881dc7de3c9028b",
+      "i2": "rice_vinegar",
+      "i3": "sugar",
+      "i4": "sesame_oil",
+      "i5": "salt"
+    },
+    "new_ingredients": {
+      "rice_vinegar": {
+        "zh": "米醋",
+        "en": "Rice vinegar",
+        "parent": "vinegar",
+        "review_date": "2026-12-06",
+        "nl": [
+          "rijstazijn"
+        ]
+      }
+    },
+    "roles": {
+      "i2": "SEASONING",
+      "i3": "SEASONING",
+      "i4": "SEASONING",
+      "i5": "SEASONING"
+    },
+    "notes_zh": "家常凉拌莴笋丝，约 12–23 分钟，为编辑估计，未经试做。含芝麻。米醋可能含亚硫酸盐，请核对包装标签。",
+    "notes_en": "Home-style cold shredded celtuce salad. Estimated time 12–23 minutes. This recipe has not been kitchen-tested. Contains sesame. Rice vinegar may contain sulfites. Check the package label."
+  },
+  "v4a-509ca7900626dc5e9ce5": {
+    "source_sha256": "8c477c8df2bb89e3e86f49f921c4639da08d588f5a0a1e5cb5c8dd88ec73a3ca",
+    "review_basis": "Checked both languages, distinct main ingredient and flavor, quantities for two servings, step references, doneness and chilling, and label-dependent allergens.",
+    "cuisine": "chinese_home",
+    "steps": [
+      {
+        "order": 1,
+        "phase": "prep",
+        "duration_min_range": [
+          5,
+          10
+        ],
+        "text_zh": "将白萝卜洗净去皮，再切成细丝。",
+        "text_en": "Wash and peel the daikon, then shred it.",
+        "ingredient_refs": [
+          "i1"
+        ],
+        "phase_zh": "准备",
+        "phase_en": "Preparation"
+      },
+      {
+        "order": 2,
+        "phase": "cook",
+        "duration_min_range": [
+          3,
+          4
+        ],
+        "text_zh": "把萝卜丝放入沸水煮至熟脆，沥水。待冷却后轻轻挤去多余水分。",
+        "text_en": "Boil the shredded daikon until tender-crisp and drain. Let it cool, then gently squeeze out excess water.",
+        "ingredient_refs": [
+          "i1"
+        ],
+        "phase_zh": "烹饪",
+        "phase_en": "Cooking"
+      },
+      {
+        "order": 3,
+        "phase": "cook",
+        "duration_min_range": [
+          3,
+          5
+        ],
+        "text_zh": "糖盐溶在醋中，入辣椒油。",
+        "text_en": "Dissolve sugar and salt in vinegar, add chili oil.",
+        "ingredient_refs": [
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "phase_zh": "烹饪",
+        "phase_en": "Cooking"
+      },
+      {
+        "order": 4,
+        "phase": "finish",
+        "duration_min_range": [
+          2,
+          5
+        ],
+        "text_zh": "将调味汁与处理后的食材拌匀，立即吃或加盖冷藏；不要久置室温。",
+        "text_en": "Toss dressing with prepared ingredients, serve immediately or refrigerate covered; do not hold at room temperature.",
+        "ingredient_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "phase_zh": "收尾",
+        "phase_en": "Finishing"
+      }
+    ],
+    "equipment_ids": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "ingredients": {
+      "i1": "white_radish",
+      "i2": "chili_oil",
+      "i3": "rice_vinegar",
+      "i4": "salt",
+      "i5": "sugar"
+    },
+    "new_ingredients": {
+      "rice_vinegar": {
+        "zh": "米醋",
+        "en": "Rice vinegar",
+        "parent": "vinegar",
+        "review_date": "2026-12-06",
+        "nl": [
+          "rijstazijn"
+        ]
+      }
+    },
+    "roles": {
+      "i2": "SEASONING",
+      "i3": "SEASONING",
+      "i4": "SEASONING",
+      "i5": "SEASONING"
+    },
+    "notes_zh": "家常红油萝卜丝，约 13–24 分钟，为编辑估计，未经试做。米醋可能含亚硫酸盐。辣椒油可能含芝麻或其他过敏原，请核对包装标签。",
+    "notes_en": "Home-style shredded daikon in chili oil. Estimated time 13–24 minutes. This recipe has not been kitchen-tested. Rice vinegar may contain sulfites. Chili oil may contain sesame or other allergens. Check the package labels."
   }
 }

@@ -97,6 +97,23 @@ def publish(db, row, dish, source, relative, source_hash, resolved, *, equipment
     return r
 
 
+def file_digest(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def verify_manifest(root):
+    root = root.resolve()
+    for line in (root / "SHA256SUMS").read_text().splitlines():
+        if not line.strip():
+            continue
+        checksum, relative = line.split(maxsplit=1)
+        path = (root / relative.removeprefix("*")).resolve()
+        if not path.is_relative_to(root) or file_digest(path) != checksum:
+            raise ValueError(f"Bad package manifest entry: {relative}")
+
+
+
 def readonly(path):
     return sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
 
@@ -292,6 +309,10 @@ def publish_reviewed(db, raw, original, catalog_row, approval):
                    equipment_ids=approval["equipment_ids"])
 
 
+def optional_rows(path):
+    return read_rows(path) if path.is_file() else []
+
+
 def audit(db, root, checkpoint, approvals):
     catalog = {row["catalog_id"]: row for row in read_rows(root / "recipe_catalog.jsonl")}
     ingredients = {row["catalog_id"]: row for row in ingredient_candidates(
@@ -301,28 +322,33 @@ def audit(db, root, checkpoint, approvals):
     dishes = name_index(db, "dish_names", "dish_id")
     review = defaultdict(set)
     for name in ("ingredient_reference_review", "draft_ingredient_mapping_review"):
-        for record in read_rows(root / f"{name}.jsonl"):
+        for record in optional_rows(root / f"{name}.jsonl"):
             review[record["draft_id"]].add(name)
     similar = set()
-    for record in read_rows(root / "duplicate_variant_review.jsonl"):
+    for record in optional_rows(root / "duplicate_variant_review.jsonl"):
         similar.update((record["catalog_id_a"], record["catalog_id_b"]))
-    for record in read_rows(root / "remaining_similarity_review.jsonl"):
+    for record in optional_rows(root / "remaining_similarity_review.jsonl"):
         similar.update(item["id"] for item in record["records"])
-    for record in read_rows(root / "catalog_existing_db_name_matches.jsonl"):
+    for record in optional_rows(root / "catalog_existing_db_name_matches.jsonl"):
         similar.add(record["catalog_id"])
-    revised = {row["draft_id"]: row for row in read_rows(checkpoint / "green_bean_revised_staging.jsonl")}
-    held = {row["draft_id"] for row in json.loads((checkpoint / "duplicate_egg_drafts_held.json").read_text())}
+    revised = {}
+    held = set()
+    if checkpoint:
+        revised = {row["draft_id"]: row for row in read_rows(checkpoint / "green_bean_revised_staging.jsonl")}
+        held = {row["draft_id"] for row in json.loads((checkpoint / "duplicate_egg_drafts_held.json").read_text())}
     existing = dict(db.execute("""
         SELECT source_recipe_id, id FROM recipe_variants
-        WHERE source_id=2 AND status='active'
+        WHERE source_id IN (SELECT id FROM recipe_sources WHERE name='CookWhat V3 Union editorial recipes')
+          AND status='active'
     """))
     original_hashes = dict(db.execute("""
-        SELECT source_recipe_id, source_content_hash FROM recipe_variants WHERE source_id=2
+        SELECT source_recipe_id, source_content_hash FROM recipe_variants
+        WHERE source_id IN (SELECT id FROM recipe_sources WHERE name='CookWhat V3 Union editorial recipes')
     """))
-    reviewed_existing = dict(db.execute("""
-        SELECT source_path, id FROM recipe_variants
+    reviewed_existing = {path: (identifier, content_hash) for path, identifier, content_hash in db.execute("""
+        SELECT source_path, id, source_content_hash FROM recipe_variants
         WHERE source_id IN (SELECT id FROM recipe_sources WHERE name='CookWhat V4 original home adaptations')
-    """))
+    """)}
     ledger = []
     for line in (root / "recipe_drafts_zh_en.jsonl").read_bytes().splitlines():
         if not line.strip():
@@ -354,14 +380,19 @@ def audit(db, root, checkpoint, approvals):
         if key in existing:
             record.update(decision="existing_v3_retained", recipe_id=existing[key],
                           existing_content_hash=original_hashes[key])
-        elif key in approvals and (
-            "dish_or_variant_similarity_review" not in issues
-            or f"recipe_drafts_zh_en.jsonl/{key}" in reviewed_existing
-        ):
+        elif f"recipe_drafts_zh_en.jsonl/{key}" in reviewed_existing:
+            recipe_id, existing_hash = reviewed_existing[f"recipe_drafts_zh_en.jsonl/{key}"]
+            if existing_hash == record["source_content_hash"]:
+                record.update(decision="already_present", recipe_id=recipe_id)
+                issues.clear()
+            else:
+                record["decision"] = "quarantined"
+                issues.add("existing_variant_revision_needs_review")
+        elif key in approvals and "dish_or_variant_similarity_review" not in issues:
             db.execute("SAVEPOINT reviewed_draft")
             try:
                 recipe = publish_reviewed(db, line, current, catalog[row["catalog_ids"][0]], approvals[key])
-            except (ValueError, KeyError, TypeError, sqlite3.IntegrityError) as error:
+            except (ValueError, KeyError, TypeError, IndexError, sqlite3.IntegrityError) as error:
                 db.execute("ROLLBACK TO reviewed_draft")
                 issues.add(f"approval_failed:{error}")
                 record["decision"] = "quarantined"
@@ -380,17 +411,49 @@ def audit(db, root, checkpoint, approvals):
     return ledger, list(ingredient_candidates(db, read_rows(root / "ingredient_catalog.jsonl")))
 
 
-def coverage(db):
+def localization_audit(db):
     result = {}
+    defects = []
+    owners = dict(zip(NAME_TABLES, (
+        "dishes", "recipe_variants", "ingredients", "cuisines", "equipment",
+        "recipe_steps", "recipe_ingredients",
+    ), strict=True))
     for table, owner in NAME_TABLES.items():
         localized = "AND is_primary=1" if table.endswith("_names") else ""
-        ids = db.execute(f"""
-            SELECT {owner}, GROUP_CONCAT(DISTINCT locale) FROM {table}
-            WHERE locale IN ('en','zh-CN') {localized} GROUP BY {owner}
-        """).fetchall()
-        result[table] = {"owners_with_either_locale": len(ids),
-                         "owners_with_both_locales": sum("," in locales for _, locales in ids)}
-    return result
+        ids = db.execute(f"SELECT id FROM {owners[table]} ORDER BY id").fetchall()
+        paired = defaultdict(set)
+        issues = Counter()
+        fields = {
+            "recipe_step_texts": ("instruction", "tips"),
+            "recipe_ingredient_texts": ("quantity_text", "notes"),
+        }.get(table, ("name",))
+        for key, locale, *values in db.execute(f"""
+            SELECT {owner}, locale, {", ".join(fields)} FROM {table}
+            WHERE locale IN ('en','zh-CN') {localized} ORDER BY id
+        """):
+            paired[key].add(locale)
+            for field, value in zip(fields, values):
+                if not value:
+                    continue
+                han = re.search(r"[\u3400-\u9fff]", value)
+                if locale == "en" and han:
+                    issue = "han_in_english"
+                elif locale == "zh-CN" and field in {"name", "instruction"} and not han:
+                    issue = "chinese_label_or_step_without_han"
+                else:
+                    continue
+                defects.append({"table": table, "owner_id": key, "locale": locale,
+                                "field": field, "issue": issue, "text": value})
+                issues[issue] += 1
+        for key, in ids:
+            for locale in sorted({"en", "zh-CN"} - paired[key]):
+                defects.append({"table": table, "owner_id": key, "locale": locale,
+                                "issue": "missing_locale"})
+                issues["missing_locale"] += 1
+        result[table] = {"owners": len(ids), "owners_with_both_locales": sum(
+            len(paired[key]) == 2 for key, in ids
+        ), "flags": issues}
+    return result, defects
 
 
 def write_jsonl(path, rows):
@@ -404,14 +467,30 @@ def write_jsonl(path, rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for argument in ("production", "v3", "cumulative", "checkpoint", "output"):
-        parser.add_argument(argument, type=Path)
+        help_text = "Use '-' when importing onto a catalog that already includes V3." if argument == "v3" else (
+            "Use '-' when there is no V4 working checkpoint." if argument == "checkpoint" else None
+        )
+        parser.add_argument(argument, type=Path, help=help_text)
     parser.add_argument("--approvals", type=Path)
     args = parser.parse_args()
     approvals = json.loads(args.approvals.read_text()) if args.approvals else {}
+    verify_manifest(args.cumulative)
+    v3 = args.v3 if args.v3 != Path("-") else None
+    checkpoint = args.checkpoint if args.checkpoint != Path("-") else None
+    checkpoint_db = None
+    if checkpoint:
+        if v3 is None:
+            parser.error("The V4 checkpoint requires its matching V3 catalog")
+        verify_manifest(checkpoint)
+        checkpoint_db = checkpoint / "cookwhat-v4-working.sqlite"
+        checkpoint_report = json.loads((checkpoint / "V4_WORKING_REPORT.json").read_text())
+        if (file_digest(v3) != checkpoint_report["baseline_sha256"]
+                or file_digest(checkpoint_db) != checkpoint_report["database_sha256"]):
+            raise ValueError("The checkpoint is not based on the supplied V3 catalog")
     args.output.mkdir(parents=True, exist_ok=True)
     target = args.output / "cookwhat-v4-candidate.sqlite"
-    for protected in (args.production, args.v3, args.checkpoint / "cookwhat-v4-working.sqlite"):
-        if target.resolve() == protected.resolve():
+    for protected in (args.production, v3, checkpoint_db):
+        if protected is not None and target.resolve() == protected.resolve():
             parser.error("Choose an independent output directory")
     scratch = args.output / "catalog-building.sqlite"
     # Exclusive create also avoids touching another run's scratch database.
@@ -422,17 +501,21 @@ def main():
             db.execute("PRAGMA foreign_keys=ON")
             # SQLite URI support is enabled by the primary readonly connection.
             attach(db, "production", args.production)
-            attach(db, "v3", args.v3)
-            attach(db, "repair", args.checkpoint / "cookwhat-v4-working.sqlite")
+            if v3:
+                attach(db, "v3", v3)
+            if checkpoint_db:
+                attach(db, "repair", checkpoint_db)
             with db:
-                apply_existing_catalog(db)
-                assert_subset(db, "v3", CATALOG_TABLES)
-                changes = apply_checkpoint(db)
+                if v3:
+                    apply_existing_catalog(db)
+                    assert_subset(db, "v3", CATALOG_TABLES)
+                changes = apply_checkpoint(db) if checkpoint_db else {}
                 assert_subset(db, "production", CATALOG_TABLES)
-                ledger, ingredients = audit(db, args.cumulative, args.checkpoint, approvals)
+                ledger, ingredients = audit(db, args.cumulative, checkpoint, approvals)
                 before = db.total_changes
-                apply_checkpoint(db)
-                replay, _ = audit(db, args.cumulative, args.checkpoint, approvals)
+                if checkpoint_db:
+                    apply_checkpoint(db)
+                replay, _ = audit(db, args.cumulative, checkpoint, approvals)
                 if db.total_changes != before:
                     raise ValueError("Replayed draft or checkpoint wrote catalog rows")
                 if [r.get("recipe_id") for r in ledger] != [r.get("recipe_id") for r in replay]:
@@ -441,6 +524,7 @@ def main():
                 foreign_keys = db.execute("PRAGMA main.foreign_key_check").fetchall()
                 if integrity != [("ok",)] or foreign_keys:
                     raise ValueError("Candidate failed SQLite validation")
+                language_coverage, language_issues = localization_audit(db)
                 report = {
                     "draft_decisions": Counter(row["decision"] for row in ledger),
                     "risk_counts": Counter(row["risk"] for row in ledger),
@@ -451,15 +535,15 @@ def main():
                     "integrity": "ok", "foreign_key_errors": 0, "production_rows_preserved": True,
                     "release_approved": False,
                     "idempotency_replay_writes": db.total_changes - before,
-                    "bilingual_row_coverage": coverage(db),
+                    "bilingual_row_coverage": language_coverage,
                     "active_dishes": db.execute("SELECT COUNT(DISTINCT dish_id) FROM recipe_variants "
                                                 "WHERE status='active'").fetchone()[0],
                 }
         write_jsonl(args.output / "draft-decisions.jsonl", ledger)
         write_jsonl(args.output / "ingredient-decisions.jsonl", ingredients)
+        write_jsonl(args.output / "localization-review.jsonl", language_issues)
         scratch.replace(target)
-        with target.open("rb") as stream:
-            report["candidate_sha256"] = hashlib.file_digest(stream, "sha256").hexdigest()
+        report["candidate_sha256"] = file_digest(target)
         (args.output / "build-report.json").write_text(json.dumps(report, indent=2) + "\n")
         print(json.dumps(report, indent=2))
     finally:
