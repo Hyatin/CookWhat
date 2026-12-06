@@ -1,0 +1,1262 @@
+{
+  "v4a-02c1445d76de664ca527": {
+    "original_sha256": "1d8eccd166cfe128e4cd90242418bc78464568d00797c010789d130dd47d7d1e",
+    "revised_sha256": "e65b2afd24af1fb9471afe9d85a4c5e45945d630da2b900e3e465f544d212952",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ]
+  },
+  "v4b-3684bfb5933bdb0f11d8": {
+    "original_sha256": "f6a75233807769ae37cbe92d7fb7450de8d3186f37d41a1d08458a33606e9c50",
+    "revised_sha256": "430c97d779bfce3632717a6af05949ac02847c28aa71a3e31b7e0bca4e310f4b",
+    "cuisine": "german",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk",
+      "sulfites_possible"
+    ]
+  },
+  "v4b-0ba585d4e7e3382272a1": {
+    "original_sha256": "e8b3144c828d0574e313bbd89381f5d1eae3c61f977e6511f22b7a0f3bbf86f8",
+    "revised_sha256": "6c884648a033c135424d8267cfbeedd52ebf4994297bc48268a437ec5db78cf4",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ]
+  },
+  "v4a-d6dd17fdc17598bcaa05": {
+    "original_sha256": "ff845e36c0bf693f7188610ff982dda1d6d99a9c950cf2362f215f79d56a4169",
+    "revised_sha256": "61637eec9c4391b7d3eedd1ec9d21dd7a9e807a497844f7858ced06c16830cc5",
+    "cuisine": "french",
+    "equipment": [
+      "saucepan",
+      "whisk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "title_en": "Béchamel white sauce"
+  },
+  "v4a-c1ef68aa4a68643a5746": {
+    "original_sha256": "1d043d8f048818614bc465f391220d22776234af6cf0073a5f8079a411927522",
+    "revised_sha256": "f77bf7c01b7aa920d6b30a0f1aa51a6fa27d19f73c0559cb0351d01fc766ef90",
+    "cuisine": "french",
+    "equipment": [
+      "saucepan",
+      "whisk",
+      "grater"
+    ],
+    "core": [
+      "i3",
+      "i4"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ]
+  },
+  "v4a-cb71b0733d88299001f6": {
+    "original_sha256": "a26b4fd69e427832e6d740ca52a2765c501fe41b6b7faefaa4ecd7f0d727e572",
+    "revised_sha256": "304eb741c04edf3d9f44aec4974d16ef194d0baff01d3ad035264a1b6a0ea831",
+    "cuisine": "italian",
+    "equipment": [
+      "saucepan",
+      "whisk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "duplicate_of": "v4a-d6dd17fdc17598bcaa05",
+    "reason": "Same white butter roux, milk, salt and nutmeg; minor ratio variation."
+  },
+  "v4a-221c8afae97fd0f3961a": {
+    "original_sha256": "7a6bfbe0772462db4e0046b4bbe891595f69b7ab83307a6c030a9c0e7d418c87",
+    "revised_sha256": "6f8d035e4fd214c24c422a6b1aee811cba608496ad253280d10a98c4c94f1d74",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": []
+  },
+  "v4a-6b0398d828edf036eafb": {
+    "original_sha256": "37f94254d79a3a4f3a987befa02a0db07435c79127d7f3314e6d149596ef2d2b",
+    "revised_sha256": "93dabe9050d99e2278fd1a34ba00225c342c23ed6ad4e54220814f79fe11bf31",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "peanut",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ]
+  },
+  "v4a-b8cdf6e02dd7bd39f85c": {
+    "original_sha256": "46b90256d3a3f263f3d08bb07e8c678e8954be9a6da9bce033f722dcc91619b0",
+    "revised_sha256": "c9b18374c95170eb7d5c938155746ff9ad76ad6f410be689b167205af1b7d564",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4c-e8a3ad7d6b7004dc1da0": {
+    "original_sha256": "a53f402cc5fcee292e8dfc00faf70d02137cbcebc966348c8039d365a9fefb23",
+    "revised_sha256": "79a6f324364c4aac39c18ddabd38390603468d629e4d580c812ca6958ed9c420",
+    "cuisine": "spanish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "blender",
+      "refrigerator"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "wheat",
+      "sulfites_possible"
+    ]
+  },
+  "v4c-8626dec0e34dbc54128f": {
+    "original_sha256": "1204c7ccef519ea376d8f955ea73306aec1dc5468b4db48a79202e68b290c008",
+    "revised_sha256": "ee0b18614e0af63e3796f4dcae934c2ef916617310190995b3103a52f78fcd56",
+    "cuisine": "spanish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "blender",
+      "refrigerator"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "wheat",
+      "almond",
+      "sulfites_possible"
+    ]
+  },
+  "v4a-cd538a5f7049dee39310": {
+    "original_sha256": "2ad32f5e2ba064f1cea842e2538fc2cf8e710a3acfa2421f27a3408c1e5317c3",
+    "revised_sha256": "fbc6fb051537bb9b114f5ae8d419c1e2306b291d8da08a1a348404efa681676f",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "mustard",
+      "walnut",
+      "sulfites_possible"
+    ]
+  },
+  "v4d-11290e3ab855c1efc590": {
+    "original_sha256": "0f22f84e58cedfb1016fa819ae718af4058f9807037e641c7d5409cf79ad7518",
+    "revised_sha256": "f74d5f3d5c9c06f189438ae2fbd1712d1d8389fa6d3962ebfa0b6210334dbe26",
+    "cuisine": "italian",
+    "equipment": [
+      "oven",
+      "baking_sheet",
+      "mixing_bowl",
+      "refrigerator",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "allergens": [
+      "wheat",
+      "milk",
+      "hazelnut"
+    ]
+  },
+  "v4d-1f800dc0ec55f1547ca4": {
+    "original_sha256": "4dd9ea248081222e1c524683f599274e16fceaf5d38880e869e7ec52de922ac1",
+    "revised_sha256": "6a5ddc2c571fd5188bbc3e3a886ea6ac07a625f052169e2b25626d54810f252d",
+    "cuisine": "british",
+    "equipment": [
+      "oven",
+      "baking_sheet",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i8"
+    ],
+    "allergens": [
+      "wheat",
+      "milk"
+    ]
+  },
+  "v4a-156e77010244a72d0c63": {
+    "original_sha256": "e0cbecca4d0b209754a5acb55fa0f85133f0ec93c09254b989987270ab514d8a",
+    "revised_sha256": "ed7f806018b1c2134448c4c052b638b747cc6bd7b63a9471090b8ec83cf68192",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "steamer",
+      "rolling_pin"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "allergens": [
+      "wheat",
+      "sesame"
+    ]
+  },
+  "v4a-3fc434a8fb7e1b3314a7": {
+    "original_sha256": "1ddc8b91e92eb1ab48490482b25e148ad849ba2a87d28dce29955b0daf504b0b",
+    "revised_sha256": "8571d49f9271e70530b9b08e7d8d5c15bb6332d7f23eb8ec7560c8b44e9e5e3f",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "steamer",
+      "rolling_pin",
+      "frying_pan",
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "allergens": [
+      "wheat",
+      "soy",
+      "wheat_possible"
+    ]
+  },
+  "v4a-94654c5bf5edfdfe1a60": {
+    "original_sha256": "678f1fb511312697a21d894232d363f40649c0ae4900f96f70c94be5ac7a8c31",
+    "revised_sha256": "a21f09b2eb7355f0f76df3c987e74795e51dae52850ed7ce15f42f1d31181652",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "steamer",
+      "rolling_pin",
+      "frying_pan",
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "allergens": [
+      "wheat",
+      "soy",
+      "wheat_possible"
+    ]
+  },
+  "v4a-fd2bade7d9fb7c42bd18": {
+    "original_sha256": "a43aab3f77bbf4b8276b18dad8b6d71358c9808a11515778a4535ee7a8aef4ff",
+    "revised_sha256": "dc1f87d9d0f05e4fa0be98692033a4deeb93ac4bdef20e9f89ac1a6dfe042692",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "steamer",
+      "rolling_pin"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "allergens": [
+      "wheat"
+    ]
+  },
+  "v4a-d13d4e11b10712d95bec": {
+    "original_sha256": "747e0b6bbe44ec16be2aa5cab095f84005ec4ad63e3e5274ce0421f22c4201ff",
+    "revised_sha256": "cec30e3ed973a6f8c1f02b9c68f53fd79c494c43c44c6b61b4f39ca7ea55887a",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "steamer",
+      "rolling_pin"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "allergens": [
+      "wheat"
+    ]
+  },
+  "v4a-b3ed0eee3484746019fd": {
+    "original_sha256": "669916a08e371a23429c39035a8778b12cda5a58d6c3da263fe8e1c13c0e9668",
+    "revised_sha256": "28045f3e9c203377d0e9dedc014445810f0541bc876c08f895d7c5f884282e6c",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "steamer"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "allergens": [
+      "wheat"
+    ]
+  },
+  "v4a-82c78c935dcf9a677eb7": {
+    "original_sha256": "ab2cedd1d223dbae86175c83bffa1ea62f6649f2aa1c5ceda12a6eb40e0ab675",
+    "revised_sha256": "00bc07e6cdf419fc8fc7b75c72f637527fbe23bba8f89f4a61a954a65ff30097",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "wheat",
+      "sesame",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "edits": {
+      "1": [
+        "黄瓜洗净切丝，蒜捣泥。芝麻酱分次加约60毫升温水搅至顺滑，再混入生抽、陈醋、白糖、蒜及芝麻油。",
+        "Wash and julienne the cucumber and crush the garlic. Gradually whisk about 60 mL warm water into the sesame paste, then stir in soy sauce, black vinegar, sugar, garlic and sesame oil."
+      ]
+    }
+  },
+  "v4a-75c00550cd25af41bc91": {
+    "original_sha256": "784857f044fdb179d042c7ba7c91c6577e628323d15cdce0f24dbc9b0c2f48b3",
+    "revised_sha256": "cd4d4bb399c92a702906c58ad330b6500e969e9375de859ed705d0bc90fa3a9a",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "edits": {
+      "4": [
+        "南瓜熟软后关火，用手持搅拌机小心搅匀。拌入奶油，调成能缓慢流动的浓汤，加盐和黑胡椒调味。",
+        "When the pumpkin is tender, turn off the heat and blend carefully with an immersion blender. Stir in the cream and season with salt and black pepper."
+      ]
+    }
+  },
+  "v4a-62e6382a7bb23eb62790": {
+    "original_sha256": "bcd966aa63d302b1f850ec6ff663d460f6bb0698ca387f057e8dfecfae2b34ad",
+    "revised_sha256": "91ebf542edc654e58574c86c258fc0a9e7d08818bb6fca60c318c10ef3213a55",
+    "cuisine": "chinese_sichuan",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "edits": {
+      "1": [
+        "将莲藕洗净去皮，切成薄片。",
+        "Wash and peel the lotus root and cut it into thin slices."
+      ],
+      "3": [
+        "蒜末、生抽、陈醋、辣椒油和花椒油混匀。",
+        "Mix minced garlic, light soy sauce, black vinegar, chili oil and Sichuan pepper oil."
+      ]
+    }
+  },
+  "v4a-e02c0aa1e4caf5ef5548": {
+    "original_sha256": "443fdf5ee14b505285d2f4ce391c9b7c6b9696273d4b62cab46be2f9bb46822d",
+    "revised_sha256": "033e47b1dd840c103ef838843d29a8a80e5b230929209eaa2c52cb8eb19102cd",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "edits": {
+      "1": [
+        "大白菜洗净，梗叶分开切段。",
+        "Wash the napa cabbage, separate stems and leaves and chop."
+      ],
+      "2": [
+        "宽底锅中火加热菜籽油。",
+        "Heat the rapeseed oil in a wide pan over medium heat."
+      ]
+    }
+  },
+  "v4a-a3f9829e51fdcac1e86a": {
+    "original_sha256": "ae77fc54edfbeb23c497402e52e8abecd992040e17473a72004064d4da8bca19",
+    "revised_sha256": "d0f8ddb31f773c7e8a20500eb0ddbc013e128ab4e3a1dc053d094ae381834cae",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "edits": {
+      "1": [
+        "豆腐切大块吸干，大葱洗净切段。",
+        "Cut the tofu into large chunks and pat dry. Wash and cut the scallion into lengths."
+      ],
+      "2": [
+        "宽底锅中火加热菜籽油。",
+        "Heat the rapeseed oil in a wide pan over medium heat."
+      ]
+    }
+  },
+  "v4a-5cb2080c5ef02740974f": {
+    "original_sha256": "becc2d424b22cb3ab91ab3383914b01a775f72dcc02be31b65c251661055fad3",
+    "revised_sha256": "235bd70f395933ad8ae16e9ece2da2ce81ae2f8e8b4ce8e58a9e2968aaae6fc5",
+    "cuisine": "chinese_cantonese",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  "v4a-db762654d908bd6d08de": {
+    "original_sha256": "3aa5aba20a701075892a882a82be841a3c5d1eb5bcfe5a5b768ee287a7315baa",
+    "revised_sha256": "6ab79bcf68c89902bb31b1b892b583a9db96fffb158fdc3a7ed744fe89b7193e",
+    "cuisine": "chinese_sichuan",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ]
+  },
+  "v4a-1c6017b12df015393c0d": {
+    "original_sha256": "0618361268bfb5e1d3bd9ff881ad70b8171dd04b86eaef7b75405badc814a24d",
+    "revised_sha256": "043df0d45221451de3a818d8a35ef54e9b41a5f83bd66e2b416143945e08cd30",
+    "cuisine": "chinese_sichuan",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "peanut",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ]
+  },
+  "v4a-6fe6f960909257e7180b": {
+    "original_sha256": "83e207799666e3445b4105508fd9bc5fabbc03672882421a60be141823cb8061",
+    "revised_sha256": "8c1c5c742e81681e4685980b75009a22985788883b24a5a64c1588ae5168a0c4",
+    "cuisine": "dutch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "edits": {
+      "2": [
+        "用煮锅烧一锅水。",
+        "Bring a pot of water to a boil."
+      ]
+    }
+  },
+  "v4a-40a3b3c7100f9fd772d6": {
+    "original_sha256": "b389060cdc411a505c3693caa9c0ece5d3b1b850d5f0961ddee784e8ecb45fab",
+    "revised_sha256": "484c3fea38df0694e3a9b595be1b06fd8c755c6e18df0afd9f75803211d3c914",
+    "cuisine": "french",
+    "equipment": [
+      "saucepan",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4a-dd2a10f2e75373a6ece2": {
+    "original_sha256": "2003a8004b801fa10900798098ad528a00c8afc8fd62ce887270447a76bc3a20",
+    "revised_sha256": "a27e05e77092111e9a4e7e9fd8d15ea14d742185374956c7d3a856de792e8311",
+    "cuisine": "italian",
+    "equipment": [
+      "saucepan",
+      "whisk",
+      "refrigerator"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4a-f1be87aa796402d6824b": {
+    "original_sha256": "66585211955b8200c20df7328c706ab18a3efc249a8ca443b62315a0e19c25a7",
+    "revised_sha256": "7438f025937600279af4781a03f5e2d3dea35d29f0eb7e1d799b716e0445d4c9",
+    "cuisine": "italian",
+    "equipment": [
+      "saucepan",
+      "freezer"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": []
+  },
+  "v4a-39b70b6ff829c0f7f167": {
+    "original_sha256": "1e102e2827f4fdb2ade4200b2082ca15a67504535c29025465cdf4be169d5ecb",
+    "revised_sha256": "50dd86d7eab14957b9eacbfe891fc94e3b06b7c9b06d9eefd0236da92613c129",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label"
+    ],
+    "edits": {
+      "5": [
+        "拌奶酪。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Stir in cheese. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-5b23c60dea936fae651c": {
+    "original_sha256": "8978f5257fbde17c59444875ddd70462feab8abef1036f6b4f8c4ded67818989",
+    "revised_sha256": "38d570b71b7083a6f2db3f9b329ee3473526dad90e5a8c755f15dedd994fe582",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label"
+    ],
+    "edits": {
+      "5": [
+        "拌其余蘑菇和奶酪。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Stir in remaining mushrooms and cheese. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-c17a2d7c5f32139dafeb": {
+    "original_sha256": "ac1c55408014b58776e72236cba0dde9f4cbc524a54df7ebff3b70f320448796",
+    "revised_sha256": "635d73576239c1717d244511207c0ea4ba413b137426333f3063b00249a0c07e",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label"
+    ],
+    "edits": {
+      "5": [
+        "压碎部分软南瓜使米饭呈橙色，拌奶酪。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Mash some softened pumpkin to color the rice orange and stir in cheese. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-a5885ef1629f1040e43f": {
+    "original_sha256": "2131aaa6fb2a9c36bee55f158726cff13240871f6403f488f8d014c65f5cf747",
+    "revised_sha256": "a6b1c52dcf9d1b5010dbc228236b7b361bcfbb6eb712c9ac2bf1c5588cf223d1",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "edits": {
+      "5": [
+        "加奶酪欧芹，保留比一般烩饭稍多的汤汁。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Add cheese and parsley, keeping a looser, soupier texture than standard risotto. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-1316a849694dcc58cf84": {
+    "original_sha256": "1053eaaf3eab58c160925f8befbdbaa67eeed83baad321d4446aeb5631c51108",
+    "revised_sha256": "92564058e54805e6dd6f5bd4ca3c47760f1841445db472618e070c893b432584",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label"
+    ],
+    "edits": {
+      "5": [
+        "米饭将熟时放芦笋尖再煮3分钟至软，拌奶酪。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "When rice is nearly done, add tips for 3 minutes until tender and stir in cheese. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-0e33637c6c12569fccab": {
+    "original_sha256": "0f0a7a1f53c2ff279cfec39a3f48c3aa65a45624ee90efa8c1ef854cf18cba17",
+    "revised_sha256": "747e085f53b573b5b3886135ab7f7c34e07a03e0f829d4159702c03a4593afb8",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label"
+    ],
+    "edits": {
+      "5": [
+        "拌奶酪、柠檬皮屑，逐次加柠檬汁调酸。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Stir in cheese, lemon zest and lemon juice gradually to taste. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-d57be7f015c6e210208b": {
+    "original_sha256": "db0261833ea45662417ea8995d5c4ce12d9a071991483aa487a130146251fd28",
+    "revised_sha256": "8da57e156b696756c3bd5da3875dfbffac7ba0db3b6169bd0762ae9d9c083ea1",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label"
+    ],
+    "edits": {
+      "5": [
+        "拌奶酪。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Stir in cheese. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-fd579bb1c532ab190939": {
+    "original_sha256": "04750be0cdf8523b7537023bb859cccf27231bb250240077636b85dfacfe366a",
+    "revised_sha256": "53e29a64a608e9ce1d06a172930b2f567d0ad5c20f86226a86114c75c2c38d08",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label"
+    ],
+    "edits": {
+      "5": [
+        "拌奶酪，成品略带苦味。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Stir in cheese; a gentle bitterness is expected. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-75581925cf043a197455": {
+    "original_sha256": "19d5e2abb7403e50c93bf1b2964c9f34ab67bf3afba89b6ce31b3de2bfdd2c6d",
+    "revised_sha256": "e93f8cbbb98f4ba1ca7b45a54ee081b18236c084045d3acf124c2f7bb59b93b1",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label",
+      "walnut"
+    ],
+    "edits": {
+      "5": [
+        "离火拌蓝纹奶酪至融化，撒核桃。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Off heat melt blue cheese into rice and scatter walnuts. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-5b9f461942c59f8056da": {
+    "original_sha256": "3504175011a5d81d82a56beb792ca016e8b61306a122840d75e95505321d0b40",
+    "revised_sha256": "23d17fde95070771d9362494f11bec90dbc0f6d7960ebcb2d1eef0b63aa582a2",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label"
+    ],
+    "edits": {
+      "5": [
+        "拌其余草莓和奶酪。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Stir in remaining strawberries and cheese. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-bd5501749e78db4bd2fa": {
+    "original_sha256": "c815954f99ca195147d274afe8786a820ba24beb5dcc6c727d6efc9d290227cb",
+    "revised_sha256": "803149662797b838b001d5fe6b5d7bfa9cc81860a207f5660460104b82854137",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "edits": {
+      "5": [
+        "加剩下菠菜煮至软，拌奶酪。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Wilt remaining spinach and stir in cheese. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-631ae0eb1ae5ddeab9a9": {
+    "original_sha256": "adb445c218f18dbd1832e4f411eee6ef1ada905a317768a4d49311001608cfb5",
+    "revised_sha256": "e3e1aaa993e20820992ced40631b8f75384689aca8a011fca07d06bc0dd06040",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label"
+    ],
+    "edits": {
+      "5": [
+        "拌甜菜丁和山羊奶酪，呈均匀红紫色。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Stir in beetroot cubes and goat cheese for an even ruby color. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-59d4e27a38954984d17a": {
+    "original_sha256": "c35ab2178329533adc33a521f01fe44ecf8aab4c6e11de7dc426444a4fc00b5b",
+    "revised_sha256": "a4a3437111decd03c6d1e46daae28a4f49f893bbebded9363fb0709b03729a54",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "walnut"
+    ],
+    "edits": {
+      "5": [
+        "拌剩余梨丁和蓝纹奶酪至奶酪融化，撒核桃。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Stir in remaining pear and blue cheese until melted, scatter walnuts. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-dfe2a9689752346e60de": {
+    "original_sha256": "7dc97bc35309f5d4c4b0b3f99e8f7b43fca70bfbe17b9427f25a616c7c978849",
+    "revised_sha256": "15cd06b1b946facc1f607b437b1b8699b2c588af298c8118d86594aa6a4a4e62",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label"
+    ],
+    "edits": {
+      "5": [
+        "拌奶酪。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Stir in cheese. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-35b7271f0762f36881e1": {
+    "original_sha256": "22b5c1a574de99959103081851d2826e7a6da6783e658f582303971fa59008da",
+    "revised_sha256": "62c1c6ce381c4e8dd74c5d97d5415b2059203c402e00098d2ba04836e9afeee1",
+    "cuisine": "italian",
+    "equipment": [
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "edits": {
+      "3": [
+        "米粒软熟无硬芯、汁浓时离火，拌入黄油、奶酪和盐，趁热吃。剩余烩饭分入浅容器，尽快降温后冷藏。",
+        "Once the rice is tender with no hard core, turn off the heat and stir in butter, cheese and salt. Serve hot. Divide leftovers into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    }
+  },
+  "v4a-1fa551da67f2802e720a": {
+    "original_sha256": "7abb7998f8a8f86ff522ae4fc29d56303ddaa4ee44bd23e6ccb1c72d016441cc",
+    "revised_sha256": "ae0b1b442dc25242ee9882f39fd22de062533312bead38131f034564daa91353",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [],
+    "edits": {
+      "2": [
+        "锅中加水、小米煮沸后转小火，留小缝防溢锅，不时搅底。先煮约15分钟，再加入南瓜丁续煮至软熟。 总计约30–40分钟，至米粒软烂。",
+        "Bring water and millet to a boil, then reduce heat and leave lid ajar; stir occasionally to prevent sticking. Cook about 15 minutes, then add diced pumpkin and continue until tender. Cook about 30–40 minutes in total until grains soften."
+      ],
+      "3": [
+        "根据喜欢的稀稠度补少量热水或略收，趁热食用。剩余小米粥在1小时内快速冷却并冷藏。",
+        "Adjust thickness with a little hot water or reduction and serve hot. Cool leftover millet porridge rapidly within 1 hour and refrigerate."
+      ]
+    }
+  },
+  "v4a-2cf5213e18f76dae0515": {
+    "original_sha256": "d1248bcaf964ed1156ce69a4bb418695d563362e15625d0bca57e5e4c2aaef49",
+    "revised_sha256": "58adc3ae94a68d9257ecddecfdac29870ea19cf4858ad2b0d68b5daa30de9ea5",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [],
+    "edits": {
+      "2": [
+        "锅中加水、小米煮沸后转小火，留小缝防溢锅，不时搅底。先煮约15分钟，再加入山药丁续煮至软熟。 总计约30–40分钟，至米粒软烂。",
+        "Bring water and millet to a boil, then reduce heat and leave lid ajar; stir occasionally to prevent sticking. Cook about 15 minutes, then add diced Chinese yam and continue until tender. Cook about 30–40 minutes in total until grains soften."
+      ],
+      "3": [
+        "根据喜欢的稀稠度补少量热水或略收，趁热食用。剩余小米粥在1小时内快速冷却并冷藏。",
+        "Adjust thickness with a little hot water or reduction and serve hot. Cool leftover millet porridge rapidly within 1 hour and refrigerate."
+      ]
+    }
+  },
+  "v4a-118c171abfeb3303fe19": {
+    "original_sha256": "9d2d115805633ee844df0789eb2549a7514a3bbf1ea057b29fd965d90470b041",
+    "revised_sha256": "1df2390640fbd0179891352f54f3831e854b3d700538c216014345eda84b790d",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [],
+    "edits": {
+      "2": [
+        "锅中加水、大米煮沸后转小火，留小缝防溢锅，不时搅底。先煮约15分钟，再加入红薯丁续煮至软熟。 总计约30–40分钟，至米粒软烂。",
+        "Bring water and rice to a boil, then reduce heat and leave lid ajar; stir occasionally to prevent sticking. Cook about 15 minutes, then add diced sweet potato and continue until tender. Cook about 30–40 minutes in total until grains soften."
+      ]
+    }
+  },
+  "v4a-6bb31cf88b69728f235b": {
+    "original_sha256": "7bb203951b7adc584d040449f1f2f40400dac6db5cb206e0ab2b2a70a31e7104",
+    "revised_sha256": "502cf5d204e0f71dbbf1a633f9b6d566fe45a36739bcb172deb5b64a2fd5097a",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [],
+    "edits": {
+      "2": [
+        "锅中加水、大米煮沸后转小火，留小缝防溢锅，不时搅底。先煮约15分钟，再加入南瓜丁续煮至软熟。 总计约30–40分钟，至米粒软烂。",
+        "Bring water and rice to a boil, then reduce heat and leave lid ajar; stir occasionally to prevent sticking. Cook about 15 minutes, then add diced pumpkin and continue until tender. Cook about 30–40 minutes in total until grains soften."
+      ]
+    }
+  },
+  "v4a-f4664405155c8dae711d": {
+    "original_sha256": "c23e5a936ba1eb9b93e61b56dcf07e85f73ee5aa1324415238bd7778d0100ac2",
+    "revised_sha256": "d74fdcd6966a5bc0346ddf09c61ecb09970bb904cb17a6497c82686791447c80",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": []
+  },
+  "v4a-9dfd27240df4d38c08b5": {
+    "original_sha256": "1bbed666d9fbed0b9dd8862a99a06aa2fdfa13f3ddc10904aa9582ea54a3a2c0",
+    "revised_sha256": "d1b573f863524800ac1231aa07d6ba1f1cb229f8918f5d27fedaa032d4e12f2b",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "pot",
+      "refrigerator"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": []
+  },
+  "v4a-29ab85888fd4f3aa3332": {
+    "original_sha256": "e0ae94b96cef448e4b3fc2b14f82ac9013798b40b7010d87fad331266c98d3a9",
+    "revised_sha256": "db49e29e0dd655bfaedf0decf5853486ac99a1bf7dc9114106a426fc7ab30e69",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [
+      "milk",
+      "oats"
+    ]
+  },
+  "v4a-d6f9af162e1177135cff": {
+    "original_sha256": "db1f9ddfdb0be23950b7e75eb426b5c27011c3d9c89f486860027ef2262eb410",
+    "revised_sha256": "42c4802cab4a3acc1164ec71763b0d47ab768f7780b24a4d5742c2d10f4895cf",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "pot",
+      "refrigerator"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": []
+  },
+  "v4a-ab6a14a11552e14e7469": {
+    "original_sha256": "faef874c89920f36c46518da0b2ce6dc69a106cb9a9b76b97a9c89d6c79b1f70",
+    "revised_sha256": "ebefada10f084f6a674d57c768211c0519ccd11ae931687a1d3c1911b4d6f4fe",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "edits": {
+      "3": [
+        "剪去豆荚尖。将蒜末、生抽10毫升、米醋15毫升和辣椒油8毫升调成汁。毛豆荚不食用。",
+        "Snip the tips of the pods. Mix minced garlic with 10 mL light soy sauce, 15 mL rice vinegar and 8 mL chili oil. Discard the pods when eating."
+      ]
+    }
+  },
+  "v4a-78ad4bd9570103599d14": {
+    "original_sha256": "5d88524ea329d4696981aa471013d0811f30ad32609aa31ec35fca939e8932a2",
+    "revised_sha256": "2d7cf867cf4f72dd3f3f1ea83d27e40808eca7ed349a84fcaa42de8fd398ba8f",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "stock_label"
+    ]
+  },
+  "v4a-2c7cd88e787dc5aa5eab": {
+    "original_sha256": "0da83d7e849a05592c141f51ffb49e71027276b1c629a472b95a35ebba75b2b2",
+    "revised_sha256": "5ac54448ad7c92b1e0709442380c004a88ff49aa4d4bdd9e2b28a5b8243a21fb",
+    "cuisine": "italian",
+    "equipment": [
+      "saucepan",
+      "whisk",
+      "refrigerator"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4a-4b21a7e6ee3830e75c06": {
+    "original_sha256": "2cdad8872082249f00fddbc4b4e3dcb0072024bce8f182a682200ad8688bf6c5",
+    "revised_sha256": "2d14a3205bbc99d3401e32efbf8da612865393bbce31230170ab6d52afab159a",
+    "cuisine": "italian",
+    "equipment": [
+      "saucepan",
+      "freezer"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [],
+    "similarity_note": "Fork-scraped coarse granita, distinct from smooth churned lemon sorbet."
+  }
+}

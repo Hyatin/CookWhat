@@ -24,6 +24,7 @@ CUISINES = {"german": ("德国菜", "German"), "british": ("英国菜", "British
 EQUIPMENT = {"grater": ("擦丝器", "Grater"), "steaming_mold": ("耐热蒸模", "Heatproof steaming mold"),
              "baking_dish": ("耐热焗盘", "Oven-safe baking dish"), "cake_tin": ("蛋糕模", "Cake tin"), "mixing_bowl": ("搅拌碗", "Mixing bowl"),
              "mortar": ("研钵和研杵", "Mortar and pestle"), "freezer": ("冷冻柜", "Freezer"),
+             "refrigerator": ("冰箱", "Refrigerator"),
              "ice_cream_maker": ("冰淇淋机", "Ice cream maker")}
 ALLERGENS = {
     "almond": ("杏仁", "almonds"), "pine_nut": ("松子", "pine nuts"),
@@ -31,6 +32,8 @@ ALLERGENS = {
     "walnut": ("核桃", "walnuts"), "barley": ("含麸质的大麦", "barley (contains gluten)"),
     "egg": ("蛋", "egg"), "spice_label": ("混合香料过敏原以标签为准", "check the spice blend for allergens"),
     "pastry_label": ("酥皮可能含奶或蛋", "pastry may contain milk or egg"),
+    "hazelnut": ("榛子", "hazelnuts"),
+    "wine_label": ("葡萄酒可能含亚硫酸盐", "wine may contain sulfites"),
     "cashew": ("腰果", "cashews"),
     "milk": ("牛奶", "milk"), "soy": ("大豆", "soy"), "sesame": ("芝麻", "sesame"),
     "peanut": ("花生", "peanuts"), "celery": ("芹菜", "celery"), "mustard": ("芥末", "mustard"),
@@ -191,6 +194,10 @@ def approve(db, raw, row, resolved, catalog, decision):
         "notes_en": "Original home adaptation, not kitchen-tested. Estimated time %d–%d minutes. " % tuple(timing)
                     + ("Allergens: " + "; ".join(a[1] for a in allergens) + ". Check package labels." if allergens else ""),
     }
+    approval["equivalent_number_steps"] = decision.get("equivalent_number_steps", [])
+    if decision.get("keep_notes"):
+        for locale in ("zh", "en"):
+            approval[f"notes_{locale}"] += " " + row[f"notes_{locale}"]
     if decision.get("existing_dish"):
         approval["existing_dish"] = decision["existing_dish"]
     return publish_reviewed(db, raw, row, catalog, approval)

@@ -259,7 +259,7 @@
   },
   "benchmark_context": "Raspberry Pi 5 Model B Rev 1.1; FastAPI TestClient in process; 24 timed requests per cell; peak RSS cumulative per process; final 836-variant catalog supplied for scale tests.",
   "future_package_example": "python scripts/build_v4_release.py BASE.sqlite - PACKAGE_DIR - OUTPUT_DIR --approvals APPROVALS.json",
-  "current_candidate": "data/staging/v4-content/cookwhat-v4-content.sqlite",
+  "current_candidate": "data/staging/v4-patch/cookwhat-v4-patched.sqlite",
   "ontology_and_recipe_repair": {
     "resume_from_git_sha": "53f428a8520ef5dba9810fcaf5faad5baf77858b",
     "production_switched": false,
@@ -469,5 +469,77 @@
       "python scripts/build_v4_content.py data/staging/v4-release/cumulative data/staging/v4-ontology data/staging/v4-content --reviews data/i18n/v4-content-reviews.json",
       "python scripts/export_v4_repair_bundle.py data/staging/v4-content data/staging/v4-ontology data/staging/v4-content/CookWhat_Remaining_Recipe_Repair.zip"
     ]
+  },
+  "external_content_patch": {
+    "resume_from_git_sha": "41ff697dc446ddaa500225b41ac87c63821fefa2",
+    "input_archive": {
+      "path": "/home/hyatin/CookWhat_V4_Recipe_Repair_Patch.zip",
+      "sha256": "fdafe56308220dc9431aea7cf06ab3eb6cf37eca9acf1fdb629a52071f942a31"
+    },
+    "baseline_bundle_sha256": "c3ba35477854d6960121c359f9b4620c1cd3454c05ce873d4cd3a4f4437a4b49",
+    "baseline_candidate_sha256": "3958e622d3b487434bcf20c22f138feba04c1dd5aca75f6cb7dd4488fe730539",
+    "input_manifest_verified": true,
+    "diffs_applied_by_original_hash": true,
+    "results": {
+      "draft_decisions": {
+        "quarantined": 1742,
+        "admitted": 58,
+        "merged_duplicate": 1
+      },
+      "patch_records_verified": 780,
+      "proposed_changes": {
+        "equipment_resolution": 440,
+        "procedure_text": 79,
+        "reference_only": 662,
+        "equipment_addition": 9,
+        "safety_note": 116,
+        "risk_reclassification": 76,
+        "ingredient_role": 21,
+        "ingredient_form": 14
+      },
+      "remaining_rules": {
+        "P01": 1742,
+        "P04": 1385,
+        "P05": 1406,
+        "P02": 52,
+        "P03": 202,
+        "Q02": 326,
+        "Q01": 10
+      },
+      "accepted_ingredient_forms": 6,
+      "active_recipes": 1125,
+      "active_dishes": 1096,
+      "ingredients": 1181,
+      "integrity": "ok",
+      "foreign_key_errors": 0,
+      "previous_rows_preserved": true,
+      "candidate_sha256": "e115a3c0e540035ff311e62adfa03fdeb12b19003bf1e0718692c841ab363fe5"
+    },
+    "reviewed_suggestions": {
+      "admitted": 19,
+      "merged_duplicate": 1
+    },
+    "admission_gate": {
+      "deterministic_replay": true,
+      "bilingual_detail_checks": 116
+    },
+    "production_gate": {
+      "released": false,
+      "separate_from_content_acceptance": true,
+      "pending": [
+        "production_user_storage_direct_file_check",
+        "authenticated_public_session_validation"
+      ]
+    },
+    "artifacts": {
+      "ledger": "data/staging/v4-patch/patch-ledger.jsonl",
+      "remaining_jsonl": "data/staging/v4-patch/remaining-recipe-drafts-zh-en.jsonl",
+      "remaining_errors": "data/staging/v4-patch/remaining-error-ledger.jsonl",
+      "report": "data/staging/v4-patch/patch-report.json",
+      "replay": "data/staging/v4-patch/replay-sha256.log",
+      "api_acceptance": "data/staging/v4-patch/acceptance.json",
+      "benchmark": "data/staging/v4-patch/benchmark-final/report.json"
+    },
+    "resume_command": "python scripts/apply_v4_recipe_patch.py data/staging/v4-release/cumulative data/staging/v4-content data/staging/v4-patch/input data/staging/v4-patch --reviews data/i18n/v4-patch-local-reviews.json"
   }
 }

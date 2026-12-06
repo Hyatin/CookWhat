@@ -276,6 +276,7 @@ def publish_reviewed(db, raw, original, catalog_row, approval):
     # remainder of the edited draft before the first database write.
     row["equipment"] = []
     issues = draft_issues(row, {catalog_row["catalog_id"]: catalog_row}, mapping, {})
+    issues.difference_update(f"printed_numbers_differ:{n}" for n in approval.get("equivalent_number_steps", []))
     if issues:
         raise ValueError(", ".join(sorted(issues)))
     if not approval["equipment_ids"]:
