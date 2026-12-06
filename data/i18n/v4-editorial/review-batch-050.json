@@ -1,0 +1,657 @@
+{
+  "v4a-544da11b2a981afb8f8d": {
+    "name": "法式洋葱汤",
+    "original_sha256": "6e3ccf99bc95de68535a359432add00bc597c31f1a4534b5c4c39a73162c62f5",
+    "staged_sha256": "46066724cf4c2b953798f5ed287c0e0f31e9b24bc2df2206a0750edcd163d74d",
+    "basis": "slow deep caramelization before flour and deglazing, toast baguette and broil Gruyère in rated bowls",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "oven",
+      "baking_sheet",
+      "tool_33b6347ca0cc147f"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wheat",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a3ddde93b9a7baff9750": {
+    "name": "维希冷汤",
+    "original_sha256": "97a82b57751f14abcb8ef042e7aca2e710b49fdbe1cea9953f75ddfefd5b3ff3",
+    "staged_sha256": "77ffd3340414e6c079c9765f95437c3ae02ce07bb2f7a4c976ae54e910f02170",
+    "basis": "leek without browning, potatoes fully tender before blending, shallow rapid chill after cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "打成细泥加奶油，快速冷却后冷藏至凉透，撒细香葱。 分浅容器快速降温再冷藏。",
+        "text_en": "Blend smooth and add cream, cool rapidly and refrigerate until chilled; scatter chives. Cool quickly in shallow containers and refrigerate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b23c5f849c130696896f": {
+    "name": "荷兰芥末汤",
+    "original_sha256": "b391905e343b31daadf58358b0e253ec2ea520ec5c4054baf3d7ce4d0b4ab28e",
+    "staged_sha256": "e5fe9c6742b9dfdb943fb920b68ea2aedfc876a558c377e7c711d3e814f82359",
+    "basis": "onion roux whisked with warm stock and milk, add whole grain mustard and cream at end",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "whisk"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "wheat",
+      "mustard",
+      "stock_label"
+    ],
+    "core": [
+      "i4",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-cefaeaf2455bbbd7e137": {
+    "name": "荷兰豌豆浓汤",
+    "original_sha256": "b9e2746b6e94e87d2d14660ecfc93ac8e0703948d7b38f0172c57c63998209f7",
+    "staged_sha256": "385e1575dbc824cfcff8e1b64514b8611859603ce0a0fb4b40c2558c0c71cdd3",
+    "basis": "split peas softened completely, ribs deboned when tender, sausage cooked according to packaging",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "celery",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-10c605f130b4556a1044": {
+    "name": "荷兰棕豆汤",
+    "original_sha256": "1e62e691fc1bce852f50ecf767c32bdb3270802b4595aef63162c38d1d5d9153",
+    "staged_sha256": "4ef16389b5bacbde5ec9ef144428d24fa4c42c31f8a2eb159df520f20e66c722",
+    "basis": "fully cooked canned beans heated in bacon broth, mash some beans for texture",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1c6efab7a9b61e46362f": {
+    "name": "意大利蔬菜汤",
+    "original_sha256": "5552497f61d3f3609c287df0a4dbcf695d1acb376f73a99caafca98ce4bfd5bb",
+    "staged_sha256": "c97df2088a29beaee237d1adb18676a52d21209d3aab6e61efb095531024b4fe",
+    "basis": "mirepoix, late zucchini, cooked canned beans and label-timed pasta, all tender without raw center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "celery",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i4",
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱胡萝卜芹菜5分钟，入番茄土豆汤煮开，西葫芦稍后加。 用配方中的橄榄油炒香配料。",
+        "text_en": "Fry onion, carrot and celery 5 minutes, add tomato, potato and stock and boil, add zucchini later. Use the measured olive oil to sauté the aromatics."
+      },
+      "1": {
+        "text_zh": "蔬菜切1厘米丁，白豆沥水。 弃去明显发苦的西葫芦。",
+        "text_en": "Dice vegetables 1 cm, drain white beans. Discard any distinctly bitter zucchini."
+      },
+      "3": {
+        "text_zh": "汤小火煨煮至土豆接近软熟，再加西葫芦煮软。",
+        "text_en": "Simmer gently until the potatoes are nearly tender, then add the zucchini and cook until tender."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f115c1fd88326549c3f2": {
+    "name": "意式鸡蛋帕尔马干酪汤",
+    "original_sha256": "32d20d71e6fc536d21974726f561d8d09a6317177959653b0c834e78a644acd2",
+    "staged_sha256": "e58a56aa595aeb17dc5b8d9282577639d3e0000da1c7ad1d88f6afd69cbf818a",
+    "basis": "egg mixed with Parmesan and nutmeg, streamed into hot broth until fully set at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "维持微沸，将蛋液煮至完全凝固，汤中凝结的蛋花处应达到71°C。",
+        "text_en": "Keep the soup gently simmering until the egg ribbons set completely and reach 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-131c057975e07a162b5c": {
+    "name": "韩式萝卜牛肉汤",
+    "original_sha256": "247994e650252c3a34b3ce5446031d32a8e65afae63785352193166910b105e9",
+    "staged_sha256": "1eb88156f690ae2f89281d6a354f09e4d34c9d5ec30e3011303e5391b0353f8b",
+    "basis": "fry beef and garlic in measured sesame oil, simmer daikon translucent and beef 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "芝麻油炒牛肉蒜至变色，加萝卜水酱油煮开。 用配方中的芝麻油炒香配料。",
+        "text_en": "Fry beef and garlic, add radish, water and soy and boil. Use the measured sesame oil to sauté the aromatics."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4d14ad107b8f15120a92": {
+    "name": "韩式鱼饼汤",
+    "original_sha256": "8716faee1731c4553017d1402fbc1b6f8ff887d51c0a28f373255e950d8a6c26",
+    "staged_sha256": "2ed4eb980e082a28e6d3951bd1532be1431128d0d6770d1ca48f5e1fe6e2294c",
+    "basis": "commercial fully cooked fish cakes added once daikon is tender, heat through per label",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4e4c9e4fad4c06b345b3": {
+    "name": "韩式年糕汤",
+    "original_sha256": "b9dca8655aaa882a6b4c367a19c07c3ddb58b86f4caf16bcee33243cf56a4c59",
+    "staged_sha256": "2ba4492d26835a1f94839fb76c8ebd03e1d6c466f1861869c472a260da24a9ce",
+    "basis": "sliced rice cakes soften in broth, streamed egg fully set, nori and scallion finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "维持微沸，将蛋液煮至完全凝固，汤中凝结的蛋花处应达到71°C。",
+        "text_en": "Keep the soup gently simmering until the egg ribbons set completely and reach 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7458a5cb617cde25c268": {
+    "name": "韩式鸡蛋汤",
+    "original_sha256": "beb8bbdd46423990291d3375fc5219a4485bce870b0b434ea33a649b54c305ae",
+    "staged_sha256": "23e0eafefadb619325e177e3ff93d2fdb7346ef3a0b1ff544df9ae85ba49d4dd",
+    "basis": "egg ribbons cooked until fully set and 71°C in soy broth, sesame oil at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "sesame",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e8d6221d3350f765cf1a": {
+    "name": "韩式土豆汤",
+    "original_sha256": "a2dc5101b549c99bda9fad1aae6e5c1e547be5590c5f4eecbcec467cc9c144ea",
+    "staged_sha256": "278740a8f856437b7185f3a6b1437db6836a1bd2cb9fd3d19548b8a666b63bbe",
+    "basis": "5 mm slices tender before adding egg, monitor 71°C then scallion garnish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "韩式土豆蛋花汤",
+      "Korean potato and egg-drop soup"
+    ]
+  },
+  "v4a-b5d43499eef28dfdc6da": {
+    "name": "意式番茄面包鸡蛋汤",
+    "original_sha256": "2091b7420ad571e4c027f291cf5a5ad2321cfdcba68b21641fe0371e038c0544",
+    "staged_sha256": "11e461a344ec25f377c3d0ef85435a2774d3128a41467e25079bc3a3ebb042a9",
+    "basis": "country bread softened in tomato stock, eggs cracked in and covered until fully cooked at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "egg",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒蒜入番茄汤煨浓，加入面包煮软。 用配方中的橄榄油炒香配料。",
+        "text_en": "Fry garlic, reduce tomato and stock, soften bread in soup. Use the measured olive oil to sauté the aromatics."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ce5b1de841aa3ae5900c": {
+    "name": "西洋菜猪骨汤",
+    "original_sha256": "a90f9218b699f4dec5dd17c0a44eb0326b667b371173bc2000556a56a6b0b9b7",
+    "staged_sha256": "43db96834932948c05bf84fb9a674bc1e00f9eb071fc42ffe4fb03f67042ce8f",
+    "basis": "cultivated watercress fully cooked late, separately blanched ribs simmered with ginger and measured water",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将焯过的排骨、姜和配方水煮沸，撇去浮沫，盖锅留缝小火煮至排骨软熟。",
+        "text_en": "Bring the blanched ribs, ginger and measured water to a boil. Skim and keep at a gentle simmer with the lid ajar until the ribs are tender."
+      },
+      "3": {
+        "text_zh": "最后加入水田芥煮10分钟至全熟，盐调味。 用食品温度计确认较厚的排骨肉中心避骨达到至少71°C。",
+        "text_en": "Add watercress for final 10 minutes until fully cooked, season with salt. Check the thickest rib meat reaches at least 71°C away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c8c544710f8655e580ca": {
+    "name": "花生莲藕猪骨汤",
+    "original_sha256": "a6af7af2de3a874314204673399f4864a18196c95bc3bbcd375e96a3508faaa6",
+    "staged_sha256": "ef9206f5f4369ce359a28df66f340988e98eb182bf58d5f6d83bf2c4ba3295d0",
+    "basis": "peanuts soaked chilled and blanched separately, roots and peanuts long simmer with separately blanched ribs",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "peanut"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将焯过的排骨、姜和配方水煮沸，撇去浮沫，盖锅留缝小火煮至排骨软熟。",
+        "text_en": "Bring the blanched ribs, ginger and measured water to a boil. Skim and keep at a gentle simmer with the lid ajar until the ribs are tender."
+      },
+      "3": {
+        "text_zh": "莲藕花生与排骨同炖至均软熟，去姜盐调味。 用食品温度计确认较厚的排骨肉中心避骨达到至少71°C。",
+        "text_en": "Simmer lotus root and peanuts with ribs until all tender, remove ginger and salt. Check the thickest rib meat reaches at least 71°C away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-813951013ba99b07e381": {
+    "name": "苦瓜黄豆排骨汤",
+    "original_sha256": "99e3ab30924a6f5c9b1d40a6f9f2d1bf36c819bec3cbaeef666bb3b7aa5f32da",
+    "staged_sha256": "30816940826483ff84d368cbbb9f89473d6be7456e10b389449f4d60ea149574",
+    "basis": "soak dry soybeans chilled and boil in fresh water, then simmer to completely tender; bitter melon late",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将焯过的排骨、姜、煮好的黄豆和配方水煮沸，撇去浮沫，盖锅留缝小火煮至排骨软熟。",
+        "text_en": "Bring the blanched ribs, ginger and the separately boiled soybeans and measured water to a boil. Skim and keep at a gentle simmer with the lid ajar until the ribs are tender."
+      },
+      "3": {
+        "text_zh": "黄豆必须完全软熟，苦瓜最后20分钟加入，排骨肉易离骨后加盐。 用食品温度计确认较厚的排骨肉中心避骨达到至少71°C。",
+        "text_en": "Soybeans must be fully tender; add melon for final 20 minutes, salt when ribs pull from bone. Check the thickest rib meat reaches at least 71°C away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-38ceb09c47099dd57608": {
+    "name": "老黄瓜汤",
+    "original_sha256": "94520466a6d52ede65bfc420117f3f7e6e3cbe88533c98b70b7d12d0d4c51084",
+    "staged_sha256": "aa6601d18e5f2729b3127cf5f666344317261ba27aa40101721b16ab1e591766",
+    "basis": "mature cucumber deseeded and added late, separately blanched ribs cooked to tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将焯过的排骨、姜和配方水煮沸，撇去浮沫，盖锅留缝小火煮至排骨软熟。",
+        "text_en": "Bring the blanched ribs, ginger and measured water to a boil. Skim and keep at a gentle simmer with the lid ajar until the ribs are tender."
+      },
+      "3": {
+        "text_zh": "黄瓜最后30分钟加入，煮软，肉易离骨后盐调味。 用食品温度计确认较厚的排骨肉中心避骨达到至少71°C。",
+        "text_en": "Add cucumber for final 30 minutes until soft; season once meat pulls from bone. Check the thickest rib meat reaches at least 71°C away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-e22c186bf096354ba9a3": {
+    "name": "肥西老母鸡汤",
+    "original_sha256": "f2703d47cc52b505a723e0407f03abb7712d1ccdca8970fd9bcb32cecbe983f9",
+    "staged_sha256": "f64aa40df879dcedc2e6131b91990368476d66e028450341e794d0371e8b7f18",
+    "basis": "large hen portions blanched then simmered in fresh measured water with ginger and scallion, 74°C away from bone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将焯好的鸡块、姜、大葱和配方水煮沸，撇去浮沫，盖锅留缝小火煨煮。",
+        "text_en": "Bring the blanched chicken pieces, ginger and scallion and measured water to a boil. Skim foam and simmer gently with the lid ajar."
+      },
+      "3": {
+        "text_zh": "鸡肉中心74°C且肉易离骨，去葱姜撇浮油，盐调味。 用温度计在鸡肉最厚处避骨测温。",
+        "text_en": "Cook chicken to 74°C and until meat pulls from bone, remove aromatics and skim fat, salt. Measure the thickest chicken flesh without touching bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6b1cf687e474a04add54": {
+    "name": "南通狼山鸡汤",
+    "original_sha256": "ef599245f8036eb94f5c5386000509bb23508661bf631abeee0d28347ea66c92",
+    "staged_sha256": "663648f7b339a09fc71a737ef5aca4acccf9519d08afbd3c15113afac9f6456e",
+    "basis": "local-breed option, use ginger and Shaoxing wine with a whole chicken cooked 74°C; edited as variant of the hen soup",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将焯好的鸡块、姜和配方水煮沸，撇去浮沫，盖锅留缝小火煨煮。",
+        "text_en": "Bring the blanched chicken pieces, ginger and measured water to a boil. Skim foam and simmer gently with the lid ajar."
+      },
+      "3": {
+        "text_zh": "加入绍兴酒煮透，鸡肉中心74°C且软，撇浮油加盐。 用温度计在鸡肉最厚处避骨测温。",
+        "text_en": "Add Shaoxing wine and simmer thoroughly; chicken 74°C and tender, skim fat and salt. Measure the thickest chicken flesh without touching bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-9cd615162dcbe8d9"
+  },
+  "v4b-213aff6a03f3d13b6182": {
+    "name": "海南椰子鸡",
+    "original_sha256": "0f46cfa0ce8eb7299a70b8d211b088b595ad4df5bbe058869282be845279803e",
+    "staged_sha256": "e177c5b450b86283522e40a7dd62b8d3c69458d1b5f378952e4a30523913346d",
+    "basis": "measure coconut water and drinking water separately, simmer fresh coconut strips with chicken to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-71c5cc1bc6b34d20bc4e": {
+    "name": "荷兰鸡汤",
+    "original_sha256": "0a675493ca74ad995d417f20e06fd04460d78870e240fab554f391661b836ae9",
+    "staged_sha256": "747725d0ea8e861cebf64e6cdfaaee50708a3180761cc84ff5d3adfa9719c594",
+    "basis": "chicken leg broth; named carrot and celery before leek; use clean board after cooking to shred chicken",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将鸡腿和配方用水煮沸，撇浮沫，盖锅留缝小火煮。",
+        "text_en": "Bring the chicken legs and measured water to a boil, skim foam and gently simmer with lid ajar."
+      },
+      "3": {
+        "text_zh": "鸡腿最厚处避骨测到74°C后取出拆肉。最后20分钟加胡萝卜和芹菜，最后10分钟加韭葱。鸡肉放回热透，加盐。",
+        "text_en": "When the thickest part of the chicken legs reaches 74°C away from bone, lift and shred them. Add carrots and celery for the final 20 minutes and leeks for the final 10 minutes. Return chicken, heat through and season with salt.",
+        "added_refs": [
+          "i2",
+          "i3",
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

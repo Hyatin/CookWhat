@@ -1,0 +1,690 @@
+{
+  "v4c-2acf50487ac83f99f53f": {
+    "name": "希腊柠檬烤羊肉",
+    "original_sha256": "488efda7a3495965dbbf8f6d628b75db3d6f3f84412ce8687c78aa59af515b88",
+    "staged_sha256": "50eef5340a0ec296b921864dea795560967f4ebcf926163305928fb60c8b7282",
+    "basis": "reserve clean dressing for potatoes before touching lamb, two oven temperatures and 63°C with a 3-minute rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "mixing_bowl"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "羊肩擦干。混合蒜末、柠檬汁、橄榄油、牛至和盐，先分出干净的一部分拌土豆块，再用另一部分擦羊肉。",
+        "text_en": "Pat lamb dry. Mix the minced garlic, lemon juice, olive oil, oregano and salt. Set aside a clean portion for the potato chunks before rubbing the lamb with the rest."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-7d260d0a6ae254a595db": {
+    "name": "瑞典烤三文鱼莳萝",
+    "original_sha256": "2612c22ca0c8d799a7e031a4a0d04b22dc38863290866f50eed673bf54bfe82a",
+    "staged_sha256": "7880f80e103633d418ad13929eb6f84420483e8be3a8fbaf21447e9d720ec7dd",
+    "basis": "remove pin bones, butter-lemon-dill garnish on fish baked to 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "fish",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-da315cf92bb939e4adcf": {
+    "name": "芬兰胡萝卜米饭焗",
+    "original_sha256": "b58a64cedce92eeed4bd65a49e0a919642ced1fe0d6a745aef2b61df31c4898e",
+    "staged_sha256": "08c3bd4ed3381d8bb980dc9e733d2e1283db87cc62ff933e3057ac002501abab",
+    "basis": "fully tender cooked grains and carrot mash combined with egg, top crumbs and brown at 175°C until center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "米饭和胡萝卜泥稍凉后，及时与牛奶、鸡蛋、一半黄油、盐和肉豆蔻混匀并烘烤。",
+        "text_en": "Cool the rice and carrot mash briefly until warm, then promptly mix with milk, eggs, half the butter, salt and nutmeg before baking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-f5fac65793cd15a4d773": {
+    "name": "英式烤香肠面糊",
+    "original_sha256": "37fc992103e81417c4a19157c0269fc6cea088b7c8028ebb5f32969680582891",
+    "staged_sha256": "c97261fe4f1ee96f59326bf4bee732cc7e4b8125b1c5bc4dc1738e174af01184",
+    "basis": "chilled rest for batter, sausages brown in oil then bake in batter, check sausage and egg custard minimum 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "whisk",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "小心倒糊围香肠，立即回烤，不早开门，至面糊膨起金黄、中心熟透且香肠71°C。 面糊中心应凝固，无生蛋液。",
+        "text_en": "Carefully pour batter around sausages, return immediately to oven, avoid opening early, bake until puffed, golden and cooked through, sausages 71°C. Check the batter has fully set in the center with no wet egg."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-28f068270b2e599b9097": {
+    "name": "日式烤茄子",
+    "original_sha256": "c4833283c9fd940801f41f9ebce177f527365e7fe73736d4943501f737fd6508",
+    "staged_sha256": "65ba1c62701634746edc0c101325a231287c77cc5b9d63bb39e09fde2d8f162b",
+    "basis": "scored cut-side up roasting until flesh very tender, bonito and ginger-soy finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "grater"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-37559a554070b80360db": {
+    "name": "牙买加香料烤鸡",
+    "original_sha256": "59265cc7b87e23db25965b1f9f1b59535a2890d67a5aa5be172dfa38509a9224",
+    "staged_sha256": "f7083135d471529265c1942621ca9621fabd5e4811043bd6f8484329734ed5d5",
+    "basis": "allspice, thyme, aromatics and lime marinade chilled, bone-in chicken measures 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "blender",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至200°C。把多香果粉、百里香、蒜、姜、小葱和辣椒与青柠汁、生抽、菜籽油打成粗酱。鸡腿用纸吸干。",
+        "text_en": "Preheat the oven to 200°C. Blend allspice, thyme, garlic, ginger, scallion and chili with lime juice, soy sauce and rapeseed oil into a coarse paste. Pat the chicken legs dry.",
+        "added_refs": [
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7",
+          "i8",
+          "i9",
+          "i10"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-f73f26aee2142bd7344b": {
+    "name": "印度鸡肉香料烤串",
+    "original_sha256": "72fafc24e94e0bd5eb7006db3af72b17cc415e39fb8ec21e223e052628e56fd5",
+    "staged_sha256": "0f00a2b51d31ba710809cc02ade756a64ea9d32ece532132f74ae693ef2e683b",
+    "basis": "3 cm chicken, yogurt, explicit ginger-garlic and spices, metal skewers and 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "酸奶与香料盐柠檬汁混匀腌鸡，冷藏30分钟；串金属签，刷油。 姜蒜泥也拌入腌汁，丢弃接触过生鸡肉的余腌汁。",
+        "text_en": "Mix yogurt, spices, salt and lemon; marinate refrigerated 30 minutes, thread on metal skewers and brush with oil. Mix the crushed ginger and garlic into the marinade and discard any leftover marinade that touched raw chicken.",
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-5d3b294b847e04c76925": {
+    "name": "希腊蔬菜烤盘",
+    "original_sha256": "94b71d2b175b70ead8849762eb9173bc31e2a998be7106996e6fc8021a1451c1",
+    "staged_sha256": "8ee70517b3c01247201427d7173c6f374a6d74053c9beb2c19d9e5c05a4d85e4",
+    "basis": "potatoes sliced thinner than softer vegetables, cover first then brown, reject bitter zucchini",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至190°C。土豆去皮切5毫米片，西葫芦茄子番茄切8毫米片、洋葱切环。 弃去明显发苦的西葫芦。",
+        "text_en": "Preheat oven to 190°C. Peel and slice potatoes 5 mm; slice courgette, eggplant and tomatoes 8 mm and onion into rings. Discard any distinctly bitter zucchini."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-3e706551f9d49209a8eb": {
+    "name": "意式普利亚番茄佛卡夏",
+    "original_sha256": "1344657c65a4b272b4e081b9f67b2ce42b97dcaf24bdeff0febb1b3a7e9033fe",
+    "staged_sha256": "4c2241ce4988bcbbd7d095a869f91e6be46dc5689d2828ea87d842c4fe4b355a",
+    "basis": "potato enriched dough, staged olive oil and salt and tomato oregano topping, final proof until puffy",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "整形后盖住防干，按所列时间静置至明显蓬松（薄脆类仅松弛）。预热烤箱至220°C。 烤箱预热至220°C。",
+        "text_en": "Cover shaped dough and rest for the indicated time until visibly puffy (for crisp thin breads, merely relaxed). Preheat oven to 220°C. Preheat the oven to 220°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-ce4a44752bd78e27"
+  },
+  "v4d-b420ca36f432435a5625": {
+    "name": "英式热十字面包",
+    "original_sha256": "2a0d78ee89bb4eeeaaa934f6135187720b54768a749e78058d46b8102ea91dd7",
+    "staged_sha256": "5c4df67e758789893cb438eb189cb1d50a13fbfdf625ab53d6e5c749581d59ce",
+    "basis": "enriched raisin dough, final proof before piping flour-water crosses, hot apricot glaze",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i8",
+      "i9",
+      "i13"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "整形后盖住防干，按所列时间静置至明显蓬松（薄脆类仅松弛）。预热烤箱至190°C。 烤箱预热至190°C，二次发酵结束后挤上十字面糊。",
+        "text_en": "Cover shaped dough and rest for the indicated time until visibly puffy (for crisp thin breads, merely relaxed). Preheat oven to 190°C. Preheat the oven to 190°C and pipe the crosses after the second rise."
+      },
+      "3": {
+        "text_zh": "面团分成8个圆剂并排在烤盘。用配方中的35克面粉和30毫升水调成画十字的面糊。",
+        "text_en": "Divide dough into 8 rounds on a baking tray. Mix the measured 35 g flour and 30 mL water for the crosses.",
+        "added_refs": [
+          "i11",
+          "i12"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-0c900f11a976c69d9cac": {
+    "name": "日式红豆面包",
+    "original_sha256": "032e06a59a133016c21bb00772d97590c740ae73a04defbc3fd59ee9476d0052",
+    "staged_sha256": "5af912e98bd016881b0180b14a29dc853b66c17dbda8ba2d002a61d7324253d6",
+    "basis": "two eggs allocated separately, fully cooked bean paste at 35 g per bun and wash after final proof",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "整形后盖住防干，按所列时间静置至明显蓬松（薄脆类仅松弛）。预热烤箱至185°C。 预热烤箱至185°C。二次发酵结束后刷另外一个鸡蛋的蛋液并撒芝麻。",
+        "text_en": "Cover shaped dough and rest for the indicated time until visibly puffy (for crisp thin breads, merely relaxed). Preheat oven to 185°C. Preheat the oven to 185°C. After the second rise, brush with the second beaten egg and sprinkle sesame seeds.",
+        "added_refs": [
+          "i9",
+          "i10"
+        ]
+      },
+      "3": {
+        "text_zh": "面团分成8份，每份包35克熟红豆沙，收口朝下。",
+        "text_en": "Divide dough into 8 portions, enclose 35 g of cooked red bean paste in each and place seam-down."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-74604cf2d13c263a301a": {
+    "name": "牧羊人派",
+    "original_sha256": "3a337a939fcf9dd198c070ed3c8a15115197c1bd8a1932ef57b8ea2af9cd6ed9",
+    "staged_sha256": "853b1f9f503758ec28345f82ed907411c156e76348412d8da2e85d0dfbb07f13",
+    "basis": "lamb mince and peas heated with Worcestershire and stock, mash over filling baked to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "milk",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-46b41bd488747d23b525": {
+    "name": "牛肉农舍派",
+    "original_sha256": "aacf7227cb0f7a935d2b49f2edbace9583343eb38c37efb612d5f33400bb88cc",
+    "staged_sha256": "ce51156548efbb0f8e25a44a8007858479f65bfe534c4d0f516229279da5acb6",
+    "basis": "beef mince fine diced vegetable sauce and Cheddar top cooked to 74°C; beef variant",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "milk",
+      "celery",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i14"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-7051282573f2f4b1"
+  },
+  "v4d-4a585f79af5f18e5be05": {
+    "name": "英式鱼派",
+    "original_sha256": "917fbed077135da225d0f8d04165e7454b070c3510632146c31ecb175156ccc8",
+    "staged_sha256": "921af53f19ea7072df323d38ce180efeaeded3fbc5e5132b21e5acf8a3eeb252",
+    "basis": "allocate butter and milk to leek béchamel and mash explicitly, cod and salmon both 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "frying_pan",
+      "whisk",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "fish",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-3b1ebc3cacff27c0345a": {
+    "name": "意式青酱千层面",
+    "original_sha256": "1c58401b8095cdb3db8b383ce68b7c460c378ea7394b0a117bd1bbc49b1be26a",
+    "staged_sha256": "0716d36be9be9c42df51290bb43ccd8d84714e848468fb5000113fbe77378da1",
+    "basis": "boil green beans at least 10 minutes, sheets prepared by label, cooked 74°C at center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至190°C。土豆去皮切薄片、豆角去筋切段，奶酪擦丝。 查看市售青酱标签中的坚果、奶和其他过敏原。",
+        "text_en": "Preheat oven to 190°C. Peel and thinly slice potatoes, trim and cut beans, grate cheese. Check commercial pesto labels for nuts, milk and other allergens."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-cb3b9525a77a8bd6bcaf": {
+    "name": "意大利烤酿管面",
+    "original_sha256": "4ecc0225398ccaaa1ee6eccb926b4d849db9c07c13e60eb347f0f95986af8a2d",
+    "staged_sha256": "94fd5182615b5cb4d563f376d31051b8f12ac7c3dd5a9f8256dffcf70e12be2c",
+    "basis": "spinach and ricotta egg filling in package-prepared tubes baked to 71°C and pasta tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-90eed523d9715d78b89f": {
+    "name": "荷兰肉末卷心菜焗菜",
+    "original_sha256": "01304679d36c9619007bf0c0d011686ced6832b1530384a1ad09742fc587eb01",
+    "staged_sha256": "04323c1027d56c8885fff8ab7df6c9f19416d2363f23afb2d638ed571d4ef689",
+    "basis": "mixed ground meat 71°C, cabbage and curry, Gouda and mash baked to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i11"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "土豆煮软压泥拌奶黄油盐；油炒洋葱肉末至≥71°C，拌卷心菜炒软及咖喱胡椒盐；铺肉菜盖薯泥撒奶酪。 用配方中的菜籽油炒肉馅和配菜。",
+        "text_en": "Boil and mash potatoes with milk, butter and salt; fry onion and mince to 71°C, soften cabbage with curry, pepper and salt; layer filling, mash and cheese. Use the measured rapeseed oil to fry the meat and vegetables."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "荷兰肉末卷心菜焗菜",
+      "Dutch ground-meat and cabbage casserole"
+    ]
+  },
+  "v4d-d4599fb64152662a5e68": {
+    "name": "美式金枪鱼意面焗菜",
+    "original_sha256": "c1fd5ceb50d975afff5ec2119ab5c1105a8542004ad781a2d4b4a80472828fd5",
+    "staged_sha256": "905958c694e675d1ce6dda2f264b1bff2eb3260608ab554f29f25026f69529fc",
+    "basis": "label-cooked noodles and drained canned tuna, roux sauce and peas baked to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "fish",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i10"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-0a4bbda84755c80a941f": {
+    "name": "美式甜薯焗菜",
+    "original_sha256": "7a2f66d9d0f123c3772d49dace13d18235e7dd2d3975832dcd3e8e11e0f8c6f7",
+    "staged_sha256": "8e15583f467a983822e908c3371f0db9cbd8288da7bced0a6305ccbc1e333299",
+    "basis": "butter and sugar each measured separately for sweet potato custard and pecan crumble, center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "pecan"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i8"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-2881743991a48d415051": {
+    "name": "德式土豆烤肉馅盘",
+    "original_sha256": "3aaf2e97ca1df2e4bfb138753ef51a7181fbfc497e47dd418d50e3eb2145495f",
+    "staged_sha256": "76f46c02f3a67b54e14088bc6dc04891bed0b4e3b904229712e0441accfb1588",
+    "basis": "parboil layered potatoes, mixed mince cooked to 71°C with vegetables and whole dish 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "土豆煮至将熟，油炒肉洋葱胡萝卜至肉≥71°C；铺土豆和肉菜，倒奶油高汤盐胡椒撒奶酪。 用配方中的菜籽油炒肉馅和配菜。",
+        "text_en": "Parboil potatoes, fry meat and vegetables to 71°C; layer, pour cream, stock and seasonings and top cheese. Use the measured rapeseed oil to fry the meat and vegetables."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "德式土豆肉末焗菜",
+      "German potato and ground-meat casserole"
+    ]
+  }
+}

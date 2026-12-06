@@ -1,0 +1,309 @@
+{
+  "v4b-091aa74283f4a108e2c2": {
+    "name": "法式蔬菜肉汤",
+    "original_sha256": "49007d226e29ab2748d74b3d576b0ef2b4600a649efe49c7e178d57ed38d4bb1",
+    "staged_sha256": "960c665bd7fd5e14969a671216afe81b5247f8880afda58f5f92eb93e8275a13",
+    "basis": "shank and aromatics long simmer, roots go in after beef nearly tender, then leek and remove bay at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "保持小火微沸；定时检查液面，不让锅干。加土豆胡萝卜芹菜煮至软，最后10分钟加韭葱，盐调味去月桂叶。 确认较厚肉块中心至少74°C。",
+        "text_en": "Maintain a gentle simmer; check liquid level and do not boil dry. Add roots and celery until tender, add leek for final 10 minutes, salt and remove bay. Check the center of the thickest meat reaches at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-389b03887a055963e854": {
+    "name": "波兰番茄汤",
+    "original_sha256": "83efb0ff04df9f730521249ce12cfab00687deb81531b3c99268ed826802bd92",
+    "staged_sha256": "a51ac7614083a86341f2ea3b2378f541e6725d6bafe0bc699c27653e42dffe78",
+    "basis": "smooth tomato and carrot broth blended before adding pasta, cream heated at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "cuisine": "polish",
+    "allergens": [
+      "milk",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "黄油炒洋葱胡萝卜，放番茄和高汤煮软后搅打。 用适合热汤的手持搅拌机在锅中打匀。",
+        "text_en": "Sauté onion and carrot in butter, add tomato and stock, simmer tender and blend. Blend in the pot with an immersion blender rated for hot liquids."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-b79063c0e110a044697c": {
+    "name": "越南芥菜汤",
+    "original_sha256": "3c4660646835dc36cd507622ac0cb2e0650bbc3d6d67941b69a5e6ab632e441f",
+    "staged_sha256": "04792c2c8c49611666dc69bf6da8dd65d20596624b7e9b51dfbb08c75f9761c2",
+    "basis": "minced pork soy-free fish-sauce broth, cook stems before leaves, meat reaches 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-80b2acb599069b99ffd5": {
+    "name": "洪湖莲藕炖排骨",
+    "original_sha256": "571c73844bdbba4a560144eab3b3a6e123117898ed8ca12804ac3d3358636581",
+    "staged_sha256": "769916f360ea6d8de281f43e293a41a8120092ba555dcda5ae13dc14945081ed",
+    "basis": "fresh broth after blanching, lotus root add after 40 minutes, ribs safely cooked and tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "排骨与配方水、姜煮开，转小火炖40分钟，再放莲藕炖至排骨软烂、莲藕可叉穿，加盐。 确认较厚肉块中心至少71°C。",
+        "text_en": "Boil ribs with measured water and ginger, simmer 40 minutes, then add lotus root and simmer until ribs tender and lotus fork-tender; season with salt. Check the center of the thickest meat reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-3931b9e87fd186258390": {
+    "name": "泉州牛肉羹",
+    "original_sha256": "eb846f71d4e97fc6c6d89a19d1cd40034c8187bec249539953046745765f4b8a",
+    "staged_sha256": "326ae14154a4cdcb76cef3b950d213f8daddb50fccebe3e2425d25b4f8f2ef12",
+    "basis": "divide ginger and measured water between starch coating and broth, simmer strips and verify 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "逐片下牛肉拨散，保持微沸煮至粉衣透明、牛肉彻底熟透。 确认较厚肉块中心至少71°C。",
+        "text_en": "Add beef pieces separately, simmer until starch coating translucent and beef fully cooked. Check the center of the thickest meat reaches at least 71°C."
+      },
+      "1": {
+        "text_zh": "牛肉逆纹切薄片，拌生抽、姜末、淀粉和少量配方水抓至黏，葱切末。 先留出少量干净的生姜给汤底。",
+        "text_en": "Slice beef across grain, mix with soy, minced ginger, starch and a little measured water until sticky; chop scallion. Set aside some clean ginger for the broth before seasoning the beef."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-5c4a37dc2fa7477f8213": {
+    "name": "福鼎肉片",
+    "original_sha256": "c7c1bab8de8eaf1d37baad3b2d46e0eda8d4d5b88ab15d2a472f9199fdb8970b",
+    "staged_sha256": "e07fe280c498af242fd8c3984451d18f9c5f00beb7b3cf02209cb793514efba5",
+    "basis": "keep pork chilled, divide aromatics and water, fully cook floating starch-coated pieces to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "冷藏猪肉切细后剁至细茸，加2克盐、姜末、胡椒与约70毫升配方水搅打上劲，拌淀粉成黏糊。 先留少量姜和白胡椒给汤底，再处理冷藏的猪肉。",
+        "text_en": "Mince chilled pork to a fine paste, beat with 2 g salt, ginger, pepper and about 70 mL measured water until sticky, then mix in starch. Set aside some ginger and white pepper for the broth before handling the chilled pork."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-c625f001990b6c1a0b79": {
+    "name": "青岛海鲜疙瘩汤",
+    "original_sha256": "200f9d50674e62e20bea9ed9bfddb0d1cece5bc664d27d4b112bdd1bddb3fea0",
+    "staged_sha256": "f2dca4acd4ffe11b659761abb8e4f20e3a64428600ccc45d2f8b02f52f750d5f",
+    "basis": "mix dough drops with part of measured water, fully cook before shrimp, packaged cooked crab, and set egg finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "egg",
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "分散下疙瘩搅开煮至无白芯，下虾煮至63°C不透明，放熟蟹肉煮滚，细流倒蛋煮全凝固。 使用标明全熟的蟹肉，热透后再淋蛋液；蛋液煮至完全凝固。",
+        "text_en": "Scatter dough drops, stir and cook until no white center, add shrimp to 63°C and opaque, boil with crab meat, drizzle egg and cook until set. Use crab labeled fully cooked and heat it through before streaming in the egg. Cook the egg until fully set."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-0f6e7d09f72a9e3b3aa9": {
+    "name": "奥地利粗麦粉团子汤",
+    "original_sha256": "f8dd95aa5ae8ae8479e481798c0763d1138b4d416d5c8bbd6a86e03b39101b47",
+    "staged_sha256": "fdbab09956ead8767edc0baa87a5e5dcda4f5b5140925bb84f78dc2627e75d8a",
+    "basis": "hydrate semolina chilled, shape 12 quenelles and simmer until egg-bound centers set to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "wheat",
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-364c8771ca038166a112": {
+    "name": "葡萄牙鸡肉米汤",
+    "original_sha256": "1eefb240e51248171e84e8731ff2f08351a7696eab283e7edfcd786f182047ea",
+    "staged_sha256": "a24e04f1dd282cffae91e37763355cab10fefba9e2bfb77f042732fa76bc171a",
+    "basis": "shred safe chicken away from bones, rice tender in stock, return and boil before mint",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "portuguese",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "撒薄荷热食。 剩米汤尽快分浅容器，1小时内冷藏。",
+        "text_en": "Finish with mint. Divide any leftover rice soup into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-d5097274b2f5205f1f89": {
+    "name": "葡萄牙面包蒜香汤",
+    "original_sha256": "f6ba5b2aece813ca6278555fc87acb605f35b5041f0f749ee55dd6096fc5e597",
+    "staged_sha256": "a3cae789d15195154780fb4a5a62145cd4e48d47ee7bb7eeb5fd7ad74a6bf733",
+    "basis": "garlic-cilantro paste and bread moistened with hot broth, set yolks and whites 71°C heat endpoint",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mortar",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "portuguese",
+    "allergens": [
+      "wheat",
+      "egg",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "高汤煮开转微沸，逐个下蛋煮至黄白全凝固。 用食品温度计确认荷包蛋达到71°C。",
+        "text_en": "Bring stock to boil then simmer, poach eggs individually until whites and yolks set. Check the poached eggs reach 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

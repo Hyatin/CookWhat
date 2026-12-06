@@ -1,0 +1,757 @@
+{
+  "v4a-7485d7f3030503f519b5": {
+    "name": "豉汁蒸排骨",
+    "original_sha256": "cab02114b2794a292633587d5f02f7948bdf77dcf033a29362ea962a21a0ca98",
+    "staged_sha256": "68d2d458c101d5e79703805c32b62e252f78353c43fb10491f8f5356f51c32ca",
+    "basis": "2–3 cm pork ribs in chilled black-bean marinade, one layer over measured steamer water, 63°C and 3-minute rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "蒸锅水烧沸，排骨平铺浅盘，不堆厚，中大火蒸20–30分钟，补水防干烧。 用配方中的水给蒸锅上汽。",
+        "text_en": "Bring steamer water to a boil. Spread ribs in one layer on a shallow plate and steam over medium-high heat for 20–30 minutes, replenishing water as needed. Use the measured water to produce steam.",
+        "added_refs": [
+          "i10"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-b9efff62e97b12502b8a": {
+    "name": "蒜蓉蒸鲍鱼",
+    "original_sha256": "f0b5f734fb63d026644682923edc9e7a392d2fa503a7712632c267de7efd2ab3",
+    "staged_sha256": "4a08a3159f5c54d2eb2981e2231839b56de5d77303681ae432ec96a5a9b94154",
+    "basis": "traceable abalone cleaned by fishmonger, scoured shells, split garlic and 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-92ae630dfb2de96fe20c": {
+    "name": "蒜蓉粉丝蒸元贝",
+    "original_sha256": "386fd62ef11fd5404178611a20aa090e49c40dd55e2724c035ae968c92ac1ea3",
+    "staged_sha256": "13cfa8fa2f3138581ba58e58208447684db8233e168f59ad1d8308a397443189",
+    "basis": "thaw scallops cold and layer over soaked noodles with cooked and raw garlic sauce that is steamed fully",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-77259758f4741b7cfc95": {
+    "name": "苦瓜酿肉",
+    "original_sha256": "a865440504390a82613e65c8e6799a4ebecf493c071dd61503d1a748a7c84d1e",
+    "staged_sha256": "dccea836417c2e3961aa25788c0684bd8aaee51d94625f6d46a4269f9fb158b3",
+    "basis": "blanch 2.5 cm rings before stuffing, steamed minced pork 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6ceb2944f74c9b3b4b04": {
+    "name": "剁椒蒸鸡腿",
+    "original_sha256": "115c7d960f41eb53a90d42c1b732fea073bc53d42b100a2a23d6b8d4e8d11652",
+    "staged_sha256": "745c91a168366bba3680d87372d4ecb78240cd287201fe25365c963fefc68cb1",
+    "basis": "chilled marinade and commercial chopped pickled chili, even layer then 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_hunan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿肉切3厘米块，和姜丝、生抽、淀粉、油拌匀腌10分钟。 鸡肉盖好冷藏腌制。",
+        "text_en": "Cut chicken into 3 cm pieces, coat with ginger, soy, starch and oil, marinate 10 minutes. Cover and marinate the chicken in the refrigerator."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-52eaecd7a77f5112c36c": {
+    "name": "咸肉蒸春笋",
+    "original_sha256": "8e6544702f7048c6de989372f503b51a8c70c51b8baf94e76db40d388f0a6d7d",
+    "staged_sha256": "13028f11fb9a59a5b638f9993427eb8e0bd2e1b264a8ed14c61c234561277e24",
+    "basis": "commercial precooked shoots to avoid raw bamboo, cure product prepared per label then heated to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "使用市售预煮竹笋，按包装处理后沥干切薄片。按包装处理腊肉并切3毫米片，姜切丝。",
+        "text_en": "Use commercially precooked bamboo shoots. Prepare as directed, then drain and slice them. Prepare cured pork per the label and slice 3 mm thick. Shred the ginger."
+      },
+      "3": {
+        "text_zh": "沸水上锅蒸至腊肉彻底熟透、笋软嫩，带汁盛出。 确认较厚肉片中心达到74°C。",
+        "text_en": "Steam over boiling water until cured pork thoroughly cooked and shoots tender; serve with juices. Check the thicker pieces of meat reach 74°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-744a3723193ab3c612b1": {
+    "name": "榨菜蒸牛肉",
+    "original_sha256": "7cd71956bb9b75fdff56f06aeb79a28c5689d815e2241cad7f2dbec4a947a9b8",
+    "staged_sha256": "3ab1886ffc5d2eabc20a975f3212c94afd4a636134d99047adac4573e2070eff",
+    "basis": "rinsed commercial preserved mustard, beef steamed in a single layer until 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "沸水蒸至每片牛肉完全熟透，拌匀盘汁。 确认较厚肉片中心达到71°C。",
+        "text_en": "Steam over boiling water until each beef slice cooked through, toss with juices. Check the thicker pieces of meat reach 71°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-79f45ea58915c4655ea5": {
+    "name": "鱼香蒸水蛋",
+    "original_sha256": "62411b9143cd6b20b6616201cd206391265c3a910d4aeef33d1241030405d83f",
+    "staged_sha256": "66ae2e1fa7a6e1765ffcdeac87e2eb3c993e39db857ed678272a1330772442be",
+    "basis": "egg custard fully set at 71°C and separate 71°C pork topping with soy vinegar and chili, no fish ingredient",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "frying_pan",
+      "whisk",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "沸水上锅小火蒸蛋至中心全凝固，同时油炒肉末和泡椒姜蒜至肉71°C。 用配方油炒肉末，并分别测量蒸蛋中心和肉末，确保都达到71°C。",
+        "text_en": "Steam eggs gently over boiling water until center fully set; meanwhile fry pork with chili, ginger and garlic to 71°C. Use the measured oil for the pork. Check the center of the steamed egg and the pork separately. Both must reach 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f4a49ad6a8e0f512fdc4": {
+    "name": "牛奶炖蛋",
+    "original_sha256": "42684a7a22d3a77e0fcc3ddf9dcad6ff979f6f7fdcd591304ae81aaadae67869",
+    "staged_sha256": "1c8be9da002bc5b14baf51fe2e724eba8923bf7bade2ccf526d7fa714228f438",
+    "basis": "temper eggs gradually with sweetened milk, strain and steam gently to at least 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "whisk",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "转中小火蒸至中心凝固至少71°C，无流动蛋液，温食。",
+        "text_en": "Steam over medium-low until set at least 71°C without liquid egg, serve warm."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-b2f89f1027781c032651": {
+    "name": "双皮奶",
+    "original_sha256": "7b5e81f7f58495204d0ee9adb5b26452ceec0ac59ac0cf72eb74f07c412ef447",
+    "staged_sha256": "420aebb54fe02ef66c92ab8f9e03025d8f650577c6ebaf2bb84b02528ba79535",
+    "basis": "form milk skin then strain egg milk back under it, steam at least 71°C, chill promptly if cold",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "tool_72158a07af69eaa9",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "盖碗小火蒸至中心凝固至少71°C，关火静置3分钟，冷食快速冷藏。",
+        "text_en": "Cover and steam gently until set at least 71°C, rest off heat 3 minutes, chill promptly for cold service."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-e37c3b43d5bfb02c96d7": {
+    "name": "南昌肉饼汤",
+    "original_sha256": "f84ef5a6e7cf01cc8874c8ce5d26552ce0591ffafcc1f779fc7157633e9dbfa4",
+    "staged_sha256": "ea5365f19089938f594347e8554d77feffaded45b5199b118fe63895629c1358",
+    "basis": "split water with 30 mL to bind pork, hot soup in heatproof bowls and check meat patty at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-6c99b216557016edcac6": {
+    "name": "东北鸡蛋焖子",
+    "original_sha256": "11b3795dca931a2650ed0086369a3770967c62f0b69998693adf2626cac53570",
+    "staged_sha256": "d66d14b36382506677691555a312775eac3eb4e7f1f6680b7c5baeb35708ebee",
+    "basis": "diced green pepper egg mixture seasoned with soybean paste, cook to 71°C in lightly oiled bowl",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-7957ccc9bc42399e6eea": {
+    "name": "粉蒸藕",
+    "original_sha256": "87b95f8bd0e4d60061ec989d9046e74becf4272c370cfcebd368376b45984d58",
+    "staged_sha256": "954bf49637fba5ab023648ad055f7dc3927b16b2c1dac70337b4e1688b9b7422",
+    "basis": "slice lotus 5 mm, coat evenly with commercial rice flour mix, steam until coating fully cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-c4dcda4cb8adb9c00cfd": {
+    "name": "粉蒸茼蒿",
+    "original_sha256": "b8149b25f9ce61db842713dc1cf2b32b0f06e1bcb47fe550c3c14fd1287047e1",
+    "staged_sha256": "0c006a49c839c1b4e5346f111017078cb8e2c19e7bac13f18edf1a4464f9a6a7",
+    "basis": "thin flour coating on drained greens, cook stems and coating thoroughly, toss with garlic and soy at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-7b33761b07b04e30383c": {
+    "name": "云南宣威火腿蒸土豆",
+    "original_sha256": "cb61d6a54884f9c522043aab63d5d1fdc7736a1e9c57931589c200e0648dade0",
+    "staged_sha256": "51ca63de3e9fc37d88aa23be73100b3779582941eb2d04208b5a5d6f0b960034",
+    "basis": "ham prepared by label, layer thin ham and potatoes, heat ham through to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "水沸后蒸至土豆软透，火腿全熟热透，不另加盐。 确认较厚肉片中心达到74°C。",
+        "text_en": "Steam over boiling water until potatoes tender and ham cooked and piping hot; omit extra salt. Check the thicker pieces of meat reach 74°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-5ed8a98e22353b4fe698": {
+    "name": "广西苦瓜酿",
+    "original_sha256": "740150c0a6077dae510412611ed428218129cc850e4ee5656ca1df1549efe0b6",
+    "staged_sha256": "7206b2af2ac3c03b4394c4fbe70916c9a471bd381c07b5159c85cdc8ac8cd937",
+    "basis": "unblanched 3 cm rings with sesame oil filling; regional variant, center 71°C and rings tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-53bba7122add3c6e"
+  },
+  "v4c-afd796998377198e2bcd": {
+    "name": "山东大包",
+    "original_sha256": "79bf6f4eac3629cc87965154977c659e4f30c2c9b74b7704909221efaf336262",
+    "staged_sha256": "5508ff9cc429d9eb322d3a843a609305de1fe5bfc9225accd80ccc8f96c754fa",
+    "basis": "two rises with 56% hydration dough, cabbage drained, pork filling 71°C, resting before opening steamer",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "rolling_pin",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_shandong",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-48ba6fb9db2935f2dda3": {
+    "name": "泰式青柠蒸鱼",
+    "original_sha256": "43b08536bc698aac11536806ef6f5a5f4dc00e79735030980ee3b461093024d6",
+    "staged_sha256": "71e53320b5e7d89082a744cc0c43a1664f114eb626e7d16e0500902d3faa3242",
+    "basis": "steam descaled gutted sea bass to 63°C, boil lime garlic sauce separately and pour over deboned fish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-d9e09decc49edd654096": {
+    "name": "海南椰子饭",
+    "original_sha256": "dfce007af9aabd55ca793a2b59c60051e829a8e805a1077892aa1c19a09c84bc",
+    "staged_sha256": "801497c2e3567a029c1272fb1c14556a6dc5d1676d25ca9a5e1ecd906cab0ff4",
+    "basis": "rice soaked chilled and drained, measured water solely for steam, coconut milk mixed with rice, shallow cooling",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "糯米洗净，用足量净水浸泡，冷藏4小时后沥干。椰肉切细，与无糖椰奶、糖和盐拌匀。",
+        "text_en": "Rinse the glutinous rice and soak in plenty of clean water in the refrigerator for 4 hours, then drain. Slice the coconut flesh thinly and mix with the unsweetened coconut milk, sugar and salt."
+      },
+      "2": {
+        "text_zh": "用配方中的水烧蒸锅，泡米用过的水倒掉。",
+        "text_en": "Use the measured water for the steamer and discard the soaking water.",
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "3": {
+        "text_zh": "将糯米和椰奶混合物放入耐热盘，沸水上汽后蒸35–45分钟，中途翻一次，至米粒没有硬心并吸收椰奶。",
+        "text_en": "Combine the rice and coconut mixture in a heatproof dish. Steam for 35–45 minutes after the water boils, turning once, until there is no hard center and the coconut milk has been absorbed."
+      },
+      "4": {
+        "text_zh": "趁热食用，剩饭迅速分装在浅容器中，1小时内冷藏。",
+        "text_en": "Serve hot. Cool leftovers promptly in shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-6a6f6bd3a9514fd695be": {
+    "name": "南昌皮蛋肉饼汤",
+    "original_sha256": "fbee04993a2823de0da457df1590b96b74db9f17ff2dd88c1333f6bd7331d77b",
+    "staged_sha256": "0d9b8385851a22bf1a45e1ff7eb1209cef2076289557a2be63796418f4815e1d",
+    "basis": "commercial century egg adds a distinct variant to 71°C pork patties, broth uses remaining measured water",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-82ccb8d242a9b1c9"
+  },
+  "v4d-4cf39fa7f96e810473b2": {
+    "name": "内蒙古羊肉烧卖",
+    "original_sha256": "69ab75ca13e330c3433b4a6356302569a1a5bfc2c988405685d0c7c0abbfed52",
+    "staged_sha256": "a3ef76f4a7a71b269b0c62d4877d7c490c4b5365eb0c5de90d9920e022a9331c",
+    "basis": "dedicated shumai wrappers, water bound into chilled lamb, pleat open and serve with vinegar after measuring 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-86bf9d0ba9787d1e"
+  },
+  "v4d-d22055354f23d5bdece7": {
+    "name": "烧卖",
+    "original_sha256": "9b69f074fd15b6abec50602d694141f988059d5ae2679ee4aac09b7145a620b4",
+    "staged_sha256": "56144d1b4288be9e1277ae8c33c519be5403aefbc4c51fa8a75919ff4f55237a",
+    "basis": "chilled ground pork and shrimp with shiitake, open wrappers with diced carrot, steam to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "crustacean",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-ff40cfb17de26bf02916": {
+    "name": "尼泊尔蒸饺",
+    "original_sha256": "fb8618910627339950b610d7bbbe109ba10233304b3ea831721e179d865d4a24",
+    "staged_sha256": "f2c48bdfc033ab7b4cb83eeac825ca6a53c818179d4e2c56ab4e1330424d5793",
+    "basis": "chilled chicken, cabbage and cumin filling 74°C and separate tomato chili chutney; retain as distinct variant",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i9"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-06c99c08cdb4a49d"
+  },
+  "v4d-28a2cef34d1b83579408": {
+    "name": "藏式牦牛肉包子",
+    "original_sha256": "82000ac62586f684bda8132df307134f52b87f88095d542861e3783df8248004",
+    "staged_sha256": "ae04ced1ed8f01f0509eeb5ac96981cd536408328384b594c2a804d51c233d4b",
+    "basis": "source verified ground yak from food retailer, chill meat and mix measured water into filling, steam to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "rolling_pin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

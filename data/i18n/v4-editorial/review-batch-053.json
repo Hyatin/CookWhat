@@ -1,0 +1,529 @@
+{
+  "v4a-2cf43f015cc6f127ad5e": {
+    "name": "日式炸猪排",
+    "original_sha256": "ccb3dd0d0fa5fc741d7b7692c8d8b93f255733165507d863fbc4ec16a9f669c1",
+    "staged_sha256": "0a30664f55eafb6c5997e94580aa44fcfafce802dd5cd1e54bfa758f5170466d",
+    "basis": "boneless cutlets 1.5 cm, staged flour-egg-panko, 170°C fry to pork 71°C and discard raw coating",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "选两片无骨猪排，切断边缘筋膜，轻拍至1.5厘米厚，撒盐。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Use two boneless chops, snip edge sinew, pound to 1.5 cm, salt. Fill the deep pan no more than halfway with oil."
+      },
+      "2": {
+        "text_zh": "分开面粉、蛋液和面包糠备用。",
+        "text_en": "Set up separate dishes for flour, beaten egg and panko."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-62d4af0a337a6ef8972d": {
+    "name": "日式炸鸡",
+    "original_sha256": "ed76fcbfb9c694a234e544c728e93eea2220e89cae7ff2e38769502b17c36455",
+    "staged_sha256": "389cc3e84b93583e626833967f035340a4e0fbb05a8de9819bbde46ea32b09fd",
+    "basis": "chilled soy and aromatics marinade for 3 cm boneless chicken, potato starch and 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "grater"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡去骨切3厘米块，姜蒜磨泥，与酱油料酒冷藏腌20分钟。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Dice boneless chicken 3 cm; grate ginger and garlic; marinate with soy and wine refrigerated 20 minutes. Fill the deep pan no more than halfway with oil."
+      },
+      "2": {
+        "text_zh": "准备干净盘子和土豆淀粉，鸡肉出冰箱后立即裹粉下锅。",
+        "text_en": "Set out clean dishes and potato starch. Coat and cook the chilled chicken promptly after taking it out of the refrigerator."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-fca7454ed1680d61f759": {
+    "name": "椒盐平菇",
+    "original_sha256": "c85426abf54e3e1cf6e681e44c6d785fcac08cff59a997142ed95071ef99872c",
+    "staged_sha256": "f384314fcbc05817666fcc2c3469b7a5ea2cf9b1cead6e44160ac369c87afb22",
+    "basis": "dry oyster mushrooms, fry wet batter completely with no starch core, pepper salt prepared separately",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "mortar",
+      "whisk",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "平菇撕条擦干，蛋、面粉、淀粉及水搅成厚糊，花椒焙香碾碎与盐拌。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Tear and dry oyster mushrooms, whisk egg, flour, starch and water into thick batter; toast and crush pepper with salt. Fill the deep pan no more than halfway with oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-408d3b965bc0245ccc10": {
+    "name": "萝卜丝丸子",
+    "original_sha256": "68173d07d1597669ccba5c8b877a6eaf99a7be3f3af696abe9f56e11521aa947",
+    "staged_sha256": "4338266657c52991ae6318d5c1b83c9593d4fb859cb03f6a61c0a83664221815",
+    "basis": "salt and squeeze radish, consistent 25 g portions fry until egg set and radish tender; 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "grater"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "萝卜擦细丝撒盐静置5分钟挤水，加入蛋、面粉、淀粉、葱、胡椒拌成可捏团。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Grate radish, salt 5 minutes and squeeze; mix egg, flour, starch, scallion and pepper to formable dough. Fill the deep pan no more than halfway with oil."
+      },
+      "3": {
+        "text_zh": "剖开一个确认萝卜软熟、无生面糊和流动蛋液，沥油。 确认含蛋的面糊或馅心完全凝固并达到至少71°C。",
+        "text_en": "Cut one open to check radish is tender with no raw batter or liquid egg, drain. Check the egg batter or filling is completely set and reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f16ca4046fee88a582df": {
+    "name": "油炸带鱼",
+    "original_sha256": "58435ac278fbcfb0eea5e0535744acb8fb5324eb0ae3e64f82db44137c20b54e",
+    "staged_sha256": "4daf7e9c82aa1f2d9cc7feb87199f1f65d0ee299229ec55b1da9750590774be8",
+    "basis": "6 cm hairtail portions, remove sharp bones at serving, cold marinate and dry before starch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "带鱼处理净切6厘米段，擦干，姜料酒盐腌10分钟后吸干，裹淀粉。 深锅内油面不要超过锅深的一半。 盖好冷藏腌制。",
+        "text_en": "Clean and cut hairtail into 6 cm sections, pat dry, marinate with ginger, wine and salt 10 minutes, dry and dust with starch. Fill the deep pan no more than halfway with oil. Cover and marinate in the refrigerator."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-d5c76153aac7b79e4995": {
+    "name": "法式土豆球",
+    "original_sha256": "fab72e78ad459a09cfe70e52b99558cbbc808d7a46461e229866cfa35b2c1698",
+    "staged_sha256": "cfb178dce3f60cd27b2a16f9d4219d2e9868f8a08c820afedf2fa1b9eb5d224f",
+    "basis": "steam-dry cooked mash before egg binding and breading, fry 25 g balls until egg center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "土豆去皮切块煮透沥干压泥，与黄油盐拌匀，放凉后拌半蛋液成团。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Boil peeled potato chunks until tender, drain and mash with butter and salt, cool, mix in half beaten egg. Fill the deep pan no more than halfway with oil."
+      },
+      "3": {
+        "text_zh": "170°C分批炸至外壳金黄且内部滚热、蛋熟透，沥油。 确认含蛋的面糊或馅心完全凝固并达到至少71°C。",
+        "text_en": "Fry in batches at 170°C until golden, hot inside and egg cooked, drain. Check the egg batter or filling is completely set and reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-875be16ba6bcba636b13": {
+    "name": "锅包肉",
+    "original_sha256": "9e3ef8a1674baf32a5f6824d047fcc63eb29d9b4477efbc0308de1fd93347897",
+    "staged_sha256": "97667dda2e5c60f3aa02f6a80147585e74a9eb02507fce04b47d6db724f285ed",
+    "basis": "starch slurry settled and drained, two frying temperatures with first stage reaching 63°C and 3-minute rest, quick sweet sour toss",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪里脊逆纹切约4毫米厚片，拍平拌2克盐。淀粉与水搅匀静置，倒去上层清水，余湿淀粉裹肉。姜葱胡萝卜切细丝。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Slice pork across the grain about 4 mm thick, flatten and season with 2 g salt. Mix starch and water, let settle, pour off clear water, then coat pork with the wet starch. Julienne ginger, scallion and carrot. Fill the deep pan no more than halfway with oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-ce5117c0454edb64a911": {
+    "name": "台湾凤梨虾球",
+    "original_sha256": "4ae18a828f4954b6cd33a02cd3990305bc4144e7819804900abb4de4db72328c",
+    "staged_sha256": "83a5486cbccda39c5ee30144f846df0300348c38f4d2db4983c6e7cb25fe384c",
+    "basis": "cold-held peeled shrimp with starch and egg fried until 63°C, add drained pineapple and commercial mayonnaise just before serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "crustacean",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "虾去线擦干拌盐，蛋打散，虾先裹蛋液再裹淀粉；菠萝去皮切小块沥水。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Devein and dry shrimp, season with salt, beat egg and coat shrimp in egg then starch; peel and dice pineapple, drain. Fill the deep pan no more than halfway with oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-8bdf78d1e53810be290d": {
+    "name": "台湾盐酥鸡",
+    "original_sha256": "5cc68fa966f940564645e77432340c8620e6334db6c4f35e8bf74256d70189a0",
+    "staged_sha256": "19c00fad35fa5263e343ccfe517f8829378d11e1abc6c8320e6e3d9f46e9a4bc",
+    "basis": "chilled chicken marinade and sweet potato starch, measured 74°C, dry basil heated separately to reduce splatter",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡肉切2厘米块，拌生抽、蒜末、五香粉、半量胡椒与1克盐；罗勒洗净彻底擦干。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Cut chicken into 2 cm chunks, mix with soy, garlic, five-spice, half pepper and 1 g salt; wash and thoroughly dry basil. Fill the deep pan no more than halfway with oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-7a4951c090eb08777c2d": {
+    "name": "意式那不勒斯土豆炸卷",
+    "original_sha256": "b5409071b9a8224a761796e1d4825dfcf28d1bbfefdb2dfed16a1120108a51a9",
+    "staged_sha256": "5df76217e6beb86a532a6accea8fb9b3796ce186336cfca8d8d830d44954d227",
+    "basis": "handled thick mash with enclosed mozzarella, divided eggs in mash and coating, center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "土豆带皮煮透，剥皮压泥散去水汽。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Boil potatoes in skins until tender, peel, mash and allow steam to escape. Fill the deep pan no more than halfway with oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-99eef7a84cfe1b4f7a95": {
+    "name": "维也纳炸肉排",
+    "original_sha256": "b2bbba3224cb2b46bd203aff9461835ebc1e4b2071bcb5e6a8ce6462ce1259e5",
+    "staged_sha256": "98e59cfe500f2c138165bb6b012b9d350a8f758cbf7e81af80282fcf6cea8cc7",
+    "basis": "4 mm veal and loose crumbs produce puffy crust, fry at 170–175°C, whole cut 63°C with 3-minute rest; egg coating fully set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "小牛肉片隔膜轻拍至约4毫米，盐调味，依次薄裹面粉、蛋液和面包糠，不压实，柠檬切瓣。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Pound veal to about 4 mm between sheets, salt, coat lightly in flour, beaten egg and breadcrumbs without pressing; cut lemon wedges. Fill the deep pan no more than halfway with oil."
+      },
+      "2": {
+        "text_zh": "深锅油至170–175°C，分批炸肉排轻晃锅使面衣蓬松，两面金黄且肉中心至少63°C。 并确认裹层蛋液全部凝固。",
+        "text_en": "Heat oil to 170–175°C, fry in batches, gently move pan so crust puffs, cook golden on both sides and center at least 63°C. Make sure the egg coating is fully set."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-f2f115f9a0dc34196dfa": {
+    "name": "荷兰苹果炸圈",
+    "original_sha256": "1cf580c3065e9c4f5706b6479bc8c48aa99ff7409ba9c4a5366af8267fddcd70",
+    "staged_sha256": "56d720f168ef5da69af0621a8093351ed23382e67a0a2b27cdcbf75c3d4799f2",
+    "basis": "8 mm rings dried before dipping, cinnamon sugar holds back, fry until fruit tender and coating fully set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "whisk"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "苹果去核切约8毫米圆片擦干；粉蛋奶泡打粉和10克糖拌成厚糊，余糖混肉桂。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Core apples and slice 8 mm rings, dry; whisk flour, egg, milk, baking powder and 10 g sugar into thick batter, mix remaining sugar with cinnamon. Fill the deep pan no more than halfway with oil."
+      },
+      "2": {
+        "text_zh": "油至170°C，苹果蘸糊分批炸至两面金黄、果肉软且面衣全熟，沥油。 确认含蛋的面糊或馅心完全凝固并达到至少71°C。",
+        "text_en": "Heat oil to 170°C, dip rings in batter and fry in batches until golden, fruit tender and coating cooked, drain. Check the egg batter or filling is completely set and reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-62093881b195c51f9a0a": {
+    "name": "日式天妇罗",
+    "original_sha256": "d79f538821ce22d87472fcd216ee5ad6a2861021f62a0dc8e720c255affe1f3b",
+    "staged_sha256": "8e8c70b96e3f0bfd94137bb17a8e5be37b9cfba465a980d550d118c676d9a6c9",
+    "basis": "ice-water thin batter, separate dipping sauce, shrimp 63°C and vegetables tender, avoid raw shrimp contact with vegetables",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "pot",
+      "refrigerator",
+      "whisk"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "egg",
+      "crustacean",
+      "dashi_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "虾去线擦干，南瓜切5毫米片，茄子切长薄片擦干，冰水与蛋轻拌后筛入面粉略拌成有少许颗粒的稀糊。 深锅内油面不要超过锅深的一半。 先裹并炸蔬菜，另留一份干净面糊给生虾。",
+        "text_en": "Devein and dry shrimp, slice pumpkin 5 mm and eggplant into thin strips, dry. Lightly mix egg and ice water, sift flour in and stir briefly leaving small lumps. Fill the deep pan no more than halfway with oil. Coat and fry the vegetables first and keep a separate portion of batter for the raw shrimp."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-043ca6379fb2beedbe48": {
+    "name": "日式炸竹荚鱼",
+    "original_sha256": "7dc369ce48e6d6e08e640c075f0a9385b46e58335d0290341802c231a32b6c94",
+    "staged_sha256": "31fbfa5b6fa75f41a8e362c7dc9b34ae66a29a30ca5b3b3384c3f33eed777369",
+    "basis": "butterflied fish deboned and dried, flour egg then panko, 63°C before serving with lemon",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "fish",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鱼去头内脏开片去刺擦干，盐胡椒调味，依次裹粉蛋液面包糠，柠檬切瓣。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Clean and butterfly fish, remove bones and dry, season and coat with flour, beaten egg and panko; cut lemon wedges. Fill the deep pan no more than halfway with oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-8ea4d6b447f104e637ec": {
+    "name": "日式炸鸡排",
+    "original_sha256": "4544af6543acbe54a8f1d0b9c9bd816f4a3a35fc4a998657e737302543a9e67d",
+    "staged_sha256": "82515ba7e3254dd58d85ea6cb6b8f0a5acdfa7688ef3c1d50d6c2d74110a274c",
+    "basis": "1 cm butterflied chicken breast, use panko and thermometer, 74°C and discard contaminated coating",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡胸从侧剖成厚度约1厘米的大片，擦干撒盐胡椒，依次裹面粉、蛋液、面包糠。 深锅内油面不要超过锅深的一半。",
+        "text_en": "Butterfly chicken into 1 cm pieces, dry and season, coat with flour, beaten egg and panko. Fill the deep pan no more than halfway with oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-605050be8cc23c93"
+  }
+}

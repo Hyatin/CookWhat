@@ -1,0 +1,843 @@
+{
+  "v4b-e1cebb6b215471d85308": {
+    "name": "台湾三杯鸡",
+    "original_sha256": "96fa555eb3d997ff0ecab22a789938a309502e1dd327e4c9c7609ae5e2aa8e77",
+    "staged_sha256": "f22689d15328d23ebefd2f56439794519790bd3c6eebbca197c39f1b396a0e6f",
+    "basis": "sesame oil gently blooms ginger and garlic, reduce rice wine and soy, wilt basil last",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i8"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加生抽米酒糖小火焖至鸡74°C，开盖收汁拌罗勒煮熟。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Simmer with soy, rice wine and sugar to chicken 74°C, reduce and wilt basil. Check the thickest part reaches at least 74°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-bb76a02365afdce4d55c": {
+    "name": "台湾麻油鸡",
+    "original_sha256": "0005c7457a6b83d5ac4db2e80a18c8dd3b05c528abb1b9234aa8e0b16191499f",
+    "staged_sha256": "770a5e0efffb385061d403d950546401121a05e70cbe8b530a9c8922097dc2dd",
+    "basis": "ginger and sesame oil base, water and rice wine broth, tender bone-in chicken",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "sesame",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加米酒水小火盖焖至鸡74°C且肉软，盐调味。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Cover and simmer with rice wine and water until chicken 74°C and tender, salt. Check the thickest part reaches at least 74°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-bd5c88e4ab085439f606": {
+    "name": "江西三杯鸡",
+    "original_sha256": "b0893b82cee67f4409587e0608e9818acf3e03f14dc47b83f63ef7c44464dfa4",
+    "staged_sha256": "defc2290ab0e2c005b3e3ed6c18fbf06a10c06b8bfa194e5c76b5bb531a93100",
+    "basis": "bone-in rapeseed-oil version of three-cup chicken, no finishing basil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "小火焖至鸡74°C且软熟，开盖收至酱裹鸡块。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Simmer until chicken 74°C and tender, reduce uncovered to glaze. Check the thickest part reaches at least 74°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-6bdc8db6f58cc0d8"
+  },
+  "v4c-3d6e050b32c9554786bb": {
+    "name": "东北炖豆角",
+    "original_sha256": "8b7c7291fde0d4e32caa717203ff23b90a41ee77ad731d59c71a910ea8198d52",
+    "staged_sha256": "040ea46cc04e38e3fc61a20e42d2c7f8ecfc2308fbd4e6b08355f73f2dbdd0d5",
+    "basis": "full boiling for at least 10 minutes and both green beans and potatoes completely tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "揭盖收汁至汤汁略稠、肉全熟，趁热盛出。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Uncover and reduce until slightly thickened and pork fully cooked; serve hot. Check the thickest part reaches at least 71°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-28f9e7ef80cf1a60eda7": {
+    "name": "东北乱炖",
+    "original_sha256": "85279aa5ae25e9318c222fdab12e5a45950351fbe195374de5ff5c8754a88491",
+    "staged_sha256": "7dc2d16f47131466266e44419c513dcf658de8bd1adbf879d130cb4bd9051688",
+    "basis": "ribs simmer before late vegetables; full boil at least 10 minutes for green beans and all cook through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放豆角土豆茄子，重新沸腾后充分沸煮至少10分钟，再炖至豆角彻底软熟、排骨易脱骨，土豆茄子软烂。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Add beans, potatoes and eggplant; once boiling, boil thoroughly for at least 10 minutes, then simmer until beans fully cooked, ribs tender and vegetables soft. Check the thickest part reaches at least 71°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-e2a00e20c9d4308f83ec": {
+    "name": "酱焖鲫鱼",
+    "original_sha256": "da9744f31d08d01a4be3a28cc0b21d005c3ae0e7b92d8efc0e89f224df4a8c8a",
+    "staged_sha256": "3168cc238ef89c2990fd53995797bd0a544f2f8a50785423571d28d11851c7c6",
+    "basis": "gutted and scaled carp seared first, soybean paste braise with thick flesh measured and fine bones removed",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "揭盖收汁，鱼整条盛出；食用注意细刺。 分装时尽量剔除小刺，提醒食用者留意鱼刺。 用食品温度计确认较厚部位中心至少63°C，带骨食材测温避骨。",
+        "text_en": "Uncover to reduce sauce; plate fish whole, watching for small bones. Remove fine bones when portioning as far as possible and alert diners to watch for bones. Check the thickest part reaches at least 63°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-260e1b297dae2b1854a5": {
+    "name": "红烧武昌鱼",
+    "original_sha256": "3e7be823ea16d9f8f16f9c33de8c6de4c87ed582000077175e6c87436ee12631",
+    "staged_sha256": "eba6fec9744a9d158f4370942c0f035fc461f058031814eef462cddc52414012",
+    "basis": "same whole-fish sear and moisture finish with distinct core fish and light/dark soy sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "开盖舀汁淋鱼并收浓，注意鱼刺。 分装时尽量剔除小刺，提醒食用者留意鱼刺。 用食品温度计确认较厚部位中心至少63°C，带骨食材测温避骨。",
+        "text_en": "Uncover, baste and reduce sauce; watch for fish bones. Remove fine bones when portioning as far as possible and alert diners to watch for bones. Check the thickest part reaches at least 63°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-e09f6757e580b0d16976": {
+    "name": "蚝油鸡翼",
+    "original_sha256": "908f86b1d655273d4e67b9555918bdb31f5c0bad0b723e3d5ae1d8a8ac443f21",
+    "staged_sha256": "4c6cf87879eca3c19ba6147576fd34d5eff253da7535d4b5eaf50c901ba74e86",
+    "basis": "score wings shallowly and brown, simmer in oyster and soy sauce then uncover to glaze",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "开盖收汁至挂翅。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Uncover and reduce until sauce coats wings. Check the thickest part reaches at least 74°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-993b24a687a2142badca": {
+    "name": "客家酿苦瓜",
+    "original_sha256": "f45b040c0e5651e6c506555acff770dc6d612e3b16b7c5e21d14d7087ad0235c",
+    "staged_sha256": "fee45fe8a573e0195122c829b90691cf4ac988ffe6127723490f2d507c082214",
+    "basis": "staged stuffed bitter melon, shiitake in pork filling, pan-seared and braised in oyster sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加余生抽、蚝油与水，盖锅焖至苦瓜软、肉馅中心71°C，开盖稍收汁。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Add remaining soy, oyster sauce and water, cover and simmer until melon tender and filling 71°C; uncover and reduce slightly. Check the thickest part reaches at least 71°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-53bba7122add3c6e"
+  },
+  "v4c-ced88e573a84c9a10fb9": {
+    "name": "港式瑞士鸡翼",
+    "original_sha256": "46a90245958c9e67e88900242db917e76034351b37ce3097cc50f8383a43a3af",
+    "staged_sha256": "d2bf969705288c57a152deaacbc9739cf3f88c1760070f106ee2ab21713e5739",
+    "basis": "soy-rock sugar-star anise poach then reduce, distinct from oyster-sauce glazed wings",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "捞翅，少量卤汁收稠淋上。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Lift wings out and reduce a little sauce to glaze. Check the thickest part reaches at least 74°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-2a07c0c643659e8e"
+  },
+  "v4c-f47011c03e4658a19bc4": {
+    "name": "鲅鱼炖豆腐",
+    "original_sha256": "e6ee5cfd89406cc7035e6a3b38f7fa5048ef0819b5d5b313c6830a4f79a62f87",
+    "staged_sha256": "c6fd0bd91e90adb05586896b5bee5d72cd49d6db359b862507998e689247bcf0",
+    "basis": "mackerel sections and tofu simmer after browning, plate and remove fish bones",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "开盖稍收汁，盛出并注意鱼刺。 分装时尽量剔除小刺，提醒食用者留意鱼刺。 用食品温度计确认较厚部位中心至少63°C，带骨食材测温避骨。",
+        "text_en": "Uncover to reduce slightly, serve and watch for bones. Remove fine bones when portioning as far as possible and alert diners to watch for bones. Check the thickest part reaches at least 63°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-853dc8f08a3a2f1489a1": {
+    "name": "黄花鱼炖豆腐",
+    "original_sha256": "322c2c6d883d63bf9d502f50a11bc44e4adb358b231973e4b726e5a4cc97c85b",
+    "staged_sha256": "2295d4de0b43da5949ba1c0ad2b30938813a9f0d63e5eb994671af875019bf4c",
+    "basis": "whole yellow croaker with garlic and sliced tofu, lighter broth and different core fish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "舀汤淋鱼，连豆腐盛出，食用小心鱼刺。 分装时尽量剔除小刺，提醒食用者留意鱼刺。 用食品温度计确认较厚部位中心至少63°C，带骨食材测温避骨。",
+        "text_en": "Baste fish with broth and plate with tofu, watch for bones. Remove fine bones when portioning as far as possible and alert diners to watch for bones. Check the thickest part reaches at least 63°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-6fe3cc95e8967a06"
+  },
+  "v4c-a9e9fa89e0a3e229d8ba": {
+    "name": "利古里亚兔肉",
+    "original_sha256": "78d859af885f02123b53bac5d2564afc225056293658501b3077dbbd5b10f1b1",
+    "staged_sha256": "b26c3fe3018ef88729f4f5a4e25decd5527e4deb1ef6a3c257b83c84c66750fd",
+    "basis": "use commercially raised rabbit, rosemary wine braise with olives and toasted pine nut finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "pine_nut",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i9"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "兔腿擦干，洋葱蒜切末，橄榄沥水，迷迭香洗净，松子干锅焙香。 使用正规商家销售的养殖兔腿。",
+        "text_en": "Pat rabbit dry, chop onion and garlic, drain olives, rinse rosemary and dry-toast pine nuts. Use farmed rabbit legs from a reputable food retailer."
+      },
+      "4": {
+        "text_zh": "揭盖收汁，撒松子。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Uncover to reduce and scatter pine nuts. Check the thickest part reaches at least 71°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-bb6e55a05c5061c0eb34": {
+    "name": "意式伊斯基亚兔肉",
+    "original_sha256": "b90cf3a46192b3f2b818c2d31c10123d792c3272283d8a9f5ff97d396baa2178",
+    "staged_sha256": "aa213e17c40ddac1436d5582f03e38c2ebfd67b77abf4690139036a1f6975fb0",
+    "basis": "whole farmed rabbit legs with fresh tomato, thyme and basil distinct from olive and pine nut",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "兔腿擦干，番茄对切，蒜拍碎，香草洗净。 使用正规商家销售的养殖兔腿。",
+        "text_en": "Dry rabbit, halve tomatoes, crush garlic and wash herbs. Use farmed rabbit legs from a reputable food retailer."
+      },
+      "4": {
+        "text_zh": "收浓番茄汁，拌撕碎罗勒。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Reduce tomato sauce, stir in torn basil. Check the thickest part reaches at least 71°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-f022b5b52fd54f9b7b27": {
+    "name": "德式牛肉卷",
+    "original_sha256": "e34b66cf21331f18701ec35f487d79dccddb47e7b6b77695c9e83cc49da3ac83",
+    "staged_sha256": "f367fa0d004085a27ef038a7bb71716fc49673132ebc0bdd43a9abb98ccb5824",
+    "basis": "dill pickled cucumber, bacon and onion rolled in thin beef, meat and filling to 74°C, remove string",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "mustard",
+      "wine_label",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛肉切薄大片拍至5毫米，盐胡椒芥末调味，铺培根酸黄瓜条和一半洋葱丝，卷起系绳。 选用莳萝风味的市售腌黄瓜。",
+        "text_en": "Slice beef into broad thin sheets, pound to 5 mm, season and spread mustard, layer bacon, pickle strips and half onion, roll and tie. Choose commercially prepared dill-flavored pickled cucumbers."
+      },
+      "4": {
+        "text_zh": "去绳，收浓汤汁浇肉卷。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Remove string, reduce cooking juices and spoon over. Check the thickest part reaches at least 74°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-4471d140c2eecdf8c610": {
+    "name": "日式关东煮",
+    "original_sha256": "634ab68fbc6b0cb47260ed282590fe37240c6fed73c16a5af5fb11eb08ea5258",
+    "staged_sha256": "d5816ddc92346142af61890d216d10c9863cd106aa5cf282cef1a4c19a59b6d1",
+    "basis": "use cooked commercial fish products, simmer daikon first, hard-boil eggs before peeling and heat all per label",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "fish",
+      "packaged_label",
+      "dashi_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4",
+      "i5",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-445423175ddd224a6b44": {
+    "name": "韩式炖排骨",
+    "original_sha256": "cfe9f21de2dd2c5956a3d6797261f828ed003eb7cd7cca9ab418cd4bc412b9c3",
+    "staged_sha256": "d0032eb517c664aa9ab82d7bab022ed591b5bff6fab1bbdd1872426914fa54f8",
+    "basis": "separately blanch beef ribs, pear-soy aromatics and late radish and carrots, meat fork tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "下萝卜胡萝卜继续炖至菜叉穿、牛肉易离骨，开盖收汁。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add radish and carrot, simmer until vegetables fork-tender and beef pulls from bone, uncover to reduce. Check the thickest part reaches at least 74°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-e14fac23de4647a298b7": {
+    "name": "韩式辣炖鸡",
+    "original_sha256": "90760cb310dc637a7c0d2f9959f0a9154420e497d6c4c8ac44e7badf9bbdadb4",
+    "staged_sha256": "80b9301f1eb42467408ad59413e4c5a0b4bc8c5ce7f98d90f4b77d0da4dba15e",
+    "basis": "gochujang and Korean chili powder in measured water, stage vegetables and check chicken away from bone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "下土豆胡萝卜炖至菜软、鸡肉中心74°C且易离骨，揭盖收汁撒葱。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add potato and carrot, simmer until tender and chicken reaches 74°C and pulls from bone, reduce sauce and add scallion. Check the thickest part reaches at least 74°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-b976e3cb704307d7a276": {
+    "name": "越南焦糖鱼",
+    "original_sha256": "98d84ed04921ee0db89618f3df9fb249e1002f374148a6a8c49d121384e872fe",
+    "staged_sha256": "a2795767dae848aa6200c234e6166315a40a5b5702e2582f1471de9518e5d698",
+    "basis": "split measured water and seasonings, caramel loosened off heat first, simmer cod carefully to 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用约30毫升配方水把糖煮成琥珀色焦糖。离火，从锅边小心分次加入余水，避开热蒸汽，再加油、红葱头和蒜煮开。",
+        "text_en": "Cook the sugar with about 30 mL of the measured water to an amber caramel. Off the heat, cautiously add the remaining water down the side in batches, away from steam. Add oil, shallot and garlic and bring to a boil."
+      },
+      "4": {
+        "text_zh": "撒葱热食。 用食品温度计确认较厚部位中心至少63°C，带骨食材测温避骨。",
+        "text_en": "Add scallion and serve. Check the thickest part reaches at least 63°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-4261628cbad6b71bd793": {
+    "name": "越南焦糖炖猪肉蛋",
+    "original_sha256": "dc371bd8b27adec05491259c586c37455ab43eb938c9a19699ac3b4ede46eb82",
+    "staged_sha256": "449bce0bd75772a72d39461ef529b8911b62287d2fc6e057da00bcafbb378d82",
+    "basis": "add fully cooked hard-boiled eggs late to coconut-water pork braise, safe caramel loosening",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "糖煮成琥珀色焦糖，离火后将少量椰子水沿锅边慢慢倒入，避开蒸汽。拌入猪肉和香料，再倒入余下的椰子水和鱼露。",
+        "text_en": "Cook sugar to amber caramel. Off the heat, slowly pour a little coconut water down the side and avoid the steam. Stir in the pork and aromatics, then add the remaining coconut water and fish sauce."
+      },
+      "3": {
+        "text_zh": "煮沸后小火盖炖至猪肉软烂，最后15分钟放蛋吸味，开盖稍收汁。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Boil then cover and simmer until pork tender, add eggs for last 15 minutes, uncover to reduce slightly. Check the thickest part reaches at least 71°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-32a72af326f4bb3ff122": {
+    "name": "菲律宾阿多波鸡",
+    "original_sha256": "04c5979a1490217f30100d672e125913c0589227bbd3b03e21fd95be89cb0f1e",
+    "staged_sha256": "d244333fc66ce5fb74b0b22925e0ad993d434cdb96b5959123146b49b41f1dc4",
+    "basis": "vinegar soy marinade kept cold, bring liquid that contacted raw chicken back to full boil, chicken 74°C before reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿分块擦干，蒜拍碎；酱油醋糖水胡椒月桂调汁，拌鸡。 鸡肉盖好放冰箱冷藏，准备煎制时才取出。",
+        "text_en": "Cut and dry chicken, crush garlic, mix soy, vinegar, sugar, water, pepper and bay, coat chicken. Cover the chicken and keep it refrigerated until you are ready to brown it."
+      },
+      "3": {
+        "text_zh": "倒腌汁煮沸盖锅小火炖，鸡最厚处74°C且肉易离骨，揭盖收汁取出月桂。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Bring marinade to boil, cover and simmer until thickest chicken reaches 74°C and meat pulls from bone, uncover to reduce and remove bay. Check the thickest part reaches at least 74°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-963f5f604c706898bd4e": {
+    "name": "广西柠檬鸭",
+    "original_sha256": "d442810822b81328a713dff2715a78c2d531daa1773a34ff3b5e0d1ef5032fc9",
+    "staged_sha256": "a001f91584b6a72f1bb109b599d654904c04f2b87a3c59c3efa87e11cbcf12ff",
+    "basis": "commercial preserved aromatics, duck chopped without fragments, 74°C, preserved lemon added late",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加酸姜、酸辣椒、生抽、糖和水，盖锅小火炖至鸭肉软且中心≥74°C；最后5分钟加腌柠檬，开盖收汁。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add pickled ginger, chili, soy, sugar and water; cover and simmer until tender and at least 74°C internally. Add preserved lemon for the last 5 minutes and reduce uncovered. Check the thickest part reaches at least 74°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-c4f77de76d3ebd9e6bc0": {
+    "name": "香菇板栗烧鸡",
+    "original_sha256": "d304bb45cbcadb4bad147af307d52b6a7ead2bab766313c60db621ca2acbc1b3",
+    "staged_sha256": "eec8a0ccd3d5fcfccf3225a5d109d1a6c4363411ffa5790a32c3624eb4b83fdc",
+    "basis": "shiitake soak liquid strained and brought to boil, chestnuts soft, chicken measured to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "香菇用部分温水泡软去蒂，滤去泡水杂质；鸡腿切块，板栗检查硬壳残留，姜切片。 泡香菇用配方水的一部分，余水留作炖煮。",
+        "text_en": "Soak shiitake in some warm water, trim stems and filter soaking liquid; chop chicken, check chestnuts for shell fragments and slice ginger. Use part of the measured water for soaking the shiitakes and reserve the rest for simmering."
+      },
+      "3": {
+        "text_zh": "加入香菇、板栗、生老抽、糖和泡菇水及余水，小火盖炖至鸡中心≥74°C、板栗软；开盖收汁。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add mushrooms, chestnuts, soy sauces, sugar and filtered soaking liquid plus remaining water. Cover and simmer until chicken reaches 74°C and chestnuts soften; reduce uncovered. Check the thickest part reaches at least 74°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-33a0b45c933f60c71130": {
+    "name": "仔姜鸭",
+    "original_sha256": "5f36faa8930db472db0c208ef097bddce325182f135528ca8787978d0214ac5b",
+    "staged_sha256": "4ecdc572d3dbacfcfb97bdaea546e8e9271a1ef386392a5b82bc132a1363c1f0",
+    "basis": "chopped duck braised with both soy sauces, young ginger and chili added late, thickest 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入仔姜、青辣椒，开盖煮至姜脆嫩、鸭中心≥74°C且肉软，汁浓。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Young ginger, Green chili. Simmer uncovered until ginger is tender-crisp, duck is tender and at least 74°C internally, and sauce thickens. Check the thickest part reaches at least 74°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-a06b470b3041b0c11098": {
+    "name": "干锅排骨",
+    "original_sha256": "e31137b7aa38de7e3d5a3201386c2a3c67281e6663731648399d57f8809ca79d",
+    "staged_sha256": "46b28d2bf15dfb98c7ffea7a58d93c4f853e14cecafad1fa86a60defc4a3f5d3",
+    "basis": "braise browned ribs with Pixian bean paste then reduce dry with peppercorns, onions and green chili",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i8",
+      "i10"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入洋葱、青辣椒、花椒，大火翻炒至蔬菜刚熟、肉已软且安全熟透，锅内无明显汤汁。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Add Onion, Green chili, Sichuan peppercorns. Stir over high heat until vegetables are just tender, ribs tender and safely cooked, and little liquid remains. Check the thickest part reaches at least 71°C using a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

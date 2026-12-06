@@ -1,0 +1,579 @@
+{
+  "v4b-39f068eaef5c7f00ac3f": {
+    "name": "哥斯达黎加米饭豆",
+    "original_sha256": "a268384bc2f316f0538c624a8365ab233b11b762843bb870e46040ffe9eb1e78",
+    "staged_sha256": "3de19a38fc291978311679cb933e39c976f87eee15573859ec6640301ed3a56c",
+    "basis": "fully cooked black beans and hot rice at 74°C, peppers and onions soften before tossing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "熟饭使用刚煮或安全冷藏饭，豆沥水，甜椒洋葱切丁。 熟米饭应新煮，或在煮好后1小时内冷藏并持续冷藏至炒制。",
+        "text_en": "Use freshly cooked or safely chilled rice, drain beans, dice pepper and onion. Use freshly cooked rice or rice refrigerated within 1 hour of cooking and kept chilled until frying."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-1e8e66a4b4df65a0a5e1": {
+    "name": "泰式蟹肉炒饭",
+    "original_sha256": "5792054f66e20b933b31af916ff8b76b8b8b4fbdf7a660ad8af409dc047e8159",
+    "staged_sha256": "79d2679025eddaafada226283a75bfeb586c78d73e6af9d877aa35cf4f764dd4",
+    "basis": "check shell fragments in fully cooked crab, set eggs and heat whole pan to 74°C then add lime",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "egg",
+      "crustacean",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "蟹肉检查碎壳沥水，米饭拨散，蛋打匀葱蒜切碎。 熟米饭应新煮，或在煮好后1小时内冷藏并持续冷藏至炒制。",
+        "text_en": "Check cooked crab for shell, drain, loosen rice, beat eggs, chop scallion and garlic. Use freshly cooked rice or rice refrigerated within 1 hour of cooking and kept chilled until frying."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-8ed16d9fffc17c7945d7": {
+    "name": "泰式菠萝炒饭",
+    "original_sha256": "ecdd8a90dfc7055f016c5a319495d1c90c8792590db7154b99750f36c18401d5",
+    "staged_sha256": "8b527c0236fba0cf2992dddf7937e74e90197527b928429774612bc32f391237",
+    "basis": "shrimp 63°C before fried rice, fully set egg, heat rice uniformly to 74°C, cashews and drained pineapple",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "egg",
+      "crustacean",
+      "fish",
+      "cashew",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "菠萝洋葱切丁，虾去线，腰果焙熟，蛋打散。 熟米饭应新煮，或在煮好后1小时内冷藏并持续冷藏至炒制。",
+        "text_en": "Dice pineapple and onion, devein shrimp, toast cashews, beat egg. Use freshly cooked rice or rice refrigerated within 1 hour of cooking and kept chilled until frying."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-35b5c6da676eb187691c": {
+    "name": "云南薄荷牛肉",
+    "original_sha256": "71176b5068e5bae784bc7728a4a3a97f8fea47be9de5bdbf94182dae80d0aaf5",
+    "staged_sha256": "e40ecb6721cf7fc8a63e7731a0befea5860e9212e84740d8e556918cd7192d96",
+    "basis": "beef starch coating and batch cook 71°C, add fresh washed mint last",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "热油分批炒牛肉至全熟，蒜辣椒炒香。 用食品温度计确认较厚肉块中心达到71°C。",
+        "text_en": "Stir-fry beef in batches until fully cooked, fry garlic and chili. Check the thickest pieces of meat reach 71°C in the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-7fc4dc3f4f4a8556ce8c": {
+    "name": "贵州糟辣椒炒鸡蛋",
+    "original_sha256": "a246fda6a5d38069938b9c34e3c713efdf22918fa30ac2180f0dbe9dc767f682",
+    "staged_sha256": "2b9ab20b03b1b075fa74953ee0e7cf15eb39d6392dc9f4fb43bebfcfd0d0a92e",
+    "basis": "use commercial pickled chili and split oil, eggs fully set before returning to aromatics",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-9d9b90dbd03fb1094bb6": {
+    "name": "贵州糟辣椒炒肉",
+    "original_sha256": "98d01b05cb3d8ad620167c61fa8f685cb46d301870b83206154c64f3d763ffa5",
+    "staged_sha256": "bd83bab043fe8ac279d571ed995007594aef1bc371a6e63d989b653c93f88d27",
+    "basis": "commercial condiment, separate aromatic fry, thin pork cooked to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "热油炒肉丝至熟透取出，余油炒蒜糟辣椒青椒。 用食品温度计确认较厚肉块中心达到71°C。",
+        "text_en": "Stir-fry pork through, remove; fry garlic, pickled chili and green pepper. Check the thickest pieces of meat reach 71°C in the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-bea18b09e8d15e77d9c2": {
+    "name": "云南火腿炒蚕豆",
+    "original_sha256": "7fc8221d9e50dce29f55a73c9ff6e8e3b4cee457748d8a117387dc23ea69ae21",
+    "staged_sha256": "c4c75641cae6532d523c507fd85a4825817811221c1b0e8bfa8cb252224b9266",
+    "basis": "fresh peeled fava cooked in boiling water to tender, heat cured ham per package to 74°C and flag G6PD",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加水短焖收汁至整体热透，撒葱绿；蚕豆禁忌者勿食。 确认火腿热透至74°C。",
+        "text_en": "Briefly simmer with water and reduce until hot, add scallion; avoid if fava beans are contraindicated. Check the ham reaches 74°C after reheating."
+      }
+    },
+    "notes": [
+      "葡萄糖-6-磷酸脱氢酶缺乏症（G6PD 缺乏症）患者应避免蚕豆。",
+      "Avoid fava beans if you have glucose-6-phosphate dehydrogenase (G6PD) deficiency."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2521f504cbe7c8ee6f13": {
+    "name": "韩式泡菜炒饭",
+    "original_sha256": "0d881f0ed4845c5148b60be8c6fb6b416a3279f0efd9a60d1b6fd71a0151d8f7",
+    "staged_sha256": "fa467bc5f16d00e8428c066a086820506f6d37f95d9dc2f0a9a1d676c08d5784",
+    "basis": "ground pork 71°C before rice and kimchi, whole pan 74°C, fried egg white and yolk set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "sesame",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "泡菜切碎，米饭拨散，肉末备好。 熟米饭应新煮，或在煮好后1小时内冷藏并持续冷藏至炒制。",
+        "text_en": "Chop kimchi, loosen rice, ready pork mince. Use freshly cooked rice or rice refrigerated within 1 hour of cooking and kept chilled until frying."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a33407728e20c0efb8e2": {
+    "name": "韩式辣炒猪肉",
+    "original_sha256": "f9b348d24c53fcf6b749f8d922e355e16703a406dbd23473798bbcf09e3ff6fc",
+    "staged_sha256": "811df881ea7f951e0a04a5c6dac03ce7e4ba2044020cae3e11249882e492f065",
+    "basis": "add gochujang-soy-sugar sauce after onion, cook pork strips to 71°C before saucing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "菜籽油热锅分批炒肉至完全熟透。 用食品温度计确认较厚肉块中心达到71°C。",
+        "text_en": "Stir-fry pork in batches in hot oil until thoroughly cooked. Check the thickest pieces of meat reach 71°C in the center."
+      },
+      "3": {
+        "text_zh": "炒洋葱至脆嫩，倒入拌好的辣酱、生抽和糖，煮开后裹匀熟肉，最后加芝麻油。",
+        "text_en": "Stir-fry the onion until tender-crisp. Add the prepared chili paste, soy and sugar mixture and bring it to a boil. Toss with the cooked pork and finish with sesame oil.",
+        "added_refs": [
+          "i3",
+          "i4",
+          "i6",
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f3a5c3644e1e3c04b33a": {
+    "name": "越南摇滚牛肉",
+    "original_sha256": "d568ffb5ea95869ea72b93bae6abbbe978a98f499197aaee4a3a38f15a77f3e9",
+    "staged_sha256": "9d970033ed99bea64aca3b5c6de7fd51daec3cd0b1f17f415718f9582755bf31",
+    "basis": "2 cm marinated cubes cooked to 71°C, separately stir-fry vegetables and fresh lime off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "热油分批翻炒牛肉至全熟，盛出；炒洋葱甜椒。 用食品温度计确认较厚肉块中心达到71°C。",
+        "text_en": "Sear beef in batches until cooked through, remove; stir-fry onion and pepper. Check the thickest pieces of meat reach 71°C in the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-533aaf714c21368a1674": {
+    "name": "泰式腰果鸡",
+    "original_sha256": "68c5d3f4b1d30a88c6bcf47206fc41ff9e5ee9ec760bf5d25f64b059f1b13dab",
+    "staged_sha256": "d8fbba3058467d9e446c5ae3c15598d1b2ade7197dc3c95090179b1524558cde",
+    "basis": "chicken 74°C and removed while peppers cook, cashews and oyster/fish sauce finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "cashew",
+      "fish",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-237dfc0f34302212a1cc": {
+    "name": "尖椒干豆腐",
+    "original_sha256": "a8dbbebe5128caf2651f20841eb934003ba5e391da04ba0e594d61d0b241658b",
+    "staged_sha256": "4d85e6e1d3176e34623192bd3b1924ffba49838854a44af37873bbd37dd86271",
+    "basis": "divide measured water for slurry, soften tofu sheets in sauce then cook starch until translucent",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-005c186343047feafdd4": {
+    "name": "哈尔滨红肠炒饭",
+    "original_sha256": "af688e775af04d81234e48adcf19090bf8697b7f78b20181cba3c97a0ef0604c",
+    "staged_sha256": "8c2123e5111338610c4f3fb67be01eb52061d9e74bc4c9dd7a480d2bf7fd15e8",
+    "basis": "prepare cured sausage per label, fully cook frozen peas, set eggs and heat whole pan to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "使用冷藏及时、未在室温久放的熟米饭并拨散，红肠胡萝卜切丁，葱切末，蛋打散。 熟米饭应新煮，或在煮好后1小时内冷藏并持续冷藏至炒制。",
+        "text_en": "Use promptly chilled cooked rice that has not sat at room temperature; loosen grains. Dice sausage and carrot, chop scallion and beat eggs. Use freshly cooked rice or rice refrigerated within 1 hour of cooking and kept chilled until frying."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-848bed9b0ba73c49cb92": {
+    "name": "韩式宫廷炒年糕",
+    "original_sha256": "b726cdafe2583f61f88d3a9ab053ec224f3049c950bd2f03ed088cdb5650e28a",
+    "staged_sha256": "0788e9f29c0ae167b40bb5c92873c6c736bebb2ea1bdcf36c4c719d94b467833",
+    "basis": "soy-sesame and beef variant of Korean rice cakes, cook rice cakes completely and beef 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "香油炒牛肉至全熟，加入洋葱胡萝卜香菇和菠菜炒软。 用食品温度计确认较厚肉块中心达到71°C。",
+        "text_en": "Sauté beef in sesame oil until cooked through, add onion, carrot, mushrooms and spinach and soften. Check the thickest pieces of meat reach 71°C in the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-787b82e678239579"
+  },
+  "v4c-5362409f7cdbbe334686": {
+    "name": "泰式蒜椒猪肉",
+    "original_sha256": "d8008438974d6b9e1a69bde3e841bfc680def876e4e872d14d4a12e9560a6178",
+    "staged_sha256": "4e5c0263d31d8efe479d3039c0aafdd6ac2a7ec3d34094526cde576c1b4f59dd",
+    "basis": "cilantro stems in chilled garlic pepper marinade, pork strips 71°C and washed leaves added after",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "热油中大火分批炒肉至完全熟透，最后将蒜粒炒至金黄勿焦。 用食品温度计确认较厚肉块中心达到71°C。",
+        "text_en": "Stir-fry pork in batches over medium-high in oil until cooked through, brown garlic without burning. Check the thickest pieces of meat reach 71°C in the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-698a0ec6a9557a431971": {
+    "name": "泰式空心菜",
+    "original_sha256": "2e26ad324bb6e8f2c537497a849422a9e7cd70115eeec54e783bfae88df20c50",
+    "staged_sha256": "b04bab062148fee9b1bdacd80fec7cede02637da6c9721ba3a512b756ec56cc8",
+    "basis": "food-grade aquatic greens thoroughly washed, stems cook before leaves, fully wilt and cook through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "soy",
+      "fish",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "空心菜充分洗净，切5厘米段梗叶分开，蒜辣椒切碎，豆酱蚝油鱼露糖水调汁。 只用正规食品商家销售的食用空心菜。",
+        "text_en": "Wash morning glory thoroughly, cut 5 cm lengths separating stems and leaves, chop garlic and chili, mix bean paste, oyster sauce, fish sauce, sugar and water. Use only edible water spinach sold by a reputable food retailer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-a162138ad991ac33b97f": {
+    "name": "印尼炒饭",
+    "original_sha256": "50d377fe7928f5e86f8aafa993203df865ea1bac316999d2e10ee649545d173f",
+    "staged_sha256": "d37840f823881d33baa75e18ced00f7a6ebc37c2cad0d35126f4ed5b94163861",
+    "basis": "use kecap manis, chicken and rice both 74°C, raw cucumber kept away from poultry surfaces",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "使用妥善冷藏熟饭并拨散，鸡切1.5厘米丁，葱蒜辣椒切碎，黄瓜洗净切片，蛋打散。 熟米饭应新煮，或在煮好后1小时内冷藏并持续冷藏至炒制。",
+        "text_en": "Loosen properly chilled rice, dice chicken 1.5 cm, chop shallot, garlic and chili, wash and slice cucumber, beat eggs. Use freshly cooked rice or rice refrigerated within 1 hour of cooking and kept chilled until frying."
+      },
+      "2": {
+        "text_zh": "一半油炒鸡至中心74°C取出，炒蛋全凝固。 在干净的盘上留熟鸡，不要放回生肉盘。",
+        "text_en": "Cook chicken in half oil to 74°C, remove, scramble eggs until set. Set the cooked chicken on a clean plate away from the raw chicken plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-a076cb3e3c4deb437030": {
+    "name": "菲律宾蒜香炒饭",
+    "original_sha256": "71d57aaf307fca1a589781102d2fd73dac4bcf66a732c91ec6fcb7e688417294",
+    "staged_sha256": "f1384d11ba6a288ad75109a2863e65e593fca35942895d0f752e03a7b1c84cd4",
+    "basis": "fresh or promptly chilled rice heated throughout to 74°C, split golden garlic for frying and topping",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "使用及时冷藏且未在室温久放的熟米饭，拨散；蒜切细。 熟米饭应新煮，或在煮好后1小时内冷藏并持续冷藏至炒制。",
+        "text_en": "Use promptly refrigerated cooked rice not left at room temperature, separate grains and mince garlic. Use freshly cooked rice or rice refrigerated within 1 hour of cooking and kept chilled until frying."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

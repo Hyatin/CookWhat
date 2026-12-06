@@ -548,18 +548,18 @@
     "stage": "data/staging/v4-editorial",
     "status": "editorial_review_in_progress",
     "candidate_checkpoint": {
-      "reviewed": 1368,
+      "reviewed": 1486,
       "staged": 1742,
       "baseline_active": 1125,
-      "active": 2475,
-      "dishes": 2388,
+      "active": 2594,
+      "dishes": 2486,
       "ingredients": 1181,
       "decisions": {
-        "admitted": 1350,
-        "quarantined": 385,
+        "admitted": 1469,
+        "quarantined": 266,
         "merged_duplicate": 7
       },
-      "sha256": "9b425ef975091413dd1004434734fd78c1176869b8c16e4024f144663c0be82c",
+      "sha256": "90fb7acc37fee93595314a6e78c6058c1c798b8b9cc09337a8be76cd04dd264b",
       "integrity": "ok",
       "foreign_key_errors": 0,
       "baseline_rows_preserved": true
@@ -760,6 +760,38 @@
       "review-batch-049.json": {
         "reviews": 22,
         "sha256": "ce51170e520e8bf4c4de8cc3703ae3bea1494f35b3dfdb88393012268078d798"
+      },
+      "review-batch-050.json": {
+        "reviews": 21,
+        "sha256": "b41e4fecf805a32819b27c9e7adf9745fc1b83d55fa20f434af0d0bf1419c0cd"
+      },
+      "review-batch-051.json": {
+        "reviews": 10,
+        "sha256": "7739537d30225e9e970492883e9a8a77ac0d0f9368eceaf3ee60db101818a630"
+      },
+      "review-batch-052.json": {
+        "reviews": 24,
+        "sha256": "8fe1f3abc7c4c85cd23e1a8c212d1dd2ff1f7dd8d72926487b529d4e94a2854a"
+      },
+      "review-batch-053.json": {
+        "reviews": 15,
+        "sha256": "caba9788f8f706d6e42f1fd145d3e85f6d7db1a41770d3f76ce1af3247f4d852"
+      },
+      "review-batch-054.json": {
+        "reviews": 19,
+        "sha256": "a99e07b0029688562b408a4daddc79472dd746d721bd7bd304c3e05eb45a7cf2"
+      },
+      "review-batch-055.json": {
+        "reviews": 18,
+        "sha256": "bc24076744b78d5a16fd3021bd8a0294e6f24678a0a395dc637d261b1689a308"
+      },
+      "review-batch-056.json": {
+        "reviews": 20,
+        "sha256": "a487a0925bebe788c2540ef79099fae88b71a115b5683e2b9eb3a7b516d6b092"
+      },
+      "review-batch-057.json": {
+        "reviews": 25,
+        "sha256": "905619b3d90c7c00f6d8bec129acaea771283aa42ef21c57db08a685f8d5fb1e"
       }
     },
     "resume_command": "python data/staging/v4-editorial/rebuild.py",
@@ -775,13 +807,19 @@
       "live_shellfish": "https://www.cdc.gov/vibrio/prevention/index.html",
       "liver_pregnancy": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
     },
-    "reviewed_so_far": 1455,
+    "reviewed_so_far": 1607,
     "detail_handler_sample": {
-      "recipes": 1350,
-      "requests": 2700,
+      "recipes": 1469,
+      "requests": 2938,
       "errors": []
     },
     "review_repository_path": "data/i18n/v4-editorial",
-    "production_storage_attempt": "Scoped sudo -n as cookwhat returned password required; requested user run the existing read-only verifier locally."
+    "production_storage_attempt": "Scoped sudo -n as cookwhat returned password required; requested user run the existing read-only verifier locally.",
+    "production_routing_observations": {
+      "public_health": "https://hyatin.com/cook/api/v1/health returned 200",
+      "cookwhat_service": "hyatin, /home/hyatin/CookWhat-releases/ee05e1d, loopback 8087",
+      "cookwhat_v1_service": "cookwhat, /opt/cookwhat/current -> /opt/cookwhat/releases/c69874c, loopback 8187",
+      "note": "Both services return 200 on their local health endpoint; the trusted Mainweb route and live user-store verification still need confirmation."
+    }
   }
 }

@@ -1,0 +1,617 @@
+{
+  "v4a-8291d9c71e959e5f806c": {
+    "name": "猪肉大葱包子",
+    "original_sha256": "95d1b2bea77a0406b01378bf38106e2516ca27ecc4ebf3bf37d8369136fc6c93",
+    "staged_sha256": "1dac9cd60feb0875b0d150d99f297736d308a734769a42f1677eec232cc92720",
+    "basis": "chopped large scallion and ginger strengthen pork filling; 55% hydration dough, protected chilled filling and brief final proof, steam until 71°C filling and fully cooked dough.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl",
+      "rolling_pin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c37b4577dabed5b5d44b": {
+    "name": "猪肉酸菜包子",
+    "original_sha256": "1d692fff3aed62b3fe7ffa09bf15ac76a93b5ccb66e94befafb52ec40185558c",
+    "staged_sha256": "213b7e19795ed7605c6d489f8db006ba4b1ab0fbac23aceb53e8337c4a4f0586",
+    "basis": "commercial pickled napa cabbage squeezed dry, season less strongly than fresh cabbage; 55% hydration dough, protected chilled filling and brief final proof, steam until 71°C filling and fully cooked dough.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl",
+      "rolling_pin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "盖住面团，在温暖处发至约1.8倍体积。期间准备馅：酸菜冲洗挤干切细，姜切末，同猪肉、酱油和芝麻油拌匀。 馅拌好后盖住冷藏，包制时分批取用。 用正规商家销售的腌酸白菜。",
+        "text_en": "Cover and proof in a warm place until about 1.8 times its size. Meanwhile prepare filling: Rinse, squeeze and chop pickled cabbage; mince ginger and mix with pork, soy and sesame oil. Cover and refrigerate the prepared filling; remove only the portion being wrapped. Use pickled napa cabbage sold by a reputable retailer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-7849a80a57757dc9"
+  },
+  "v4a-53763682dc7657014ed7": {
+    "name": "羊肉胡萝卜包子",
+    "original_sha256": "635171200b7e09804bf8c0123c8214c53642fd9afcc1522cb86feb9a12d6a55b",
+    "staged_sha256": "c3209c91bd8584ce6437f7b10b9840955ef9a624168d2f90bfcffbd9f63e8ed9",
+    "basis": "fresh minced lamb with grated carrot and cumin, distinct main protein; 55% hydration dough, protected chilled filling and brief final proof, steam until 71°C filling and fully cooked dough.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl",
+      "rolling_pin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7",
+      "i9"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-13c542813ab78949a748": {
+    "name": "茴香猪肉包",
+    "original_sha256": "db86856769232a4278be2c38e88e12bd6e34b52e0667b972f2d410953736db03",
+    "staged_sha256": "ee9ccddd6eecc74bdbe2b76d997d57abb0e61989e814b359a2fff2b80d1af239",
+    "basis": "finely chopped fennel fronds distinguish from scallion; 55% hydration dough, protected chilled filling and brief final proof, steam until 71°C filling and fully cooked dough.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl",
+      "rolling_pin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-7849a80a57757dc9"
+  },
+  "v4a-1c2b942afa8888a416ea": {
+    "name": "萝卜丝包",
+    "original_sha256": "ee4809378c8e2533049ba1d8f1abab0f78a2dd2864ec83896932db17d2f867fc",
+    "staged_sha256": "2cf8c51941559d2d89cbdc48b79d1a7073117f536990a5eeddf5e41715a5382e",
+    "basis": "blanch then fry radish and dried shrimp until cooked, cool filling before assembly; 55% hydration dough, protected chilled filling and brief final proof, steam until 71°C filling and fully cooked dough.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl",
+      "rolling_pin",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "crustacean",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "5": {
+        "text_zh": "水沸后中大火蒸约15–20分钟；面皮熟透，掰开无黏生面。 关火等3分钟再揭盖。 确认馅心达到至少71°C。",
+        "text_en": "Steam over boiling water 15–20 minutes; dough must be cooked through without a sticky raw center. Turn off heat, wait 3 minutes before opening. Check the filling reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d8b1064493aba5771f1c": {
+    "name": "荠菜包子",
+    "original_sha256": "1038141d97c75e5722f185019f555415a7cebb0ef87efad737fa59eea5d57dd4",
+    "staged_sha256": "8b315f6069969cdd83ddcfdccdca5eeee3d6b114b08b2ad212237b0781bc64c7",
+    "basis": "use traceable cultivated shepherd’s purse, blanch, squeeze and chop before pork filling; 55% hydration dough, protected chilled filling and brief final proof, steam until 71°C filling and fully cooked dough.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl",
+      "rolling_pin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ba059f70de396ece7587": {
+    "name": "白菜猪肉包子",
+    "original_sha256": "f0efd6ba286da250e1129c0d3acbbdf523cd7e491f61b6ff6121c23ddd5463ef",
+    "staged_sha256": "a3e0453de20cffd07fcb3dc08259ed1e37bc398600ebbc6e21dfd147c711b3db",
+    "basis": "squeezed fresh napa cabbage and minced pork, smaller home variant of Shandong buns; 55% hydration dough, protected chilled filling and brief final proof, steam until 71°C filling and fully cooked dough.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl",
+      "rolling_pin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-c0ca650104aa06e4"
+  },
+  "v4a-81565e498679676e7006": {
+    "name": "韭菜鸡蛋包子",
+    "original_sha256": "74c34fd265d3df8ac47af5db2355b8d7065fa13256fe005ddd73c45ff36f0f4d",
+    "staged_sha256": "c9d7f84ea723514293308e536e07808524a646a6b91530866abfb77e66636f58",
+    "basis": "scramble egg fully, cool and mix with dried washed chives for an egg filling; 55% hydration dough, protected chilled filling and brief final proof, steam until 71°C filling and fully cooked dough.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl",
+      "rolling_pin",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "sesame",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "5": {
+        "text_zh": "水沸后中大火蒸约15–20分钟；面皮熟透，掰开无黏生面。 关火等3分钟再揭盖。 确认馅心达到至少71°C。",
+        "text_en": "Steam over boiling water 15–20 minutes; dough must be cooked through without a sticky raw center. Turn off heat, wait 3 minutes before opening. Check the filling reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a5bbe2f9cae023ef78e4": {
+    "name": "牛肉洋葱包子",
+    "original_sha256": "24a6268f3393799f68071cde94fd9109968b3eddec870ab67dbbeffe792d2ac7",
+    "staged_sha256": "ca3aa68ab552a52a52c85b42b69130b1517a325ccd0b9c3a18d8a276c525ea05",
+    "basis": "minced beef with finely diced onion and ginger, distinct main protein; 55% hydration dough, protected chilled filling and brief final proof, steam until 71°C filling and fully cooked dough.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl",
+      "rolling_pin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-a49bacd1949fcaa2d7d3": {
+    "name": "意式鲜蛋面团",
+    "original_sha256": "6914a25b912440116f96708b96143f5840f446592548be8f208490f443f12daa",
+    "staged_sha256": "cabc377becad2b47bd5628ad8528baafb18e1e755cfc297ce279c4135c3931c2",
+    "basis": "roughly 50% hydration via three eggs, chill rest, roll 1 mm and fully boil dough; if filled, end check by filling",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "rolling_pin",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "鲜面在足量沸水煮至无生粉硬芯；若做肉馅饺需按馅料安全温度煮透。 若包入馅料，猪牛羊肉末至少71°C，禽肉馅至少74°C。",
+        "text_en": "Boil fresh pasta in ample water until no raw flour center; if using meat fillings, cook to safe internal temperature. If using meat filling, ground pork, beef and lamb must reach at least 71°C, and ground poultry at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-6ab7125775819221dda8": {
+    "name": "韩式糖饼",
+    "original_sha256": "a81a59fd8dbeb543cbd636ad831547509daaa3c686d4998ae810a4952442d0db",
+    "staged_sha256": "69c2e2e1a821f7346c7b0ed3cf4a962dcd4f723d2b8664e675937a4535cf547c",
+    "basis": "72% hydration dough, refined sugar in dough and brown sugar cinnamon walnut filling; cool molten syrup slightly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "frying_pan"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "wheat",
+      "walnut"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-182a9e50411d093ff8dd": {
+    "name": "法式奶酪泡芙",
+    "original_sha256": "1aabd11efb17c620859b2c6e738cca098e0f8466d720014b21df25e00c3b48cf",
+    "staged_sha256": "b4da6562f1d5c6e6ba83ca905509c9fb1bb5be2a135147a81c02b86427d17306",
+    "basis": "cook flour panade to film, gradually beat eggs and bake 3 cm mounds with staged temperatures to dry centers",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "oven",
+      "baking_sheet",
+      "mixing_bowl"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-b232f4f1307c6c6d3705": {
+    "name": "巴西奶酪面包",
+    "original_sha256": "ef47e16ec623e5930e04fe2a489a5494ba43e5720ff71c4f1cff2bce294e82bd",
+    "staged_sha256": "e13bc94feb5b74aa1c07a383730d59316f694c72ca72aed8753c7ac2ab8afc41",
+    "basis": "scald tapioca starch then add egg and Parmesan only once warm, bake 3 cm balls until fully set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "oven",
+      "baking_sheet",
+      "mixing_bowl"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-d324d30ea64a24d71d95": {
+    "name": "越南鸡肉卷心菜沙拉",
+    "original_sha256": "b3f0c4fc46e427e448750f4f4675648138caf8bc7cdd347977ab16020bcc750d",
+    "staged_sha256": "c4bac3918e33f3a2483568d27f33a911b3d287a8f4dade006fd22620a17695c8",
+    "basis": "poultry poached to 74°C, cold prep separate from raw chicken, lime-fish sauce added just before serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "fish",
+      "peanut"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "额外水煮沸放鸡胸小火煮至中心74°C，取出快速冷却撕细。 生肉与洗净的蔬菜分开处理，熟鸡肉用干净器具分装在浅容器中快速降温并冷藏至食用。",
+        "text_en": "Poach chicken in additional water until center 74°C, remove, cool promptly and shred. Handle raw meat separately from washed produce. Use clean utensils to transfer cooked chicken to a shallow container, cool quickly and refrigerate until serving."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-b2fc384dde52cb2e0029": {
+    "name": "美式科布沙拉",
+    "original_sha256": "3e30611027ae92ceff3e498da1453a8edd6128a445208d60ec9a6758257af426",
+    "staged_sha256": "7906865a396d5181ce0f6a3fa4ba102bb79ff893f56db9ddea026821cefbfb61",
+    "basis": "fully hard-boiled eggs and 74°C chicken, crisp bacon and clean salad prep with chilled blue cheese",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "frying_pan",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "milk",
+      "mustard",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "培根煎脆沥油；鸡胸用少量配方油和盐煎至最厚处74°C，放在干净盘冷却切条。 生肉与洗净的蔬菜分开处理，熟鸡肉用干净器具分装在浅容器中快速降温并冷藏至食用。",
+        "text_en": "Fry bacon until crisp and drain; cook chicken with a little measured oil and salt to 74°C at thickest point; cool on a clean plate and slice. Handle raw meat separately from washed produce. Use clean utensils to transfer cooked chicken to a shallow container, cool quickly and refrigerate until serving."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-fd6048c7a0f8213c802c": {
+    "name": "美式胡萝卜蛋糕",
+    "original_sha256": "10ec0f2eca883a34e0cac6d48e514e6ebd40f8075dde9beb0de0f29c64af152d",
+    "staged_sha256": "cd08b1c60fb1fea3f350f0992f2268f30116b6228fe4f50652e8a6c6438346b4",
+    "basis": "20 cm tin, wet-whisk then fold carrots and flour, skewer clean, frost only after fully cool",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "cake_tin",
+      "grater",
+      "mixing_bowl",
+      "whisk",
+      "refrigerator"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "walnut"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i8"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-a0acdf2feb1bd38c5f17": {
+    "name": "澳式拉明顿蛋糕",
+    "original_sha256": "ddf2d68817394d3fdfb60ee6b7132aed094959968e184edfdc75d9fbb645b295",
+    "staged_sha256": "1297082561c0a945b664f926d52c78b7b21de9991243ee309c2be4a214886acb",
+    "basis": "20 cm square sponge fully baked and cooled before cocoa glaze and shredded coconut",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "cake_tin",
+      "whisk",
+      "mixing_bowl"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i2",
+      "i7",
+      "i8",
+      "i10"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-34fac8f5353351e38603": {
+    "name": "鲜肉汤圆",
+    "original_sha256": "e4dfceb3a99a3a52a043836768557ef0dd1520313ebd2be89c162c6ec88428e5",
+    "staged_sha256": "3c0a3d7107cdd93ce1749c5072ff35880c84cd382ac84dd8d885464dcad15405",
+    "basis": "soft glutinous wrapper around chilled pork filling, floating is not sufficient; check pork center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "肉末加入葱姜末、生抽、香油搅至黏稠。 猪肉馅盖好冷藏，包制时才取出。",
+        "text_en": "Mix pork with minced scallion, ginger, soy and sesame oil until sticky. Keep the pork filling covered and chilled until shaping."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-677c34663c244b6d78e8": {
+    "name": "法式卡仕达酱",
+    "original_sha256": "856c8841e531960848b1019a383cdd688e137cb950df52a32d5cd33e0765f7c9",
+    "staged_sha256": "fe65bf0b8ff3af3a41c500c34b3ea5162b503b3d6809f18d21360bd221285957",
+    "basis": "temper yolks into hot milk, bring starch custard to bubbling then hold for one minute and chill shallow",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "whisk",
+      "tool_72158a07af69eaa9",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "牛奶香草加热至微沸，缓倒一半入蛋糊搅匀，回锅与余奶小火不停搅至沸泡，保持搅拌再煮约1分钟。 在充分搅匀后测量，蛋奶糊必须达到至少71°C。",
+        "text_en": "Heat milk and vanilla to simmer, gradually whisk half into yolks, return to pan and stir continuously over low heat until bubbling; cook about 1 more minute. Stir well before checking. The custard must reach at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}
