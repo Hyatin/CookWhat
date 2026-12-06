@@ -1,0 +1,2320 @@
+{
+  "v4a-19c9812f9bcaf6dc40df": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i2",
+      "i3"
+    ],
+    "seasoning": [
+      "i5"
+    ],
+    "allergens": [
+      "peanut"
+    ],
+    "edits": {
+      "1": [
+        "莲藕去皮切1.5厘米片，花生洗净，红枣去核。",
+        "Peel the lotus root and slice it 1.5 cm thick, rinse the peanuts and pit the dried jujubes."
+      ],
+      "2": [
+        "备一口至少2升煮锅，量好水。",
+        "Use a pot of at least 2 L and measure the water."
+      ]
+    },
+    "source_sha256": "d3c7f7174bfebd9f282b96540e5169dbaf1e49513f62d13b4cf1ad7d20a4cc72"
+  },
+  "v4a-df1758b8586b6caef3d9": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1"
+    ],
+    "seasoning": [
+      "i2",
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "sesame",
+      "sulfites_possible"
+    ],
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "3": [
+        "i3"
+      ]
+    },
+    "edits": {
+      "1": [
+        "土豆削皮切2毫米丝，用冷水冲去淀粉。",
+        "Peel the potatoes, julienne them into 2 mm strips, and rinse off the starch with cold water."
+      ]
+    },
+    "source_sha256": "c8d4c06ff585aad123257e0f97a6653a5e182ecda1df2f670ebdf2cab7a13041"
+  },
+  "v4a-d029bdf17e6a75b25954": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "seasoning": [
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "celery",
+      "peanut",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "refs": {
+      "1": [
+        "i1"
+      ]
+    },
+    "edits": {
+      "1": [
+        "芹菜洗净，去老筋切2厘米段。",
+        "Wash the celery, remove tough strings and cut into 2 cm lengths."
+      ]
+    },
+    "source_sha256": "545bfdedde8ede3b89886172511a0e577fc04622195149048b768c2cf9219822"
+  },
+  "v4a-cdba186c7fcd37c5b208": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "seasoning": [
+      "i3",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "allergens": [
+      "soy",
+      "sesame",
+      "sulfites_possible",
+      "wheat_possible"
+    ],
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "3": [
+        "i3"
+      ]
+    },
+    "edits": {
+      "1": [
+        "菠菜去根洗净。",
+        "Trim the spinach roots and wash the leaves."
+      ]
+    },
+    "source_sha256": "c054bd38504814ca46ed5bb50f5d3424c698891ac7631ab28131474c43eaa05b"
+  },
+  "v4a-bb7d7ab6e6cd62b87ebd": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "steamer",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1"
+    ],
+    "seasoning": [
+      "i2",
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "soy",
+      "sesame",
+      "sulfites_possible",
+      "wheat_possible"
+    ],
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "2": [
+        "i1"
+      ],
+      "3": [
+        "i2",
+        "i5"
+      ]
+    },
+    "edits": {
+      "1": [
+        "茄子洗净切2厘米粗条。",
+        "Wash the eggplant and cut into 2 cm batons."
+      ],
+      "3": [
+        "蒜捣泥，拌生抽、米醋和芝麻油。",
+        "Crush the garlic to a paste and mix with light soy sauce, rice vinegar and sesame oil."
+      ]
+    },
+    "source_sha256": "e5076995d5d57d61be462c1d573b931a794b47df967eed5df421892e84e70bee"
+  },
+  "v4a-52a3539ac6a68a7980cf": {
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "grater"
+    ],
+    "core": [
+      "i1"
+    ],
+    "seasoning": [
+      "i2",
+      "i3",
+      "i4",
+      "i6"
+    ],
+    "allergens": [
+      "mustard"
+    ],
+    "edits": {
+      "1": [
+        "洗净胡萝卜和欧芹，胡萝卜削皮擦细丝，欧芹切碎。",
+        "Wash the carrots and parsley. Peel and finely grate the carrots, and chop the parsley."
+      ]
+    },
+    "source_sha256": "4c1f7b5e26985e44c4d5dc82137d5764b3bb7b81f115642f21de7de5298e470e"
+  },
+  "v4a-ebccd48dc9ccaa0b5dc1": {
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1"
+    ],
+    "seasoning": [
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "refs": {
+      "1": [
+        "i1"
+      ]
+    },
+    "source_sha256": "b27be02c21f3f23a24e1c52926a18f016e72692bf155c214951b93c2e41f9b7b"
+  },
+  "v4a-965725a2e0aac5ad9cf2": {
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "seasoning": [
+      "i4",
+      "i5"
+    ],
+    "allergens": [],
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "2": [
+        "i1"
+      ],
+      "3": [
+        "i1",
+        "i2"
+      ]
+    },
+    "edits": {
+      "1": [
+        "橙洗净后去皮去白瓤切片，茴香球洗净去硬芯刨薄片，橄榄对半切。",
+        "Wash, peel and remove the orange pith, then slice. Wash and core the fennel and shave it thinly. Halve the olives."
+      ]
+    },
+    "source_sha256": "aa9f26de1e7b82dcaef06b118b5c501ae544b28f4e22175dcf793796f0259fa9"
+  },
+  "v4b-dd18dd9bbdc33a079ff6": {
+    "duplicate_of": "v4a-965725a2e0aac5ad9cf2",
+    "reason": "Same orange, shaved fennel and black olive salad with citrus-oil dressing and layering. Red onion and adjusted proportions do not warrant a separate variant.",
+    "source_sha256": "1f1b8e77d6cf16e36cb2ab9685fad32e0c862dea4dd2087936fba0e80b8e1137"
+  },
+  "v4a-a22e71503ffad5ecaf07": {
+    "cuisine": "dutch",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1"
+    ],
+    "seasoning": [
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "3": [
+        "i1"
+      ]
+    },
+    "title_en": "Dutch pickled beet salad (bietensalade)",
+    "source_sha256": "fc4bdab925bc7f777b6944575ce880b50c5a8db8d306209fe2e6b501f725affe"
+  },
+  "v4a-cbeb5e25df11814c24cd": {
+    "cuisine": "bulgarian",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "seasoning": [
+      "i6",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "sulfites_possible"
+    ],
+    "refs": {
+      "3": [
+        "i5"
+      ]
+    },
+    "edits": {
+      "3": [
+        "顶部撒上捏碎的菲达奶酪，冷食。",
+        "Crumble the feta over the salad and serve chilled."
+      ]
+    },
+    "source_sha256": "160958803a7a5b84483677c0adc7100c78e5dc97c3a82578da2e684eed75cb23"
+  },
+  "v4b-e4b607735fc87c2d0744": {
+    "duplicate_of": "v4a-cbeb5e25df11814c24cd",
+    "reason": "Same tomato, cucumber, bell pepper, onion and feta salad with oil and red wine vinegar. Parsley garnish does not justify another listing.",
+    "source_sha256": "c1213822ce8a9a4a43eb5a34931f1e7c966692cd92c952eb40362429935fec40"
+  },
+  "v4a-58b1d7ce5f1434155486": {
+    "cuisine": "french",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board",
+      "blender"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "edits": {
+      "4": [
+        "土豆用叉子能轻松穿透时关火，用手持搅拌机小心打泥，拌入淡奶油再小火热透。",
+        "Turn off the heat when the potatoes are fork-tender. Blend carefully with an immersion blender, stir in the whipping cream, and heat gently."
+      ]
+    },
+    "source_sha256": "3a142671d55b1d3447be7a8f092e33fc33b05bd40a8f63599066c55d8e05567b"
+  },
+  "v4a-4275914142816a61957b": {
+    "cuisine": "dutch",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "title_en": "Dutch leek soup (preisoep)",
+    "source_sha256": "1478a25ca1d197dbdb43bd76611618dbf543ef016fae3accbabe4b3c9319b16a"
+  },
+  "v4a-a6b1673f492a6ab87235": {
+    "cuisine": "french",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board",
+      "blender"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "refs": {
+      "2": [
+        "i1"
+      ]
+    },
+    "edits": {
+      "3": [
+        "土豆用叉子能轻松穿透时关火，用手持搅拌机小心打泥，拌入淡奶油后小火热透。",
+        "Turn off the heat when the potatoes are fork-tender. Blend carefully with an immersion blender, stir in the whipping cream and heat gently."
+      ]
+    },
+    "source_sha256": "6391e57a9ccc27e2641a31495e36976e4037c6fc37a2fdb90ec91e4036d07eef"
+  },
+  "v4a-863709e839272837aa64": {
+    "cuisine": "french",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board",
+      "blender"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk",
+      "wheat",
+      "stock_label"
+    ],
+    "edits": {
+      "3": [
+        "微沸煮15分钟后关火，用手持搅拌机小心打泥，拌入淡奶油再小火热透。",
+        "Simmer for 15 minutes, turn off the heat and blend carefully with an immersion blender. Stir in whipping cream and heat gently."
+      ]
+    },
+    "source_sha256": "2fbd680c72f4a775114992fb68fd8882d5d9af6161930e15ef3563ac10008dae"
+  },
+  "v4b-b5570e1a3b82f23a3c9d": {
+    "cuisine": "british",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board",
+      "blender"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "edits": {
+      "2": [
+        "黄油小火炒韭葱至软不焦，加入土豆和蔬菜高汤，煮开后转小火。",
+        "Soften the leek in butter over low heat without browning. Add potatoes and vegetable stock, bring to a boil and reduce the heat."
+      ],
+      "3": [
+        "小火煮至土豆全软后关火，用手持搅拌机小心打泥，加入淡奶油后小火热透。",
+        "Simmer until the potatoes are tender, turn off the heat and blend carefully with an immersion blender. Add the whipping cream and warm gently."
+      ]
+    },
+    "source_sha256": "45b548a4cbd8d369c39743f5d021a1b74360f8a1abcd28688def0fbc39c6fde7"
+  },
+  "v4b-cfdec1b5b934d21a0385": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "steamer",
+      "rolling_pin",
+      "chopsticks"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "wheat"
+    ],
+    "edits": {
+      "3": [
+        "面团擀成5毫米厚的长方形，刷油撒余糖，卷起切6段，两段叠放，用筷子压中线再扭卷。",
+        "Roll the dough into a 5 mm thick rectangle, brush with oil and scatter the remaining sugar. Roll up and cut into 6 sections, stack in pairs, press the center with a chopstick and twist."
+      ],
+      "4": [
+        "盖好整形后的面卷，二次醒发至轻盈。",
+        "Cover the shaped rolls and proof again until they feel light."
+      ]
+    },
+    "source_sha256": "dd9f44b4c5901d02c9290e67251b4c7f7f99654da1e7543aaf2e6f2fc62e3442"
+  },
+  "v4b-cceed3d271c6c9770dac": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "steamer",
+      "steaming_mold"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "wheat"
+    ],
+    "edits": {
+      "1": [
+        "红糖用温水化开，待糖水降至温而不烫时，拌入面粉和酵母成稠糊，蒸模抹油。",
+        "Dissolve the brown sugar in warm water. When lukewarm, mix in the flour and yeast to make a thick batter, and grease the steaming mold."
+      ]
+    },
+    "source_sha256": "8c418a837373a81a0cd24325d1fa6b80cc741577816717760f7464fe4dea992e"
+  },
+  "v4b-4303d2cb3b48c7630a5c": {
+    "cuisine": "chinese_shandong",
+    "equipment": [
+      "steamer"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "wheat"
+    ],
+    "edits": {
+      "3": [
+        "排气并反复揉至细腻，分4个大剂子，揉成高圆馒头。",
+        "Degas and knead the dough until smooth, divide into 4 portions and shape into tall round buns."
+      ],
+      "4": [
+        "盖好馒头坯，二次醒发至轻盈。",
+        "Cover the shaped buns and proof again until they feel light."
+      ]
+    },
+    "source_sha256": "11b4458fbe4fb895b3c240a4c905bdf3fc4c35b29a537d15be369550e8abd860"
+  },
+  "v4b-cbcb473a247874b8114d": {
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "seasoning": [
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "allergens": [
+      "wheat",
+      "sulfites_possible"
+    ],
+    "refs": {
+      "1": [
+        "i1",
+        "i4"
+      ],
+      "2": [
+        "i1",
+        "i4"
+      ]
+    },
+    "edits": {
+      "1": [
+        "将略干、完好的乡村面包切块。番茄、黄瓜和罗勒洗净，番茄黄瓜切块，洋葱切薄片。",
+        "Cube slightly stale, sound country bread. Wash the tomatoes, cucumber and basil. Chop the tomatoes and cucumber, and thinly slice the onion."
+      ]
+    },
+    "source_sha256": "dabf56ebc515aeac7d2523fead1fe5f0a298f915a5b26e8a247c442dd75363f4"
+  },
+  "v4b-477e7f96dbaeb8290751": {
+    "cuisine": "german",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1"
+    ],
+    "seasoning": [
+      "i3",
+      "i4",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "source_sha256": "f66efc61d9ba7f84433ae928432a9edc7f5fca2927e080d56036f2220233fa4e"
+  },
+  "v4b-0542a46c3ec2322fa436": {
+    "cuisine": "german",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "seasoning": [
+      "i3",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "source_sha256": "5a61fb87240afa87fde87ce9c7f47f01ce038564fc35f970b43b7ba67724954c"
+  },
+  "v4b-bd5fe94354cf3971f18b": {
+    "cuisine": "german",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1"
+    ],
+    "seasoning": [
+      "i3",
+      "i4",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "source_sha256": "e03c20e4a016a206608a0453769168c1fb9b2d3752ec6b4da4f13f2790395e8f"
+  },
+  "v4b-6ae971d5689edce950ff": {
+    "title_en": "German beetroot and onion salad",
+    "cuisine": "german",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1"
+    ],
+    "seasoning": [
+      "i3",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "source_sha256": "085ccb8a4f1a5946d2a05ab9dc1fe24a2ab347715d871cf1e11a3642505312f9"
+  },
+  "v4b-d65111fa511032b3913c": {
+    "cuisine": "german",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "seasoning": [
+      "i3",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "洗净胡萝卜和苹果，胡萝卜去皮擦细丝，苹果去核擦粗丝。",
+        "Wash the carrots and apple. Peel and finely grate the carrots, then core and coarsely grate the apple."
+      ]
+    },
+    "source_sha256": "63df505b00084d7f6675ac48e559b745fad8ca961f5afa1ceeb7e4901e92d271"
+  },
+  "v4a-869f3f117c2b8c1ed441": {
+    "cuisine": "french",
+    "equipment": [
+      "oven",
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "baking_dish",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "seasoning": [
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "edits": {
+      "3": [
+        "小锅融黄油，加面粉搅1分钟，分次加牛奶搅匀；小火煮至能挂住勺背，加盐胡椒肉豆蔻。",
+        "Melt butter, whisk in the flour for 1 minute and gradually whisk in the milk. Cook gently until it coats the back of a spoon, then add salt, pepper and nutmeg."
+      ]
+    },
+    "source_sha256": "c07427f425665e32137c67c9b8300d2f8c206a8ac727c8e1b3071d9d8ad34528"
+  },
+  "v4a-88e1abcb26f9416faccb": {
+    "cuisine": "french",
+    "equipment": [
+      "oven",
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "baking_dish",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "seasoning": [
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "edits": {
+      "3": [
+        "小锅融黄油，加面粉搅1分钟，分次加牛奶搅匀；小火煮至能挂住勺背，加盐胡椒肉豆蔻。",
+        "Melt butter, whisk in the flour for 1 minute and gradually whisk in the milk. Cook gently until it coats the back of a spoon, then add salt, pepper and nutmeg."
+      ]
+    },
+    "source_sha256": "dc76f841dacaf7e383bc6c25a8707f4fa57412a47a5c6b8587fb5396b3f870c4"
+  },
+  "v4a-98ed254e5cf6c34d1aca": {
+    "cuisine": "french",
+    "equipment": [
+      "oven",
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "baking_dish",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "seasoning": [
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "edits": {
+      "3": [
+        "小锅融黄油，加面粉搅1分钟，分次加牛奶搅匀；小火煮至能挂住勺背，加盐胡椒肉豆蔻。",
+        "Melt butter, whisk in the flour for 1 minute and gradually whisk in the milk. Cook gently until it coats the back of a spoon, then add salt, pepper and nutmeg."
+      ]
+    },
+    "source_sha256": "73ce964a096b2303504360f41e1bc5c9e32dc4db4494c3af540e0a55367ad534"
+  },
+  "v4a-6a02d81fadcaaebe24b7": {
+    "cuisine": "french",
+    "equipment": [
+      "oven",
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "baking_dish",
+      "steamer"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "seasoning": [
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "edits": {
+      "3": [
+        "小锅融黄油，加面粉搅1分钟，分次加牛奶搅匀；小火煮至能挂住勺背，加盐胡椒肉豆蔻。",
+        "Melt butter, whisk in the flour for 1 minute and gradually whisk in the milk. Cook gently until it coats the back of a spoon, then add salt, pepper and nutmeg."
+      ]
+    },
+    "source_sha256": "f03f310b37dd49e196cd086db291347f0a0400e20ac09963ae96276e71b67bd3"
+  },
+  "v4a-6d995160226b5b6b0d03": {
+    "cuisine": "french",
+    "equipment": [
+      "oven",
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "baking_dish",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "seasoning": [
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "edits": {
+      "3": [
+        "小锅融黄油，加面粉搅1分钟，分次加牛奶搅匀；小火煮至能挂住勺背，加盐胡椒肉豆蔻。",
+        "Melt butter, whisk in the flour for 1 minute and gradually whisk in the milk. Cook gently until it coats the back of a spoon, then add salt, pepper and nutmeg."
+      ]
+    },
+    "source_sha256": "b44808a5cdf3ca1751e56bfa13caee551cd235de285aadd09411cf7a2ba1dac2"
+  },
+  "v4a-8a44ca81ba57bebf0619": {
+    "cuisine": "french",
+    "equipment": [
+      "oven",
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "baking_dish",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "seasoning": [
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "edits": {
+      "3": [
+        "小锅融黄油，加面粉搅1分钟，分次加牛奶搅匀；小火煮至能挂住勺背，加盐胡椒肉豆蔻。",
+        "Melt butter, whisk in the flour for 1 minute and gradually whisk in the milk. Cook gently until it coats the back of a spoon, then add salt, pepper and nutmeg."
+      ]
+    },
+    "source_sha256": "a5bea3b28ed3bf9f1171da82e10d5ddac87bf71d75b8d594e3109a15bc7b780d"
+  },
+  "v4a-d6a72d50d8a6ba7c75d1": {
+    "cuisine": "french",
+    "equipment": [
+      "oven",
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "baking_dish",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "seasoning": [
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "edits": {
+      "3": [
+        "小锅融黄油，加面粉搅1分钟，分次加牛奶搅匀；小火煮至能挂住勺背，加盐胡椒肉豆蔻。",
+        "Melt butter, whisk in the flour for 1 minute and gradually whisk in the milk. Cook gently until it coats the back of a spoon, then add salt, pepper and nutmeg."
+      ]
+    },
+    "source_sha256": "05c8b4a6e5ec27a117cf49151daeafe3d0b9381799ad53c3598d34ee85eb88d8"
+  },
+  "v4a-f785749710b6e1ad9190": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "frying_pan",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "seasoning": [
+      "i2",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "3": [
+        "i3"
+      ]
+    },
+    "edits": {
+      "1": [
+        "北豆腐切1.5厘米厚片，吸干表面水分。",
+        "Cut the firm tofu into 1.5 cm slices and pat them dry."
+      ],
+      "2": [
+        "宽底锅中火热菜籽油。",
+        "Heat the rapeseed oil in a wide pan over medium heat."
+      ]
+    },
+    "source_sha256": "37fc03277f46fb8d8ae932a66c931ec5ef71a595b413ccda50c6391448153bac"
+  },
+  "v4a-6d22f0aa52608c10a6d7": {
+    "duplicate_of": "v4a-f785749710b6e1ad9190",
+    "reason": "Same firm tofu and Welsh onion, pan browned and braised with light soy, sugar and water. Differences are proportions only.",
+    "source_sha256": "3a5d8c1e953b2b377a2b13a4aa1245f2098e3445f19069a6351161a8b5744984"
+  },
+  "v4a-d0b91f5aac9f3a703205": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "seasoning": [
+      "i4",
+      "i6"
+    ],
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "edits": {
+      "2": [
+        "不粘锅中小火薄刷油，每次倒约1/4面糊旋转摊圆，煎2分钟至边缘定型后翻面，再煎1–2分钟。",
+        "Lightly oil a nonstick pan over medium-low heat. Add about 1/4 of the batter and swirl into a round. Cook for 2 minutes until the edges set, flip and cook for another 1–2 minutes."
+      ]
+    },
+    "source_sha256": "64ea83c474c4615580d2a21446876f459f4934e84214c79a90b9289cf82262a8"
+  },
+  "v4a-94b93c0c4f52b8b91a65": {
+    "duplicate_of": "v4a-d0b91f5aac9f3a703205",
+    "reason": "Same egg, wheat and scallion batter in oil with the same thin-pan method. Changes in hydration and seasoning do not justify another listing.",
+    "source_sha256": "2b780f6a2cf228ceffa398cca743c068f06c0fe291018be76765e0ba2b25a7df"
+  },
+  "v4a-be624967530d4c068325": {
+    "cuisine": "dutch",
+    "equipment": [
+      "oven",
+      "baking_sheet",
+      "rolling_pin"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "allergens": [
+      "milk",
+      "wheat",
+      "spice_label"
+    ],
+    "refs": {
+      "1": [
+        "i4",
+        "i6"
+      ]
+    },
+    "source_sha256": "d56272f71c607eaba2df8e0b4446eb4b0fabdc47ef558cdb28bc3a6e8f81f765"
+  },
+  "v4a-d1a0f505f7c5ae99aee0": {
+    "cuisine": "dutch",
+    "equipment": [
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "allergens": [
+      "milk",
+      "wheat",
+      "spice_label"
+    ],
+    "refs": {
+      "1": [
+        "i4"
+      ]
+    },
+    "variant_of": "v4a-be624967530d4c068325",
+    "title_en": "Small shaped Dutch spiced cookies",
+    "source_sha256": "6d957e13145ad3dbda005dc808bd4fe5b30de658331b1c2acfd431f4465df560"
+  },
+  "v4a-5a9d4ea1bc695fc52606": {
+    "cuisine": "french",
+    "equipment": [
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "refs": {
+      "3": [
+        "i4"
+      ]
+    },
+    "edits": {
+      "3": [
+        "米无硬芯、汤汁浓稠后离火，拌入香草精。可趁热吃，或分入浅容器快速冷却并立即冷藏。",
+        "Once the rice is tender and the mixture is thick, take it off the heat and stir in vanilla extract. Serve hot, or divide into shallow containers, cool quickly and refrigerate promptly."
+      ]
+    },
+    "source_sha256": "65575f62d81f97032c125a5c3a081561a9b3a1c9762be4e9eb0f441402a5c279"
+  },
+  "v4a-6b0fd9050babd6a322fa": {
+    "cuisine": "dutch",
+    "equipment": [
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "2": [
+        "i1"
+      ],
+      "3": [
+        "i4"
+      ]
+    },
+    "source_sha256": "934f8f590766a57001bce4e84f932afa43d214b499f8019e9b945184ba93691c"
+  },
+  "v4a-9bb69c441300387e2772": {
+    "cuisine": "french",
+    "equipment": [
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "refs": {
+      "2": [
+        "i1"
+      ],
+      "3": [
+        "i5"
+      ]
+    },
+    "variant_of": "v4a-6b0fd9050babd6a322fa",
+    "title_en": "French semolina pudding with raisins",
+    "source_sha256": "546a57d6cf946547e356e8107acb2c798aa01a0817c4d23708f5db156b5e7608"
+  },
+  "v4a-0bfa5ae0b160ff2873d3": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board",
+      "chopsticks"
+    ],
+    "core": [
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "source_sha256": "1d9afa7623fbc38a0e33985225c17ea7936b17382f7ce8cadd2444210c6ea686",
+    "refs": {
+      "1": [
+        "i4"
+      ],
+      "3": [
+        "i4"
+      ]
+    },
+    "edits": {
+      "2": [
+        "备一口至少2升的煮锅，中火热菜籽油。",
+        "Use a pot of at least 2 L and heat the rapeseed oil over medium heat."
+      ]
+    },
+    "seasoning": [
+      "i5",
+      "i6"
+    ]
+  },
+  "v4a-538ed022700ef6656be3": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "sesame",
+      "sulfites_possible",
+      "wheat_possible"
+    ],
+    "source_sha256": "4e1a6f6b4924f45194333d6cc885881a1de55d5f590efcb37ae58fa981f179b0",
+    "refs": {
+      "2": [
+        "i1"
+      ],
+      "3": [
+        "i3",
+        "i6"
+      ]
+    },
+    "edits": {
+      "3": [
+        "黄瓜洗净切条，蒜切末，与生抽、米醋和芝麻油拌匀。",
+        "Wash and cut the cucumber into strips. Mince the garlic and mix it with light soy sauce, rice vinegar and sesame oil."
+      ]
+    },
+    "seasoning": [
+      "i3",
+      "i4",
+      "i5",
+      "i6"
+    ]
+  },
+  "v4a-29931bbbc299414881be": {
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "walnut",
+      "sulfites_possible"
+    ],
+    "source_sha256": "98ab5df6b4221448089a4ea94e482a6e4f16e8bfd4ba07a61e4b6471a00685e6",
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "3": [
+        "i1"
+      ]
+    },
+    "seasoning": [
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "title_en": "Italian beetroot salad with walnuts and rocket"
+  },
+  "v4a-92e4d41d50287aa7f01f": {
+    "cuisine": "italian",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "allergens": [
+      "celery",
+      "barley",
+      "stock_label"
+    ],
+    "source_sha256": "ebeea39387c79b63610aeee88bd00f8740cd83a578996dc5d1c75f02d84ec6c5",
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "2": [
+        "i1"
+      ]
+    },
+    "seasoning": [
+      "i7"
+    ]
+  },
+  "v4a-585483cc8ec76f1ed019": {
+    "cuisine": "italian",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "allergens": [
+      "celery",
+      "stock_label"
+    ],
+    "source_sha256": "9a51d8aecb462e7270ef7f26987467f9b9991f6171819cba07b6ff973317e61b",
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "2": [
+        "i1"
+      ]
+    },
+    "seasoning": [
+      "i7"
+    ]
+  },
+  "v4a-e2bd7b987408b3fd3d47": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "sesame",
+      "sulfites_possible",
+      "wheat_possible"
+    ],
+    "source_sha256": "65ccccd7bec4e98267e66ccc43511a850375fc05e6a767de706c1692da9a7666",
+    "refs": {
+      "1": [
+        "i2"
+      ],
+      "2": [
+        "i5"
+      ],
+      "3": [
+        "i2"
+      ]
+    },
+    "edits": {
+      "2": [
+        "生抽、米醋、芝麻油和白糖搅匀。",
+        "Mix the light soy sauce, rice vinegar, sesame oil and white sugar."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "legacy_recipe_id": 244,
+    "title_en": "Smashed cucumber with rice vinegar and sesame"
+  },
+  "v4a-e4035cd930895e8fa9f6": {
+    "cuisine": "indian",
+    "equipment": [
+      "frying_pan",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "source_sha256": "dd13af4626ccd154989fbd5c7ccc85e1b30db3d16ac11427ea017643718d1c3c",
+    "refs": {
+      "1": [
+        "i4",
+        "i8"
+      ],
+      "2": [
+        "i8",
+        "i10"
+      ],
+      "3": [
+        "i4"
+      ]
+    },
+    "edits": {
+      "2": [
+        "菜籽油炒洋葱和青椒至软，加入蒜末、印度综合香料和辣椒粉炒出香味，再加番茄炒至酱汁浓稠。",
+        "Fry onion and green pepper in rapeseed oil until tender. Add garlic, garam masala and chili powder and stir until fragrant, then add the tomatoes and cook until thick."
+      ],
+      "3": [
+        "加入印度奶酪和配方水，小火煨至热透，最后用盐调味。",
+        "Add the paneer and the measured water. Simmer gently until hot, then season with salt."
+      ]
+    },
+    "seasoning": [
+      "i1",
+      "i2",
+      "i8",
+      "i9",
+      "i10"
+    ]
+  },
+  "v4b-c8de5d3df3fb0e2f5846": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "steamer",
+      "frying_pan",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "source_sha256": "1c857073516bec4404b075c9be8fb2beb6853f8795e13f318acbb400824a5b87",
+    "refs": {
+      "1": [
+        "i2"
+      ],
+      "2": [
+        "i2"
+      ],
+      "3": [
+        "i2"
+      ]
+    },
+    "seasoning": [
+      "i3",
+      "i4",
+      "i5"
+    ]
+  },
+  "v4b-7e16f2a4aa39de5d08c5": {
+    "cuisine": "polish",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "sulfites_possible",
+      "stock_label"
+    ],
+    "source_sha256": "602c02ac79f00af2f458f930c548e664effcbf644c19a047cffcd864c4d33639",
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "2": [
+        "i1"
+      ]
+    },
+    "edits": {
+      "3": [
+        "小火煮至汤和甜菜滚热，用苹果醋和盐调味，取出月桂叶；喜欢清汤可过滤。",
+        "Simmer until the soup and beetroot are hot throughout, season with cider vinegar and salt, and remove the bay leaf. Strain if you prefer a clear soup."
+      ]
+    },
+    "seasoning": [
+      "i5",
+      "i6",
+      "i7"
+    ]
+  },
+  "v4b-51c99a1b5d4447c35941": {
+    "cuisine": "czech",
+    "equipment": [
+      "pot",
+      "frying_pan",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "wheat",
+      "stock_label"
+    ],
+    "source_sha256": "30de6183669a198df85976903a317a2fd75bfa78924e7c74a973ac50777ee5e7",
+    "refs": {
+      "1": [
+        "i5"
+      ],
+      "2": [
+        "i5"
+      ],
+      "3": [
+        "i5"
+      ]
+    },
+    "edits": {
+      "3": [
+        "加入剩余蒜末小火煮2分钟，盛入碗中，撒上脆面包丁。",
+        "Simmer with the remaining garlic for 2 minutes, then ladle into bowls and top with the crisp croutons."
+      ]
+    },
+    "seasoning": [
+      "i4",
+      "i6"
+    ]
+  },
+  "v4b-33eb8d3d50dde987bd12": {
+    "cuisine": "american",
+    "equipment": [
+      "pot",
+      "grater",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i8"
+    ],
+    "allergens": [
+      "milk",
+      "wheat",
+      "stock_label"
+    ],
+    "source_sha256": "3099b4f4f84bd001fc0a1903dc6cf3548626b75adbb8a97461d397a4b45f9126",
+    "refs": {
+      "1": [
+        "i8"
+      ],
+      "3": [
+        "i8"
+      ]
+    },
+    "edits": {
+      "3": [
+        "调低火力，拌入切达奶酪至融化。让汤热透，避免猛沸。",
+        "Reduce the heat and stir in the cheddar until melted. Heat the soup through without letting it boil hard."
+      ]
+    }
+  },
+  "v4b-56190ae51e55197a8d90": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "steamer",
+      "steaming_mold"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "source_sha256": "4b9aa2e09929c34213446d161de1eab5a6ae4198a1584fe1dd8b1ac002a27978",
+    "refs": {
+      "3": [
+        "i6"
+      ]
+    },
+    "edits": {
+      "3": [
+        "戴食品手套把熟糯米团分成12份，包入熟红豆沙，滚上椰蓉。装入干净带盖容器冷藏，尽快食用。",
+        "With food-safe gloves, divide the cooked dough into 12 portions, wrap each around cooked red bean paste and coat with desiccated coconut. Refrigerate in a clean covered container and serve promptly."
+      ]
+    }
+  },
+  "v4d-7699a32a43eeac01f46a": {
+    "cuisine": "portuguese",
+    "equipment": [
+      "oven",
+      "cake_tin"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "source_sha256": "d6c1af4016dd6c5be30fa78f44ebac1aded778a661dc23e49f9e52aa6560212c",
+    "replace_refs": {
+      "1": [
+        "i4",
+        "i5"
+      ],
+      "2": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6",
+        "i7"
+      ],
+      "3": [],
+      "4": []
+    }
+  },
+  "draft-e261e6f36d26d54668a8": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "frying_pan",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "seasoning": [
+      "i3",
+      "i4"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "edits": {
+      "1": [
+        "洗净洋葱，去皮切约5毫米宽丝。鸡蛋打入碗中，加一半盐打散。",
+        "Wash and peel the onion and cut it into strips about 5 mm wide. Beat the eggs with half the salt."
+      ]
+    },
+    "legacy_recipe_id": 256,
+    "source_sha256": "31abd025bdfdd1c0a18b6061a6037539a2e8d7f4469ee72cd842e915f03bc0dc"
+  },
+  "draft-5023d40d82a464a5232b": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "frying_pan",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "seasoning": [
+      "i3",
+      "i4"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "edits": {
+      "1": [
+        "西葫芦洗净，切约5毫米厚的半圆片。鸡蛋打入碗中，加一半盐打散。",
+        "Wash the zucchini and slice it into 5 mm half-moons. Beat the eggs with half the salt."
+      ]
+    },
+    "legacy_recipe_id": 280,
+    "source_sha256": "9e9a27973d90c7c4e73c0d1698ebfdf198a52b92f9b1fd96ffe6521ba4e62c5c"
+  },
+  "draft-f091a7fd28c337a51dc4": {
+    "cuisine": "chinese_home",
+    "equipment": [
+      "frying_pan",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "seasoning": [
+      "i3",
+      "i4"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "edits": {
+      "1": [
+        "菠菜去根逐叶清洗，切约5厘米段。鸡蛋打入碗中，加一半盐打散。",
+        "Trim the spinach roots, rinse the leaves individually and cut them into 5 cm lengths. Beat the eggs with half the salt."
+      ]
+    },
+    "legacy_recipe_id": 271,
+    "source_sha256": "fed23c397cd43c258064e2373092a68be190aea1f0abffa211257c410abc728d"
+  },
+  "v4a-b60921c3671ace6e2b65": {
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "celery",
+      "egg",
+      "mustard"
+    ],
+    "source_sha256": "fe6952db586703e49a8a87e99859bcad9b67d817c2cb968c058af0219dc0ab07"
+  },
+  "v4a-9ca11e353dc80e4d5bbc": {
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "milk",
+      "walnut",
+      "sulfites_possible"
+    ],
+    "source_sha256": "b40d0e6ae36e0ea4dedf9a592d33e7cfe421149b8af9298e6cc3b57f613d9d1c",
+    "edits": {
+      "2": [
+        "红酒醋与橄榄油搅匀。奶酪已有咸味，无需另加盐。",
+        "Whisk the red wine vinegar and olive oil together. The cheese is already salty, so no additional salt is needed."
+      ]
+    }
+  },
+  "v4a-168e2cc63093fe1bc23b": {
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "source_sha256": "713f2cac7d4f4e5e3b1aae836aff8c8f295c97a0ff1a22222140b78c31d3dfac"
+  },
+  "v4a-d8a275e296a51ae54bde": {
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk",
+      "sulfites_possible"
+    ],
+    "source_sha256": "181311943b07b70f6757203ef4f1814c6d2b7e8a4a928183a73645a8db906ac7"
+  },
+  "v4a-2f48394a0621867fe05b": {
+    "cuisine": "french",
+    "equipment": [
+      "mixing_bowl",
+      "whisk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "source_sha256": "a3affad172d0f2b00c07440bc749d5805bf9a1471ff2a9d106b6730a316c39ca"
+  },
+  "v4a-f3244475f8e72a9ecd63": {
+    "cuisine": "french",
+    "equipment": [
+      "mixing_bowl",
+      "whisk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "mustard",
+      "sulfites_possible"
+    ],
+    "source_sha256": "f3ce5895c0c5f8c7023fac47900ba540cb4b3d5993889496211ee37dceff778c",
+    "variant_of": "v4a-2f48394a0621867fe05b"
+  },
+  "v4a-91342c58d486f1838969": {
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "mustard",
+      "sulfites_possible"
+    ],
+    "source_sha256": "5fdc8252a385820fed87e4a7c6770e82d60db4614aa83c5ba7deaaca2c3333c3",
+    "variant_of": "v4a-2f48394a0621867fe05b"
+  },
+  "v4a-670aa8fa2dc6721a880b": {
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "source_sha256": "b3090239dbf7fea4bd7bb5c6e936bfe4952bd07e0de44ef9dd2caf8df7ae58a6",
+    "refs": {
+      "1": [
+        "i2",
+        "i3"
+      ],
+      "2": [
+        "i2",
+        "i3"
+      ]
+    }
+  },
+  "v4a-4e866bfaef37d26162ba": {
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mortar",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "milk",
+      "pine_nut"
+    ],
+    "source_sha256": "40b3996f1f902736e271e79008ee10f70ca90dde093e042623cea8da53f545a9",
+    "edits": {
+      "3": [
+        "混合奶酪，慢慢拌油成浓酱，不加热。现做现用；有剩余则立即加盖冷藏，尽快食用。",
+        "Mix in the cheeses and gradually stir in the oil to make a thick paste. Serve fresh. Refrigerate any leftovers promptly in a covered container and use soon."
+      ]
+    }
+  },
+  "v4a-a0bbd0d7588f09d8af30": {
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mortar",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "allergens": [
+      "milk",
+      "almond"
+    ],
+    "source_sha256": "38205c95f8ea9ec1073fbf5751745474f5220f6a28c1617e1d92feed05f17ad4",
+    "edits": {
+      "3": [
+        "拌入细磨奶酪、橄榄油和盐，保留颗粒。立即食用或加盖冷藏，尽快用完。",
+        "Stir in the finely grated cheese, olive oil and salt, leaving some texture. Serve immediately or refrigerate covered and use promptly."
+      ]
+    }
+  },
+  "v4a-0936862bc1289b12b2c1": {
+    "cuisine": "italian",
+    "equipment": [
+      "blender"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "allergens": [
+      "milk",
+      "walnut",
+      "wheat"
+    ],
+    "source_sha256": "8731b2dfadb57248d3131a6faace1cca953d182347a1db8cae462e1202b6bbc6"
+  },
+  "v4a-66abef4fa2a68a4c0edf": {
+    "cuisine": "japanese",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "sulfites_possible",
+      "wheat_possible"
+    ],
+    "source_sha256": "83550e6be55768b5d0d8d445d9870234dbcd999a799b719fd43c430d3b7e9bb1"
+  },
+  "v4a-4f0e96591d434982fa84": {
+    "cuisine": "korean",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "sesame",
+      "wheat_possible"
+    ],
+    "source_sha256": "585d5a8c9aecd4fde8737e3d29b6a43edaa1a1ae73323e5e257702520cb3191b",
+    "refs": {
+      "3": [
+        "i3"
+      ]
+    }
+  },
+  "v4a-5c0ca36cca0d51a10b44": {
+    "cuisine": "korean",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "sesame",
+      "sulfites_possible"
+    ],
+    "source_sha256": "deecc33021690b709c38dd7c2773feb1e0e050dd4a738f503483677f3597bd2c",
+    "edits": {
+      "3": [
+        "拌匀后冷藏10分钟再吃，剩余继续冷藏。",
+        "Toss well, chill for 10 minutes and serve. Keep leftovers refrigerated."
+      ]
+    }
+  },
+  "v4a-9d361cc1927b08db31df": {
+    "cuisine": "korean",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "source_sha256": "e1290ec58cd5e5b88c772ec2ee1b81b9bc37d2a0ca9e393a1d6cf4c95780ddc7"
+  },
+  "v4a-55aafe83cdb6ffd82979": {
+    "cuisine": "korean",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "sesame",
+      "soy",
+      "sulfites_possible",
+      "wheat_possible"
+    ],
+    "source_sha256": "4acbfa4b4d94e1adefeb14086ba2c603d98de42b5d5abc93111d3f49566ffdad",
+    "refs": {
+      "3": [
+        "i5"
+      ]
+    }
+  },
+  "v4a-74ceb3c0dd30bfb04c7d": {
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "source_sha256": "1c9335da650a07c8a2beba591712de42cabadf1eae1d736c289c4145b480f13f"
+  },
+  "v4a-aac5bfd0cb2a2e4845ca": {
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mortar"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "almond"
+    ],
+    "source_sha256": "38fe137b5d22b06e79a0e02ba2f82b87d7df4bd6df4012eb75824734947b1ab0"
+  },
+  "v4b-8911d4e25b100545dc96": {
+    "cuisine": "spanish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mortar"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "source_sha256": "0fb82904cb24e4233719dc015ae8513a53aaac9a0161b56e9120f9b9fb2c717f",
+    "refs": {
+      "1": [
+        "i1",
+        "i2"
+      ],
+      "2": [
+        "i1",
+        "i2"
+      ]
+    }
+  },
+  "v4b-28c0bf10b7a0a8889bc4": {
+    "cuisine": "spanish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "blender"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "source_sha256": "24ef4a62683f3b9828ef09b88bddbe237aa9b5198f4eeaaec27d7718d2f10816",
+    "refs": {
+      "1": [
+        "i2"
+      ],
+      "2": [
+        "i2"
+      ]
+    },
+    "edits": {
+      "3": [
+        "调匀后立即食用，或加盖冷藏并尽快用完。不要室温存放。",
+        "Serve immediately or refrigerate covered and use promptly. Do not store at room temperature."
+      ]
+    }
+  },
+  "v4b-d027648a74a540e6ee95": {
+    "cuisine": "bulgarian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk",
+      "walnut"
+    ],
+    "source_sha256": "ec1a803a01108f6211a4ec723bb7ad213b32c89b197ded73344066dcdfc85297",
+    "refs": {
+      "2": [
+        "i2"
+      ]
+    }
+  },
+  "v4b-cb06db40a99a5041711f": {
+    "cuisine": "middle_eastern",
+    "equipment": [
+      "blender"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "source_sha256": "020ad5c04de82a1d599a697f6451cec7eeac563ca442c87d3fbb6d4a67e0786e",
+    "refs": {
+      "2": [
+        "i3"
+      ]
+    }
+  },
+  "v4b-8c42ee52cb87d9ca3183": {
+    "cuisine": "mexican",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [],
+    "source_sha256": "bdcfc26483afc23eee0824f1b4d31fb300c5cb32a2235ef4e0bdf1f62a862384",
+    "refs": {
+      "1": [
+        "i3"
+      ]
+    }
+  },
+  "v4b-f00fbb14a09e3bbec88c": {
+    "cuisine": "british",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "source_sha256": "609351fb45453e98bd12a32614f6ef635dda01d7c3150181c106bde206027a36",
+    "refs": {
+      "2": [
+        "i1"
+      ]
+    }
+  },
+  "v4b-2d1700e7e8c3342117ba": {
+    "cuisine": "american",
+    "equipment": [
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "peanut",
+      "wheat"
+    ],
+    "source_sha256": "12cb383faf3960329937630a4a89a43ed5a0743bc7af9ef12c15a3de827dcd4d",
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "2": [
+        "i1",
+        "i3"
+      ]
+    },
+    "edits": {
+      "2": [
+        "取两片面包抹花生酱，另两片抹草莓果酱。",
+        "Spread peanut butter on two bread slices and strawberry jam on the other two."
+      ]
+    }
+  },
+  "v4c-662bc454b374fd965cc4": {
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "blender"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "allergens": [
+      "wheat"
+    ],
+    "source_sha256": "e53e8a47fdd827770af761c403287ef4daa67e38196bee592c9b935858a7708b"
+  },
+  "v4c-c1fbc20c85653eadb50c": {
+    "duplicate_of": "v4a-965725a2e0aac5ad9cf2",
+    "reason": "Third draft of the same orange, fennel and olive salad. Extra onion and pepper do not materially change the technique or core ingredients.",
+    "source_sha256": "582b7a3fa80d835be1531d1259b45f8531e5728e38792de0e5082d76e35f9832"
+  },
+  "v4c-28b54af01dd2fc4aaa26": {
+    "cuisine": "italian",
+    "equipment": [
+      "saucepan",
+      "freezer"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [],
+    "source_sha256": "746132634fa638a4134720a777010f8713ec1382cc845c42aa82aa4681ca145f"
+  },
+  "v4c-7e1fac861a908ff5a47d": {
+    "cuisine": "indian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "source_sha256": "a701e4b61c5244c3259310ddd9fb79e492c8d0e8bd47d2f7f3e4a539dba74d6f"
+  },
+  "v4c-b498c6d1fd958898705d": {
+    "cuisine": "american",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "egg",
+      "sulfites_possible"
+    ],
+    "source_sha256": "0c9bf2f32259225faa5bc767a2c092f69d0d941d4358946534c40d8de3e9e747"
+  },
+  "v4c-9e4b5f7266d1526fe1d8": {
+    "cuisine": "american",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "egg",
+      "walnut",
+      "celery"
+    ],
+    "source_sha256": "2848726845a8fbd654dd1cfb7254bfc265b08f2cf8b267236da426e36442ac05"
+  },
+  "v4d-b374e2dbd948aace38c9": {
+    "cuisine": "swiss",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "milk",
+      "almond",
+      "oats"
+    ],
+    "source_sha256": "5b812e3766dfddecfd9a39f18b37d3ec7b0c3c1c263f37ff91fc6574649344b7",
+    "replace_refs": {
+      "1": [
+        "i3",
+        "i4",
+        "i8"
+      ],
+      "2": [
+        "i1",
+        "i2",
+        "i5"
+      ],
+      "3": [
+        "i6",
+        "i7"
+      ],
+      "4": [
+        "i3",
+        "i4",
+        "i8"
+      ]
+    },
+    "edits": {
+      "3": [
+        "柠檬汁和蜂蜜搅匀，加入浸泡好的燕麦。",
+        "Mix the lemon juice with the honey and stir into the soaked oats."
+      ],
+      "4": [
+        "拌入苹果和蓝莓，撒杏仁，冷食。",
+        "Fold in the apple and blueberries, top with almonds and serve chilled."
+      ]
+    }
+  }
+}

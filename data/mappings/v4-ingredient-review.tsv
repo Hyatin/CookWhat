@@ -1,0 +1,880 @@
+# Chinese catalog name | English catalog name | existing ID or +new ID | parent for new ID | corrected English
+食盐|Salt|salt
+大蒜|Garlic|garlic
+白糖|White sugar|sugar
+生姜|Ginger|ginger
+鸡蛋|Chicken egg|egg
+无盐黄油|Unsalted butter|+unsalted_butter|butter
+黑胡椒粉|ground black pepper|+ground_black_pepper|black_pepper
+食用油|neutral cooking oil|+neutral_cooking_oil|cooking_oil
+小葱|Spring onion|scallion
+中筋面粉|All-purpose wheat flour|all_purpose_flour
+帕尔马干酪|Parmigiano Reggiano|parmesan
+双孢蘑菇|Button mushroom|+button_mushroom|mushroom
+鸡高汤|Chicken stock|+chicken_stock|stock
+全脂牛奶|Whole milk|+whole_milk|milk
+芝麻油|Sesame oil|sesame_oil
+香油|toasted sesame oil|+toasted_sesame_oil|sesame_oil
+大葱|Chinese scallion|+chinese_welsh_onion|scallion
+白葡萄酒（烹饪）|White wine|+white_wine|wine
+北豆腐|Firm tofu|+firm_tofu|tofu
+甜椒|Bell pepper|bell_pepper
+韭葱|Leek|+culinary_leek
+韭黄|Leek|leek||Yellow garlic chives
+罐装番茄|Canned tomatoes|+canned_tomatoes|tomato
+去骨鸡腿肉|Boneless chicken thigh|+boneless_chicken_thigh|chicken_thigh
+蔬菜高汤|Vegetable stock|+vegetable_stock|stock
+日式酱油|Japanese soy sauce|+japanese_soy_sauce|soy_sauce
+生虾仁|Raw peeled shrimp|+raw_peeled_shrimp|shrimp
+面粉|Wheat flour|flour
+小麦面粉|wheat flour|flour
+烹饪奶油|Cooking cream|+cooking_cream|cream
+柠檬汁|Lemon juice|+lemon_juice
+干酵母|Dry yeast|+dry_yeast|yeast
+即发酵母|Instant yeast|+instant_yeast|dry_yeast
+大米|Rice|+uncooked_rice
+熟米饭|Cooked rice|rice
+干百里香|Dried thyme|ingredient-c94cb6a258dc18f5
+百里香|Thyme|+thyme
+味醂|Mirin|日式味淋
+孜然粉|Ground cumin|+ground_cumin|cumin
+卷心菜|White cabbage|+white_cabbage|cabbage
+鸡大腿肉|Chicken thigh|chicken_thigh
+鱼露|Fish sauce|+fish_sauce
+豌豆|Green pea|豌豆
+牛高汤|Beef stock|+beef_stock|stock
+青椒|Long green chili pepper|长条青椒
+辣椒粉|Ground chili|chili_powder
+陈醋|Chinese black vinegar|black_vinegar
+鲜香菇|fresh shiitake mushrooms|+fresh_shiitake|shiitake
+月桂叶|Bay leaf|bay_leaf
+日式出汁|Dashi stock|+dashi_stock|stock
+猪排骨|Pork ribs|pork_ribs
+意大利烩饭米|Risotto rice|+risotto_rice|uncooked_rice
+意大利长面|Spaghetti|spaghetti
+格鲁耶尔奶酪|Gruyère|ingredient-69820c3b15fb7e98
+中式小麦面条|Chinese wheat noodles|+chinese_wheat_noodles|noodles
+红酒醋|Red wine vinegar|+red_wine_vinegar|vinegar
+牛里脊|Beef tenderloin|牛里脊
+香菇|Shiitake|shiitake
+红葡萄酒（烹饪）|Red wine|+red_wine|wine
+四季豆|Green bean|green_bean
+印度姜黄粉|Ground turmeric|+ground_turmeric|turmeric
+肉桂粉|Ground cinnamon|+ground_cinnamon|cinnamon
+粗砂糖|Granulated sugar|+coarse_granulated_sugar|sugar
+迷迭香|Rosemary|+rosemary
+柠檬皮屑|Lemon zest|+lemon_zest
+白芝麻|White sesame seed|+white_sesame_seed|sesame
+荷兰豆|Snow peas|荷兰豆
+苹果|Apple|+apple
+肉豆蔻|Nutmeg|ingredient-6134ebf4a2c79458
+芥末|Mustard|+mustard_condiment
+椰子油|Coconut oil|+coconut_oil|cooking_oil
+玉米油|Corn oil|+corn_oil|cooking_oil
+黑芝麻|Black sesame|+black_sesame_seed|sesame
+鸡蛋清|Egg white|+egg_white
+鸡蛋黄|Egg yolk|+egg_yolk
+白砂糖|Granulated sugar|sugar
+熟白米饭|Cooked white rice|rice
+蚝油|Oyster sauce|oyster_sauce
+红糖|Brown sugar|+brown_sugar|sugar
+黑橄榄（去核）|Pitted black olives|+pitted_black_olives
+鳕鱼柳|Cod fillet|+cod_fillet|fish
+饺子皮|Dumpling wrappers|+dumpling_wrappers
+原味酸奶|Plain yogurt|+plain_yogurt|yogurt
+鸡腿|Chicken thighs|chicken_thigh
+鱼高汤|Fish stock|+fish_stock|stock
+杏仁粉|Ground almonds|+ground_almonds
+郫县豆瓣酱|Pixian chili bean paste|+pixian_doubanjiang|doubanjiang
+印度综合香料|Garam masala|garam_masala
+葛拉姆马萨拉|Garam masala|garam_masala
+红洋葱|Red onion|+red_onion|onion
+预制甜酥皮|Ready-rolled sweet shortcrust pastry|+sweet_shortcrust_pastry
+莳萝|Dill|+dill
+鸡全腿|Whole chicken leg|大鸡腿
+特级初榨橄榄油|Extra virgin olive oil|+extra_virgin_olive_oil|olive_oil
+小白菜|Bok choy|bok_choy
+姜蒜泥|Ginger garlic paste|+ginger_garlic_paste
+青柠汁|Lime juice|+lime_juice
+白胡椒粉|Ground white pepper|+ground_white_pepper|white_pepper
+新鲜罗勒|Fresh basil|+fresh_basil
+罗勒|Basil|+basil
+薄荷|Mint|+mint
+羊肩|Lamb shoulder|+lamb_shoulder|lamb
+苹果醋|Apple cider vinegar|+apple_cider_vinegar|vinegar
+香醋|Black vinegar|black_vinegar
+糖粉|Icing sugar|+icing_sugar|sugar
+韭菜|Chinese garlic chives|chives
+肉豆蔻粉|Ground nutmeg|+ground_nutmeg|ingredient-6134ebf4a2c79458
+白酒醋|White wine vinegar|+white_wine_vinegar|vinegar
+白葡萄酒醋|White wine vinegar|+white_wine_vinegar|vinegar
+罐装白豆|Canned white beans|+canned_white_beans
+鼠尾草|Sage|+sage
+咸派酥皮|Shortcrust pastry|+savory_shortcrust_pastry
+松子|Pine nut|+pine_nut
+牛肩肉|Beef chuck|+beef_chuck|beef
+蛋黄|Egg yolk|+egg_yolk
+蛋清|Egg white|+egg_white
+中式腊肉|Chinese cured pork belly|+chinese_cured_pork_belly
+巴斯马蒂米|Basmati rice|+basmati_rice|uncooked_rice
+油浸鳀鱼|Anchovies in oil|+oiled_anchovies
+干木耳|Dried wood ear|+dried_wood_ear
+普通面包|Bread|bread
+黄豆酱|Fermented soybean paste|+fermented_soybean_paste
+豆豉|Fermented black soybeans|fermented_black_bean
+带壳青口贝|Whole mussels|+whole_mussels
+三文鱼|Salmon|+salmon|fish
+切达奶酪|Cheddar|+cheddar|cheese
+佩科里诺奶酪|Pecorino Romano|+pecorino_romano|cheese
+牛肉高汤|Beef stock|+beef_stock|stock
+青辣椒|Green chili|+green_chili|chili
+荷兰芹|Leaf celery|+leaf_celery|celery
+番茄碎罐头|Canned chopped tomatoes|+canned_chopped_tomatoes|canned_tomatoes
+杏仁|Almond|+almond
+樱桃番茄|Cherry tomato|+cherry_tomato|tomato
+酸奶油|Sour cream|+sour_cream
+孜然|Cumin seed|孜然粒
+孜然籽|Cumin seeds|孜然粒
+熟火腿|Cooked ham|+cooked_ham|ham
+熟火腿片|Cooked sliced ham|+cooked_sliced_ham|cooked_ham
+意式茴香鲜香肠|Italian fennel sausage|+italian_fennel_sausage|sausage
+刺山柑|Capers|+capers
+意大利宽面|Tagliatelle|+tagliatelle|pasta
+鱿鱼|Squid|+squid
+现成披萨面团|Ready-made pizza dough|pizza_dough
+长粒米|Long-grain rice|+long_grain_rice|uncooked_rice
+梨|Pear|+pear
+橙子|Orange|+orange
+整鸡|Whole chicken|鸡
+上海青|Baby bok choy|+baby_bok_choy|bok_choy
+虾仁|Peeled shrimp|+peeled_shrimp|shrimp
+苹果酒（烹饪用）|Cider for cooking|+apple_cider
+豆芽|Mung bean sprouts|+mung_bean_sprouts|bean_sprout
+黑巧克力|Dark chocolate|+dark_chocolate|巧克力
+里科塔奶酪|Ricotta|+ricotta|cheese
+全麦面粉|Whole wheat flour|+whole_wheat_flour|flour
+青甜椒|Green bell pepper|+green_bell_pepper|bell_pepper
+红甜椒|Red bell pepper|+red_bell_pepper|bell_pepper
+白葡萄酒|White wine|+white_wine|wine
+姜黄粉|Turmeric|+ground_turmeric|turmeric
+芫荽籽粉|Ground coriander|+ground_coriander
+猪排|Pork chop|+pork_chop|pork
+菠萝|Pineapple|凤梨
+韩式辣酱|Gochujang|韩式辣酱
+腰果|Cashew|cashew
+羊腿|Leg of lamb|+lamb_leg|lamb
+南豆腐|Soft southern Chinese tofu|+soft_tofu|tofu
+燕麦片|Rolled oats|+rolled_oats|oat
+水饺皮|Round wheat dumpling wrappers|+round_dumpling_wrappers|dumpling_wrappers
+酸黄瓜|Pickled cucumber|+pickled_cucumber
+核桃仁|Walnut kernels|去壳核桃
+细香葱|Chives|+common_chives
+牛腱|Beef shank|牛腱子
+牛腩|Beef brisket|+beef_brisket|beef
+兔腿（养殖）|Farmed rabbit legs|+rabbit_leg|rabbit
+新鲜迷迭香|Fresh rosemary|+fresh_rosemary|rosemary
+甜红椒粉|Sweet paprika|甜椒粉
+鸡翅中|Chicken wing mid-joint|鸡翅中
+罐装鹰嘴豆|Canned chickpeas|+canned_chickpeas
+牛西冷|Sirloin steak|+beef_sirloin|beef
+冷冻青豌豆|Frozen green peas|+frozen_green_peas|豌豆
+鸡肉末|Minced chicken|+ground_chicken|chicken
+新鲜百里香|Fresh thyme|+fresh_thyme|thyme
+蛤蜊|Clam|+clam
+法棍|Baguette|+baguette|bread
+戈贡佐拉蓝纹奶酪|Gorgonzola|+gorgonzola|cheese
+鸭肉|Duck|duck
+意式粗意面|Bigoli|+bigoli|pasta
+干香菇|Dried shiitake|+dried_shiitake|shiitake
+羊肉末|Ground lamb|+ground_lamb|lamb
+芝麻酱（中式）|Chinese roasted sesame paste|+chinese_sesame_paste|tahini
+芝麻酱|Chinese sesame paste|+chinese_sesame_paste|tahini
+生菜|Leaf lettuce|lettuce
+芥末籽|Mustard seed|+mustard_seed
+扇贝柱|Scallop meat|+scallop
+鸭胸|Duck breast|+duck_breast|duck
+桂皮|Cassia bark|+cassia_bark|cinnamon
+法式普罗旺斯香草|Herbes de Provence|+herbes_de_provence
+鸡腿排|Boneless chicken thigh fillet|+boneless_chicken_thigh|chicken_thigh
+甜面酱|Sweet wheat paste|+sweet_wheat_paste
+酸白菜|Fermented napa cabbage|+fermented_napa_cabbage|pickled_cabbage
+葛缕子|Caraway seeds|+caraway_seeds
+红薯粉条|Sweet potato noodles|+sweet_potato_starch_noodles|noodles
+芦笋|Asparagus|+asparagus
+红扁豆|Red lentil|+red_lentil
+鸭腿|Duck leg|+duck_leg|duck
+意式小贝壳面|Conchiglie|+conchiglie|pasta
+猪小排|Pork spare ribs|+pork_spare_ribs|pork_ribs
+泡椒|Pickled chili peppers|pickled_chili
+红薯|Sweet potato|+sweet_potato
+番茄酱|Tomato ketchup|ketchup
+小牛肉高汤|Veal stock|+veal_stock|stock
+意大利方提娜奶酪|Fontina|+fontina|cheese
+法式面包屑|Fine breadcrumbs|+fine_breadcrumbs|bread_crumb
+韩式辣椒粉|Gochugaru|+gochugaru|chili_powder
+馄饨皮|Wonton wrappers|+wonton_wrappers
+印度奶酪|Paneer|+paneer|cheese
+笔管面|Penne|+penne|pasta
+玉米|Sweet corn|+sweetcorn|corn
+海苔片|Roasted nori sheets|+roasted_nori_sheets
+米布丁米|Short-grain pudding rice|+pudding_rice|uncooked_rice
+熟花生|Toasted peanuts|+toasted_peanuts|peanut
+罗望子酱|Tamarind paste|+tamarind_paste
+乡村面包|Country bread|+country_bread|bread
+青柠|Lime|+lime
+椰丝|Desiccated coconut|+desiccated_coconut
+荠菜|Shepherd's purse greens|+shepherds_purse
+番茄泥|Passata|+tomato_passata
+墨鱼|Cuttlefish|+cuttlefish
+杏仁片|Flaked almonds|+flaked_almonds|almond
+乌冬面（预煮）|Ready-cooked udon|+ready_cooked_udon
+日式面包糠|Panko|+panko|bread_crumb
+豆腐干|Pressed tofu|+pressed_tofu|tofu
+秋葵|Okra|+okra
+绿豆粉丝|Mung bean glass noodles|+mung_bean_glass_noodles|vermicelli
+粉质土豆|Floury potato|+floury_potato|potato
+印度咖喱粉|Curry powder|curry_powder
+干米粉|Dried rice vermicelli|+dried_rice_vermicelli|rice_noodle
+蓝莓|Blueberry|+blueberry
+菲达奶酪|Feta|+feta|cheese
+粗粒小麦粉|Semolina|+semolina
+咖喱叶|Curry leaves|+curry_leaves
+香蕉|Banana|+banana
+通心粉|Macaroni|+macaroni|pasta
+丝瓜|Loofah gourd|+loofah_gourd
+红豆|Adzuki bean|red_bean
+酥油|Ghee|+ghee
+商业蛋黄酱|Commercial mayonnaise|mayonnaise
+金枪鱼罐头|Canned tuna, drained|+canned_tuna
+熟白豆罐头|Canned cooked white beans, drained|+canned_white_beans
+橙皮屑|Orange zest|+orange_zest
+肉桂|Cinnamon stick|cinnamon
+米粉蒸肉粉|Seasoned rice flour for steaming meat|蒸肉粉
+吐司面包|Sliced sandwich bread|+sandwich_bread|bread
+熟栗子|Cooked chestnuts|+cooked_chestnuts|栗子
+韭黄|Yellow garlic chives|leek
+猪牛混合肉末|Mixed ground beef and pork|+mixed_ground_pork_beef
+虾皮|Tiny dried shrimp|+tiny_dried_shrimp|dried_shrimp
+比利时菊苣|Belgian endive|+belgian_endive
+花生酱|Peanut butter|+peanut_butter
+猪油|Lard|熟猪油
+鱿鱼圈|Squid rings|+squid_rings|squid
+水浸金枪鱼罐头|Canned tuna in water|水浸金枪鱼罐头
+芝麻菜|Arugula|+arugula
+草鱼|Grass carp|+grass_carp|fish
+玉米糊粉|Polenta meal|+polenta_meal
+意式猫耳朵面|Orecchiette|+orecchiette|pasta
+红辣椒|Red chili pepper|+red_chili|chili
+猪梅花肉|Pork collar|梅头猪肉
+红薯淀粉|Sweet potato starch|+sweet_potato_starch|starch
+意式土豆团子（现成）|Ready-made potato gnocchi|+ready_made_potato_gnocchi
+牛尾|Oxtail|+oxtail|beef
+短粒米|Short-grain rice|+short_grain_rice|uncooked_rice
+泡菜（韩式）|Kimchi|+kimchi
+海鲈鱼|European sea bass|+european_sea_bass|fish
+黄花鱼|Yellow croaker|+yellow_croaker|fish
+深色红糖|Dark brown sugar|+dark_brown_sugar|brown_sugar
+鲫鱼|Crucian carp|+crucian_carp|fish
+意式酸豆（醋渍）|Pickled capers|+pickled_capers|capers
+丁香|Clove|clove
+意大利香醋|Balsamic vinegar|+balsamic_vinegar|vinegar
+仔姜|Young ginger|+young_ginger|ginger
+新鲜鼠尾草|Fresh sage|+fresh_sage|sage
+雪菜|Preserved mustard greens|+preserved_xuecai
+赤味噌|Red miso|+red_miso|miso_paste
+黄芥末|Yellow mustard|+yellow_mustard|mustard_condiment
+吐司|Sliced bread|+sandwich_bread|bread
+腐竹|Dried tofu skin|+dried_tofu_skin
+黑麦粉|Rye flour|+rye_flour
+寿司米|Sushi rice|+sushi_rice|short_grain_rice
+鸡肝|Chicken liver|生鸡肝
+珍珠大麦|Pearled barley|+pearled_barley
+芥蓝|Chinese broccoli|+gai_lan
+根芹|Celeriac|+celeriac
+干荞麦面|Dried soba|+dried_soba|noodles
+荷兰豆|Snow pea|荷兰豆
+嫩竹笋|Young bamboo shoots|+young_bamboo_shoots|bamboo_shoot
+乳清奶酪|Ricotta|+ricotta|cheese
+宽河粉|Wide rice noodles|+wide_rice_noodles|rice_noodle
+羊腿肉|Lamb leg meat|+lamb_leg|lamb
+剁椒|Chopped pickled chili|剁椒
+魔芋|Commercial processed edible konjac block|+processed_konjac_block
+日式高汤|Dashi stock|+dashi_stock|stock
+玉米粒|Corn kernels|+corn_kernels|corn
+马郁兰|Marjoram|+marjoram
+熟烟熏火腿|Cooked smoked ham|+cooked_smoked_ham|cooked_ham
+粗海盐|Coarse sea salt|+coarse_sea_salt|salt
+去核黑橄榄|Pitted black olives|+pitted_black_olives
+熟红豆沙|Sweet cooked red bean paste|+sweet_red_bean_paste
+绿扁豆|Green lentil|+green_lentil
+米酒（烹调用）|Rice cooking wine|+rice_cooking_wine|cooking_wine
+茼蒿|Garland chrysanthemum greens|+garland_chrysanthemum_greens
+法式乡村面包|Country sourdough bread|+country_sourdough|country_bread
+豌豆苗|Pea shoots|+pea_shoots
+普伊扁豆|Puy lentils|+puy_lentils|green_lentil
+猪肝|Pork liver|+pork_liver
+猪蹄|Pig trotters|pig_trotter
+鱿鱼筒|Squid tubes|+squid_tubes|squid
+熟意大利火腿|Prosciutto cotto|+prosciutto_cotto|cooked_ham
+椰子水|Coconut water|+coconut_water
+瑞典芜菁|Rutabaga|+rutabaga
+海带|Kelp|+kelp
+沙丁鱼|Sardine|+sardine|fish
+西葫芦花|Zucchini blossoms|+zucchini_blossom
+豆沙馅（商用）|Ready-made red bean paste|+sweet_red_bean_paste
+剑鱼|Swordfish|+swordfish|fish
+鸡胗|Chicken gizzard|+chicken_gizzard
+黄豆|Soybean|黄豆
+宣威火腿|Xuanwei ham|+xuanwei_ham|ham
+黄豆芽|Soybean sprouts|+soybean_sprouts|bean_sprout
+意式粗玉米糊粉|Coarse polenta meal|+coarse_polenta_meal|polenta_meal
+干银耳|Dried snow fungus|+dried_snow_fungus|银耳
+米线|Rice vermicelli|rice_noodle
+意大利芜菁叶|Broccoli rabe|+broccoli_rabe
+泰国罗勒|Thai basil|+thai_basil|basil
+意式粗直管面|Rigatoni|+rigatoni|pasta
+青蒜苗|Green garlic|+green_garlic
+杏子果酱|Apricot jam|+apricot_jam|果酱
+羊排|Lamb chops|+lamb_chops|lamb
+宜宾芽菜|Yibin preserved mustard greens|+yibin_yacai
+小牛膝|Veal shank|+veal_shank|beef
+鲭鱼柳|Mackerel fillet|+mackerel_fillet|fish
+藜蒿|Water artemisia|+water_artemisia
+鱼饼（商用熟制）|Commercial cooked fish cakes|+cooked_fish_cakes
+咸蛋黄（熟）|Cooked salted egg yolk|+cooked_salted_egg_yolk
+荞麦粉|Buckwheat flour|+buckwheat_flour
+海鲈鱼柳|Sea bass fillets|+sea_bass_fillets|fish
+葡萄|Grape|+grape
+带鱼|Hairtail|+hairtail|fish
+金针菇|Enoki mushroom|enoki
+荷兰姜饼香料|Speculaas spice blend|+speculaas_spice
+干贝|Dried scallops|+dried_scallop
+去核西梅干|Pitted prunes|+pitted_prunes
+绿橄榄（去核）|Pitted green olives|+pitted_green_olives
+去核绿橄榄|Pitted green olives|+pitted_green_olives
+马蹄|Water chestnut|+water_chestnut
+草莓果酱|Strawberry jam|+strawberry_jam|果酱
+伍斯特酱|Worcestershire sauce|+worcestershire_sauce
+裙带菜|Wakame|+wakame
+千层面片|Lasagna sheets|+lasagna_sheets|pasta
+金枪鱼|Tuna|+tuna|fish
+绍兴酒|Shaoxing wine|+shaoxing_wine|黄酒
+蚕豆|Broad bean|+broad_bean
+加拉姆马萨拉|Garam masala|garam_masala
+豪达奶酪|Gouda|gouda
+西班牙短粒米|Spanish short-grain rice|+spanish_short_grain_rice|short_grain_rice
+番茄酱汁|Tomato pasta sauce|+tomato_pasta_sauce
+鲜意面片|Fresh pasta sheets|+fresh_pasta_sheets|pasta
+黄酒|Rice wine|黄酒
+贻贝肉|Mussel meat|+mussel_meat
+酸菜|Sauerkraut|+sauerkraut
+去骨羊肩肉|Boneless lamb shoulder|+boneless_lamb_shoulder|lamb_shoulder
+熟章鱼|Cooked octopus|+cooked_octopus
+细粗麦粉|Fine semolina|+fine_semolina|semolina
+绿豆蔻|Green cardamom pods|+green_cardamom_pods|cardamom
+小土豆|Small potatoes|+small_potatoes|potato
+细意面|Small soup pasta|+small_soup_pasta|pasta
+嫩豆腐|Soft tofu|+soft_tofu|tofu
+甜炼乳|Sweetened condensed milk|炼乳
+金糖浆|Golden syrup|+golden_syrup
+汉堡面包|Burger buns|+burger_buns|bread
+黑松露|Fresh edible black truffle|+fresh_black_truffle
+咖喱块|Commercial Japanese curry roux|potato_curry_roux
+预制酥皮|Ready-made puff pastry|+ready_made_puff_pastry
+椰蓉|Desiccated coconut|+desiccated_coconut
+干莲子|Dried lotus seed|+dried_lotus_seed|lotus_seed
+糟辣椒|Commercial fermented chili relish|+fermented_chili_relish
+大虾|Large prawns|+large_prawns|shrimp
+芽菜|Sichuan preserved mustard shoots|+sichuan_yacai
+鲤鱼|Carp|+common_carp|fish
+鲈鱼|Sea bass|+sea_bass|fish
+广式腊肠|Chinese sausage|+cantonese_lap_cheong|sausage
+淡炼乳|Evaporated milk|+evaporated_milk
+竹笋|Bamboo shoots|bamboo_shoot
+黑芝麻|Black sesame seed|+black_sesame_seed|sesame
+鳙鱼鱼头|Bighead carp head|+bighead_carp_head|fish
+酸豆角|Pickled long beans|+pickled_yardlong_beans
+萝卜干|Dried preserved radish|+preserved_dried_radish
+牡蛎|Oyster|oyster
+百叶豆腐皮|Pressed tofu sheets|+pressed_tofu_sheets|tofu_sheet
+腌渍大芥菜|Pickled mustard cabbage|+pickled_mustard_cabbage
+贵州红酸汤|Guizhou red sour soup base|+guizhou_red_sour_soup_base|stock
+尖椒|Long green chili pepper|长条青椒
+油麦菜|Chinese lettuce|+youmai_lettuce|lettuce
+苋菜|Amaranth greens|+amaranth_greens
+红薯叶|Sweet potato leaves|+sweet_potato_leaves
+鹅肉|Goose|+goose
+鲳鱼|Pomfret|+pomfret|fish
+鲭鱼|Mackerel|+mackerel|fish
+意大利猪颊肉|Guanciale|guanciale
+普罗沃洛内奶酪|Provolone|+provolone|cheese
+草莓|Strawberry|strawberry
+山羊奶酪|Goat cheese|+goat_cheese|cheese
+龙蒿|Tarragon|+tarragon
+梅干菜|Dried preserved mustard greens|梅菜
+盐鳕鱼（干）|Dried salted cod|+dried_salted_cod
+武昌鱼|Bluntnose black bream|+wuchang_bream|fish
+榨菜|Preserved mustard stem|+zhacai
+紫薯|Purple sweet potato|+purple_sweet_potato|sweet_potato
+绿豆|Mung bean|mung_bean
+熟猪耳|Cooked pork ear|+cooked_pork_ear
+熟鸡胸肉|Cooked chicken breast|+cooked_chicken_breast
+东北大酱|Northeastern soybean paste|+northeastern_soybean_paste|fermented_soybean_paste
+镇江香醋|Chinkiang vinegar|+chinkiang_vinegar|black_vinegar
+柱侯酱|Chu hou paste|+chu_hou_paste
+卷叶菊苣|Frisée|+frisee
+罗克福奶酪|Roquefort|+roquefort|cheese
+意式布拉塔奶酪|Burrata|+burrata|cheese
+帕尔马火腿|Prosciutto di Parma|+prosciutto_di_parma|ham
+绿胡椒粒（盐水）|Green peppercorns in brine|+brined_green_peppercorns
+虹鳟鱼|Rainbow trout|+rainbow_trout|fish
+牛颊肉|Beef cheek|+beef_cheek|beef
+榛子粉|Ground hazelnuts|+ground_hazelnuts
+锡兰肉桂|Ceylon cinnamon|+ceylon_cinnamon|cinnamon
+咖啡|Coffee|+coffee
+干海带|Dried kelp|+dried_kelp|kelp
+牛小排|Beef short ribs|+beef_short_ribs|beef
+南姜|Galangal|+galangal
+柠檬草|Lemongrass|+lemongrass
+马蜂橙叶|Makrut lime leaves|+makrut_lime_leaves
+咖喱膏（红）|Red curry paste|+red_curry_paste
+墨鱼汁|Cuttlefish ink|+cuttlefish_ink
+意式扭面|Trofie|+trofie|pasta
+咸蛋黄|Salted egg yolk|+salted_egg_yolk
+意大利生火腿|Prosciutto crudo|+prosciutto_crudo|ham
+马萨拉烹调酒|Marsala cooking wine|+marsala_wine|wine
+意式卷面筒|Cannelloni|+cannelloni|pasta
+罐装金枪鱼|Canned tuna|+canned_tuna
+橙汁|Orange juice|+orange_juice
+大蒜粉|Garlic powder|+garlic_powder
+酥皮|Puff pastry|+puff_pastry
+培根丁|Diced bacon|+diced_bacon|bacon
+牛油果|Avocado|+avocado
+木薯淀粉|Tapioca starch|+tapioca_starch|starch
+意式细蛋面|Tajarin|+tajarin|pasta
+花蛤|Manila clam|+manila_clam|clam
+猪腰|Pork kidney|+pork_kidney
+罐装红腰豆|Canned kidney beans|+canned_kidney_beans
+罗勒青酱|Basil pesto|+basil_pesto
+鳎鱼柳|Sole fillet|+sole_fillet|fish
+油豆腐|Fried tofu puffs|+fried_tofu_puffs|tofu
+高达奶酪|Gouda cheese|gouda
+安康鱼|Monkfish|+monkfish|fish
+鳕鱼|Cod|+cod|fish
+绿豆蔻荚|Green cardamom pods|+green_cardamom_pods|cardamom
+鲍鱼|Abalone|+abalone
+椰浆|Coconut cream|+coconut_cream
+酸笋|Sour bamboo shoots|sour_bamboo
+金华火腿|Jinhua ham|+jinhua_ham|ham
+酪乳|Buttermilk|+buttermilk
+棕榈糖|Palm sugar|+palm_sugar|sugar
+小米面|Millet flour|+millet_flour
+羊排骨|Lamb ribs|+lamb_ribs|lamb
+茶树菇|Agrocybe mushroom|+agrocybe_mushroom|mushroom
+雪利酒醋|Sherry vinegar|+sherry_vinegar|vinegar
+雪莉醋|Sherry vinegar|+sherry_vinegar|vinegar
+蛤蜊肉|Clam meat|+clam_meat
+河粉|Flat rice noodles|+flat_rice_noodles|rice_noodle
+红甘蓝|Red cabbage|+red_cabbage|cabbage
+熟蟹肉|Cooked crab meat|+cooked_crab_meat
+熟牛肚|Cooked beef tripe|+cooked_beef_tripe
+水田芥|Watercress|+watercress
+中式水磨年糕|Chinese sliced rice cakes|+chinese_sliced_rice_cakes|年糕
+小牛肝|Veal liver|+veal_liver
+黑橄榄|Black olives|+black_olives
+辣椒酱|Chili sauce|+chili_sauce
+泡萝卜|Pickled daikon|+pickled_daikon
+茴香籽|Fennel seeds|+fennel_seeds
+凝乳奶酪|Quark|+quark
+蘑菇|Mushrooms|mushroom
+木耳|Rehydrated black fungus|+rehydrated_wood_ear
+腌柠檬|Preserved lemon|+preserved_lemon
+苹果果泥|Apple puree|+apple_puree
+酸豆|Capers|+capers
+去核樱桃|Pitted cherries|+pitted_cherries
+芥末粉|Mustard powder|+mustard_powder
+羊肩肉|Lamb shoulder|+lamb_shoulder|lamb
+熟豌豆|Cooked peas|+cooked_peas
+即食熟香肠|Ready-to-eat cooked sausage|+cooked_sausage|sausage
+苹果汁|Apple juice|+apple_juice
+鳀鱼|Anchovy fillets|+anchovy_fillets|fish
+薄馄饨皮|Thin wonton wrappers|+thin_wonton_wrappers|wonton_wrappers
+老豆腐|Firm tofu|+firm_tofu|tofu
+熟花生碎|Roasted crushed peanuts|+crushed_roasted_peanuts|toasted_peanuts
+安杜伊香肠|Andouille sausage|+andouille|sausage
+冷冻豌豆|Frozen peas|+frozen_green_peas|豌豆
+熟鸡蛋|Hard-boiled eggs|+hard_boiled_egg
+蛤蜊汁|Clam juice|+clam_juice
+莓果果酱|Berry jam|+berry_jam|果酱
+细面条|Vermicelli pasta|+vermicelli_pasta|pasta
+香菜根|Coriander roots|+coriander_roots
+山核桃|Pecans|+pecans
+烧卖皮|Thin shumai wrappers|+shumai_wrappers
+香茅|Lemongrass|+lemongrass
+预制咸酥皮|Ready-rolled plain shortcrust pastry|+savory_shortcrust_pastry
+玉米面|Cornmeal|+cornmeal
+黄豌豆瓣|Split yellow peas|+split_yellow_peas
+烤紫菜|Toasted nori|+roasted_nori_sheets
+干裙带菜|Dried wakame|+dried_wakame|wakame
+干型起泡白葡萄酒（烹饪）|Dry sparkling white wine for cooking|+dry_sparkling_white_wine|white_wine
+鲣鱼片|Dried bonito flakes|+bonito_flakes
+卡菲尔青柠叶|Makrut lime leaves|+makrut_lime_leaves
+干绿扁豆|Dried green lentils|+green_lentil
+印度酥油|Ghee|+ghee
+珍珠糖|Pearl sugar|+pearl_sugar|sugar
+西米|Sago pearls|+sago_pearls
+绿茶|Green tea|+green_tea
+无糖豆浆|Unsweetened ready-to-drink soy milk|+unsweetened_soy_milk
+吉利丁粉|Powdered gelatin|+powdered_gelatin|吉利丁
+粉状吉利丁|Gelatin powder|+powdered_gelatin|吉利丁
+印尼甜酱油|Indonesian sweet soy sauce (kecap manis)|+kecap_manis|soy_sauce
+卷曲羽衣甘蓝|Curly kale|+curly_kale|ingredient-04c88dcbf8d3528f
+熟黑豆|Cooked black beans|+cooked_black_beans
+扇贝|Scallop|+scallop
+意式鲜香肠|Fresh Italian sausage|意式猪肉香肠
+鲜牛肝菌|Fresh porcini mushrooms|+fresh_porcini|mushroom
+油面筋|Fried wheat gluten puffs|+fried_wheat_gluten_puffs|面筋
+干雪利烹调酒|Dry sherry|+dry_sherry|wine
+西班牙辣香肠（需烹饪）|Cooking chorizo|+cooking_chorizo|sausage
+大菱鲆|Turbot|+turbot|fish
+韩式大酱|Doenjang|+doenjang|fermented_soybean_paste
+干百合|Dried edible lily bulb|+dried_edible_lily_bulb
+鱼丸|Fish balls|+fish_balls
+意式00面粉|Italian tipo 00 flour|+tipo_00_flour|flour
+栗子|Chestnut|栗子
+多香果|Allspice|+allspice
+德式鲜香肠|Bratwurst|+bratwurst|sausage
+平叶欧芹|Flat-leaf parsley|+flat_leaf_parsley|parsley
+博福尔奶酪|Beaufort|+beaufort|cheese
+芥菜|Mustard greens|+mustard_greens
+黑芥末籽|Black mustard seeds|+black_mustard_seeds|mustard_seed
+鳀鱼油浸罐头|Oil-packed anchovy fillets|+oiled_anchovies
+肉松|Pork floss|+pork_floss
+西梅干|Prunes|+prunes
+海米|Dried peeled shrimp|dried_shrimp
+橙皮果酱|Orange marmalade|+orange_marmalade
+鲷鱼|Sea bream|+sea_bream|fish
+鲷鱼柳|Sea bream fillet|+sea_bream_fillet|sea_bream
+酸模|Sorrel|+sorrel
+红菊苣|Radicchio|+radicchio
+黄扁豆|Yellow lentils|+yellow_lentils
+黄油豆罐头|Canned butter beans|+canned_butter_beans
+小牛里脊|Veal tenderloin|+veal_tenderloin|beef
+咖喱膏（绿）|Green curry paste|+green_curry_paste
+李子|Plum|+plum
+青木瓜|Green papaya|+green_papaya
+腐乳（白）|White fermented bean curd|+white_fermented_tofu|fermented_tofu
+法式布里欧修面包|Brioche bread|+brioche|bread
+新鲜牛至|Fresh oregano|+fresh_oregano
+雷布洛申奶酪|Reblochon|+reblochon|cheese
+低水分马苏里拉|Low-moisture mozzarella|+low_moisture_mozzarella|mozzarella
+乌冬面|Udon noodles|+udon|noodles
+皮塔饼|Pita bread|+pita_bread|bread
+陈皮|Dried tangerine peel|dried_tangerine
+糟卤|Fermented rice marinade|+fermented_rice_marinade
+年糕|Rice cakes|年糕
+牛至|Oregano|+oregano
+科泰基诺香肠|Cotechino|+cotechino|sausage
+意式荞麦面|Pizzoccheri|+pizzoccheri|pasta
+中式腊鸭|Chinese cured duck|+chinese_cured_duck
+芝麻馅（商用）|Ready-made black sesame filling|+black_sesame_filling
+覆盆子果酱|Raspberry jam|+raspberry_jam|果酱
+啤酒（烹饪）|Beer|啤酒
+酸菜（欧洲）|Sauerkraut|+sauerkraut
+青海苔粉|Aonori flakes|+aonori_flakes
+西班牙辣香肠|Chorizo|+chorizo|sausage
+新鲜藤椒|Fresh green Sichuan pepper|+fresh_green_sichuan_pepper
+绿裂豌豆|Green split pea|+split_green_peas
+烟熏黑线鳕|Smoked haddock|+smoked_haddock
+泰式绿咖喱酱|Thai green curry paste|+thai_green_curry_paste|green_curry_paste
+开心果|Pistachio|+pistachio
+罐装朝鲜蓟心|Canned artichoke hearts|+canned_artichoke_hearts
+新鲜百合|Fresh edible lily bulb|+fresh_edible_lily_bulb
+昆布高汤|Kombu dashi|+kombu_dashi|dashi_stock
+意式细空心面|Bucatini|+bucatini|pasta
+硬粒小麦粉|Durum wheat flour|+durum_wheat_flour|flour
+罐装棕豆|Canned brown beans|+canned_brown_beans
+猪棒骨|Pork marrow bone|+pork_marrow_bone
+荷兰烟熏香肠|Rookworst|+rookworst|sausage
+意式硬粒小麦细粉|Semola rimacinata|+semola_rimacinata|semolina
+牛肋条|Beef short rib meat|+boneless_beef_short_rib|beef
+羊肚菌|Morel|+morel|mushroom
+百叶结|Knotted tofu sheets|+knotted_tofu_sheets|tofu_sheet
+火鸡腿|Turkey leg|+turkey_leg
+豆腐丝|Shredded pressed tofu|+shredded_pressed_tofu|pressed_tofu
+火鸡胸排|Turkey breast cutlets|+turkey_breast_cutlets|ingredient-ea96c272031c8527
+泰式红咖喱酱|Thai red curry paste|+thai_red_curry_paste|red_curry_paste
+石榴|Pomegranate|+pomegranate
+碱水面|Alkaline wheat noodles|+alkaline_wheat_noodles|noodles
+螺旋面|Fusilli|+fusilli|pasta
+哈尔滨红肠|Harbin smoked sausage|+harbin_smoked_sausage|sausage
+核桃油|Walnut oil|+walnut_oil
+香草荚|Vanilla pod|+vanilla_pod
+牛肋眼|Ribeye steak|+beef_ribeye|beef
+抱子甘蓝|Brussels sprouts|+brussels_sprouts
+竹荪|Bamboo fungus|+bamboo_fungus|mushroom
+草菇|Straw mushroom|+straw_mushroom|mushroom
+法式牛肉浓缩汁|Demi-glace|+demi_glace
+欧洲鳎鱼|Dover sole|+dover_sole|fish
+鸡心|Chicken heart|+chicken_heart
+塔莱焦奶酪|Taleggio|+taleggio|cheese
+虱目鱼|Milkfish|+milkfish|fish
+韩式长条年糕|Garaetteok|+garaetteok
+布格麦|Bulgur|+bulgur
+牛后腿肉|Beef round|+beef_round|beef
+金头鲷|Gilthead sea bream|+gilthead_sea_bream|sea_bream
+新鲜山羊奶酪|Fresh goat cheese|+fresh_goat_cheese|goat_cheese
+千页豆腐|Layered tofu product|+layered_tofu_product
+墨西哥面粉饼|Flour tortillas|+flour_tortillas
+椰子|Coconut|+coconut
+卡真香料|Cajun seasoning|+cajun_seasoning
+西班牙塞拉诺火腿|Serrano ham|+serrano_ham|ham
+泰式马萨曼咖喱酱|Massaman curry paste|+massaman_curry_paste
+白味噌|White miso|+white_miso|miso_paste
+小黄鱼|Small yellow croaker|+small_yellow_croaker|fish
+干牛肝菌|Dried porcini|+dried_porcini
+竹荚鱼|Horse mackerel|+horse_mackerel|fish
+日式年糕|Kirimochi|+kirimochi
+冷冻玉米粒|Frozen sweet corn kernels|+frozen_sweetcorn_kernels|sweetcorn
+茭白|Water bamboo|茭白
+菊苣|Endive|+endive
+榛子|Hazelnut|+hazelnut
+荔浦芋头|Lipu taro|+lipu_taro|taro
+白芦笋|White asparagus|+white_asparagus|asparagus
+冻豆腐|Frozen tofu|+frozen_tofu
+耐烤巧克力豆|Chocolate chips|+chocolate_chips|巧克力
+黄裂豌豆|Yellow split pea|+split_yellow_peas
+茴香叶|Fennel fronds|+fennel_fronds
+梭子蟹|Swimming crab|+swimming_crab|crab
+意式环形面|Anelletti|+anelletti|pasta
+法式黑血肠|Boudin noir|+boudin_noir|血肠
+豇豆|Yardlong bean|+yardlong_bean
+意式鲜小饺子|Fresh tortellini|+fresh_tortellini
+牛排番茄|Beefsteak tomato|+beefsteak_tomato|tomato
+猪肉眼|Pork loin steak|+pork_loin_steak|pork_loin
+熟猪肚|Cooked pork tripe|+cooked_pork_tripe
+木薯珍珠粉圆|Tapioca pearls|+tapioca_pearls
+鹌鹑蛋|Quail egg|+quail_egg
+泰式黄咖喱酱|Yellow curry paste|+thai_yellow_curry_paste
+淡色啤酒（烹饪用）|Pale beer for cooking|+pale_beer|啤酒
+意大利萨拉米|Salami|+salami|sausage
+粗麦粉|Couscous|+couscous||Couscous
+斯佩耳特小麦粒|Spelt berries|+spelt_berries
+荞麦|Buckwheat|+buckwheat
+千张|Tofu sheets|+pressed_tofu_sheets|tofu_sheet
+法式全粒芥末|Wholegrain mustard|+wholegrain_mustard|mustard_condiment
+米粉（粉状）|Rice flour|粘米粉
+鲽鱼|Plaice|+plaice|fish
+笋干|Dried bamboo shoots|+dried_bamboo_shoots
+去壳虾仁|Peeled shrimp|+peeled_shrimp|shrimp
+印度黑绿豆|Black gram|+black_gram
+葵花籽油|Sunflower oil|+sunflower_oil|cooking_oil
+松子仁|Pine nut kernels|+pine_nut
+北海小虾（熟）|Cooked North Sea brown shrimp|+cooked_north_sea_shrimp
+意式粒粒面|Fregola|+fregola|pasta
+罐装扁豆|Canned lentils|+canned_lentils
+日式素面|Somen noodles|+somen|noodles
+希腊酸奶|Greek yogurt|+greek_yogurt|yogurt
+金黄糖浆|Golden syrup|+golden_syrup
+韩式片状年糕|Sliced Korean rice cakes|+sliced_korean_rice_cakes
+烤麸|Steamed wheat gluten|+steamed_wheat_gluten|面筋
+浸泡脱盐鳕鱼|Desalted soaked cod|+desalted_cod
+盐渍乳清奶酪|Ricotta salata|+ricotta_salata|cheese
+内酯豆腐|Silken tofu|silken_tofu
+香椿芽|Chinese toon shoots|+chinese_toon_shoots
+牛奶鲜奶酪|Fromage blanc|+fromage_blanc|cheese
+猪颊肉|Pork cheek|+pork_cheek
+马罗伊奶酪|Maroilles|+maroilles|cheese
+鲅鱼|Spanish mackerel|+spanish_mackerel|mackerel
+中式碱水面|Chinese alkaline noodles|+alkaline_wheat_noodles|noodles
+皱叶甘蓝|Savoy cabbage|+savoy_cabbage|cabbage
+无糖杏仁奶|Unsweetened almond drink|+unsweetened_almond_drink
+意式贝壳面|Conchiglie|+conchiglie|pasta
+法式阿里戈奶酪|Tome fraîche cheese|+tome_fraiche|cheese
+印度去皮绿豆|Split mung beans|+split_mung_beans|mung_bean
+油渍烤甜椒|Jarred roasted peppers|+jarred_roasted_peppers
+莲蓉馅（商用）|Ready-made lotus seed paste|+lotus_seed_paste
+意大利水牛马苏里拉|Buffalo mozzarella|+buffalo_mozzarella|mozzarella
+蓝纹奶酪|Blue cheese|+blue_cheese|cheese
+鱼丸（商用熟制）|Commercial cooked fish balls|+cooked_fish_balls
+意式鲜饺子|Fresh ravioli|+fresh_ravioli
+荷兰早餐姜饼|Ontbijtkoek|+ontbijtkoek
+玉米糖浆|Corn syrup|+corn_syrup
+虫草花|Cultivated Cordyceps militaris|+cultivated_cordyceps
+大黄|Rhubarb|+rhubarb
+甜菜根|Beetroot|+beetroot
+莜麦面|Naked oat flour|+naked_oat_flour
+鸭油|Duck fat|+duck_fat
+咸鸭蛋|Salted duck egg|+salted_duck_egg
+鸭油封腿|Prepared duck confit|+duck_confit
+素鸡豆制品|Pressed tofu roll|+pressed_tofu_roll|pressed_tofu
+熟牛蹄筋|Cooked beef tendon|+cooked_beef_tendon
+意式辣香肠|Nduja|+nduja|sausage
+杏干|Dried apricots|+dried_apricots
+法式白香肠|Boudin blanc|+boudin_blanc|sausage
+苏打水|Sparkling water|soda_water
+鲶鱼|Catfish|+catfish|fish
+龙眼干|Dried longan|+dried_longan
+托斯卡纳黑羽衣甘蓝|Cavolo nero|+cavolo_nero|ingredient-04c88dcbf8d3528f
+孔泰奶酪|Comté|+comte|cheese
+鹌鹑|Quail|+quail
+熟土豆泥|Cooked mashed potato|+cooked_mashed_potato
+焦糖酱|Vietnamese caramel sauce|+vietnamese_caramel_sauce
+海肠|Sea intestine worm, cleaned food-grade|+cleaned_food_grade_sea_intestine
+辣椒碎|Chili flakes|chili_flake
+大番茄|Large tomatoes|+large_tomato|tomato
+日式炒面面条|Yakisoba noodles|+yakisoba_noodles|noodles
+消化饼干|Digestive biscuits|+digestive_biscuits|饼干
+鳝鱼|Eel, cleaned boneless|+cleaned_boneless_eel|eel
+干香薄荷|Dried summer savory|+dried_summer_savory
+桂花酱|Sweet osmanthus preserve|+sweet_osmanthus_preserve
+熟黄豆|Fully cooked soybeans|+cooked_soybeans
+豆腐皮|Tofu skin|tofu_sheet
+牛肉丸|Beef meatballs, commercially prepared|+commercial_beef_meatballs
+带骨羊肩肉|Bone-in lamb shoulder|+bone_in_lamb_shoulder|lamb_shoulder
+即食海蜇丝|Commercial ready-to-eat jellyfish strips|+ready_to_eat_jellyfish
+黄甜椒|Yellow bell pepper|+yellow_bell_pepper|bell_pepper
+盐水绿胡椒|Green peppercorns in brine|+brined_green_peppercorns
+红油辣椒|Chili oil|chili_oil
+带骨羊肋肉|Bone-in lamb ribs|+bone_in_lamb_ribs|lamb_ribs
+淡奶|Evaporated milk|+evaporated_milk
+猪肉片|Thin sliced pork|猪肉片
+脱盐鳕鱼|Desalted salt cod|+desalted_cod
+白豆腐干|Firm pressed tofu|+pressed_tofu|tofu
+猪骨高汤|Pork bone stock|+pork_bone_stock|stock
+生花生仁|Raw peanuts|生花生
+辣椒|Hot chili|chili
+多香果粉|Ground allspice|+ground_allspice|allspice
+无籽红葡萄|Seedless red grapes|+seedless_red_grapes|grape
+石榴籽|Pomegranate arils|+pomegranate_arils
+短丁面|Short diced wheat noodles|+diced_wheat_noodles|noodles
+半盐黄油|Salted butter|+salted_butter|butter
+冷冻黄麻叶|Frozen chopped molokhia leaves|+frozen_molokhia
+饵块|Yunnan rice cake slices|+yunnan_erkuai
+面片|Wheat noodle squares|+wheat_noodle_squares|noodles
+羊肋排|Lamb ribs|+lamb_ribs|lamb
+杏子|Apricots|+apricot
+佩科里诺羊奶酪|Pecorino|+pecorino|cheese
+南瓜泥|Pumpkin puree|+pumpkin_puree
+熟鹰嘴豆罐头|Canned cooked chickpeas, drained|+canned_chickpeas
+石榴糖浆|Pomegranate molasses|+pomegranate_molasses
+面条|Wheat noodles|+chinese_wheat_noodles|noodles
+细玉米粉|Fine cornmeal|+fine_cornmeal|cornmeal
+干苔菜|Dried edible seaweed|+dried_edible_seaweed
+鸡蛋面|Egg noodles|+egg_noodles|noodles
+瑞典腌凤尾鱼|Swedish ansjovis sprats|+swedish_ansjovis
+短意面|Short pasta|+short_pasta|pasta
+酸姜|Pickled ginger|+pickled_ginger
+熟小虾|Cooked peeled shrimp|+cooked_peeled_shrimp
+港式鲜蛋面|Hong Kong fresh egg noodles|+hong_kong_fresh_egg_noodles|egg_noodles
+红葡萄酒|Red wine|+red_wine|wine
+番茄辣椒酱|Tomato chili chutney|+tomato_chili_chutney
+柑橘皮屑|Citrus zest|+citrus_zest
+新鲜面包屑|Fresh breadcrumbs|+fresh_breadcrumbs|bread_crumb
+葡式香肠|Portuguese chouriço|+chourico|sausage
+熟叉烧|Cooked char siu pork|+cooked_char_siu
+花椒粉|Ground Sichuan pepper|+ground_sichuan_pepper|sichuan_peppercorn
+青菜|Leafy greens|+leafy_greens|vegetable
+黑巧克力碎|Dark chocolate chips|+dark_chocolate_chips|dark_chocolate
+肉桂棒|Cinnamon stick|cinnamon
+瓜斯卡草|Dried guascas|+dried_guascas
+去皮绿豆瓣|Split mung dal|+split_mung_beans|mung_bean
+柠檬皮|Lemon peel|+lemon_peel
+日式炒面酱|Yakisoba sauce|+yakisoba_sauce
+姜粉|Ground ginger|+ground_ginger
+绿豆煎饼|Mung bean crepes|+mung_bean_crepes
+波兰香肠|Polish kielbasa|+kielbasa|sausage
+猪肋排|Pork ribs|pork_ribs
+食用墨鱼汁|Food-grade cuttlefish ink|+cuttlefish_ink
+厚水饺皮|Thick dumpling wrappers|+thick_dumpling_wrappers|dumpling_wrappers
+小牛肉卷|Veal rolls, raw unstuffed|+raw_unstuffed_veal_rolls
+猪瘦肉|Lean pork|+lean_pork|pork
+猪肉高汤|Pork stock|+pork_stock|stock
+凝脂奶油|Clotted cream|+clotted_cream|cream
+熟杏仁|Roasted almonds|+roasted_almonds|almond
+东北酸菜|Fermented Chinese cabbage|+fermented_napa_cabbage|pickled_cabbage
+陈面包|Day-old bread|+day_old_bread|bread
+椰肉|Coconut flesh|+coconut_flesh
+西班牙香肠|Spanish chorizo|+chorizo|sausage
+带壳大虾|Large shell-on shrimp|+large_shell_on_shrimp|shrimp
+菲洛酥皮|Filo pastry|+filo_pastry
+酸黄瓜汁|Pickle brine|+cucumber_pickle_brine
+芥兰|Chinese broccoli|+gai_lan
+酸辣椒|Pickled chili|pickled_chili
+意式管状面|Cannelloni tubes|+cannelloni|pasta
+青芒果|Green mango|+green_mango
+熟红腰豆罐头|Canned cooked kidney beans, drained|+canned_kidney_beans
+山核桃仁|Pecans|+pecans
+拉条子面|Hand-pulled wheat noodles|+hand_pulled_wheat_noodles|noodles
+白面包|White bread|+white_bread|bread
+无糖花生酱|Unsweetened peanut butter|+unsweetened_peanut_butter|peanut_butter
+陈白面包|Day-old white bread|+day_old_white_bread|day_old_bread
+汝拉黄酒|Jura vin jaune|+jura_vin_jaune|wine
+罐头菠萝片|Canned pineapple rings|+canned_pineapple_rings
+干虾米|Dried shrimp|dried_shrimp
+带骨羊排|Lamb chops|+lamb_chops|lamb
+威士忌|Whisky|+whisky
+去壳板栗|Peeled chestnuts|+peeled_chestnuts|栗子
+牦牛肉末|Ground yak meat|+ground_yak
+米豆腐|Rice tofu, commercially cooked|+commercial_rice_tofu
+熟软柿子|Ripe soft persimmon|+ripe_soft_persimmon
+石斑鱼|Grouper|+grouper|fish
+干虾籽|Dried shrimp roe|+dried_shrimp_roe
+洋蓟|Artichoke|+artichoke
+酸萝卜|Commercial pickled radish|+pickled_radish
+熟绿扁豆|Cooked green lentils|+cooked_green_lentils
+墨西哥薄饼|Wheat tortillas|+flour_tortillas
+朗姆酒（烹饪）|Rum (culinary use)|rum
+韩式年糕|Korean rice cakes|+korean_rice_cakes
+苏马克|Sumac|+sumac
+青蒜|Green garlic shoots|+green_garlic
+鲅鱼柳|Spanish mackerel fillet|+spanish_mackerel_fillet|spanish_mackerel
+熟黄豆粉|Toasted soybean flour|+toasted_soybean_flour
+日式咖喱块|Japanese curry roux|potato_curry_roux
+蒸熟南瓜泥|Steamed pumpkin puree|+steamed_pumpkin_puree|pumpkin_puree
+熟南瓜泥|Cooked pumpkin puree|+cooked_pumpkin_puree|pumpkin_puree
+熟面条|Cooked wheat noodles|+cooked_wheat_noodles
+梅干|Japanese pickled ume plum (umeboshi)|+umeboshi
+荷叶|Food-grade dried lotus wrapping leaf|+food_grade_dried_lotus_leaf
+硬梨|Firm cooking pears|+firm_cooking_pear|pear
+熟芋头|Cooked taro|+cooked_taro
+农家鲜奶酪|Farmer cheese|+farmer_cheese|cheese
+栗子粉|Chestnut flour|+chestnut_flour
+韩式玻璃粉|Korean sweet potato glass noodles|+korean_sweet_potato_glass_noodles|sweet_potato_starch_noodles
+龙井茶|Longjing green tea|+longjing_tea|green_tea
+芝士片|Sliced cheese|+sliced_cheese|cheese
+外婆菜|Commercial preserved vegetable mix (waipo cai)|+commercial_waipo_cai
+熟猪肉香肠|Cooked pork sausage|+cooked_pork_sausage|cooked_sausage
+整鸭|Whole duck|鸭子
+苹果酒|Dry cider|+dry_apple_cider|apple_cider
+玛丽饼干|Plain Marie biscuits|+marie_biscuits|饼干
+日式梅干|Umeboshi pickled plum|+umeboshi
+帕能咖喱酱|Panang curry paste|+panang_curry_paste
+小萝卜|Small radishes|+small_radish
+熟腊肠|Cooked Chinese sausage|+cooked_lap_cheong
+西洋菜|Watercress|+watercress
+熟白豆|Cooked white beans|+cooked_white_beans
+冷冻肉饺子|Frozen meat dumplings|+frozen_meat_dumplings
+帕德龙青椒|Padrón peppers|+padron_peppers
+牛蒡|Burdock root|+burdock_root
+猪后腿肉|Pork hind leg meat|+pork_hind_leg|pork
+洋蓟心|Artichoke hearts, trimmed or drained|+artichoke_hearts
+熟牛肉|Cooked beef|+cooked_beef
+粗玉米粉|Coarse cornmeal|+coarse_cornmeal|cornmeal
+樱桃|Cherries|+cherry
+速溶咖啡粉|Instant coffee|+instant_coffee
+干辣椒碎|Dried red chilli flakes|chili_flake
+鰤鱼|Yellowtail (buri)|+japanese_yellowtail|fish
+熟黑眼豆|Cooked black-eyed peas|+cooked_black_eyed_peas
+熟鸡胗|Cooked chicken gizzard|+cooked_chicken_gizzard
+韩式鱼饼|Korean fish cake|+korean_fish_cake
+哈里萨辣酱|Harissa|+harissa
+抹茶粉|Matcha powder|+matcha_powder
+熟金枪鱼罐头|Canned cooked tuna|+canned_tuna
+哈密瓜|Sweet melon (cantaloupe or similar)|+sweet_melon
+去皮杏仁|Blanched almonds|+blanched_almonds|almond
+熟青稞粉|Roasted barley flour (ready to eat)|+roasted_barley_flour
+马萨玉米粉|Nixtamalized masa harina|+masa_harina
+干鳀鱼|Edible dried anchovies|+dried_anchovies
+醪糟|Commercial fermented sweet rice|醪糟
+豆蔻粉|Cardamom|+ground_cardamom|cardamom|Ground cardamom

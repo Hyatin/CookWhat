@@ -98,6 +98,7 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--baseline-engine", type=Path)
     parser.add_argument("--requests", type=int, default=24)
+    parser.add_argument("--scales", type=int, nargs="*", default=[5000, 10000])
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     report = {}
@@ -131,7 +132,7 @@ def main():
             RecommendationEngine.from_readonly_catalog = original
     expected = report["baseline"][0]["response_sha256"] if "baseline" in report else None
     record("candidate", args.database, expected)
-    for size in (5000, 10000):
+    for size in args.scales:
         target = args.output / f"synthetic-{size}.sqlite"
         synthetic(args.database, target, size)
         record(str(size), target)

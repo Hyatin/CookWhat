@@ -258,5 +258,111 @@
     ]
   },
   "benchmark_context": "Raspberry Pi 5 Model B Rev 1.1; FastAPI TestClient in process; 24 timed requests per cell; peak RSS cumulative per process; final 836-variant catalog supplied for scale tests.",
-  "future_package_example": "python scripts/build_v4_release.py BASE.sqlite - PACKAGE_DIR - OUTPUT_DIR --approvals APPROVALS.json"
+  "future_package_example": "python scripts/build_v4_release.py BASE.sqlite - PACKAGE_DIR - OUTPUT_DIR --approvals APPROVALS.json",
+  "current_candidate": "data/staging/v4-ontology/cookwhat-v4-repaired.sqlite",
+  "ontology_and_recipe_repair": {
+    "resume_from_git_sha": "53f428a8520ef5dba9810fcaf5faad5baf77858b",
+    "production_switched": false,
+    "rounds": [
+      {
+        "canonical_ingredients": 482,
+        "isolated": 2043,
+        "drafts_with_mapping_problem": 2037,
+        "new_recipes_since_previous_release_checkpoint": 0
+      },
+      {
+        "canonical_ingredients": 662,
+        "isolated": 2018,
+        "drafts_with_mapping_problem": 1055,
+        "new_recipes_since_previous_release_checkpoint": 23
+      },
+      {
+        "canonical_ingredients": 821,
+        "isolated": 2001,
+        "drafts_with_mapping_problem": 512,
+        "new_recipes_since_previous_release_checkpoint": 38
+      },
+      {
+        "canonical_ingredients": 1181,
+        "isolated": 1953,
+        "drafts_with_mapping_problem": 18,
+        "new_recipes_since_previous_release_checkpoint": 85
+      }
+    ],
+    "ontology": {
+      "source_sha256": "31bdf61bfa1bca3e9d67a99023bd9ec9c253465acf3c7b66ee7ec2b2edaa7eed",
+      "candidate_sha256": "35a8d7ea1866b162a8ab65d3af2809a93587147215bcc3e001f4ce1053be0ed7",
+      "referenced_catalog_ids": 1008,
+      "mapped_catalog_ids": 1005,
+      "mapped_reference_count": 18902,
+      "reference_overrides": 10,
+      "canonical_ingredients": 1181,
+      "drafts": 2575
+    },
+    "recipe_results": {
+      "decisions": {
+        "existing_v3_retained": 528,
+        "quarantined": 1953,
+        "independent_variant": 8,
+        "revised_and_added": 81,
+        "merged_duplicate": 5
+      },
+      "drafts_with_mapping_problem_after": 18,
+      "drafts_with_missing_refs_after": 535,
+      "numeric_step_decisions": {
+        "equivalent_number_words": 77,
+        "reviewed_revision": 28
+      },
+      "active_recipes": 921,
+      "active_dishes": 902,
+      "production_released": false,
+      "candidate_sha256": "e9dea15365d74222306b43777df55045f8a74a5772e6cf232571b821fc4831e8"
+    },
+    "similarity_results_for_original_88": {
+      "independent_variant": 6,
+      "quarantined": 69,
+      "revised_and_added": 10,
+      "merged_duplicate": 3
+    },
+    "net_new_recipes_vs_production": 619,
+    "net_new_dishes_vs_production": 611,
+    "reference_fixes": {
+      "drafts_fully_repaired": 177,
+      "drafts_with_missing_refs_after": 535
+    },
+    "production_user_db": {
+      "verified": false,
+      "service_backup_result": "success",
+      "service_backup_last_exit": "2026-12-06T04:33:03+01:00",
+      "direct_check": "sudo -n -u cookwhat requires a password; user DB and backup files unreadable to current user",
+      "modified": false
+    },
+    "gates_remaining": {
+      "isolated_recipes": 1953,
+      "catalog_ids_without_canonical_mapping": 3,
+      "drafts_with_unresolved_mapping": 18,
+      "dish_similarity_prior_flags": 69,
+      "production_user_backup_integrity": false,
+      "authenticated_production_flow": false
+    },
+    "resume_commands": [
+      "python scripts/extend_v4_ontology.py data/staging/v4-release/cookwhat-v4-candidate.sqlite data/staging/v4-release/cumulative data/staging/v4-ontology",
+      "python scripts/repair_v4_recipes.py data/staging/v4-release/cumulative data/staging/v4-ontology data/staging/v4-release/draft-decisions.jsonl"
+    ],
+    "artifacts": {
+      "catalog_mapping": "data/staging/v4-ontology/catalog-mapping.jsonl",
+      "reference_overrides": "data/staging/v4-ontology/reference-overrides.jsonl",
+      "ledger": "data/staging/v4-ontology/repair-ledger.jsonl",
+      "staged_revisions": "data/staging/v4-ontology/repaired-staging.jsonl",
+      "details": "data/staging/v4-ontology/repair-diagnostics.jsonl",
+      "ontology_summary": "data/staging/v4-ontology/ontology-report.json",
+      "recipe_summary": "data/staging/v4-ontology/repair-report.json",
+      "deterministic_replay": "data/staging/v4-ontology/replay-sha256.log",
+      "performance": "data/staging/v4-ontology/benchmark-final-catalog/report.json",
+      "verification": "data/staging/v4-ontology/verification.json",
+      "account_verification_driver": "data/staging/v4-ontology/verify-candidate.py",
+      "browser": "data/staging/v4-ontology/browser-candidate.json",
+      "regressions": "data/staging/v4-ontology/tests-final.log"
+    }
+  }
 }

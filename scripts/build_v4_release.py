@@ -294,9 +294,11 @@ def publish_reviewed(db, raw, original, catalog_row, approval):
                        (code, entry["parent"], entry["review_date"]))
             insert_name(db, "ingredient_names", "ingredient_id", code, entry["zh"], entry["en"],
                         [("nl", name, 0) for name in entry.get("nl", [])])
-    dish = catalog_row["catalog_id"]
-    db.execute("INSERT INTO dishes(id,cuisine_id) VALUES (?,?)", (dish, approval["cuisine"]))
-    insert_name(db, "dish_names", "dish_id", dish, catalog_row["name_zh"], catalog_row["name_en"])
+    dish = approval.get("existing_dish")
+    if dish is None:
+        dish = catalog_row["catalog_id"]
+        db.execute("INSERT INTO dishes(id,cuisine_id) VALUES (?,?)", (dish, approval["cuisine"]))
+        insert_name(db, "dish_names", "dish_id", dish, catalog_row["name_zh"], catalog_row["name_en"])
     source_name = "CookWhat V4 original home adaptations"
     source = db.execute("SELECT id FROM recipe_sources WHERE name=?", (source_name,)).fetchone()
     source_id = source[0] if source else db.execute(

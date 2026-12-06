@@ -249,7 +249,10 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         fallback_variant = localized.VARIANT_LABELS.get(v.variant_type, ("菜谱版本", "Recipe version"))[locale == "en"]
         variant = localized.label(resolve_name(v.names, locale, ""), locale, fallback_variant)
         steps = sorted(v.steps, key=lambda x: x.step_number)
-        attribution = v.source.attribution if v.source else None
+        attribution = v.source.attribution if v.source else {
+            "zh-CN": "继承的种子配方，原始来源和许可未记录。",
+            "en": "Inherited seed recipe. The original source and license were not recorded.",
+        }[locale]
         if locale == "en" and attribution == "HowToCook (程序员做饭指南) by Anduin2017":
             attribution = "HowToCook (A Programmer’s Guide to Cooking) by Anduin2017"
         total = None if v.prep_minutes is None or v.cook_minutes is None else v.prep_minutes + v.cook_minutes
