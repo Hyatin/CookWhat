@@ -1,0 +1,1371 @@
+{
+  "v4a-38b091fe58458e6becd1": {
+    "name": "济南把子肉",
+    "original_sha256": "df1a221f69e51d00a3ad02bd17523ff49cc3e62a19e39b2021c171e9122095f2",
+    "staged_sha256": "9a044d2ec6cc0b566b2a486ff40014ac0f74f6c475a85930c66d04843e8751f2",
+    "basis": "slice belly and blanch, ginger and scallion liner, long soy braise",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_shandong",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "大火煮开后盖锅小火微沸60–90分钟，中途补热水，至筷子能轻松穿透、脂肪软糯，揭盖略收汁。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Bring to a boil, cover and gently simmer 60–90 minutes, adding hot water as needed, until easily pierced and fat is silky. Uncover to reduce slightly. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6b23b454452c095e29f8": {
+    "name": "白切鸡",
+    "original_sha256": "c15c37b571cb60654ad41e5c6d1533cfd9c6f4d7fdd4b89a773fbee7944a124d",
+    "staged_sha256": "6005a3b9523b073cbf48337db57495479334053bfe83a51fe93ef960c71efaf9",
+    "basis": "whole poached chicken submerged, multiple temperature checks, separate aromatic oil dip",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "整鸡入锅，水需没过鸡；再次微沸后调小火，35–50分钟或更久至胸和腿最厚处均74°C，期间保持微沸。 用食品温度计检查胸部最厚处、内侧大腿和翅根均至少74°C，避开骨头。",
+        "text_en": "Submerge chicken completely. Return to a gentle simmer, then poach for 35–50 minutes or longer until thickest breast and thigh reach 74°C. Use a food thermometer to confirm at least 74°C in the thickest breast, inner thigh and inner wing, keeping clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7ada5856fc03a6d8b79c": {
+    "name": "豉油鸡",
+    "original_sha256": "e7aaf907e77e426a18ecb7ec8f7832ba8148ce72f3533f8fdbbd46efca5ce897",
+    "staged_sha256": "e11bac2f8b0c65c099bca62a39c18a291842437db43069690443eb88167b63a0",
+    "basis": "soy bath simmer and fragrant glaze, only small reduction portion",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "加入鸡腿排和姜葱，调小火保持微沸，盖锅煮约25–35分钟，中途翻面，至最厚处74°C。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Add chicken thighs, ginger and scallion. Cover and gently simmer 25–35 minutes, turning halfway, until the thickest point reaches 74°C. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5d61133819f9560f9064": {
+    "name": "广式腊味饭",
+    "original_sha256": "0ce16ab0bf0473e0b08eb7cdacc5637c5d1c252d0c78c599ae19d50145b67ca9",
+    "staged_sha256": "b9c152ee1f2f8e1034bb0821838d47ce28341a1045599fa05cc84b50eda78f2f",
+    "basis": "thinly slice cured meats, check both centers and package, separately blanch greens",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把泡好的米煮至水面收低、出现小孔。铺上腊肠和腊肉，加盖小火煮15–20分钟至米饭软熟。按包装要求烹调生制腊味，并以温度计确认最厚处至少74°C，必要时延长。",
+        "text_en": "Bring the rice to a boil until the water recedes and holes appear. Arrange the cured sausage and pork over it, cover and cook on low for 15–20 minutes until the rice is tender. Follow the label for raw cured meats and check the thickest pieces reach at least 74°C, extending as needed."
+      },
+      "3": {
+        "text_zh": "另锅沸水烫青菜至熟；生抽、糖、芝麻油混匀淋饭，铺菜，焖2分钟再拌食。 趁热吃。剩余腊味饭用浅容器尽快降温后冷藏。",
+        "text_en": "Blanch greens separately until tender. Mix soy sauce, sugar and sesame oil, drizzle over rice, add greens and rest covered for 2 minutes before mixing. Serve hot. Cool any leftover rice quickly in a shallow container and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2084e4abb0056c715184": {
+    "name": "东坡肉",
+    "original_sha256": "1ef1e549b0661fc27c257b1384347665c29efb0fedf3c8f1a134f7c35e00c159",
+    "staged_sha256": "96e141362e29861a2de799d0b9bc089b16ca285e140087ba41c7d43747d8e135",
+    "basis": "blanch, wine braise, covered steam to soft; reduce sauce separately",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "steamer",
+      "tool_a16b26f2b0c6c7d6"
+    ],
+    "cuisine": "chinese_jiangsu",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "将肉皮朝上移耐热碗，浇部分汁，蒸锅水沸后蒸20–30分钟至筷子可轻松穿透；余汁另锅收至挂勺，淋肉。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Transfer pork skin-side up to a heatproof bowl with some sauce. Steam over boiling water for 20–30 minutes until easily pierced. Reduce remaining sauce separately until it coats a spoon and pour over. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-dbc000eb22a1241750f0": {
+    "name": "宁波汤圆",
+    "original_sha256": "d94f4ba2b12b68527d7e04d457bfd0714189265b9e53e1a48cce28a1f1b0c4f6",
+    "staged_sha256": "2f44af7edef03922268f822ffacb85e8890f7fda889fc8c950bb5d195a4bb91a",
+    "basis": "toasted black sesame with lard, fill evenly and boil until no raw flour",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mortar",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b148beb9610284c19f98": {
+    "name": "桂花糖藕",
+    "original_sha256": "243a72866680426d1591411d1697532c899feac7f14cda74d0d57087fe23ad39",
+    "staged_sha256": "760c3b0be5d3681466cb0fc8a770c0686619dec40edb7c20945d2f785775207a",
+    "basis": "refrigerated soak, simmer until fully cooked, remove toothpicks, osmanthus syrup",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_jiangsu",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "取出牙签切约1厘米片，取部分糖水中火收浓，加入桂花浇藕。 剩余糯米藕分入浅容器，尽快降温后冷藏。",
+        "text_en": "Remove toothpicks and slice 1 cm thick. Reduce some syrup over medium heat, add osmanthus and spoon over slices. Cool any leftover glutinous rice and lotus root quickly in a shallow container and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7beba5a1f059199b03f7": {
+    "name": "芋泥",
+    "original_sha256": "65ca903b6d726408cdb4ff2557efe599cf8f634501f5fa8f2eaf006fc3969947",
+    "staged_sha256": "88ddf77ba686ec832f8b9eb7ed50bfaf8d3f4c0ca1bd1d03f1b9526191b65f8e",
+    "basis": "gloved cut taro, steam fully tender before mashing with lard and sugar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "steamer",
+      "tool_a16b26f2b0c6c7d6"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-db292a38a84aa15872e5": {
+    "name": "酸菜白肉",
+    "original_sha256": "b565d28133945c26cb99ce31bac45d874b3b841cb40838bab715364775084a56",
+    "staged_sha256": "96e42e2321f43ed497f78d628df7508f88b0309bbf9178919a0815859e91f35f",
+    "basis": "whole belly safely boiled 63°C and 3-minute rest, noodles soft, reheated in pork broth",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "五花肉整块与姜葱放水中煮沸，撇沫后微沸35–50分钟，中心至少63°C，静置3分钟后切薄片。 用食品温度计确认最厚处中心至少63°C，探针避开骨头。",
+        "text_en": "Bring whole pork belly to a boil with ginger and scallion, skim and simmer 35–50 minutes until at least 63°C. Rest 3 minutes and slice thinly. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a28839ac106e399fd771": {
+    "name": "傣味柠檬鸡",
+    "original_sha256": "8d3313968e8b7ace486166206459d332cf080c9ff9a915684d663a30ff7302f0",
+    "staged_sha256": "2fc5a7126332bb6f72dbd1310f46fac8b7ba3c4c400bb393093d9f3a85c794cc",
+    "basis": "poached chicken 74°C then cool briefly, lemon and washed aromatics, serve promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "水加姜煮开，放鸡腿排，小火微沸20–30分钟至最厚处74°C，捞出放干净盘。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Bring water and ginger to a boil, add chicken thighs and gently simmer 20–30 minutes until thickest part reaches 74°C. Transfer to a clean plate. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6d4299552a67be5e0de3": {
+    "name": "贵州酸汤鱼",
+    "original_sha256": "7d351341af2d6419fa6062252c5289b979ef37b8f2ac3e93d1ec07c07e41fc69",
+    "staged_sha256": "5a07d80047045f2987909dbe51539951bdb543707636b3fe292073326439c32f",
+    "basis": "prepared sour tomato base, carp fully cooked with bones removed",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入鱼块，小火保持微沸至鱼肉63°C且能轻易分片，不猛烈搅动；撒葱，食用小心鱼刺。 用食品温度计确认最厚处中心至少63°C，探针避开骨头。",
+        "text_en": "Add fish and gently simmer until flesh reaches 63°C and flakes easily. Avoid vigorous stirring, scatter scallions and watch for bones. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-933353b67bfae1b424ce": {
+    "name": "番茄炖牛腩",
+    "original_sha256": "6d694f14b519052a8be97089268ac36195257ccdef73c870c1bc58cc0a977eae",
+    "staged_sha256": "c9246d44a7ba1a839ee65ec7ba5934307ac028a4420c9ae380d7d05b3c3d5ec9",
+    "basis": "beef cubes separately blanched, long simmer in tomato base until fork tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加水煮开，盖锅小火炖90–120分钟至牛肉叉子可轻易扎入；中途补热水，末段加盐收至适当浓度。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Add water, boil, cover and simmer 90–120 minutes until beef is fork-tender. Replenish hot water as needed, then season with salt and reduce to desired consistency. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1fa76a5649b05bb67279": {
+    "name": "冬瓜排骨汤",
+    "original_sha256": "b28ab7dc974699fc29e9b6ae927bf8bc6f41d0598693b080e00fccd8cf837056",
+    "staged_sha256": "12848f9d4b4e8af10e22fcb7612e7ec3d7e874c04e95625244119844b0d30a98",
+    "basis": "separately blanch ribs, winter melon added after broth and ribs cook",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "排骨与姜加清水煮沸，撇浮沫后盖锅小火微沸40–55分钟至肉软。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Bring ribs, ginger and fresh water to a boil, skim, cover and gently simmer 40–55 minutes until meat is tender. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7a9a6e69509193076b32": {
+    "name": "玉米排骨汤",
+    "original_sha256": "06ced259877151c69332abacaa16f9ba3eca7d801b3ac8029126127d12875cbd",
+    "staged_sha256": "6a695248061a01c2f658ccbaad7c44434ecd01971085b440ef45d49c7688b7d4",
+    "basis": "corn in first long simmer with ribs, carrots finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入胡萝卜续煮至软、排骨肉易咬，放盐，必要时补热水调整汤量。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Add carrots and simmer until tender and rib meat is easy to bite. Season with salt, adding hot water if needed to adjust broth volume. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-792ea8c37e2c9d40c814": {
+    "name": "萝卜牛腩汤",
+    "original_sha256": "c7313bff7e26eb6f311d64584065f213fe5bfa51e2fcf81efa3c943d90f0290d",
+    "staged_sha256": "7137a8cec1782b5b27d650c2d03128dc9e557c7ddab0deda3a3b4e01e6f0a0a6",
+    "basis": "clear brisket stock, later daikon, distinguish red soy braise",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "牛腩、姜葱与水煮开，盖锅小火慢炖80–110分钟至牛肉逐渐软烂。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Bring beef, ginger, scallion and water to a boil, cover and gently simmer 80–110 minutes until beef becomes tender. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-58ec56c54c522edcab71": {
+    "name": "清炖羊排",
+    "original_sha256": "d99bb8cb19f5feedf0161d2d39ed26497863ef5c3be65ec8d5e7a22b52f31680",
+    "staged_sha256": "7041f379cdf8c009a6451d1e3c706770dd75297364a4ade2d134737efe87078c",
+    "basis": "clear ginger broth and tender lamb ribs, color distinct from braised",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "盖锅小火微沸55–80分钟，必要时补热水，至羊排肉易脱骨。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Cover and simmer gently 55–80 minutes, topping up with hot water if needed, until lamb ribs tender. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0369f917f5c0033d0aca": {
+    "name": "白菜炖豆腐",
+    "original_sha256": "1c43d0cfa428b61cacba14e405a69e3198d6b1ebdb88a2ed4281daeb4396000b",
+    "staged_sha256": "b3d349d3241f2a5a1e977b881c02b338b102df7d68be700db1f1885e2fd5e7b9",
+    "basis": "separate stems and leaves, simmer tofu in chicken broth",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅中加配方菜籽油，中火加热。",
+        "text_en": "Heat the measured rapeseed oil in a pot over medium heat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d63af3444d548f946be8": {
+    "name": "肉末豆腐煲",
+    "original_sha256": "b651591359d742266ae5f2e58cc8e42d249ea95ddd2e15bc8ec36a286092c7f5",
+    "staged_sha256": "6c79f6f9727f90d678d106d18a31934bfb686419b933dcdf7176b7510db35f35",
+    "basis": "pork cooked through, measured water split with cornstarch, hot tofu",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "炒散猪肉末和蒜至肉末中心达到71°C。从配方用水中留出20毫升调淀粉浆。其余水与生抽、豆腐煨10分钟，再搅入浆汁煮至浓稠。",
+        "text_en": "Fry and break up the pork with garlic until the center reaches 71°C. Reserve 20 mL of the measured water to make a starch slurry. Simmer the remaining water with soy sauce and tofu for 10 minutes, then stir in the slurry and boil to thicken."
+      },
+      "2": {
+        "text_zh": "锅中加配方菜籽油，中火加热。",
+        "text_en": "Heat the measured rapeseed oil in a pot over medium heat."
+      },
+      "4": {
+        "text_zh": "确保猪肉末及豆腐整体热透，汁薄薄挂住食材，趁热盛出。",
+        "text_en": "Serve hot once pork and tofu are hot throughout and the sauce lightly coats the ingredients."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7e8232bd1050e34c2a26": {
+    "name": "虾仁豆腐煲",
+    "original_sha256": "80e0bda19e4bee5dbdad64d29f0237aa15662358bd8ac22c10d1b8eabe7911b8",
+    "staged_sha256": "18c8591f44580deae36941e827d31164a0ed33b904b9d9d9854b5f76ea2e3c3b",
+    "basis": "tofu cooks in ginger broth before shrimp opaque and hot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "crustacean",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "炒姜丝，倒高汤豆腐煮5分钟，加去肠线虾仁煮至不透明、63°C，盐调味。 用食品温度计确认最厚处中心至少63°C，探针避开骨头。",
+        "text_en": "Fry shredded ginger, simmer stock and tofu 5 minutes, add deveined shrimp until opaque and 63°C, season. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 63°C."
+      },
+      "2": {
+        "text_zh": "锅中加配方菜籽油，中火加热。",
+        "text_en": "Heat the measured rapeseed oil in a pot over medium heat."
+      },
+      "1": {
+        "text_zh": "北豆腐切2厘米方块，生姜切丝。去虾线，洗净接触过生虾的手和用具。",
+        "text_en": "Cut the firm tofu into 2 cm cubes and shred the ginger. Devein the shrimp. Wash hands and equipment that touched raw shrimp."
+      },
+      "4": {
+        "text_zh": "确认虾仁完全不透明、豆腐热透后趁热食用。",
+        "text_en": "Serve hot once the shrimp are opaque throughout and the tofu is hot."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-980bc72fadbbd00bd647": {
+    "name": "冻豆腐炖白菜",
+    "original_sha256": "3e8e18fe37a65a3e5a8bfb9dc18dcdf968f727769f7018bf7ea6843804ecb251",
+    "staged_sha256": "e22024a360ffc7038b4b8907f6cbb2f2808493b71c942e59209c0796945e3d2a",
+    "basis": "refrigerator thaw, squeeze, simmer frozen tofu with cabbage",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅中加配方菜籽油，中火加热。",
+        "text_en": "Heat the measured rapeseed oil in a pot over medium heat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-cbe85955d543228bbae2": {
+    "name": "无锡排骨",
+    "original_sha256": "1f1e82ff3720ad077c9b6a8ee482695f4bd13489cd775ffe648be56e095ed137",
+    "staged_sha256": "05393dbbc03a5a242d8d04ec73399b95ee541f27ad2a9461d7d56b0c02703bc0",
+    "basis": "4 cm ribs with rice wine and rock sugar soy glaze",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_jiangsu",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "开盖中火收浓至红亮微甜；排骨至少71°C且肉软易脱骨。 用食品温度计确认最厚处中心至少71°C，探针避开骨头。",
+        "text_en": "Uncover and reduce to a glossy sweet glaze; ribs at least 71°C and tender. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-be09aa97f077de36bcbe": {
+    "name": "镇江香醋排骨",
+    "original_sha256": "6f77c55715c9ca5afbf95229ddc132e4f194d039ab6b3f9becd6ec47b42f243f",
+    "staged_sha256": "9aea804a1cf5a299523762c18d02fb0fde7c3c3614712ace3e45b5ba70e5312b",
+    "basis": "3 cm ribs, half vinegar in braise then remainder in reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_jiangsu",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "确认肉至少71°C且嫩，加入余醋开盖收汁。 用食品温度计确认最厚处中心至少71°C，探针避开骨头。",
+        "text_en": "Once at least 71°C and tender, add remaining vinegar and reduce. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2fd3541282fdd06f26b6": {
+    "name": "东北酱骨头",
+    "original_sha256": "491fa3d4f27975aede9da19b632d0f092ea3c019454569a9cecb5ec569b2626e",
+    "staged_sha256": "be1265e0afd7b33379ed44d39b51ae6d76e079b07c1bbccc8b016b7027606f3e",
+    "basis": "raw bone fragments removed, blanch then long soybean paste braise",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "肉彻底熟透、易从骨上脱落后取出，略收汁。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Remove once meat is thoroughly cooked and pulls from bone; reduce sauce slightly. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-695d0c783942d4908cfc": {
+    "name": "红烧牛尾",
+    "original_sha256": "8f694eed4dea4f7e456f9465f86ef60b8e630119a474d8ea23bed926cb3b0a94",
+    "staged_sha256": "fb42db22a3fcd6f5bdf454e93dea8f613dde83cd8af7b91c50afe38ea04f3780",
+    "basis": "soy based oxtail, different from red wine, long simmer and remove spices",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "牛尾肉软烂易脱骨后捞出，收汁，去整香料。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Remove when meat is fall-apart tender, reduce sauce and discard whole spices. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ff08e0414075bfe821ad": {
+    "name": "咖喱牛腩",
+    "original_sha256": "5bc2888dba9677856f3ae336dbe50010374baa4a29c493b79a49752f42a56beb",
+    "staged_sha256": "b6fc20f65dbe1588944406e435d90776bed915c2c7e9fddd7bb703ca3292de0e",
+    "basis": "curry powder and coconut milk, roots finish after beef simmer",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "最后25分钟放土豆和椰奶煮至土豆软熟、牛肉叉嫩，以盐调味。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Add potatoes and coconut milk for final 25 minutes until tender; season. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-817e54634c706a73982b": {
+    "name": "东北酸菜炖粉条",
+    "original_sha256": "52522e04eef92ecd30ab4dfc98931d24813fa236a208612d9824f58789fc9bbb",
+    "staged_sha256": "8fb303f72b5e514585a6c2470ece128a23cda0e6a714ce81a352a4796d498cbf",
+    "basis": "commercial pickled cabbage and soaked sweet potato noodles, finish noodles in broth",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "最后10分钟下粉条，肉至少71°C且软，粉条无硬芯。 用食品温度计确认最厚处中心至少71°C，探针避开骨头。",
+        "text_en": "Add noodles in last 10 minutes; pork at least 71°C and tender, noodles without hard core. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c695d84edc4c3e89e426": {
+    "name": "酸菜炖排骨",
+    "original_sha256": "965898e8e1358425f460c59f36d57b96c0d333823faaaa422f15c44bcef25a99",
+    "staged_sha256": "488c1de043b39a9a3b1fd0fcec341c5a5eb4c3333818f385ead282b7ad1319e9",
+    "basis": "pork ribs browned with aromatics, commercial sour napa softened then taste",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "至排骨至少71°C且肉嫩、酸菜熟软，试汤咸淡。 用食品温度计确认最厚处中心至少71°C，探针避开骨头。",
+        "text_en": "Cook until ribs at least 71°C and tender, cabbage soft; taste broth. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-03b00090fa50c54d3014": {
+    "name": "洪湖莲藕排骨汤",
+    "original_sha256": "51cdf5993bdc6ab95315ed50b114a1ecc0b140a4a1750e40efb6a401ddb6c19e",
+    "staged_sha256": "08d4b3bafa91f1f2052d916eb40de45e76098f3161a827f9bf8f30a99153ece8",
+    "basis": "lotus and ribs simmer together after separate blanch, distinct unsalted simpler broth",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "藕软粉、排骨熟透软嫩，用盐调味。 用食品温度计确认最厚处中心至少74°C，探针避开骨头。",
+        "text_en": "Lotus root should be floury tender, ribs fully cooked and tender; season. Check the center of the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-513ae2669dad3cd04a5e": {
+    "name": "香菇鸡肉粥",
+    "original_sha256": "b80ab5a2e842a54bc814716767b5e5945bed8dedae3c740422ab48357b927e9b",
+    "staged_sha256": "05b7f8019f67ac020136cd9fd8acef5ca740cb55459df107edfef161264390e4",
+    "basis": "鸡胸肉: ingredient-specific prep, cooked center and rice porridge hot service and cooling.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "大米淘洗沥干。鸡胸肉切约5毫米薄片或小丁（虾去肠线），生熟刀板分开。香菇去硬蒂切片。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rinse and drain rice. Cut chicken breast into 5 mm slices or small pieces; keep raw and ready-to-eat boards separate. Remove mushroom stems and slice. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "加切细姜丝及肉类配料和香菇，保持微沸并轻搅，至中心74°C，加盐。 用食品温度计确认。",
+        "text_en": "Add julienned ginger and chicken breast and mushrooms, simmer gently and stir until 74°C internally; season with salt. Verify with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0e7e349ec8414bdeb782": {
+    "name": "牛肉粥",
+    "original_sha256": "b427f86b4fb7cc8db7c1d0cfea5765a0b27c498016c6ec3b969db1026827d1a6",
+    "staged_sha256": "8e0a26d9d0f96fb2de45278e69d278b17e8158e28b0630488f7745c5dd5dfebb",
+    "basis": "牛里脊: ingredient-specific prep, cooked center and rice porridge hot service and cooling.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "大米淘洗沥干。牛里脊切约5毫米薄片或小丁（虾去肠线），生熟刀板分开。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rinse and drain rice. Cut beef tenderloin into 5 mm slices or small pieces; keep raw and ready-to-eat boards separate. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "加入姜丝和牛里脊片，小火煨并轻轻搅拌，直至最厚处中心至少74°C，随后用盐调味。 用食品温度计确认。",
+        "text_en": "Add julienned ginger and beef tenderloin, simmer gently and stir until the thickest piece reaches at least 74°C, then season with salt. Verify with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-81f87f095b9d14b9ece0": {
+    "name": "鱼片粥",
+    "original_sha256": "82ffe6a54c7e230ff9aae3cc11984b7a95ad7a8c018406176e3a643e017d13fb",
+    "staged_sha256": "f0a9a68c012678d8c284634c623bf66c4e573598b3086f84707607c463aced09",
+    "basis": "鳕鱼柳: ingredient-specific prep, cooked center and rice porridge hot service and cooling.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "大米淘洗沥干。鳕鱼柳切约5毫米薄片或小丁（虾去肠线），生熟刀板分开。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。 逐片检查去除鱼刺。",
+        "text_en": "Rinse and drain rice. Cut cod fillet into 5 mm slices or small pieces; keep raw and ready-to-eat boards separate. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward. Check each piece and remove any bones."
+      },
+      "3": {
+        "text_zh": "加切细姜丝及肉类配料，保持微沸并轻搅，至中心63°C，加盐。 用食品温度计确认。",
+        "text_en": "Add julienned ginger and cod fillet, simmer gently and stir until 63°C internally; season with salt. Verify with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c15c312a0b179259d909": {
+    "name": "虾仁粥",
+    "original_sha256": "b6fd145ec669334240bf17bb8271f967450f432c01cc0d1adfb04b3117a3faeb",
+    "staged_sha256": "b195f2cdb77d0cfb2986d01e4631670fc49d4f29d5fa6ceaffdde018842e99fd",
+    "basis": "生虾仁: ingredient-specific prep, cooked center and rice porridge hot service and cooling.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "大米淘洗沥干。生虾仁切约5毫米薄片或小丁（虾去肠线），生熟刀板分开。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。 虾仁先去虾线。",
+        "text_en": "Rinse and drain rice. Cut raw peeled shrimp into 5 mm slices or small pieces; keep raw and ready-to-eat boards separate. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward. Devein the shrimp before cutting."
+      },
+      "3": {
+        "text_zh": "加切细姜丝及肉类配料，保持微沸并轻搅，至虾肉不透明且中心63°C，加盐。 用食品温度计确认。",
+        "text_en": "Add julienned ginger and raw peeled shrimp, simmer gently and stir until opaque and 63°C internally; season with salt. Verify with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-396fc2c7fa2ae6aa5f6c": {
+    "name": "莲子百合粥",
+    "original_sha256": "fd25eadf96279685d3f22f6a88f5b40c0e1b79180699c3e180a2a393a4a475fa",
+    "staged_sha256": "82c497750398ad6b8e26e4053632720a2a8189af837f8f053e8f626f2231efd5",
+    "basis": "干莲子: ingredient-specific prep, cooked center and rice porridge hot service and cooling.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "大米洗净沥干。干莲子与食品级干百合按包装说明浸泡，去莲心。",
+        "text_en": "Rinse and drain the rice. Soak dried lotus seeds and culinary dried lily bulb according to their packets. Remove the lotus seed cores."
+      },
+      "2": {
+        "text_zh": "锅中加水、大米煮沸后转小火，留小缝防溢锅，不时搅底。同时放莲子、百合。 总计约35–45分钟，至米粒软烂。 继续煮至莲子、百合和米粒均完全软熟。",
+        "text_en": "Bring water and rice to a boil, then reduce heat and leave lid ajar; stir occasionally to prevent sticking. Add lotus seeds and lily bulbs at the same time. Cook about 35–45 minutes in total until grains soften. Continue cooking until the lotus seeds, lily bulbs and rice are all fully tender."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9291297a7522df622fb9": {
+    "name": "猪肉白菜饺子",
+    "original_sha256": "c0e66a411b114236517deea8c9e7ce72a9ba167ba9c6cc3216a2e948c88f03a3",
+    "staged_sha256": "0145da4512d57019d996ea0ed3792a5052854679c50abfceb26b3ef2af270330",
+    "basis": "猪肉末 + 大白菜: ingredient-specific moisture management, measured filling, chilled hold, fully cooked wrappers and safe filling endpoint.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪肉末用筷子拨散。大白菜：剁细，拌2克配方盐静置5分钟，挤出多余水分。姜切末，肉类与蔬菜搅拌，生抽、芝麻油和白菜用盐后的余盐，搅拌至馅能抱团，冷藏待包。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Loosen ground pork with chopsticks. Prepare napa cabbage: mince, mix with 2 g of measured salt, rest 5 minutes and squeeze out excess water. Mince ginger. Mix filling with soy sauce, sesame oil and remaining salt after salting cabbage until cohesive; keep refrigerated until wrapping. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "煮锅水沸后分批下饺子，轻推防粘底；保持微沸，浮起后继续煮2–4分钟并确认馅心71°C，厚大者延长。 用食品温度计测量最大饺子的中心。",
+        "text_en": "Bring water to a boil, cook in batches and gently stir to prevent sticking. Simmer 2–4 minutes after floating and verify center reaches 71°C; extend time for larger pieces. Use a food thermometer to verify the center of the largest dumpling."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2d197ae3e67b3fe7e15d": {
+    "name": "韭菜鸡蛋饺子",
+    "original_sha256": "6cf02b7cc1c9d99fe6d550da873f8af1ef85c8d28da242c1acd03977bc916b82",
+    "staged_sha256": "ae1e9a3f3346117274ca5584cd1840fa3da599df8ba07222ce7c1aa1fb990bcd",
+    "basis": "鸡蛋 + 韭菜: ingredient-specific moisture management, measured filling, chilled hold, fully cooked wrappers and safe filling endpoint.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat",
+      "packaged_label",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡蛋打匀，中火加12毫升油炒至完全凝固，放凉切碎。韭菜：洗净吸干切5毫米小段，包前才拌入。姜切末，蔬菜与蛋拌入生抽、芝麻油和盐，搅拌至馅能抱团，冷藏待包。 炒熟的鸡蛋用浅容器尽快冷却后和馅。",
+        "text_en": "Beat eggs, scramble in 12 mL oil over medium heat until fully set, cool and chop. Prepare chinese garlic chives: wash, dry and chop into 5 mm lengths; mix in just before filling. Mince ginger. Mix filling with soy sauce, sesame oil and salt until cohesive; keep refrigerated until wrapping. Cool the cooked eggs quickly in a shallow container before mixing."
+      },
+      "3": {
+        "text_zh": "水烧开后分批下饺子，轻搅。浮起后继续煮2–4分钟，至饺子皮熟透。用食品温度计确认最大的饺子馅心达到至少74°C，必要时延长。",
+        "text_en": "Bring water to a boil and cook in batches, stirring gently. Simmer for 2–4 minutes after floating, until the wrappers are fully cooked. Verify the center of the largest filling reaches at least 74°C, extending as needed."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-82917ca6e62b86492336": {
+    "name": "牛肉大葱饺子",
+    "original_sha256": "e3db00d3d8795040b777a1eb3bef7ccad7ae7061a6fc95b5bd04069f80ea0fbb",
+    "staged_sha256": "6441cabdad56ecbcb4f1c05a7fe3433981e7555c6830c33397dbaea1536fb13c",
+    "basis": "牛肉末 + 大葱: ingredient-specific moisture management, measured filling, chilled hold, fully cooked wrappers and safe filling endpoint.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛肉末用筷子拨散。大葱：葱白切细末。姜切末，肉类与蔬菜搅拌，生抽、芝麻油和盐，搅拌至馅能抱团，冷藏待包。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Loosen ground beef with chopsticks. Prepare chinese scallion: finely mince scallion whites. Mince ginger. Mix filling with soy sauce, sesame oil and salt until cohesive; keep refrigerated until wrapping. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "煮锅水沸后分批下饺子，轻推防粘底；保持微沸，浮起后继续煮2–4分钟并确认馅心71°C，厚大者延长。 用食品温度计测量最大饺子的中心。",
+        "text_en": "Bring water to a boil, cook in batches and gently stir to prevent sticking. Simmer 2–4 minutes after floating and verify center reaches 71°C; extend time for larger pieces. Use a food thermometer to verify the center of the largest dumpling."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ec395bd63dd5dc2c7f17": {
+    "name": "芹菜猪肉饺子",
+    "original_sha256": "11d7253d1d94746b4e711f32608db3b18ccdbd4972d217ada1eb776c40f449a3",
+    "staged_sha256": "68b2ef5cab1d9d7c3d77822367c7208f16a0f1bc76801eeb5004ae854fa82b9b",
+    "basis": "猪肉末 + 芹菜: ingredient-specific moisture management, measured filling, chilled hold, fully cooked wrappers and safe filling endpoint.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat",
+      "packaged_label",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪肉末用筷子拨散。芹菜：洗净去筋，沸水焯1分钟，冷却挤水切细末。姜切末，肉类与蔬菜搅拌，生抽、芝麻油和盐，搅拌至馅能抱团，冷藏待包。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Loosen ground pork with chopsticks. Prepare celery: wash and remove strings, blanch 1 minute, cool, squeeze and mince. Mince ginger. Mix filling with soy sauce, sesame oil and salt until cohesive; keep refrigerated until wrapping. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "煮锅水沸后分批下饺子，轻推防粘底；保持微沸，浮起后继续煮2–4分钟并确认馅心71°C，厚大者延长。 用食品温度计测量最大饺子的中心。",
+        "text_en": "Bring water to a boil, cook in batches and gently stir to prevent sticking. Simmer 2–4 minutes after floating and verify center reaches 71°C; extend time for larger pieces. Use a food thermometer to verify the center of the largest dumpling."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-99a9fd5771fe0b5343b8": {
+    "name": "猪肉玉米饺子",
+    "original_sha256": "24b9f10a1d696880072fb2c6a3880a4e10536b60aed820a6a059d592e36240c9",
+    "staged_sha256": "2d4644bb031693ac1a3e3116c9cfc1e75372563ae2a1fc034e514c98ffe11d2b",
+    "basis": "猪肉末 + 玉米: ingredient-specific moisture management, measured filling, chilled hold, fully cooked wrappers and safe filling endpoint.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪肉末用筷子拨散。玉米：取玉米粒，沸水煮3分钟，沥水切粗碎。姜切末，肉类与蔬菜搅拌，生抽、芝麻油和盐，搅拌至馅能抱团，冷藏待包。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Loosen ground pork with chopsticks. Prepare sweet corn: cut kernels off cob, boil 3 minutes, drain and roughly chop. Mince ginger. Mix filling with soy sauce, sesame oil and salt until cohesive; keep refrigerated until wrapping. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "煮锅水沸后分批下饺子，轻推防粘底；保持微沸，浮起后继续煮2–4分钟并确认馅心71°C，厚大者延长。 用食品温度计测量最大饺子的中心。",
+        "text_en": "Bring water to a boil, cook in batches and gently stir to prevent sticking. Simmer 2–4 minutes after floating and verify center reaches 71°C; extend time for larger pieces. Use a food thermometer to verify the center of the largest dumpling."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4cbc0c777d540c70b7f2": {
+    "name": "羊肉胡萝卜饺子",
+    "original_sha256": "9af2e511e6893617ff4f65693365a41842d64ce3b902f14b821e29f9169933f4",
+    "staged_sha256": "4652b95c1c349723842f39df46bd56fcc8e094e22e17b755e79a2557ce36e9d7",
+    "basis": "羊肉末 + 胡萝卜: ingredient-specific moisture management, measured filling, chilled hold, fully cooked wrappers and safe filling endpoint.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "羊肉末用筷子拨散。胡萝卜：去皮擦细丝，再切碎。姜切末，肉类与蔬菜搅拌，生抽、芝麻油和盐，搅拌至馅能抱团，冷藏待包。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Loosen ground lamb with chopsticks. Prepare carrot: peel, grate finely and chop. Mince ginger. Mix filling with soy sauce, sesame oil and salt until cohesive; keep refrigerated until wrapping. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "煮锅水沸后分批下饺子，轻推防粘底；保持微沸，浮起后继续煮2–4分钟并确认馅心71°C，厚大者延长。 用食品温度计测量最大饺子的中心。",
+        "text_en": "Bring water to a boil, cook in batches and gently stir to prevent sticking. Simmer 2–4 minutes after floating and verify center reaches 71°C; extend time for larger pieces. Use a food thermometer to verify the center of the largest dumpling."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1eb962e72da7ddd729fb": {
+    "name": "牛肉萝卜饺子",
+    "original_sha256": "8bbf8b1fc76d31c02e8768cf2ef5d5100d13a5f786d1ee5237cf440187b5c31c",
+    "staged_sha256": "41375aa24daf216f07a8ac66dbfca673d0aa3bb20f576ef85e481c2c8883a318",
+    "basis": "牛肉末 + 白萝卜: ingredient-specific moisture management, measured filling, chilled hold, fully cooked wrappers and safe filling endpoint.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛肉末用筷子拨散。白萝卜：去皮擦细丝，沸水焯2分钟，冷却挤水切碎。姜切末，肉类与蔬菜搅拌，生抽、芝麻油和盐，搅拌至馅能抱团，冷藏待包。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Loosen ground beef with chopsticks. Prepare daikon radish: peel and grate, blanch 2 minutes, cool, squeeze dry and mince. Mince ginger. Mix filling with soy sauce, sesame oil and salt until cohesive; keep refrigerated until wrapping. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "煮锅水沸后分批下饺子，轻推防粘底；保持微沸，浮起后继续煮2–4分钟并确认馅心71°C，厚大者延长。 用食品温度计测量最大饺子的中心。",
+        "text_en": "Bring water to a boil, cook in batches and gently stir to prevent sticking. Simmer 2–4 minutes after floating and verify center reaches 71°C; extend time for larger pieces. Use a food thermometer to verify the center of the largest dumpling."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-05524d6fd0e72c378659": {
+    "name": "白菜鸡蛋饺子",
+    "original_sha256": "d82bf2ad17d8decfda4578245c49ab420a8e2adb34f51d9f9566889a870fbe9a",
+    "staged_sha256": "72f6c27f86980230e7c8c347e776129d756da162353c4b6b3c317a530622c2e5",
+    "basis": "鸡蛋 + 大白菜: ingredient-specific moisture management, measured filling, chilled hold, fully cooked wrappers and safe filling endpoint.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat",
+      "packaged_label",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡蛋打匀，中火加12毫升油炒至完全凝固，放凉切碎。大白菜：剁细，拌2克配方盐静置5分钟，挤出多余水分。姜切末，蔬菜与蛋拌入生抽、芝麻油和白菜用盐后的余盐，搅拌至馅能抱团，冷藏待包。 炒熟的鸡蛋用浅容器尽快冷却后和馅。",
+        "text_en": "Beat eggs, scramble in 12 mL oil over medium heat until fully set, cool and chop. Prepare napa cabbage: mince, mix with 2 g of measured salt, rest 5 minutes and squeeze out excess water. Mince ginger. Mix filling with soy sauce, sesame oil and remaining salt after salting cabbage until cohesive; keep refrigerated until wrapping. Cool the cooked eggs quickly in a shallow container before mixing."
+      },
+      "3": {
+        "text_zh": "水烧开后分批下饺子，轻搅。浮起后继续煮2–4分钟，至饺子皮熟透。用食品温度计确认最大的饺子馅心达到至少74°C，必要时延长。",
+        "text_en": "Bring water to a boil and cook in batches, stirring gently. Simmer for 2–4 minutes after floating, until the wrappers are fully cooked. Verify the center of the largest filling reaches at least 74°C, extending as needed."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-40470c4ebf9a186a8ed0": {
+    "name": "猪肉荠菜馄饨",
+    "original_sha256": "867e9be37689a72d4818c2b20c3fa691f16a7b41933eca9972470b878dd5bd16",
+    "staged_sha256": "7ac6acad741e188ae6df8e3122794ad608c9a931a22787a46f5fab94aa287559",
+    "basis": "猪肉末 + 荠菜: ingredient-specific moisture management, measured filling, chilled hold, fully cooked wrappers and safe filling endpoint.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪肉末用筷子拨散。荠菜：洗净，沸水焯1分钟，冷却挤水切碎。姜切末，肉类与蔬菜搅拌，生抽、芝麻油和盐，搅拌至馅能抱团，冷藏待包。 只使用可追溯的商品栽培荠菜。",
+        "text_en": "Loosen ground pork with chopsticks. Prepare shepherd's purse greens: wash, blanch 1 minute, cool, squeeze dry and chop. Mince ginger. Mix filling with soy sauce, sesame oil and salt until cohesive; keep refrigerated until wrapping. Use traceable commercially grown shepherd’s purse only."
+      },
+      "3": {
+        "text_zh": "煮锅水沸后分批下馄饨，轻推防粘底；保持微沸，浮起后继续煮2–4分钟并确认馅心71°C，厚大者延长。 用食品温度计测量最大饺子的中心。",
+        "text_en": "Bring water to a boil, cook in batches and gently stir to prevent sticking. Simmer 2–4 minutes after floating and verify center reaches 71°C; extend time for larger pieces. Use a food thermometer to verify the center of the largest dumpling."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-30ae7d7693050245"
+  }
+}

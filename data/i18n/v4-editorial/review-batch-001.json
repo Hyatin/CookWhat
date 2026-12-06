@@ -1,0 +1,3885 @@
+{
+  "v4a-0c7a24019c8c20086473": {
+    "name": "尖椒肉丝",
+    "original_sha256": "4dcdb8d3cd15067f9c206b70301086182364be410d5676b938c7de17573602cd",
+    "staged_sha256": "9c5fa4af8658bcba5b0c2ef36cc74edf13bddee241bae31bf8df6bdd85b64b45",
+    "basis": "猪里脊 + 尖椒: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      },
+      "3": {
+        "text_zh": "余油中火炒香蒜末约20秒，放尖椒翻炒2–3分钟，必要时补少量配方中的水，至椒皮微皱。",
+        "text_en": "Fry garlic in remaining oil over medium heat for 20 seconds. Add long green chili pepper and stir-fry 2–3 minutes, adding a little measured water if needed, until pepper skins blister slightly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-badd66f8666ca0c43c28": {
+    "name": "洋葱炒肉",
+    "original_sha256": "d091e354a3e5baf7e21afb08a6a6cff88f7b5638bfe32adcbc345bd4c8493f96",
+    "staged_sha256": "b7a127e3e2eb113841bc6f3df8e0edaaa8cefb381d899720fd644b79571dc6fd",
+    "basis": "猪里脊 + 洋葱: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fd29053e34b7cdd29443": {
+    "name": "芹菜炒肉丝",
+    "original_sha256": "6fe9f01221cb198035004e9c14a04b7455e5cd4db0d993915a3776e8d15fc7f4",
+    "staged_sha256": "eb2bf5ae2bfe0924c870be050e16fd7a3d28d7fb7074d1b7f61287a98bfceee4",
+    "basis": "猪里脊 + 芹菜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "celery",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-22a5ce43bfae91bb0d19": {
+    "name": "西葫芦炒肉片",
+    "original_sha256": "bcb095873f857229a5d7885550efb2464ec975828ad1d334e1eed812d587c9f9",
+    "staged_sha256": "6ac2c1f898fe1074b8d510caa1f948184b931fa554301d93c65af5809e875a7c",
+    "basis": "猪里脊 + 西葫芦: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      },
+      "1": {
+        "text_zh": "猪里脊：逆纹切约3毫米片或细丝。加料酒、5毫升生抽和淀粉拌匀冷藏5分钟。西葫芦：切5毫米半圆片。大蒜切末；生熟食分开刀板。 若西葫芦有异常苦味，整根弃去。",
+        "text_en": "Prepare pork tenderloin: slice across the grain into 3 mm slices or strips. Coat with wine, 5 mL soy sauce and starch; refrigerate for 5 minutes. Prepare zucchini: cut into 5 mm half-moons. Mince garlic and keep raw and ready-to-eat foods on separate boards. Discard the entire zucchini if it tastes unusually bitter."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e1a4e5972cbe90e7de35": {
+    "name": "苦瓜炒肉",
+    "original_sha256": "71827a03f885c92c4606e50485b3b0bd1c7fa22d3bb6860dd25fa8f862088e45",
+    "staged_sha256": "fcec8105ceb9fe5522ac4569d7c880d73d979ce61b1800f7a76aee1a9585c0c8",
+    "basis": "猪里脊 + 苦瓜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-911c857bb6db8786981c": {
+    "name": "荷兰豆炒肉",
+    "original_sha256": "5f9e386502010918c442f885be1eeded0d40ef20bacff2c575f342e6639a62ba",
+    "staged_sha256": "1dc4009c4c649508abb056a47e944ee84af7407f2ab5b2c78d2f32275d7e90f6",
+    "basis": "猪里脊 + 荷兰豆: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b5d6cb657a6cabe1876e": {
+    "name": "青椒炒肉末",
+    "original_sha256": "52307fd05192f6f3c6a5146ac76ca1387b09b10408fbe4bf15f92ac5a04feae7",
+    "staged_sha256": "6456ba231406a89740edf595a758292d0f9ccdf34942319fb0a11f4520a6f8ce",
+    "basis": "猪肉末 + 青椒: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 71°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪肉末铺成单层翻炒。用食品温度计确认最厚处中心达到71°C，再盛入干净盘。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the ground pork in a single layer. Use a thermometer to check the thickest portion reaches 71°C before transferring to a clean plate."
+      },
+      "3": {
+        "text_zh": "余油中火炒香蒜末约20秒，放青椒翻炒2–3分钟，必要时补少量配方中的水，至椒条刚软仍有脆度。",
+        "text_en": "Fry garlic in remaining oil over medium heat for 20 seconds. Add long green chili pepper and stir-fry 2–3 minutes, adding a little measured water if needed, until pepper is tender-crisp."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ee5c60ec562d086d3353": {
+    "name": "蒜苗炒肉",
+    "original_sha256": "c0e6016c6c2b83700d277c96104d9b708964a54376d06ed24cd40596d40c439e",
+    "staged_sha256": "a1637702068f436ff282b5054ef00cd6850f9b47effd613cd354f201e81987d6",
+    "basis": "猪里脊 + 青蒜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e771fb4351360dfe9b21": {
+    "name": "韭菜炒肉丝",
+    "original_sha256": "6878f658e508912f82d538048cf6620aea6e2b3d536fcce1f68a7f112ace27d8",
+    "staged_sha256": "8afd481f5deb5758dbd902c06879d6b8c73b34ca4e54e584a14108c70ef3df07",
+    "basis": "猪里脊 + 韭菜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b2e868e6346c2c4fcb4e": {
+    "name": "豆芽炒肉丝",
+    "original_sha256": "0f34ee7fcc494fde3130b0679a5508f7caa5d6e0f66d6dff2a0edd0ea991533f",
+    "staged_sha256": "66e9b2d793d93b20ac6a80e592edec053cf9f93aabe1d591924ddea88261d9d7",
+    "basis": "猪里脊 + 豆芽: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      },
+      "3": {
+        "text_zh": "余油中火炒香蒜末约20秒，放豆芽翻炒3–4分钟，必要时补少量配方中的水，至豆芽全熟、热透。 继续炒至豆芽充分煮熟、整体冒热气。",
+        "text_en": "Fry garlic in remaining oil over medium heat for 20 seconds. Add mung bean sprouts and stir-fry 3–4 minutes, adding a little measured water if needed, until sprouts fully cooked and piping hot. Keep cooking until the sprouts are thoroughly cooked and steaming hot throughout."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a8df69f5bca7f9051a80": {
+    "name": "木耳炒肉片",
+    "original_sha256": "8e99c10f23d2aba2cda87f99dc3219bc079ddf0d6550fbe4f9f17285d0ae6d1f",
+    "staged_sha256": "b69e2c1ad86dec554f02dacea82d158a250ebcefd4e28ebbcdc24c72f8ae0c9e",
+    "basis": "猪里脊 + 干木耳: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      },
+      "1": {
+        "text_zh": "猪里脊：逆纹切约3毫米片或细丝。加料酒、5毫升生抽和淀粉拌匀冷藏5分钟。干木耳：冷水短时泡软，洗净撕片，沸水煮3分钟沥干。大蒜切末；生熟食分开刀板。 木耳冷藏泡发，泡发后立即冲洗、煮熟，泡发水倒掉。",
+        "text_en": "Prepare pork tenderloin: slice across the grain into 3 mm slices or strips. Coat with wine, 5 mL soy sauce and starch; refrigerate for 5 minutes. Prepare dried wood ear: briefly soak in cold water, rinse, tear, boil 3 minutes and drain. Mince garlic and keep raw and ready-to-eat foods on separate boards. Rehydrate the wood ear in the refrigerator. Rinse and cook it promptly after soaking and discard the soaking water."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5569e7d71873eb79f65c": {
+    "name": "平菇炒肉",
+    "original_sha256": "9832cbd2985bb4a3e27a9d4a1d5208d8f5470b61bf97762524e327d9bcffda46",
+    "staged_sha256": "a5d4f6f573c36b10f242e33d000969aff97f80704d195a0832b6b79ebd72107b",
+    "basis": "猪里脊 + 平菇: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-693980efd1e6ea53bac6": {
+    "name": "青椒牛肉丝",
+    "original_sha256": "b5a7a44d8e974f5fce55c0fa04c784b39e5462c5fa1cdb0597ddce8df6edf465",
+    "staged_sha256": "f446d2f24e5d6278b2b155b659ef50517ee249f3d224a49080258f5b15d35391",
+    "basis": "牛里脊 + 青椒: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，牛里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the beef tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      },
+      "3": {
+        "text_zh": "余油中火炒香蒜末约20秒，放青椒翻炒2–3分钟，必要时补少量配方中的水，至椒条刚软仍有脆度。",
+        "text_en": "Fry garlic in remaining oil over medium heat for 20 seconds. Add long green chili pepper and stir-fry 2–3 minutes, adding a little measured water if needed, until pepper is tender-crisp."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bfe9739a2d95b810a25c": {
+    "name": "芹菜炒牛肉",
+    "original_sha256": "bc6385a0f2ce6dea0ee4c8b06e6ec70ed8839699809a0efc446d2b3b9bae294e",
+    "staged_sha256": "4f9f83d9e56645a6bd3201782852492434ddb9807fde5d846134ec13d57b5756",
+    "basis": "牛里脊 + 芹菜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "celery",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，牛里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the beef tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fc32aa3c77c3a2aaff2a": {
+    "name": "蒜薹炒牛肉",
+    "original_sha256": "930daf6ce9d049300a30bdb573534f9b1a9b9d46bdf19aee4f00beaba0927ed1",
+    "staged_sha256": "8b1dc661a638b72a46843ddeb3614caa86de5e74adcb2de927aed655bec67754",
+    "basis": "牛里脊 + 蒜薹: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，牛里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the beef tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-942d51d9d8a4b5dfe40d": {
+    "name": "洋葱炒羊肉",
+    "original_sha256": "51a143a66a2593c3eec67dc2ae2bbb2bab0f43d46bf8f36332cd1a7d35ab9378",
+    "staged_sha256": "dbe405ddced8373048ad3769efbf61d461f4f29becd8e2ad45c8b8f2c426fa2e",
+    "basis": "羊腿 + 洋葱: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，羊腿铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the leg of lamb in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c7f0261906c341906a65": {
+    "name": "青椒炒鸡胸肉",
+    "original_sha256": "f1abb29946d3cc52113726598e313875b4facd80647b6707c5b8d54acd613aa3",
+    "staged_sha256": "6812f150693531da85581c0c167485d0a4c7276112af95ca68bb83e3cb8e0be3",
+    "basis": "鸡胸肉 + 青椒: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 74°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鸡胸肉铺成单层翻炒。用食品温度计确认最厚处中心达到74°C，再盛入干净盘。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the chicken breast in a single layer. Use a thermometer to check the thickest portion reaches 74°C before transferring to a clean plate."
+      },
+      "3": {
+        "text_zh": "余油中火炒香蒜末约20秒，放青椒翻炒2–3分钟，必要时补少量配方中的水，至椒条刚软仍有脆度。",
+        "text_en": "Fry garlic in remaining oil over medium heat for 20 seconds. Add long green chili pepper and stir-fry 2–3 minutes, adding a little measured water if needed, until pepper is tender-crisp."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-31c231bc079e1936ceb0": {
+    "name": "芹菜炒鸡丁",
+    "original_sha256": "1e555c912ed078b12c21637b706a60852483ad266905e70a4d4240f35d13a49d",
+    "staged_sha256": "98ec9237730f67e519648c0bbf5a3056959e18807b99b9ceafa31c49a2de6f65",
+    "basis": "鸡胸肉 + 芹菜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 74°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "celery",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鸡胸肉铺成单层翻炒。用食品温度计确认最厚处中心达到74°C，再盛入干净盘。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the chicken breast in a single layer. Use a thermometer to check the thickest portion reaches 74°C before transferring to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9041fc79275c94ce6807": {
+    "name": "胡萝卜炒鸡丁",
+    "original_sha256": "f19b20570b69c485ace8c37f8dee713a9df9c0d4d6cc8ad6036f3fa036172c23",
+    "staged_sha256": "2d4635cfe010687ed50b174ba6e8636e7ca0d12ecf6dc82d00f9ddae391d0616",
+    "basis": "鸡胸肉 + 胡萝卜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 74°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鸡胸肉铺成单层翻炒。用食品温度计确认最厚处中心达到74°C，再盛入干净盘。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the chicken breast in a single layer. Use a thermometer to check the thickest portion reaches 74°C before transferring to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-da3c8bced521196e0c08": {
+    "name": "黄瓜炒鸡丁",
+    "original_sha256": "32099865484b78dd0c5277487849f0c214a67daae06dbbdd05396c3ae0b2f776",
+    "staged_sha256": "53cc30144c32841b4fa8a2560fb393d6609bbb6049b893e0e21e131e2d0ae23e",
+    "basis": "鸡胸肉 + 黄瓜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 74°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鸡胸肉铺成单层翻炒。用食品温度计确认最厚处中心达到74°C，再盛入干净盘。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the chicken breast in a single layer. Use a thermometer to check the thickest portion reaches 74°C before transferring to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5ccaaca9c74c2211332b": {
+    "name": "韭菜炒鸡胗",
+    "original_sha256": "0d897dc441b58bb04fe7018c95665847744a6dcdf8c3135ad66570646a1a5e98",
+    "staged_sha256": "16a80fa1dd993f317336dadf575f05fce8d0630489024ed386b0fbde1b558083",
+    "basis": "鸡胗 + 韭菜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 74°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鸡胗铺成单层翻炒。用食品温度计确认最厚处中心达到74°C，再盛入干净盘。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the chicken gizzard in a single layer. Use a thermometer to check the thickest portion reaches 74°C before transferring to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7cb15df842843dfe054d": {
+    "name": "西芹炒虾仁",
+    "original_sha256": "8906cb47f9192ac60cb3cb76067b47863d01d644b25831175dcb9b538ecb086e",
+    "staged_sha256": "8703d475d8cc500b0e70e9762da2bbfde0720d650828977286ed55ce6c7344d0",
+    "basis": "生虾仁 + 芹菜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "celery",
+      "crustacean",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，生虾仁铺成单层翻炒。用食品温度计测最厚处，中心达到63°C且虾仁或鱿鱼肉完全不透明后，盛入干净盘中。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the raw peeled shrimp in a single layer. Use a thermometer to check the thickest piece reaches 63°C and the flesh is opaque throughout. Transfer to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bc6de9ebc4305a60a8b8": {
+    "name": "莴笋炒肉片",
+    "original_sha256": "18b31d593aac91b93e0e50b8d6b6e43dc210cc1dbc512ec64dd3230f84922463",
+    "staged_sha256": "6481ea17233994e2dc39b1bd7ea479186647c15980cd7459b2136ae1e172d92c",
+    "basis": "猪里脊 + 莴笋: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4c5e38492fc24dacfe8c": {
+    "name": "荷兰豆炒虾仁",
+    "original_sha256": "a8a17832fd6822398e855b77dd11c2115a0bcb8ef877f9802b3de3fb7008dff3",
+    "staged_sha256": "12925c3e54a28c9d9383d3fd1509e7090d214ff4aa507cd1a0e598add29ccc5b",
+    "basis": "生虾仁 + 荷兰豆: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "crustacean",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，生虾仁铺成单层翻炒。用食品温度计测最厚处，中心达到63°C且虾仁或鱿鱼肉完全不透明后，盛入干净盘中。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the raw peeled shrimp in a single layer. Use a thermometer to check the thickest piece reaches 63°C and the flesh is opaque throughout. Transfer to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6c957a8fdaa0a043351c": {
+    "name": "芦笋炒虾仁",
+    "original_sha256": "73a8d8f81599f6746d27925f977d0cddc1292e765d73172d79d0f1fa0946a72c",
+    "staged_sha256": "3ebe6b61c2d35e4cf3afb5b3eeaf7eaaa8d62936944bf2076aee4de1d6b48e06",
+    "basis": "生虾仁 + 芦笋: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "crustacean",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，生虾仁铺成单层翻炒。用食品温度计测最厚处，中心达到63°C且虾仁或鱿鱼肉完全不透明后，盛入干净盘中。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the raw peeled shrimp in a single layer. Use a thermometer to check the thickest piece reaches 63°C and the flesh is opaque throughout. Transfer to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fc3e6b3e09b6466ba7fc": {
+    "name": "芦笋炒鸡丁",
+    "original_sha256": "ea56d4b092465bc6fbb347f15eb060eab6bca664b8bb6f65aeca2da29108e037",
+    "staged_sha256": "6d5303d3a6ec98c3e1ffe96dcd7b86587e53b196da1b2c4826ea29d1c18e2be4",
+    "basis": "鸡胸肉 + 芦笋: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 74°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鸡胸肉铺成单层翻炒。用食品温度计确认最厚处中心达到74°C，再盛入干净盘。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the chicken breast in a single layer. Use a thermometer to check the thickest portion reaches 74°C before transferring to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9279258966fdba731620": {
+    "name": "玉米炒虾仁",
+    "original_sha256": "1cd8d304fb98929109a31435c4aa5d83f32e51724844d8fbe97e39429fa5b9a0",
+    "staged_sha256": "caa0544001471879e201d2b4ae4db403bd305f82af9f3d1461591a615a5a6b28",
+    "basis": "生虾仁 + 玉米: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "crustacean",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，生虾仁铺成单层翻炒。用食品温度计测最厚处，中心达到63°C且虾仁或鱿鱼肉完全不透明后，盛入干净盘中。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the raw peeled shrimp in a single layer. Use a thermometer to check the thickest piece reaches 63°C and the flesh is opaque throughout. Transfer to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6b3930703369e849a675": {
+    "name": "玉米炒鸡丁",
+    "original_sha256": "b3cfeb9f867f0c963e8841b8fee8655d12148b847b460530ed0668204b53f821",
+    "staged_sha256": "6c18a7def46ab4cbb6f00873b1316e04c0bd4cb1a04fd364b80817aacb1bcb25",
+    "basis": "鸡胸肉 + 玉米: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 74°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鸡胸肉铺成单层翻炒。用食品温度计确认最厚处中心达到74°C，再盛入干净盘。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the chicken breast in a single layer. Use a thermometer to check the thickest portion reaches 74°C before transferring to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-41926d9d440d4e37bbbe": {
+    "name": "胡萝卜炒肉片",
+    "original_sha256": "1d5ecfa629df553621132fbef665b83cc74dad895a011e38eac356ba4d992cef",
+    "staged_sha256": "b106d5cf534e303fe8791aff730831a3f593d41b85417d63c3efaa55458a83a9",
+    "basis": "猪里脊 + 胡萝卜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层翻炒。用食品温度计测最厚处，中心至少达到63°C后盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the pork tenderloin in a single layer. Use a thermometer to check the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-720a9760404f6281951a": {
+    "name": "西兰花炒虾仁",
+    "original_sha256": "eebe0d2f5c4a90173a3833ed8c965364c0fc89b9542ab666c102646fb7c0f50d",
+    "staged_sha256": "fafb9a4cf0f423a2f5466dc30d5d2facedf4bc288ca80ee354bb0edec33cbaed",
+    "basis": "生虾仁 + 西兰花: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "crustacean",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，生虾仁铺成单层翻炒。用食品温度计测最厚处，中心达到63°C且虾仁或鱿鱼肉完全不透明后，盛入干净盘中。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the raw peeled shrimp in a single layer. Use a thermometer to check the thickest piece reaches 63°C and the flesh is opaque throughout. Transfer to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-52557023a83083c5920e": {
+    "name": "芹菜炒鱿鱼",
+    "original_sha256": "1e63cf9577e2951b27dd17e5ecaf7d04fb9aa24078aab93e9c385bf0b9c2aea0",
+    "staged_sha256": "3d36c7c371514fa0a90c3a75dba94bedcb231a74932b6b14b2c94f72bc28b1c5",
+    "basis": "鱿鱼 + 芹菜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "celery",
+      "mollusc",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鱿鱼铺成单层翻炒。用食品温度计测最厚处，中心达到63°C且虾仁或鱿鱼肉完全不透明后，盛入干净盘中。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the squid in a single layer. Use a thermometer to check the thickest piece reaches 63°C and the flesh is opaque throughout. Transfer to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-87191141231fe5820bdb": {
+    "name": "韭菜炒鱿鱼",
+    "original_sha256": "f2ebbd764c826bb4b03a9acc213bb47278305b0d39a1df65ed45a6f895ad3b1e",
+    "staged_sha256": "175b2275ac8ef715c6d750d95161c4f5ffd3b575101ac40ca4d17c3695f135cc",
+    "basis": "鱿鱼 + 韭菜: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鱿鱼铺成单层翻炒。用食品温度计测最厚处，中心达到63°C且虾仁或鱿鱼肉完全不透明后，盛入干净盘中。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the squid in a single layer. Use a thermometer to check the thickest piece reaches 63°C and the flesh is opaque throughout. Transfer to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e2fa5c0ddeab322b6421": {
+    "name": "洋葱炒鱿鱼",
+    "original_sha256": "230b301e86ea5a8734fd2b4b9b75dd42e92135c51a7a8268b57b75e30b2bf423",
+    "staged_sha256": "dc1250638737c4d31d199640b3b3e23628cae17254e447313c47da5e11a067a7",
+    "basis": "鱿鱼 + 洋葱: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鱿鱼铺成单层翻炒。用食品温度计测最厚处，中心达到63°C且虾仁或鱿鱼肉完全不透明后，盛入干净盘中。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the squid in a single layer. Use a thermometer to check the thickest piece reaches 63°C and the flesh is opaque throughout. Transfer to a clean plate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e40095a2192d9570a57e": {
+    "name": "青椒炒鱿鱼",
+    "original_sha256": "f43cd7045a3ce33a33101c4911446122fca25ac41d32afbfe40ba0e2891076c2",
+    "staged_sha256": "76807ee61e16245e3b11122aced72613c40f0d72eea6c1b043887a205070ca50",
+    "basis": "鱿鱼 + 青椒: checked 22 mL oil and 15 mL soy allocation, 5-minute refrigerated marinade, 63°C endpoint and clean plate, vegetable prep and full reheating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鱿鱼铺成单层翻炒。用食品温度计测最厚处，中心达到63°C且虾仁或鱿鱼肉完全不透明后，盛入干净盘中。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil and stir-fry the squid in a single layer. Use a thermometer to check the thickest piece reaches 63°C and the flesh is opaque throughout. Transfer to a clean plate."
+      },
+      "3": {
+        "text_zh": "余油中火炒香蒜末约20秒，放青椒翻炒2–3分钟，必要时补少量配方中的水，至椒条刚软仍有脆度。",
+        "text_en": "Fry garlic in remaining oil over medium heat for 20 seconds. Add long green chili pepper and stir-fry 2–3 minutes, adding a little measured water if needed, until pepper is tender-crisp."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d8158f8d4af7f2a77c34": {
+    "name": "韭菜炒鸡蛋",
+    "original_sha256": "686eaf453724c12721f47da1ba816e48e611c1345b01c4b44070adc477c20865",
+    "staged_sha256": "705c33ee87299b22f82a6137b20d07c8752f916ed261d2fd2f9893548eed94e2",
+    "basis": "韭菜: checked preparation and doneness, 3 eggs fully set before holding, then heated through; oil and salt split between listed stages.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-892868dca763c158ec3b": {
+    "name": "青椒炒鸡蛋",
+    "original_sha256": "301e2884799fd835dfd40fec62b1f4d80883b59463300af78b8547d32bcb9f02",
+    "staged_sha256": "b57d2523d77d1ff463d43a1c23bcbdb67e26b6763205e65a3cd3a743836a8002",
+    "basis": "青椒: checked preparation and doneness, 3 eggs fully set before holding, then heated through; oil and salt split between listed stages.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1ea8bdc028e741d8219b": {
+    "name": "丝瓜炒鸡蛋",
+    "original_sha256": "9efd124bcbd29a9dc5b4bae31a699dbc5e5fc5f012c6d215b395d77769b24f42",
+    "staged_sha256": "8a0cdc8b56a2f6dec5b9ea323a88c2216c8787405aa96c9ee024ce8c51916dc0",
+    "basis": "丝瓜: checked preparation and doneness, 3 eggs fully set before holding, then heated through; oil and salt split between listed stages.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e92e3908fd2fd8ce66f4": {
+    "name": "苦瓜炒鸡蛋",
+    "original_sha256": "26d8bf04bd7d84c165199939bf858637a215083e630f52aaed914010206a8b11",
+    "staged_sha256": "8831a4a82993bcf4c01bd989c094863ce6038622242ac6a2309f4341dfcb88d3",
+    "basis": "苦瓜: checked preparation and doneness, 3 eggs fully set before holding, then heated through; oil and salt split between listed stages.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-097a52055bca3ca15d76": {
+    "name": "木耳炒鸡蛋",
+    "original_sha256": "3eef562a1a4252adc1835f15d95a28ed356069d669aca4b7d2bb8c523493f740",
+    "staged_sha256": "cb3a01c537a1ca008adf0b5ed7af973f79728a37bcef8164b5712a200855983a",
+    "basis": "干木耳: checked preparation and doneness, 3 eggs fully set before holding, then heated through; oil and salt split between listed stages.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "干木耳：冷水短时泡软，洗净撕片，沸水煮3分钟沥干。鸡蛋打散加一半盐。 木耳冷藏泡发，弃泡发水，泡发后立即冲洗、煮熟。",
+        "text_en": "Prepare dried wood ear: briefly soak in cold water, rinse, tear, boil 3 minutes and drain. Beat eggs with half the salt. Rehydrate wood ear in the refrigerator, discard the soaking water, then rinse and cook promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bd5b4222e7135100a654": {
+    "name": "香椿炒鸡蛋",
+    "original_sha256": "a963f78db072d987140b04dc1a9ce4ffbf932e0d8185c88d5ef902f89697083f",
+    "staged_sha256": "5ff5cbb359c5f7f3205fce1a60d6de973cd1bc32330c6451dabf6edd28d268ea",
+    "basis": "香椿芽: checked preparation and doneness, 3 eggs fully set before holding, then heated through; oil and salt split between listed stages.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3e4b91b01ff2d4f4c55c": {
+    "name": "蒜薹炒鸡蛋",
+    "original_sha256": "e978d2b59a89a3031307c8d67b18f3e7c3e747ca3ec148b30abd8d4e50f665a3",
+    "staged_sha256": "555c8a4dcbf83a7958db3a95ad761460a94198ab9b7601c41923fb4a262e5efa",
+    "basis": "蒜薹: checked preparation and doneness, 3 eggs fully set before holding, then heated through; oil and salt split between listed stages.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2bf39d1bee6737f4b4d3": {
+    "name": "芹菜炒鸡蛋",
+    "original_sha256": "ec7c32a34fd0ce76a15ad8e4f39fc1fa80644b90b86a4fdfe18a0abb29c980d1",
+    "staged_sha256": "2d6152352e14290552b4c97a8a7edf0d1b814833abb6aa19c2e5188e284d84ef",
+    "basis": "芹菜: checked preparation and doneness, 3 eggs fully set before holding, then heated through; oil and salt split between listed stages.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-70106333e6caffb47559": {
+    "name": "韭黄炒鸡蛋",
+    "original_sha256": "398f71e698ff2e831d9f9c6792abed23119ce61acbb3a20da1e3e7e23efcd21e",
+    "staged_sha256": "73e91c9f775f22d6400cb68c0a0baf1b0671171d989387fa076e9760f06f09ea",
+    "basis": "韭黄: checked preparation and doneness, 3 eggs fully set before holding, then heated through; oil and salt split between listed stages.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-031e59f01dd0f0186905": {
+    "name": "豆芽炒鸡蛋",
+    "original_sha256": "a9a83dd69d357912de97c6616d11bd0695c7f010da26c7f06a1baed908aba764",
+    "staged_sha256": "caa6b8cb32b49ce36a798e75e83b0bdc46d03c9ca36a781d5eb2856746f4178f",
+    "basis": "豆芽: checked preparation and doneness, 3 eggs fully set before holding, then heated through; oil and salt split between listed stages.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bb6bc3da48cb56954420": {
+    "name": "萝卜炖羊肉",
+    "original_sha256": "e023b97bf06005c65f7ea99517df76f5d0de72c9081e3f54f5096d17d374f2f7",
+    "staged_sha256": "68ed7585f1326649cf435c2aba9be076eadf793ddeb8010cafb42ec33a1a3c53",
+    "basis": "羊肩 + 白萝卜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "羊肩：切3厘米块。姜切片葱切段。白萝卜：去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare lamb shoulder: cut into 3 cm chunks. Slice ginger and cut scallions. Prepare daikon radish: peel and cut into 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "盖锅小火微沸60–90分钟，必要时补热水，至羊肉叉子易扎入。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Cover and simmer gently 60–90 minutes, topping up with hot water if needed, until lamb fork-tender. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-869dd3241ae424d27d33": {
+    "name": "山药炖羊肉",
+    "original_sha256": "18fb5b92c1040ca2e332fff0de438fe071b8e1b0a11c248fa36675f35e8db49e",
+    "staged_sha256": "84cefa1faab33f7af8289a57db8cc851d1f5277588e656bf0c9536a95fea0ab1",
+    "basis": "羊肩 + 山药: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "羊肩：切3厘米块。姜切片葱切段。山药：戴手套去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare lamb shoulder: cut into 3 cm chunks. Slice ginger and cut scallions. Prepare chinese yam: wear gloves, peel and cut 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "盖锅小火微沸60–90分钟，必要时补热水，至羊肉叉子易扎入。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Cover and simmer gently 60–90 minutes, topping up with hot water if needed, until lamb fork-tender. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-98c5df0a9c529238ad52": {
+    "name": "白萝卜炖鸭",
+    "original_sha256": "8691db5b6cbbcae0790e1f533ebbcb2331216b881a46e7723084cff82d971b9e",
+    "staged_sha256": "fe4ad06a77b125a6dc7d7de9efcd5ee908d93d118f4ecf033428f198fafdf5ec",
+    "basis": "鸭肉 + 白萝卜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸭肉：切4厘米块，去明显多余脂肪，勿冲洗生禽。姜切片葱切段。白萝卜：去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare duck: cut 4 cm chunks, trim excess fat, do not rinse raw poultry. Slice ginger and cut scallions. Prepare daikon radish: peel and cut into 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d0d390d69882cccbd548": {
+    "name": "冬瓜炖鸭",
+    "original_sha256": "0c8a7f89a08844f62eec7ab889c3e689b4f80602e932f27ce43c1142e0c77b0e",
+    "staged_sha256": "7559ea3eb4965bcdab9460ddd8c164a3390502b27301244dbeada511cad6c760",
+    "basis": "鸭肉 + 冬瓜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸭肉：切4厘米块，去明显多余脂肪，勿冲洗生禽。姜切片葱切段。冬瓜：去皮去籽切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare duck: cut 4 cm chunks, trim excess fat, do not rinse raw poultry. Slice ginger and cut scallions. Prepare winter melon: peel, deseed and cut 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-11a6fdc3a5113ef220a4": {
+    "name": "莲藕炖鸭",
+    "original_sha256": "f8ab795611f0f8e458e3611459215ee953a60df8fcc0251df5306f0cf298918d",
+    "staged_sha256": "0bdf78f454a9ec8c598a9e00fa158cc5e970d0503836739dfbd0c4746abc09ba",
+    "basis": "鸭肉 + 莲藕: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸭肉：切4厘米块，去明显多余脂肪，勿冲洗生禽。姜切片葱切段。莲藕：去皮切厚块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare duck: cut 4 cm chunks, trim excess fat, do not rinse raw poultry. Slice ginger and cut scallions. Prepare lotus root: peel and cut into thick chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-587515116fa947572d89": {
+    "name": "酸萝卜鸭汤",
+    "original_sha256": "c97e1e6a87c605496c8ddac27bf16734c7496f195cb670dc1a96dc7084bd4ba2",
+    "staged_sha256": "f1bf04ddb68342361ebc9afced1124ef0d23fd88dead1013fdbc26b4843f7eed",
+    "basis": "鸭肉 + 酸萝卜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸭肉：切4厘米块，去明显多余脂肪，勿冲洗生禽。姜切片葱切段。酸萝卜：使用商业腌萝卜，切粗片，过咸则冲洗。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare duck: cut 4 cm chunks, trim excess fat, do not rinse raw poultry. Slice ginger and cut scallions. Prepare commercial pickled radish: slice commercially pickled radish, rinse if overly salty. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-cb6510100b859696ad4b": {
+    "name": "花生炖猪蹄",
+    "original_sha256": "96d9c599b16857c3d8e4ca2192df823e207c1efb19be297d566c217e9fd25d50",
+    "staged_sha256": "43e2483e3f0f8784d4a52c523788c4c68fb7c1a921db932246777aa43c8dd7d9",
+    "basis": "猪蹄 + 花生: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "peanut"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪蹄：请肉铺剁约5厘米块，检查残毛。姜切片葱切段。花生：洗净，冷藏浸泡2小时沥干。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare pig trotters: have butcher cut into 5 cm pieces; check for bristles. Slice ginger and cut scallions. Prepare peanut: rinse, refrigerate in soaking water for 2 hours and drain. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "盖锅小火微沸85–120分钟，必要时补热水，至皮筋软糯，骨边肉熟透。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Cover and simmer gently 85–120 minutes, topping up with hot water if needed, until skin and tendons tender and meat fully cooked. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-dda0ad55e724bc08c868": {
+    "name": "黄豆炖猪蹄",
+    "original_sha256": "5eff018836a1634ae7d392f8ff36611b0faccf15fccab6ad0bb8ad5e6f4dd0dc",
+    "staged_sha256": "20352e72a7652013b29f16fdaae87e7a1973314c15fe34ac695635b2621f67ef",
+    "basis": "猪蹄 + 黄豆: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪蹄：请肉铺剁约5厘米块，检查残毛。姜切片葱切段。黄豆：冷藏浸泡8小时，弃泡水，另用沸水彻底煮熟约60–90分钟后沥干。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。 浸泡后用新水先煮沸，保持沸腾至少10分钟，再持续煮至豆粒完全软熟。",
+        "text_en": "Prepare pig trotters: have butcher cut into 5 cm pieces; check for bristles. Slice ginger and cut scallions. Prepare soybean: soak refrigerated for 8 hours, discard water, boil separately until fully tender about 60–90 minutes and drain. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward. Use fresh water after soaking. Keep the beans at a full boil for at least 10 minutes, then continue cooking until fully tender."
+      },
+      "3": {
+        "text_zh": "盖锅小火微沸85–120分钟，必要时补热水，至皮筋软糯，骨边肉熟透。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Cover and simmer gently 85–120 minutes, topping up with hot water if needed, until skin and tendons tender and meat fully cooked. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1e1bda3fdbcd8bc4c4ed": {
+    "name": "莲藕炖排骨",
+    "original_sha256": "416853118499506da73d046d80f0f780142612293a86b951c8f4ab89dee5fe00",
+    "staged_sha256": "2cd7925934bdac238b9edfae2c33dcf49c480af665c7b3f211dc98c2a555958e",
+    "basis": "猪排骨 + 莲藕: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪排骨：沿骨剁3–4厘米段。姜切片葱切段。莲藕：去皮切厚块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare pork ribs: cut into 3–4 cm sections along bones. Slice ginger and cut scallions. Prepare lotus root: peel and cut into thick chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "盖锅小火微沸40–55分钟，必要时补热水，至排骨肉易咬离骨。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Cover and simmer gently 40–55 minutes, topping up with hot water if needed, until rib meat tender and easily bitten off the bone. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7630db5ace2a6f7a74b3": {
+    "name": "山药炖排骨",
+    "original_sha256": "d21c79602854549670569f51a4c6421c3e96048e8cf6114e02cf9941f6cd6580",
+    "staged_sha256": "250ba2ef6a53cf9b1ed8b3354d030fcadddf330ff2cc6400d85d1b148527486d",
+    "basis": "猪排骨 + 山药: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪排骨：沿骨剁3–4厘米段。姜切片葱切段。山药：戴手套去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare pork ribs: cut into 3–4 cm sections along bones. Slice ginger and cut scallions. Prepare chinese yam: wear gloves, peel and cut 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "盖锅小火微沸40–55分钟，必要时补热水，至排骨肉易咬离骨。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Cover and simmer gently 40–55 minutes, topping up with hot water if needed, until rib meat tender and easily bitten off the bone. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-38c566be35db4021a10d": {
+    "name": "白萝卜排骨汤",
+    "original_sha256": "f9a3d10ab4650c0547ddb7c0f7248b193b430318a8bf22051b287b21e4f7f805",
+    "staged_sha256": "a35c846844d9f8bdd6b1298d1cf4ba9126b03e1ef0d24230e79ad1e9c969fd6c",
+    "basis": "猪排骨 + 白萝卜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪排骨：沿骨剁3–4厘米段。姜切片葱切段。白萝卜：去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare pork ribs: cut into 3–4 cm sections along bones. Slice ginger and cut scallions. Prepare daikon radish: peel and cut into 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "盖锅小火微沸40–55分钟，必要时补热水，至排骨肉易咬离骨。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Cover and simmer gently 40–55 minutes, topping up with hot water if needed, until rib meat tender and easily bitten off the bone. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-95bc5c2d45f62e4525d8": {
+    "name": "海带排骨汤",
+    "original_sha256": "7c29901c84f627d9aa9869ea19af366950cfd76d05619aa275754074796838b2",
+    "staged_sha256": "08847e5df9bb9c787dfe1cea687fff56e6c3b6e4924744b0d704064ff8442607",
+    "basis": "猪排骨 + 海带: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪排骨：沿骨剁3–4厘米段。姜切片葱切段。海带：选泡发可烹饪海带，洗净切宽条。 海带按泡发沥干后的重量称量。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare pork ribs: cut into 3–4 cm sections along bones. Slice ginger and cut scallions. Prepare kelp: use rehydrated cooking kelp, rinse and cut wide strips. Weigh the kelp after rehydrating and draining. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "盖锅小火微沸40–55分钟，必要时补热水，至排骨肉易咬离骨。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Cover and simmer gently 40–55 minutes, topping up with hot water if needed, until rib meat tender and easily bitten off the bone. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-744bb96d730d2344ef93": {
+    "name": "花生排骨汤",
+    "original_sha256": "ccac4a618548cd23254d7323e9b7c63f7bcfb374c8a8721298e943ad3f12b1c7",
+    "staged_sha256": "d7780013255c2d578fd498b1cfc6964e7a6f54c876031609e02b597d757e172f",
+    "basis": "猪排骨 + 花生: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "peanut"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪排骨：沿骨剁3–4厘米段。姜切片葱切段。花生：洗净，冷藏浸泡2小时沥干。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare pork ribs: cut into 3–4 cm sections along bones. Slice ginger and cut scallions. Prepare peanut: rinse, refrigerate in soaking water for 2 hours and drain. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "盖锅小火微沸40–55分钟，必要时补热水，至排骨肉易咬离骨。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Cover and simmer gently 40–55 minutes, topping up with hot water if needed, until rib meat tender and easily bitten off the bone. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-91c62f947e144b68a005": {
+    "name": "黄豆排骨汤",
+    "original_sha256": "387b9605dd02e7adba5cc182fd95af18bc89afba005361aad8dd9acaf495d803",
+    "staged_sha256": "b9b3b995bc04fc3a486e9689074a7ec7d33fb31a492d9fa536247120fd192fa2",
+    "basis": "猪排骨 + 黄豆: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪排骨：沿骨剁3–4厘米段。姜切片葱切段。黄豆：冷藏浸泡8小时，弃泡水，另用沸水彻底煮熟约60–90分钟后沥干。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。 浸泡后用新水先煮沸，保持沸腾至少10分钟，再持续煮至豆粒完全软熟。",
+        "text_en": "Prepare pork ribs: cut into 3–4 cm sections along bones. Slice ginger and cut scallions. Prepare soybean: soak refrigerated for 8 hours, discard water, boil separately until fully tender about 60–90 minutes and drain. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward. Use fresh water after soaking. Keep the beans at a full boil for at least 10 minutes, then continue cooking until fully tender."
+      },
+      "3": {
+        "text_zh": "盖锅小火微沸40–55分钟，必要时补热水，至排骨肉易咬离骨。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Cover and simmer gently 40–55 minutes, topping up with hot water if needed, until rib meat tender and easily bitten off the bone. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-946dd36e76a161d73307": {
+    "name": "香菇鸡汤",
+    "original_sha256": "9e928b216ce3f1a4126577c528136a36ce68fcb4a69eb49f9670cd099db1fdb8",
+    "staged_sha256": "dc1d2203d03193f2e48f5b21f9eaa0f091130586a5ddc11c92a958deb05c24ce",
+    "basis": "鸡大腿肉 + 香菇: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡大腿肉：斩3–4厘米块，勿冲洗生禽。姜切片葱切段。香菇：去硬蒂切厚片。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare chicken thigh: cut into 3–4 cm chunks; do not rinse raw poultry. Slice ginger and cut scallions. Prepare shiitake: remove tough stems and slice thickly. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ad39f2155dd6d65b8f74": {
+    "name": "山药鸡汤",
+    "original_sha256": "4ee0c306654854488bcbb90415d020cf9b8ef4df3f7c770cc00c19443c9e3639",
+    "staged_sha256": "88aa5e2afb4874f2bbee7f83ed3eaebf7f360d2b81ac20eb855c955af4311d1c",
+    "basis": "鸡大腿肉 + 山药: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡大腿肉：斩3–4厘米块，勿冲洗生禽。姜切片葱切段。山药：戴手套去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare chicken thigh: cut into 3–4 cm chunks; do not rinse raw poultry. Slice ginger and cut scallions. Prepare chinese yam: wear gloves, peel and cut 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-756c8e1cb859c0a99091": {
+    "name": "玉米鸡汤",
+    "original_sha256": "c9d9debda8dcd83e85ad0e8d5be8e71d5ee15e9301aeb9e3cf7f77441bcb050d",
+    "staged_sha256": "68cdffd6eb9ee967e708be8cb2c32e702f9bc0b90a28008e8a22ffb166772842",
+    "basis": "鸡大腿肉 + 玉米: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡大腿肉：斩3–4厘米块，勿冲洗生禽。姜切片葱切段。玉米：切约4厘米段。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare chicken thigh: cut into 3–4 cm chunks; do not rinse raw poultry. Slice ginger and cut scallions. Prepare sweet corn: cut into 4 cm rounds. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-140fcc4103d5f782e226": {
+    "name": "虫草花鸡汤",
+    "original_sha256": "6de0ba294bb2ad1ecc574f286d115a19f0a47dd55a1e7a785e65902aaf393a79",
+    "staged_sha256": "7ce8d38586153bb46501d0daadcadcfae72ff70720310cedc75afb77d7106df4",
+    "basis": "鸡大腿肉 + 虫草花: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡大腿肉：斩3–4厘米块，勿冲洗生禽。姜切片葱切段。虫草花：用可追溯商品鲜虫草花，洗净去杂。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare chicken thigh: cut into 3–4 cm chunks; do not rinse raw poultry. Slice ginger and cut scallions. Prepare cultivated cordyceps militaris: rinse traceable commercially grown fresh cordyceps flowers. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": "Ingredient form and market eligibility require verification for cultivated Cordyceps."
+  },
+  "v4a-a5793586d973210c70d9": {
+    "name": "竹荪鸡汤",
+    "original_sha256": "0248b671ccc59cbff2d1f1519c9760308ea749bbe342a1008d5cc08d8297a16c",
+    "staged_sha256": "0326151b7394fa5fcf8fce19ec0418b571b5996fe76ba97a8f146af9ee0f662d",
+    "basis": "鸡大腿肉 + 竹荪: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡大腿肉：斩3–4厘米块，勿冲洗生禽。姜切片葱切段。竹荪：干竹荪按包装冷水泡软，剪去菌盖和硬端后冲洗。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare chicken thigh: cut into 3–4 cm chunks; do not rinse raw poultry. Slice ginger and cut scallions. Prepare bamboo fungus: soak dried bamboo fungus as directed, trim cap and tough ends and rinse. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ed1278bcf08522f07301": {
+    "name": "萝卜鸡汤",
+    "original_sha256": "c6e064bc35b4555df6ffa128db3665df02ce73b6d546b81c2e37c4c63ddb42f8",
+    "staged_sha256": "60d71981df900436ddaf5031600f565d47125bb3839e14e7891872aa857cfe9e",
+    "basis": "鸡大腿肉 + 白萝卜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡大腿肉：斩3–4厘米块，勿冲洗生禽。姜切片葱切段。白萝卜：去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare chicken thigh: cut into 3–4 cm chunks; do not rinse raw poultry. Slice ginger and cut scallions. Prepare daikon radish: peel and cut into 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8684dfb9528aca828fa0": {
+    "name": "羊肉萝卜汤",
+    "original_sha256": "6c9418f2c093bd48ea10b795453fff474495c776c0980ecc8b263eceb0d94772",
+    "staged_sha256": "bce0414133f105f2adf924829bd6cad1ddb92c15ecd5cef3de9084c07f91ad52",
+    "basis": "羊肩 + 白萝卜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "羊肩：切3厘米块。姜切片葱切段。白萝卜：去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare lamb shoulder: cut into 3 cm chunks. Slice ginger and cut scallions. Prepare daikon radish: peel and cut into 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "盖锅小火微沸60–90分钟，必要时补热水，至羊肉叉子易扎入。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Cover and simmer gently 60–90 minutes, topping up with hot water if needed, until lamb fork-tender. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": "萝卜炖羊肉",
+    "hold": null
+  },
+  "v4a-08e6e2aef995e70cad94": {
+    "name": "红烧羊排",
+    "original_sha256": "c6c8070592fa9f9a9385591d19a5d89deffc746d351964852e351a0c0f3d1381",
+    "staged_sha256": "e5cd449dada0d93ffa8431d4923bf42918f56db7711f415b06f3414190482002",
+    "basis": "羊排 + 生姜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "羊排：沿骨分块。姜切片葱切段。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare lamb chops: separate along bones. Slice ginger and cut scallions. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "加水至基本没过肉，煮开后盖锅小火焖55–80分钟，至羊排肉易脱骨，防干烧。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Add water to nearly cover meat. Boil, cover and gently braise 55–80 minutes until lamb ribs tender; prevent pot from drying out. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-dce004d1d14df93475d2": {
+    "name": "红烧牛腩",
+    "original_sha256": "f2bc369e39b77e155dc99e9075b3250a951d24a2c25f670ee92cc7e18e59ea03",
+    "staged_sha256": "da725b3a7dacd896050abdb47f0e1bc6713de594e8fc5b9b440537e6925d5c9f",
+    "basis": "牛腩 + 生姜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛腩：切3厘米块。姜切片葱切段。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare beef brisket: cut into 3 cm chunks. Slice ginger and cut scallions. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "加水至基本没过肉，煮开后盖锅小火焖80–120分钟，至牛肉叉子易扎入，防干烧。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Add water to nearly cover meat. Boil, cover and gently braise 80–120 minutes until beef fork-tender; prevent pot from drying out. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1c78e175ee442b5613ba": {
+    "name": "红烧鸡腿",
+    "original_sha256": "7cc2c011d587f25e43ae2fea20ce463b80d8952572a62560286d9fd8d21e8ecb",
+    "staged_sha256": "37923df8c65ac36de46a0c9920b34923728b317eacffc9a466ce5a92a09a2bf2",
+    "basis": "鸡腿排 + 生姜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿排：剔去多余脂肪，勿冲洗生禽。姜切片葱切段。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare boneless chicken thigh fillet: trim excess fat; do not rinse raw poultry. Slice ginger and cut scallions. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-75d536a7ea246a4eb580": {
+    "name": "红烧鸡块",
+    "original_sha256": "8f1512ad6edf9f176ac3231fa6b4bd8c645e2866abd9ab679d9dbc3d50414c3c",
+    "staged_sha256": "cac6252d81d9f8dbd1228eb0214d604b788e82722ea4b48ebc73ae247b1f021c",
+    "basis": "鸡大腿肉 + 生姜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡大腿肉：斩3–4厘米块，勿冲洗生禽。姜切片葱切段。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare chicken thigh: cut into 3–4 cm chunks; do not rinse raw poultry. Slice ginger and cut scallions. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2d7765c1905d5906aa30": {
+    "name": "红烧鸡爪",
+    "original_sha256": "196798f24498a1b369a7dadb6365aad7d22fa474da367f88dd62a38b1ba257d3",
+    "staged_sha256": "142fd62bad64206ef010fb57a1dee8866d4259290154711e079cf5b3df896cfb",
+    "basis": "鸡爪 + 生姜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡爪：剪去趾甲，勿冲洗生禽。姜切片葱切段。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare chicken feet: trim claws without rinsing raw poultry. Slice ginger and cut scallions. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e6c7fb476a3834d2377d": {
+    "name": "红烧鸭腿",
+    "original_sha256": "920d7ef37d255c240d8b0f4daa86cbd3008d36f91c9437bbda269a6ea9dd8fb9",
+    "staged_sha256": "0393facb854051e977977dbabd2e9a5bc3d1fd92c3058c2ed379a25d3c8cdfbc",
+    "basis": "鸭腿 + 生姜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸭腿：切大块，去明显多余脂肪，勿冲洗生禽。姜切片葱切段。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare duck leg: cut into large pieces, trim excess fat, do not rinse raw poultry. Slice ginger and cut scallions. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-93f3f82b86163fc3aaea": {
+    "name": "红烧排骨",
+    "original_sha256": "fbc6114edaa84195d5f795b51cf3e1d3a2aaaa585b8b95f95f32f190e502897b",
+    "staged_sha256": "59e51ed68040f4423446f343375669ef2792991ce104868995c2810bb2b7d978",
+    "basis": "猪排骨 + 生姜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪排骨：沿骨剁3–4厘米段。姜切片葱切段。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare pork ribs: cut into 3–4 cm sections along bones. Slice ginger and cut scallions. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "加水至基本没过肉，煮开后盖锅小火焖40–55分钟，至排骨肉易咬离骨，防干烧。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Add water to nearly cover meat. Boil, cover and gently braise 40–55 minutes until rib meat tender and easily bitten off the bone; prevent pot from drying out. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8894e1a2772aa0639dbc": {
+    "name": "铁锅炖大鹅",
+    "original_sha256": "909d02ba4774f83cf791a5275dd0ffa0fe3bb9361b6240d1ddb51249caccb603",
+    "staged_sha256": "1acf5304017085118ca66be3b0e41b06942a8368cb53c3e17154b437567b89db",
+    "basis": "鹅肉 + 生姜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鹅肉：切4厘米块，去明显多余脂肪，勿冲洗生禽。姜切片葱切段。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare goose: cut 4 cm chunks, trim excess fat, do not rinse raw poultry. Slice ginger and cut scallions. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c38d3ee2a4567969145b": {
+    "name": "土豆炖羊肉",
+    "original_sha256": "10775c63ad49cc069f8db0d9cb55df42291e47b28f6273141c15c6c197bea9b2",
+    "staged_sha256": "a4b2a0980600c1ccb18c96705fb391a47f479e1e421185bbfbb52f07eafc4d98",
+    "basis": "羊肩 + 土豆: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "羊肩：切3厘米块。姜切片葱切段。土豆：去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare lamb shoulder: cut into 3 cm chunks. Slice ginger and cut scallions. Prepare potato: peel and cut into 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "加水至基本没过肉，煮开后盖锅小火焖60–90分钟，至羊肉叉子易扎入，防干烧。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Add water to nearly cover meat. Boil, cover and gently braise 60–90 minutes until lamb fork-tender; prevent pot from drying out. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9575fdd879cadcdf81c0": {
+    "name": "萝卜炖牛腩",
+    "original_sha256": "cf70766146cdcf896efb96ae269a57f372da3900e96f3b51ad41b08c15d723a1",
+    "staged_sha256": "cf1646e93bfe30a57dcf2cd908ab10b1436c1cf74fd5efdbca0fe32f7d7d05dc",
+    "basis": "牛腩 + 白萝卜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛腩：切3厘米块。姜切片葱切段。白萝卜：去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare beef brisket: cut into 3 cm chunks. Slice ginger and cut scallions. Prepare daikon radish: peel and cut into 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "加水至基本没过肉，煮开后盖锅小火焖80–120分钟，至牛肉叉子易扎入，防干烧。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Add water to nearly cover meat. Boil, cover and gently braise 80–120 minutes until beef fork-tender; prevent pot from drying out. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-464ebcd776419e7e8204": {
+    "name": "土豆烧鸡",
+    "original_sha256": "53a9a6c12c4d9730309c1caeba60cbfaf1d0d52b3a1db1931f892faf491c1973",
+    "staged_sha256": "093d2364cf0d396452863f42c580bbe36208e197ca53e6f7eac3eb07236473da",
+    "basis": "鸡大腿肉 + 土豆: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡大腿肉：斩3–4厘米块，勿冲洗生禽。姜切片葱切段。土豆：去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare chicken thigh: cut into 3–4 cm chunks; do not rinse raw poultry. Slice ginger and cut scallions. Prepare potato: peel and cut into 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ee6d8caf4ef74f3ab23b": {
+    "name": "香菇炖鸡",
+    "original_sha256": "a9b6822f0d29fef060dea8b06bb436a8fd95e675674567bc7531279c2134a7f5",
+    "staged_sha256": "e08c723162d9ff1bf5f52708e3c04c6e60dafb444b9b32764c7cb3ea21da927b",
+    "basis": "鸡大腿肉 + 香菇: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡大腿肉：斩3–4厘米块，勿冲洗生禽。姜切片葱切段。香菇：去硬蒂切厚片。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare chicken thigh: cut into 3–4 cm chunks; do not rinse raw poultry. Slice ginger and cut scallions. Prepare shiitake: remove tough stems and slice thickly. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3986afe4070e4ac8aa88": {
+    "name": "板栗烧鸡",
+    "original_sha256": "b83682080f37d879abd92fb8d895c387954c8accec2a66b14f7573194bbe196b",
+    "staged_sha256": "5d34a866e0a2882b4e4f92f84e217a5a00ebad60def2f1913c351691605facf8",
+    "basis": "鸡大腿肉 + 栗子: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡大腿肉：斩3–4厘米块，勿冲洗生禽。姜切片葱切段。栗子：选去壳生栗仁，去内皮。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare chicken thigh: cut into 3–4 cm chunks; do not rinse raw poultry. Slice ginger and cut scallions. Prepare chestnut: use shelled raw chestnuts and remove inner skin. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-40a10ef1943cceaa2c71": {
+    "name": "土豆焖鸭",
+    "original_sha256": "6cc6f243bd7c9583a0135dc44f269a6c408a46f9744a78982c2ef85710c92630",
+    "staged_sha256": "9064696d8174f75e5159d5bf685a3cba836a3beab5ff4a263d3099f8ac06afeb",
+    "basis": "鸭肉 + 土豆: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸭肉：切4厘米块，去明显多余脂肪，勿冲洗生禽。姜切片葱切段。土豆：去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare duck: cut 4 cm chunks, trim excess fat, do not rinse raw poultry. Slice ginger and cut scallions. Prepare potato: peel and cut into 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d6b17440cb8b5ef0d86b": {
+    "name": "白萝卜烧肉",
+    "original_sha256": "6b0433cd1819f07eb8f8c9e9202dc46044b855cdb4cb8826a79944be73b91f9a",
+    "staged_sha256": "85a74221e51f990f99741e2a6b413e82b5e2da15af5fd4737c241d2763bddcfe",
+    "basis": "五花肉 + 白萝卜: checked separate blanch and measured broth or covered braise, 74°C meat endpoint, later addition of companion ingredient, simmer ranges and applicable allergens.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "五花肉：切3厘米块。姜切片葱切段。白萝卜：去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare pork belly: cut into 3 cm chunks. Slice ginger and cut scallions. Prepare daikon radish: peel and cut into 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "加水至基本没过肉，煮开后盖锅小火焖40–60分钟，至肥肉软糯，瘦肉不硬，防干烧。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Add water to nearly cover meat. Boil, cover and gently braise 40–60 minutes until fat tender and lean meat not tough; prevent pot from drying out. Check the center of the thickest piece reaches at least 74°C with a food thermometer held clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "draft-f4ad7b89cbdffa7a0e24": {
+    "name": "四季豆炒去骨鸡腿肉",
+    "original_sha256": "f35d7d0cc5365e073438895eba68824ce76c3f70cf0a70038c0fe32c33057806",
+    "staged_sha256": "9b5ecfb59539a95fbe72ee097d9d45c4ad9cac3fd377d473a030867cdd25e9fb",
+    "basis": "去骨鸡腿肉 + 四季豆: reviewed separate full boil of green beans before frying, staged sauce and oil, companion doneness and serving hot.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "draft-7ec30dcfce0d522e76ee": {
+    "name": "四季豆炒鸡胸肉",
+    "original_sha256": "e9a9e579792ec6b0a8aecca29ba193bee0d3f408add3834f1445ce63daa78b65",
+    "staged_sha256": "6fc048b9b12c10bf5bac8531118a43f327faaa6d0ec9e76d38a4852ba7685fd6",
+    "basis": "鸡胸肉 + 四季豆: reviewed separate full boil of green beans before frying, staged sauce and oil, companion doneness and serving hot.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "draft-8c186fa515ae2128e85a": {
+    "name": "四季豆炒猪里脊",
+    "original_sha256": "ce2d8c6466efd4c8d9a456403b229fa768d135fb658fe1b00c1b394beb925b0a",
+    "staged_sha256": "4346727a7435306de3071fc1524bf00debabb3721d9fdc140c9c63dadbfb9635",
+    "basis": "猪里脊 + 四季豆: reviewed separate full boil of green beans before frying, staged sauce and oil, companion doneness and serving hot.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "draft-d57c89e5016afb08e13c": {
+    "name": "四季豆炒牛肉",
+    "original_sha256": "2b0ef89cc11a49268ba7e5bc373675de15c75713c8b3fbf2978d816a2d78aea0",
+    "staged_sha256": "26a23c227f1bbc05dbc8aff88857b43892cc9f1d0fae37249582cf402d27891c",
+    "basis": "牛肉 + 四季豆: reviewed separate full boil of green beans before frying, staged sauce and oil, companion doneness and serving hot.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "draft-e2035da122687836bd3a": {
+    "name": "四季豆炒硬豆腐",
+    "original_sha256": "ec90cb153914acc980a50a77c0e68d455c0fee354487d3eaec8abe86829f29a8",
+    "staged_sha256": "39025e4beaba3cdc418781c331fde83c0c6c5abbb310dfcce7d5bba3b87785f0",
+    "basis": "硬豆腐 + 四季豆: reviewed separate full boil of green beans before frying, staged sauce and oil, companion doneness and serving hot.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "saucepan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "按需用流动饮用水清洗新鲜蔬果。硬豆腐沥水，切2厘米丁，表面吸干。四季豆：四季豆去筋切段，另备足量清水煮沸，放入四季豆；水重新沸腾后持续煮10–15分钟，直到完全熟透，必要时继续煮，沥干后再炒。不要只短暂焯水或蒸制。大蒜切末。",
+        "text_en": "Rinse fresh produce under running potable water as needed. Prepare the firm tofu: drain, cut into 2 cm cubes and pat dry. Prepare the green beans: Trim and cut the beans. Bring a separate pot of water to a boil, add the beans, and boil for 10–15 minutes after the water returns to a boil, until fully cooked; extend if necessary. Drain before stir-frying. Do not rely on brief blanching or steaming. Mince the garlic. "
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "draft-a2ac01cb6e99e9ea7538": {
+    "name": "四季豆炒甜椒",
+    "original_sha256": "93137c025e82904ad8cdb715e6072feaf89b47d0df4bcab7ff27e464ff9a196c",
+    "staged_sha256": "77c95376f71e58486091d4df69d5695dc0a4b360d2fe40943f9cbaf7c3e1fb35",
+    "basis": "四季豆 + 甜椒: reviewed separate full boil of green beans before frying, staged sauce and oil, companion doneness and serving hot.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "按需用流动饮用水清洗新鲜蔬果。四季豆：四季豆去筋切段，另备足量清水煮沸，放入四季豆；水重新沸腾后持续煮10–15分钟，直到完全熟透，必要时继续煮，沥干后再炒。不要只短暂焯水或蒸制。甜椒：去籽切2厘米宽条。蒜切末，两个菜分开放。",
+        "text_en": "Rinse fresh produce under running potable water as needed. green beans: Trim and cut the beans. Bring a separate pot of water to a boil, add the beans, and boil for 10–15 minutes after the water returns to a boil, until fully cooked; extend if necessary. Drain before stir-frying. Do not rely on brief blanching or steaming. sweet bell pepper: Deseed and cut into 2 cm strips. Mince garlic and keep vegetables separate."
+      },
+      "5": {
+        "text_zh": "四季豆再次热透、甜椒熟而微脆后，加盐拌匀盛出。",
+        "text_en": "Once the beans are hot throughout again and the bell pepper is tender-crisp, toss with salt and serve."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "draft-f3b2373b0863a8f88bcf": {
+    "name": "四季豆炒胡萝卜",
+    "original_sha256": "5d444eeec1ddbefd0a189814f42dc21e1387a3e8ac8c69d833b63472961933bd",
+    "staged_sha256": "725f674d7816c6a8fb27b6b733f6d5e30a55e7985982824d76fd641bcaa6fe64",
+    "basis": "四季豆 + 胡萝卜: reviewed separate full boil of green beans before frying, staged sauce and oil, companion doneness and serving hot.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "按需用流动饮用水清洗新鲜蔬果。四季豆：四季豆去筋切段，另备足量清水煮沸，放入四季豆；水重新沸腾后持续煮10–15分钟，直到完全熟透，必要时继续煮，沥干后再炒。不要只短暂焯水或蒸制。胡萝卜：去皮切约2毫米薄片。蒜切末，两个菜分开放。",
+        "text_en": "Rinse fresh produce under running potable water as needed. green beans: Trim and cut the beans. Bring a separate pot of water to a boil, add the beans, and boil for 10–15 minutes after the water returns to a boil, until fully cooked; extend if necessary. Drain before stir-frying. Do not rely on brief blanching or steaming. carrot: Peel and slice 2 mm thick. Mince garlic and keep vegetables separate."
+      },
+      "5": {
+        "text_zh": "四季豆再次热透、胡萝卜能轻松咬断后，加盐拌匀盛出。",
+        "text_en": "Once the beans are hot throughout again and the carrot is easy to bite through, toss with salt and serve."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "draft-ecb8ac6ae6a86a10dbb8": {
+    "name": "四季豆炒双孢蘑菇",
+    "original_sha256": "0c9432a71e296d2eb410e448c6dd0cebb8342733330de2b5431a8e9955d88c80",
+    "staged_sha256": "05f69d6d665ec4404c6e6e6992be9562088b18775a6c4a9409ecc98a4280d47e",
+    "basis": "四季豆 + 双孢蘑菇: reviewed separate full boil of green beans before frying, staged sauce and oil, companion doneness and serving hot.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "按需用流动饮用水清洗新鲜蔬果。四季豆：四季豆去筋切段，另备足量清水煮沸，放入四季豆；水重新沸腾后持续煮10–15分钟，直到完全熟透，必要时继续煮，沥干后再炒。不要只短暂焯水或蒸制。双孢蘑菇：擦净或快速冲洗沥干，切约5毫米片。蒜切末，两个菜分开放。",
+        "text_en": "Rinse fresh produce under running potable water as needed. green beans: Trim and cut the beans. Bring a separate pot of water to a boil, add the beans, and boil for 10–15 minutes after the water returns to a boil, until fully cooked; extend if necessary. Drain before stir-frying. Do not rely on brief blanching or steaming. button mushrooms: Wipe clean or briefly rinse and drain, then slice 5 mm thick. Mince garlic and keep vegetables separate."
+      },
+      "5": {
+        "text_zh": "四季豆再次热透、蘑菇完全熟透后，加盐拌匀盛出。",
+        "text_en": "Once the beans are hot throughout again and the mushrooms are fully cooked, toss with salt and serve."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bb10fd821325d02d2456": {
+    "name": "红烧鲫鱼",
+    "original_sha256": "20baa3fd8417773887fba3d5b72556be6518e5c0ec284c828ca5a8444d40150d",
+    "staged_sha256": "07e5d6955f5f2fbbefba0d8e893e006c669b4b49a89930857caec19ba90c4590",
+    "basis": "鲫鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "揭盖收汁至略稠，舀汁浇鱼，保持鱼肉完整。 食用前检查并去除鱼刺。",
+        "text_en": "Uncover and reduce sauce until lightly thickened, spooning over fish and keeping flesh intact. Check for and remove fish bones before eating."
+      },
+      "3": {
+        "text_zh": "炒香蒜末，加两种酱油和糖及水，煮开后盖锅中小火焖10–15分钟，至鱼肉63°C。 用食品温度计测最厚处，避开鱼骨。",
+        "text_en": "Fry minced garlic, add both soy sauces and sugar and water. Bring to a boil, cover and gently braise 10–15 minutes until fish reaches 63°C. Check the thickest part with a food thermometer, avoiding any bones."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d48444b7ef56d60ed06e": {
+    "name": "红烧带鱼",
+    "original_sha256": "10ee4f7e1110a1f5d2869f2ee18660ed58a07d5de5d17fb96f2e72ac15d39037",
+    "staged_sha256": "7d7725ae4a83fea0ab6643cfe6b05ea6166492a157e9f9f6d350937d7afb0d87",
+    "basis": "带鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "揭盖收汁至略稠，舀汁浇鱼，保持鱼肉完整。 食用前检查并去除鱼刺。",
+        "text_en": "Uncover and reduce sauce until lightly thickened, spooning over fish and keeping flesh intact. Check for and remove fish bones before eating."
+      },
+      "3": {
+        "text_zh": "炒香蒜末，加两种酱油和糖及水，煮开后盖锅中小火焖10–15分钟，至鱼肉63°C。 用食品温度计测最厚处，避开鱼骨。",
+        "text_en": "Fry minced garlic, add both soy sauces and sugar and water. Bring to a boil, cover and gently braise 10–15 minutes until fish reaches 63°C. Check the thickest part with a food thermometer, avoiding any bones."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-93a2556be8917e432323": {
+    "name": "红烧鲳鱼",
+    "original_sha256": "5d76bddfb6579627e0c336319cc80583477228671fe3ce24d5b0fb134c7de23d",
+    "staged_sha256": "1f7e8d75023ad157f9527718d01c86554edab3793ddfca80d9d7458520c54214",
+    "basis": "鲳鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "揭盖收汁至略稠，舀汁浇鱼，保持鱼肉完整。 食用前检查并去除鱼刺。",
+        "text_en": "Uncover and reduce sauce until lightly thickened, spooning over fish and keeping flesh intact. Check for and remove fish bones before eating."
+      },
+      "3": {
+        "text_zh": "炒香蒜末，加两种酱油和糖及水，煮开后盖锅中小火焖10–15分钟，至鱼肉63°C。 用食品温度计测最厚处，避开鱼骨。",
+        "text_en": "Fry minced garlic, add both soy sauces and sugar and water. Bring to a boil, cover and gently braise 10–15 minutes until fish reaches 63°C. Check the thickest part with a food thermometer, avoiding any bones."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1bdc3439aad7430ce166": {
+    "name": "红烧黄花鱼",
+    "original_sha256": "478db2751bbc2efec4dbd66b3bfd3dd2465fb0d10c7ff512afd3fb3e7517301a",
+    "staged_sha256": "4fef44b0ad39262e79f8e8d85160504fc77300ae96b9c81d11886d8ac2f10cea",
+    "basis": "黄花鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "揭盖收汁至略稠，舀汁浇鱼，保持鱼肉完整。 食用前检查并去除鱼刺。",
+        "text_en": "Uncover and reduce sauce until lightly thickened, spooning over fish and keeping flesh intact. Check for and remove fish bones before eating."
+      },
+      "3": {
+        "text_zh": "炒香蒜末，加两种酱油和糖及水，煮开后盖锅中小火焖10–15分钟，至鱼肉63°C。 用食品温度计测最厚处，避开鱼骨。",
+        "text_en": "Fry minced garlic, add both soy sauces and sugar and water. Bring to a boil, cover and gently braise 10–15 minutes until fish reaches 63°C. Check the thickest part with a food thermometer, avoiding any bones."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3fb809a9a38795f7754e": {
+    "name": "红烧草鱼",
+    "original_sha256": "0ace593066920efe5aed0420af3bf8244244e4a2379589109a75f9c0f6123b13",
+    "staged_sha256": "6233b61fbd7a2a0412a6434cbfde1e16befce5038cd36a1c38048eb763eba643",
+    "basis": "草鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "揭盖收汁至略稠，舀汁浇鱼，保持鱼肉完整。 食用前检查并去除鱼刺。",
+        "text_en": "Uncover and reduce sauce until lightly thickened, spooning over fish and keeping flesh intact. Check for and remove fish bones before eating."
+      },
+      "3": {
+        "text_zh": "炒香蒜末，加两种酱油和糖及水，煮开后盖锅中小火焖10–15分钟，至鱼肉63°C。 用食品温度计测最厚处，避开鱼骨。",
+        "text_en": "Fry minced garlic, add both soy sauces and sugar and water. Bring to a boil, cover and gently braise 10–15 minutes until fish reaches 63°C. Check the thickest part with a food thermometer, avoiding any bones."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6148304fe813025d0857": {
+    "name": "香煎带鱼",
+    "original_sha256": "2fcf44665b144724bedc8bf929e0aa8f55bbc13d389e1c91f0adc476ff38c7bc",
+    "staged_sha256": "23f590fd679a26b717e09f2f9501fd110da31fb8ee8e8fb5d6496c3ba4827b77",
+    "basis": "带鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "鱼表面微焦，内肉不透明可轻易分片即盛出。 食用前检查并去除鱼刺。",
+        "text_en": "Serve when exterior is lightly browned and flesh opaque and easily flaked. Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8cb2a7880e398b2f1242": {
+    "name": "香煎黄花鱼",
+    "original_sha256": "89db76ec48875a1340e5f5c705690b2db364c4a95010ef01076fa847c1b63fbd",
+    "staged_sha256": "26a55517a4eea428c215db22f1d6c5a4a867f98a6f395a5e4d805c84aec0060c",
+    "basis": "黄花鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "鱼表面微焦，内肉不透明可轻易分片即盛出。 食用前检查并去除鱼刺。",
+        "text_en": "Serve when exterior is lightly browned and flesh opaque and easily flaked. Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-02447d11d654e87b1f3a": {
+    "name": "香煎鳕鱼",
+    "original_sha256": "e5cf1a28bfb435025d0b1a3c63a628a02ea9fd413eb0ebe4d96d43351573b8dd",
+    "staged_sha256": "9999b2f6a5c5a38744ada99529265964029690d1bb4670b5bca332f7c3025c0c",
+    "basis": "鳕鱼柳: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "鱼表面微焦，内肉不透明可轻易分片即盛出。 食用前检查并去除鱼刺。",
+        "text_en": "Serve when exterior is lightly browned and flesh opaque and easily flaked. Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5d8c360fbd3e58e329a8": {
+    "name": "香煎三文鱼",
+    "original_sha256": "556ed2e8118a1dfa58a0f0049c9ac4f579d3891a3c156cd271ebf5648096e7b1",
+    "staged_sha256": "57a5ddcb038576a9bcc97bdec1bf1b09d414917989aa9a2b36fc2d1dca079aab",
+    "basis": "三文鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "鱼表面微焦，内肉不透明可轻易分片即盛出。 食用前检查并去除鱼刺。",
+        "text_en": "Serve when exterior is lightly browned and flesh opaque and easily flaked. Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-abfc13c30faa0090ff83": {
+    "name": "清蒸鲳鱼",
+    "original_sha256": "94867d411fb1e68ae375496ae6d5a1b1d1382aa147663f019fb04d7c7f8a8831",
+    "staged_sha256": "80ebbef1f0855be7262c9019898c140857cfa8acb6a9e10e86e933d303b26791",
+    "basis": "鲳鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "倒掉部分蒸水，淋生抽撒葱丝，小锅热油后小心浇葱上。 食用前检查并去除鱼刺。",
+        "text_en": "Discard some steaming liquid, drizzle soy sauce and scatter shredded scallion; carefully spoon hot oil over scallions. Check for and remove fish bones before eating."
+      },
+      "2": {
+        "text_zh": "蒸锅水烧沸，鱼摆耐热盘，中大火蒸9–15分钟（厚块需延长），至最厚处63°C且肉可轻易分片。 用食品温度计测最厚处，避开鱼骨。",
+        "text_en": "Bring steamer water to a boil. Steam fish on a heatproof plate for 9–15 minutes over medium-high heat, extending for thicker pieces, until 63°C and easily flaked. Check the thickest part with a food thermometer, avoiding any bones."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f4caf62aa6765e8c61a2": {
+    "name": "清蒸草鱼",
+    "original_sha256": "1ec2e85e989febb482ec958e5d50d61858fd0f553a50b278435786b2b1766cce",
+    "staged_sha256": "adfb2f24e73be1608748315ed098c0553fa962186d7a8d9e5bfc7b9e26303312",
+    "basis": "草鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "倒掉部分蒸水，淋生抽撒葱丝，小锅热油后小心浇葱上。 食用前检查并去除鱼刺。",
+        "text_en": "Discard some steaming liquid, drizzle soy sauce and scatter shredded scallion; carefully spoon hot oil over scallions. Check for and remove fish bones before eating."
+      },
+      "2": {
+        "text_zh": "蒸锅水烧沸，鱼摆耐热盘，中大火蒸9–15分钟（厚块需延长），至最厚处63°C且肉可轻易分片。 用食品温度计测最厚处，避开鱼骨。",
+        "text_en": "Bring steamer water to a boil. Steam fish on a heatproof plate for 9–15 minutes over medium-high heat, extending for thicker pieces, until 63°C and easily flaked. Check the thickest part with a food thermometer, avoiding any bones."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-36938c6ce85299c28499": {
+    "name": "清蒸鳕鱼",
+    "original_sha256": "e94ed0cc8cfecbef3e14394778c0fa605db64650b2bc959c83e43e852ebfbd24",
+    "staged_sha256": "c8d46f68219b4ef49be581402bc29bc8943298c067f047cb9b565662ca26d43e",
+    "basis": "鳕鱼柳: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "倒掉部分蒸水，淋生抽撒葱丝，小锅热油后小心浇葱上。 食用前检查并去除鱼刺。",
+        "text_en": "Discard some steaming liquid, drizzle soy sauce and scatter shredded scallion; carefully spoon hot oil over scallions. Check for and remove fish bones before eating."
+      },
+      "2": {
+        "text_zh": "蒸锅水烧沸，鱼摆耐热盘，中大火蒸9–15分钟（厚块需延长），至最厚处63°C且肉可轻易分片。 用食品温度计测最厚处，避开鱼骨。",
+        "text_en": "Bring steamer water to a boil. Steam fish on a heatproof plate for 9–15 minutes over medium-high heat, extending for thicker pieces, until 63°C and easily flaked. Check the thickest part with a food thermometer, avoiding any bones."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-383efb3687af0a676cbf": {
+    "name": "清蒸三文鱼",
+    "original_sha256": "d052eb02fbfecb4556c437624943dc8c963d7be29bcce996d7ae8982778bc2d3",
+    "staged_sha256": "93432fbf8ad1468e46b118f990102d8e026d836b2b7d229b0078515341e1d16a",
+    "basis": "三文鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "倒掉部分蒸水，淋生抽撒葱丝，小锅热油后小心浇葱上。 食用前检查并去除鱼刺。",
+        "text_en": "Discard some steaming liquid, drizzle soy sauce and scatter shredded scallion; carefully spoon hot oil over scallions. Check for and remove fish bones before eating."
+      },
+      "2": {
+        "text_zh": "蒸锅水烧沸，鱼摆耐热盘，中大火蒸9–15分钟（厚块需延长），至最厚处63°C且肉可轻易分片。 用食品温度计测最厚处，避开鱼骨。",
+        "text_en": "Bring steamer water to a boil. Steam fish on a heatproof plate for 9–15 minutes over medium-high heat, extending for thicker pieces, until 63°C and easily flaked. Check the thickest part with a food thermometer, avoiding any bones."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-99e6ee1581fe93bcdfaa": {
+    "name": "清蒸石斑鱼",
+    "original_sha256": "2cfa5ceea4d012b60d25e02de3282875a55bd283590f684cce5738acdbd79d3d",
+    "staged_sha256": "e64a201e0a1fad2e2497958de94fcb7aad73792dbc5ebc72ad74ba05b9a36c9c",
+    "basis": "石斑鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "倒掉部分蒸汁，淋生抽，铺余葱丝。小锅把油加热至有流动光泽、未冒烟，少量淋在葱上。小心热油。 食用前检查并去除鱼刺。",
+        "text_en": "Discard some steaming liquid, add soy and remaining scallion. Heat oil until shimmering but not smoking and carefully drizzle onto scallion. Check for and remove fish bones before eating."
+      },
+      "3": {
+        "text_zh": "盖紧中大火蒸，鱼厚处至少63°C、肉不透明且能轻易分离再停火。",
+        "text_en": "Steam covered over medium-high until thickest flesh reaches at least 63°C, is opaque and flakes easily."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4544e1fd36658315d1c6": {
+    "name": "清蒸多宝鱼",
+    "original_sha256": "e5960fbbaf94397a968cbf9427c97b2e92bc32e6c2e1085e0b3a106cb1b5b493",
+    "staged_sha256": "e7ecf1ab02fc2ae3e795c4b1ec23d5c2664c3c4aa7bb1d5ccea6e3a6d13fb73a",
+    "basis": "大菱鲆: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "倒掉部分蒸汁，淋生抽，铺余葱丝。小锅把油加热至有流动光泽、未冒烟，少量淋在葱上。小心热油。 食用前检查并去除鱼刺。",
+        "text_en": "Discard some steaming liquid, add soy and remaining scallion. Heat oil until shimmering but not smoking and carefully drizzle onto scallion. Check for and remove fish bones before eating."
+      },
+      "3": {
+        "text_zh": "盖紧中大火蒸，鱼厚处至少63°C、肉不透明且能轻易分离再停火。",
+        "text_en": "Steam covered over medium-high until thickest flesh reaches at least 63°C, is opaque and flakes easily."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2601f98eabcb5a5f8e3e": {
+    "name": "清蒸武昌鱼",
+    "original_sha256": "1aa78402656bf466dbe69858e5cf1e37b8c80479a7f6cc984d4a191051af11fb",
+    "staged_sha256": "03795edbc924d73cf98c0c5f06fa33a21432bc4cc0bbaabce6934bfc811fd2b6",
+    "basis": "武昌鱼: checked preparation, 63°C in thickest flesh, doneness beyond preset time and safe serving with explicit fish bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "倒掉部分蒸汁，淋生抽，铺余葱丝。小锅把油加热至有流动光泽、未冒烟，少量淋在葱上。小心热油。 食用前检查并去除鱼刺。",
+        "text_en": "Discard some steaming liquid, add soy and remaining scallion. Heat oil until shimmering but not smoking and carefully drizzle onto scallion. Check for and remove fish bones before eating."
+      },
+      "3": {
+        "text_zh": "盖紧中大火蒸，鱼厚处至少63°C、肉不透明且能轻易分离再停火。",
+        "text_en": "Steam covered over medium-high until thickest flesh reaches at least 63°C, is opaque and flakes easily."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-935138a124551db505b6": {
+    "name": "蚝油菜心",
+    "original_sha256": "a6fea3141689b48cf2c392cebd7b57d87791e90d6b37a7d92cf96b11e4439702",
+    "staged_sha256": "0aa2ea8170e804aad397fbb68f8887ec83dce1533905c19fcfef0b5fff80de88",
+    "basis": "菜心: ingredient cut, pan sequence, brief garlic treatment and reheating with oyster and soy sauces reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油热后中火炒蒜末约20秒，中大火下菜心（有梗先梗后叶），不断翻炒3–4分钟；如锅干加少量水。 继续翻炒至食材熟透再调味。",
+        "text_en": "Fry minced garlic in hot oil over medium heat for 20 seconds; add choy sum over medium-high heat, stems before leaves where applicable. Stir-fry 3–4 minutes, adding a splash of water if dry. Keep stir-frying until the vegetables or mushrooms are cooked through, then season."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2dbce962b674df590666": {
+    "name": "蚝油西兰花",
+    "original_sha256": "45ad20d5c10abd25b6cea8d6e70b3f09d5780a3b181a7e1b3398bda631a10b9c",
+    "staged_sha256": "02ed1b84215825c305081b9a89fa1ab68c9d4728694c2756300eca069418b02e",
+    "basis": "西兰花: ingredient cut, pan sequence, brief garlic treatment and reheating with oyster and soy sauces reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油热后中火炒蒜末约20秒，中大火下西兰花（有梗先梗后叶），不断翻炒4–5分钟；如锅干加少量水。 继续翻炒至食材熟透再调味。",
+        "text_en": "Fry minced garlic in hot oil over medium heat for 20 seconds; add broccoli over medium-high heat, stems before leaves where applicable. Stir-fry 4–5 minutes, adding a splash of water if dry. Keep stir-frying until the vegetables or mushrooms are cooked through, then season."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-69acbdac855438a22567": {
+    "name": "蚝油杏鲍菇",
+    "original_sha256": "d3b3d3ee9682925436d59367e675fa14af8cde03f9903355c34cc9d33d50413b",
+    "staged_sha256": "08aa64bc8ce138750c235e693f4e060a5717727523d0ba0b4b3caea27405434c",
+    "basis": "杏鲍菇: ingredient cut, pan sequence, brief garlic treatment and reheating with oyster and soy sauces reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油热后中火炒蒜末约20秒，中大火下杏鲍菇（有梗先梗后叶），不断翻炒5–7分钟；如锅干加少量水。 继续翻炒至食材熟透再调味。",
+        "text_en": "Fry minced garlic in hot oil over medium heat for 20 seconds; add king oyster mushroom over medium-high heat, stems before leaves where applicable. Stir-fry 5–7 minutes, adding a splash of water if dry. Keep stir-frying until the vegetables or mushrooms are cooked through, then season."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a2666f614be4680ea93d": {
+    "name": "香菇青菜",
+    "original_sha256": "6ed101c51f748d99072ab79fd844725bea0700b98214a6e5c475635a0f44b60a",
+    "staged_sha256": "db1e68cca5aac70de5830ec2042068d918a12a37f65da10ce33d4779777689f7",
+    "basis": "Check shiitake is cooked through and bok choy stems go in before leaves.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火。",
+        "text_en": "Preheat the wok over medium-high heat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fa922fd36aa0694eebf0": {
+    "name": "韩式大酱汤",
+    "original_sha256": "0a8676722f5e9ed7b0a603930bd491e94b6d4a348eeadf13c42acf5686b04192",
+    "staged_sha256": "d3067f6aeaa6cb1f8a9892bda040fe3d98855ce58406ca4a0de4930ce5f1044f",
+    "basis": "Doenjang is explicitly dissolved in boiling broth. Potato cooks before zucchini and tofu.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6827dd2fe7629e39e167": {
+    "name": "印度鹰嘴豆咖喱",
+    "original_sha256": "e483e26ba0790074f557cf1626154ff98d9339248839f8ed837f7ab60ab9da28",
+    "staged_sha256": "0fb341059b2187cfc1e0451bc8385de088b20dda760ffa59c1b7cd94aa8bf4ed",
+    "basis": "Canned beans already cooked; cumin and blend fry after onion before tomato.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅中加油，将洋葱炒至金黄，加入姜蒜、印度综合香料和孜然粉炒香，再加番茄煮浓，加入鹰嘴豆。",
+        "text_en": "Heat the oil and fry the onion until golden. Add the ginger, garlic, Indian spice blend and ground cumin and fry until fragrant. Cook down the tomatoes, then add the chickpeas.",
+        "added_refs": [
+          "i4",
+          "i5",
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4622c524982c7c807411": {
+    "name": "印度土豆花菜咖喱",
+    "original_sha256": "2f3071642524e2fa7e2b4605287b065e80758f1711676010867c0f37cdf51f52",
+    "staged_sha256": "4d0465fbcfe0f50383e5f7fe412758fd249d4a934aac74dc9743e02537875808",
+    "basis": "Potatoes simmer first; cauliflower added later. Specify turmeric and blend in aromatics.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "土豆切2厘米丁，花椰菜掰成小朵，洋葱、番茄、姜、蒜切细。",
+        "text_en": "Dice the potatoes into 2 cm cubes, cut the cauliflower into florets and finely chop the onion, tomato, ginger and garlic.",
+        "added_refs": [
+          "i2",
+          "i5",
+          "i6"
+        ]
+      },
+      "2": {
+        "text_zh": "油炒洋葱、姜、蒜，加入印度综合香料和姜黄粉炒香。加土豆、番茄和少量水，盖煮10分钟，再加花椰菜。",
+        "text_en": "Fry onion, ginger and garlic in the oil. Stir in the Indian spice blend and turmeric until fragrant. Add potatoes, tomatoes and a little water. Cover and simmer for 10 minutes, then add cauliflower.",
+        "added_refs": [
+          "i2",
+          "i5",
+          "i6",
+          "i8"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-33ad4f7aa075f45327ab": {
+    "name": "印度菠菜奶酪",
+    "original_sha256": "712cd364150bc2f972996994b723cc18bd1f9492fb643cc396bee006d5d5ddb9",
+    "staged_sha256": "e54a68aa1308217e7b915f83f9c39024b8a4b245a506071fe639cec496218db1",
+    "basis": "Blanch and blend greens, heat the sauce before adding paneer; add cream on low heat.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "奶酪切2厘米丁。菠菜焯熟后打成泥，洋葱、番茄、蒜和姜切细。",
+        "text_en": "Cut the paneer into 2 cm cubes. Blanch and blend the spinach. Finely chop the onion, tomato, garlic and ginger.",
+        "added_refs": [
+          "i5",
+          "i6"
+        ]
+      },
+      "2": {
+        "text_zh": "油炒洋葱、蒜和姜，加入香料炒香，加番茄炒软，再加菠菜泥煮开后放入奶酪。",
+        "text_en": "Fry the onion, garlic and ginger in the oil. Stir in the spice blend until fragrant, then soften the tomatoes, bring the spinach purée to a boil and add the paneer.",
+        "added_refs": [
+          "i5",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2c638f011e638b861e02": {
+    "name": "法式南瓜泥",
+    "original_sha256": "ec2234b3d9c6c8895513d9a2ffba519acfd1d98e0da70cd8c5f8735acf4ba60e",
+    "staged_sha256": "33b5cc7e0e7d1d95987df82d0240121a5f3808fad00ba27efdea5e9848b52419",
+    "basis": "Nutmeg explicitly present in finish; steam until mashable and evaporate excess water.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1792e22cfe68eabe7cd1": {
+    "name": "法式香草烤土豆",
+    "original_sha256": "dc91e40fbc244ccf08aa1f06b435389c363aacbab87cc417511c73e470be5fbd",
+    "staged_sha256": "b227e935cde7f8f156c1ba369f2572797e66586cb321f212cd37d4f83cd8b652",
+    "basis": "Both named herbs are mixed with raw potato before roasting; discard green and badly sprouted tubers.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "mixing_bowl"
+    ],
+    "cuisine": "french",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "弃去发绿或大量发芽的土豆。其余土豆洗净切3厘米块，蒜拍破，洗净迷迭香和百里香。",
+        "text_en": "Discard green or heavily sprouted potatoes. Wash and cut the remaining potatoes into 3 cm pieces, crush the garlic and rinse the rosemary and thyme.",
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      },
+      "2": {
+        "text_zh": "土豆与油、迷迭香、百里香、蒜和盐拌匀，铺在烤盘上成单层。",
+        "text_en": "Toss the potatoes with oil, rosemary, thyme, garlic and salt. Spread on a baking sheet in a single layer.",
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      },
+      "3": {
+        "text_zh": "烤箱预热至210°C，烤35–45分钟，中途翻一次，至中心叉子可扎透、表面金黄酥脆。",
+        "text_en": "Preheat the oven to 210°C. Roast for 35–45 minutes, turning once, until fork-tender inside and golden and crisp outside."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-454fd67eb6e016583dc7": {
+    "name": "孜然土豆",
+    "original_sha256": "280f56c07576098a642d9172fb9e88fb5192e4d50df56eaf41d9ddcff64b4433",
+    "staged_sha256": "03e0aee5477a68b413b361d9be8f82933ec2ea87d1b45935d1558ab92c444b3a",
+    "basis": "Chili powder already present in bilingual finish after boiling and browning potatoes.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-194dc7c9e67f75b3e57e": {
+    "name": "蒜蓉蒸豆腐",
+    "original_sha256": "663db228aa98db1ce1a3c397b815db93ef7a3c58cc2855158478633bbe8e68ff",
+    "staged_sha256": "67dfb48a3b4aca370f1c9a4e18899f50aa2efd93d3ce2ad6f91dc67b42808bea",
+    "basis": "Specify measured oil to sauté first half of garlic, then steam dressed tofu until hot.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "steamer",
+      "tool_33b6347ca0cc147f"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用菜籽油小火炒香一半蒜末，拌入另一半蒜末及生抽，铺在豆腐上。",
+        "text_en": "Gently fry half the minced garlic in rapeseed oil. Stir in the remaining garlic and light soy sauce, then spread over the tofu.",
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ae44e61a7cacaa02ece5": {
+    "name": "香菜拌豆腐丝",
+    "original_sha256": "ccb35be4447cebd15eba03ee581c12a45178e7ebdd5e597c5d21b2b1c68d36c2",
+    "staged_sha256": "80df569298d611fc4041abf6902800b6c36c68758954ab69df04b440a6070323",
+    "basis": "Sesame oil explicitly present in dressing; blanch tofu and wash cilantro.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-105f616e94bbd8246d39": {
+    "name": "五香花生",
+    "original_sha256": "2963765b6d87511e1f42e1413a1e7dba8784640d2e6b0c688dc05d063e0da044",
+    "staged_sha256": "05d9990caddb0bce39317a3731b11dd7de18ae63eea8f8f81e49bbfe27897ce1",
+    "basis": "Chilled soak and full cooking; name all three listed spices; cool promptly after cooking.",
+    "equipment": [
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "peanut"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将泡好的花生、配方水、八角、桂皮、花椒和盐放入锅中煮沸，随后小火煮至花生完全软熟。",
+        "text_en": "Bring the soaked peanuts, measured water, star anise, cinnamon bark, Sichuan peppercorns and salt to a boil. Simmer until the peanuts are fully tender.",
+        "added_refs": [
+          "i2",
+          "i3",
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ec5af8615f0b7131967a": {
+    "name": "罗马尼亚玉米糊",
+    "original_sha256": "42a87d2f0309d7075cd7294d1449feca8bcca3262c71a742bfe55ccd13b0402f",
+    "staged_sha256": "aedd42126a04029e7c9b9833a8b835658baa911de8667d4be42e68abad2390b1",
+    "basis": "Coarse cornmeal explicitly whisked into boiling water; ratio 1:4, package cook time and texture endpoint.",
+    "equipment": [
+      "pot",
+      "whisk"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-fb6d6cbfc904935a4a61": {
+    "name": "墨西哥玉米薄饼",
+    "original_sha256": "34afb1b3ff6559b4c0ed22fc7a642270a74611c9720eeac33add1969e9dfe588",
+    "staged_sha256": "ce32f8945acf9f535428c55d1b23a0462649ea5d7fc6efbf8f97b30a5b8f2192",
+    "basis": "Nixtamalized masa, 130% hydration by weight, thin dry-skillet cook. Rolling pin through sheets works for this geometry.",
+    "equipment": [
+      "mixing_bowl",
+      "rolling_pin",
+      "frying_pan"
+    ],
+    "cuisine": "mexican",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "分成10个小球，逐个夹在两张食品安全薄膜之间，用擀面杖擀成约2毫米的薄圆饼。",
+        "text_en": "Divide into 10 balls. Roll each between food-safe sheets into a thin round about 2 mm thick."
+      },
+      "3": {
+        "text_zh": "取下薄膜，用干燥热平底锅每面烙约1分钟，至饼熟透有斑点，叠放保温。",
+        "text_en": "Peel off the sheets and cook in a hot dry skillet for about 1 minute per side until cooked with brown spots. Stack to keep warm."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-becbc6330a576877dcd9": {
+    "name": "印度恰巴提",
+    "original_sha256": "7b1d057090c8187dd97298672bab12671b7b757be74fcb70c03e0be54d0be775",
+    "staged_sha256": "5d277accfa95dbaea1b144cd84676fd78cb629de07a677b22e834dc66d33397a",
+    "basis": "Whole wheat dough with 66% water by weight, rolled thin and cooked on both sides.",
+    "equipment": [
+      "mixing_bowl",
+      "rolling_pin",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "全麦面粉、水、盐和油揉光，盖着静置20分钟。",
+        "text_en": "Knead whole wheat flour, water, salt and oil until smooth. Cover and rest for 20 minutes.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "text_zh": "分成8个面剂，逐个擀成约1.5毫米的薄圆饼。",
+        "text_en": "Divide into 8 balls and roll each into a thin round about 1.5 mm thick."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

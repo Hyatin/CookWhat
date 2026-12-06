@@ -1,0 +1,1083 @@
+{
+  "v4d-d9bd887f60287b409659": {
+    "name": "法式烤海鲈",
+    "original_sha256": "c68381bbb40c9138aa347615bb11ec613251c0fc9dd9860cfd631d721cd134b4",
+    "staged_sha256": "645d05df077425ccc5fdd572d991d00b72800858940622fb14d1d2f83935d3ab",
+    "basis": "whole sea bass with lemon thyme, score and roast",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至200°C。鱼清理去鳞鳃内脏并擦干，两面浅划刀；柠檬切片，蒜拍破。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 200°C. Clean, scale and gut fish, pat dry and score both sides; slice lemon and crush garlic. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至厚处≥63°C且肉易离骨，勿过烤；检查鱼刺。 用食品温度计测最厚处，中心至少63°C。",
+        "text_en": "Bake on the middle rack. Roast until thickest flesh reaches 63°C and separates easily from bone; do not overcook, watch for bones. Check the thickest part with a food thermometer. The center must reach at least 63°C."
+      },
+      "4": {
+        "text_zh": "食用前检查并去除鱼刺。",
+        "text_en": "Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-92a957923743f481c531": {
+    "name": "法式烤鲷鱼",
+    "original_sha256": "8ece0f3cc850656327d7aeeebc403a76b4ce4f24e3556bbe78b91af4d67c3ba6",
+    "staged_sha256": "758d2e10a596770480900972c22a6cec3ed60ea4089310b0a45a49c73e4b3743",
+    "basis": "sea bream with fennel in white wine, fully cooked thickest flesh",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "fish",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至195°C。鱼去鳞鳃内脏擦干，茴香球切薄片，柠檬切片。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 195°C. Scale and gut fish, pat dry; thinly slice fennel and lemon. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至鱼中心≥63°C、茴香软、肉易分离。 用食品温度计测最厚处，中心至少63°C。",
+        "text_en": "Bake on the middle rack. Roast until fish reaches 63°C, fennel softens and flesh flakes. Check the thickest part with a food thermometer. The center must reach at least 63°C."
+      },
+      "4": {
+        "text_zh": "食用前检查并去除鱼刺。",
+        "text_en": "Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-95f7531b280990d00c78": {
+    "name": "法式蒜香羊排",
+    "original_sha256": "431179e2e1156fd9fbee7a82763fb2056cf9f66b4f55828fc48e833e50e0703f",
+    "staged_sha256": "073b3436fd14cbd282f8eb1de656101fe75d6f51e49f445f7c8c67f47253fe3e",
+    "basis": "garlic and rosemary with lemon finish, 3-minute rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至220°C。羊排擦干；蒜剁末、迷迭香切碎。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 220°C. Pat lamb chops dry; mince garlic and rosemary. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至最厚处至少63°C，离炉静置至少3分钟，淋柠檬汁。 用食品温度计测最厚处，中心至少63°C。",
+        "text_en": "Bake on the middle rack. Roast to at least 63°C at thickest part; rest at least 3 minutes and drizzle lemon juice. Check the thickest part with a food thermometer. The center must reach at least 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式蒜香羊排",
+      "French garlic and rosemary lamb chops"
+    ],
+    "identity": "This version is garlic-rosemary and lemon, distinct from other regional spice or herb versions."
+  },
+  "v4d-0410ccd94488e5dc634d": {
+    "name": "法式烤鹌鹑",
+    "original_sha256": "4dbdf3f17ebd2b74e39dcb3f7e41d41f03aa3e260481545fe4e6a846841214f0",
+    "staged_sha256": "e7f3cc0ffdd0a607d962d9ff062907030a0ad8e0f43c6c151df406de925cae93",
+    "basis": "check cavities, grapes and shallots roast in butter, poultry breast and thigh 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至205°C。鹌鹑检查内脏残留、擦干；葡萄洗净，红葱去皮对切。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 205°C. Check quail cavities and pat dry; wash grapes and halve peeled shallots. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至胸腿厚处≥74°C，皮金黄，葡萄软出汁。 用食品温度计确认最厚肉块至少74°C，探针避开骨头。",
+        "text_en": "Bake on the middle rack. Roast until thick breast and thigh meat reaches 74°C, skin golden and grapes release juice. Check the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-838f94c281505c6b8c54": {
+    "name": "意式烤虾",
+    "original_sha256": "af8a9611e6ea63bc210c1a6c3b0d438e768e8e75668707cf2d20801f77cfe1c4",
+    "staged_sha256": "71a1fe262db74283763872cdee135383fd3fed018bbed2fcff3933b056d44707",
+    "basis": "shell-on prawns deveined and oven-roasted single layer; lemon parsley finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至220°C。虾剪须去虾线，擦干；蒜和欧芹切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 220°C. Trim shrimp antennae, devein and pat dry; mince garlic and parsley. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至虾肉不透明、结实，取出淋柠檬汁和欧芹。 用食品温度计测最厚处，中心至少63°C。",
+        "text_en": "Bake on the middle rack. Roast until shrimp flesh is opaque and firm, then add lemon juice and parsley. Check the thickest part with a food thermometer. The center must reach at least 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-5376f1ecc565acd22cb1": {
+    "name": "西西里剑鱼烤串",
+    "original_sha256": "bfc003eac851b6084a99b5bb70b698f0a957538ded654e2c2cbf45f1dd5c314a",
+    "staged_sha256": "860ce60e3ba251a709ffe6a8223ac00fa2425192cd5a28e16220692c12def1a7",
+    "basis": "metal skewers and bay leaves removed, fish fully cooked, documented mercury advisory",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至210°C。鱼切2.5厘米块；蒜欧芹切末，柠檬切楔。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 210°C. Cut fish into 2.5 cm pieces, mince garlic and parsley and wedge lemon. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至外层金黄，鱼中心≥63°C；去月桂叶，配柠檬。 用食品温度计测最厚处，中心至少63°C。",
+        "text_en": "Bake on the middle rack. Roast until coating golden and fish reaches 63°C; remove bay leaves and serve with lemon. Check the thickest part with a food thermometer. The center must reach at least 63°C."
+      },
+      "4": {
+        "text_zh": "食用前检查并去除鱼刺。",
+        "text_en": "Check for and remove fish bones before eating."
+      }
+    },
+    "notes": [
+      "剑鱼汞含量高，备孕、孕期、哺乳期及儿童应避免食用。",
+      "Swordfish is high in mercury. Avoid serving to children and people who are pregnant, may become pregnant or are breastfeeding."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-e6e20f7071df5fdc17df": {
+    "name": "托斯卡纳烤猪肉",
+    "original_sha256": "501cf1dce990f6dcefc69e96db4475edf3efb3f3bfc80ee235b03398ed7484f9",
+    "staged_sha256": "5750b83f6f729dfbb4a6aba78e3e07d8a5a960ad079aaec1a2690b5ca10c4d80",
+    "basis": "herbs and wine surround whole tenderloin, 3-minute rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至200°C。去猪里脊银膜，擦干；蒜香草切细。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 200°C. Trim silverskin and pat pork dry; mince garlic and herbs. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至中心至少63°C，静置至少3分钟后逆纹切片。 用食品温度计测最厚处，中心至少63°C。",
+        "text_en": "Bake on the middle rack. Roast to at least 63°C internally and rest at least 3 minutes before slicing across the grain. Check the thickest part with a food thermometer. The center must reach at least 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-5fe0b14789a0b126777c": {
+    "name": "西班牙香蒜烤鸡",
+    "original_sha256": "79d642884dabeb557defbce8d8df1540d16a5cf60ff6782744ec70011d3c6b4a",
+    "staged_sha256": "8dbd36acc0e2366dc862e2c5ee3bcb4a759a13df894dc7eb48997c37fd6d036b",
+    "basis": "paprika and garlic, skin-side up with lemon and wine",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至200°C。鸡擦干，蒜拍碎，柠檬切片。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 200°C. Pat chicken dry, crush garlic and slice lemon. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至鸡皮金黄且中心≥74°C。 用食品温度计确认最厚肉块至少74°C，探针避开骨头。",
+        "text_en": "Bake on the middle rack. Roast until skin is golden and meat reaches 74°C. Check the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-36ddf075a3289e03093c": {
+    "name": "葡式烤鸡",
+    "original_sha256": "539bd3187328acbbe7e17a0fdac3ad1677b94a4657fa2546625c6d42bc6aa5f6",
+    "staged_sha256": "03976dee0510f91198ccd905ad002ef62224f617d3b78e80480b84bcf4e2cefe",
+    "basis": "paprika-chili distinct Portuguese formula, both chicken and potatoes cooked through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "portuguese",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i6",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至205°C。鸡擦干，蒜捣泥，土豆去皮切2厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 205°C. Pat chicken dry, crush garlic and peel and dice potatoes 2 cm. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至鸡中心≥74°C，土豆金黄叉软；中途翻土豆一次。 用食品温度计确认最厚肉块至少74°C，探针避开骨头。",
+        "text_en": "Bake on the middle rack. Roast until chicken reaches 74°C and potatoes are golden and fork-tender; turn potatoes once. Check the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-8df44dcc7c5705a7ff80": {
+    "name": "美式卡真烤鸡",
+    "original_sha256": "5a69db1510db7f1f79410cbcdf52a2c9ff213dc3ddc3cfe0406443a492913741",
+    "staged_sha256": "b0d23a6b54296a44dd7dab49f2548448c1c89f019c0eff04875b0fdc2dc98428",
+    "basis": "separately measured dry rub and lemon finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至205°C。鸡腿擦干，用厨房纸吸去表面水；混合干香料。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 205°C. Pat chicken dry and mix dry spices. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至中心≥74°C、皮脆，出炉淋柠檬汁。 用食品温度计确认最厚肉块至少74°C，探针避开骨头。",
+        "text_en": "Bake on the middle rack. Roast until meat reaches 74°C and skin is crisp; drizzle lemon juice. Check the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-b2eba09a71ff234970af": {
+    "name": "希腊鸡肉柠檬土豆",
+    "original_sha256": "c50493a19f210313fe67d08b3864365ac1834ac63c94c76d6625e84577820dcf",
+    "staged_sha256": "7941987ec9ea5755b61f396518f2cc7d6c37a64f8835ce9488d0fda6348da538",
+    "basis": "potatoes roast in oregano, lemon and cooking liquid while chicken cooks through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至200°C。鸡擦干，土豆去皮切粗楔，蒜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 200°C. Pat chicken dry, peel and cut potatoes into wedges and mince garlic. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至土豆外焦内软、鸡中心≥74°C，中途翻土豆并淋锅汁。 用食品温度计确认最厚肉块至少74°C，探针避开骨头。",
+        "text_en": "Bake on the middle rack. Roast until potatoes are browned and tender and chicken reaches 74°C; turn potatoes and baste once. Check the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-b6ba94c17d9e3dd4cd76": {
+    "name": "罗马羊肉",
+    "original_sha256": "22508896ff06b56eeb3a906e7e0c97e06aa3275307263eabe185d7998b83214c",
+    "staged_sha256": "703f02bf792a847a050a74cdcfe05eb2b0ff95e6fb1aae8cfeea7cbfddbbf1e6",
+    "basis": "covered lamb shoulder with anchovy and vinegar, browned at end",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wine_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至175°C。羊肩切大块去碎骨；蒜迷迭香切碎，鳀鱼压碎。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 175°C. Cut lamb into large portions, remove bone shards; mince garlic and rosemary and mash anchovies. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，先盖箔烤约50分钟后揭箔上色，至羊肉安全熟透、叉子易刺入。 用食品温度计测最厚处，中心至少74°C。",
+        "text_en": "Bake on the middle rack. Roast covered about 50 minutes, uncover to brown until lamb is safely cooked and fork-tender. Check the thickest part with a food thermometer. The center must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-23e60b4ac94b6b2893dd": {
+    "name": "新疆烤羊排",
+    "original_sha256": "e63f97686240b44569af8be20cb8434867fc6b6e8e29238c6ab9e3cb5aeca4e5",
+    "staged_sha256": "ea081b9c76e0aa159e3abbee909cbf1fbcf4352460f3b394e8ea2457dce811ac",
+    "basis": "refrigerated cumin rub on onion bed, covered then high heat brown",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至180°C。羊肋去碎骨，洋葱切丝。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 180°C. Remove bone fragments from lamb ribs and slice onion. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，先180°C盖烤45分钟至软，再升220°C烤8–12分钟上色；肉安全熟透。 用食品温度计测最厚处，中心至少74°C。",
+        "text_en": "Bake on the middle rack. Cover and roast at 180°C for 45 minutes until tender, then raise to 220°C for 8–12 minutes to brown; ensure safely cooked. Check the thickest part with a food thermometer. The center must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-72696b0efdacc134037f": {
+    "name": "云南香茅草烤鱼",
+    "original_sha256": "626eb0da34b97ff999c1b126749b24390eff25f83d88055cf83071782f11b7da",
+    "staged_sha256": "6f5d1cc8b315de04fd484799b5fef983a51085966be93f92a4d695e8c43be4ea",
+    "basis": "fresh aromatics score and cavity, lime finish, remove tough lemongrass",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至205°C。鱼清理擦干划刀，香茅去老叶拍裂切细，蒜姜辣椒捣碎。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 205°C. Clean and dry fish, score sides; trim and crush lemongrass, mince garlic, ginger and chili. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至中心≥63°C，肉易分离，出炉淋青柠汁。 用食品温度计测最厚处，中心至少63°C。",
+        "text_en": "Bake on the middle rack. Roast until center reaches 63°C and flesh flakes; drizzle lime juice. Check the thickest part with a food thermometer. The center must reach at least 63°C."
+      },
+      "4": {
+        "text_zh": "食用前检查并去除鱼刺。",
+        "text_en": "Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-c23fee7b0a49379a9a03": {
+    "name": "云南香茅烤鸡",
+    "original_sha256": "5c49c95ce351bed378dd556d0ff64a574bc51930452aaa8e62027f01e77225c7",
+    "staged_sha256": "29554ffeb4f4a0bbc84377a702c932afd2fbe47d11a979227759053498858365",
+    "basis": "refrigerated short lemongrass soy marinade and hot roast",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至205°C。鸡擦干，香茅去老叶与姜蒜剁细。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 205°C. Pat chicken dry and finely chop trimmed lemongrass, ginger and garlic. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至皮焦香、肉中心≥74°C，淋青柠汁。 用食品温度计确认最厚肉块至少74°C，探针避开骨头。",
+        "text_en": "Bake on the middle rack. Roast until skin browned and meat reaches 74°C; add lime juice. Check the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-d4e3ec8cfa5c81919045": {
+    "name": "泰式烤鸡",
+    "original_sha256": "2e8b2a45bfa8913bad8163b99eed37f9555790d917b9e9a0525bbcaa9b444a9e",
+    "staged_sha256": "41d7fe93c7b11138d44a91ccfe210df6f78e987ba3ed7abf8be987226a46a428",
+    "basis": "coriander-root fish sauce marinade refrigerated, lime finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至200°C。香菜根洗净与蒜胡椒捣碎，鸡擦干。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 200°C. Wash coriander roots and crush with garlic and pepper; pat chicken dry. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至表面焦香中心≥74°C，配青柠。 用食品温度计确认最厚肉块至少74°C，探针避开骨头。",
+        "text_en": "Bake on the middle rack. Roast until browned and centers reach 74°C; serve with lime. Check the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-7de41d3400d0723f08e8": {
+    "name": "希腊猪肉串",
+    "original_sha256": "3af4e465bb25d75db3fb377c84e0dfc58b90196adbb70a0805390ee644b2b594",
+    "staged_sha256": "3c6a523e89a71a07d806b42b587b54e675e37b52012c9bdf8c46f8d985c34b01",
+    "basis": "refrigerated pork skewer marinade, turn once and rest 3 minutes",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至220°C。猪肉去筋切3厘米块，蒜捣泥，洋葱切块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 220°C. Trim pork into 3 cm cubes, crush garlic and chop onion. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤中翻一次，肉中心≥63°C，静置至少3分钟再食。 用食品温度计测最厚处，中心至少63°C。",
+        "text_en": "Bake on the middle rack. Turn once, roast to at least 63°C internally and rest at least 3 minutes. Check the thickest part with a food thermometer. The center must reach at least 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-c83b632155399a9428b9": {
+    "name": "希腊鸡肉串",
+    "original_sha256": "369a952cf9a606787ab898c933a826706d21cc4d2461ea8d050b19ade4fe310a",
+    "staged_sha256": "cd80a18246528d5f664c0e8c70193c1f398385566c7f86834376b6a29e311cc2",
+    "basis": "refrigerated chicken marinade, pepper alternates with evenly cut cubes",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至220°C。鸡切3厘米块，蒜捣泥，椒去籽切块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 220°C. Cut chicken into 3 cm cubes, crush garlic and seed and chop pepper. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤中翻一次，鸡中心≥74°C。 用食品温度计确认最厚肉块至少74°C，探针避开骨头。",
+        "text_en": "Bake on the middle rack. Turn once and roast until chicken reaches 74°C. Check the thickest piece with a food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-fbc050cc935778f956ff": {
+    "name": "葡萄牙鳕鱼烤土豆",
+    "original_sha256": "4cdc84bde1c7c6b743f5ce84b1b3ef4b8557ef2d38ff4eb5a37e4e9e81dbf384",
+    "staged_sha256": "cb6ae59b6a420e6a7e5127fcce15d02d97d2e155f4ad76ea15d1f9a08b92f5a1",
+    "basis": "commercial desalted cod, potatoes and onion head start then bake until flakes",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "portuguese",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至200°C。用已充分脱盐冷藏鳕鱼，检查鱼刺；土豆切2厘米块、洋葱切丝。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 200°C. Use properly desalted refrigerated cod, check bones; cut potatoes into 2 cm pieces and slice onion. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，继续烤至鱼≥63°C且土豆叉软。 用食品温度计测最厚处，中心至少63°C。",
+        "text_en": "Bake on the middle rack. Continue until cod reaches 63°C and potatoes fork-tender. Check the thickest part with a food thermometer. The center must reach at least 63°C."
+      },
+      "4": {
+        "text_zh": "食用前检查并去除鱼刺。",
+        "text_en": "Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-a55584af37a7a83ef8a0": {
+    "name": "美式烤奶酪土豆",
+    "original_sha256": "cec955eadef4183d1478b21995b5989f8b05fe1a390dc60f282817308aedd509",
+    "staged_sha256": "9748965645901556277d03afae22ac2740cb0085461d9409952b7eccb275c8ec",
+    "basis": "small diced potato, roast tender before melted cheddar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-de5e66266ad547fe96ff": {
+    "name": "意大利番茄酿饭",
+    "original_sha256": "2ce4fe5a9ae3dd4372ca472e61816016254047b4eee184887b897d4ee6b0e232",
+    "staged_sha256": "9c7aa22a7c44a56df2553b58602217ef0719c6ce0c867345f4400efafa444008",
+    "basis": "fill moistened raw rice to 80 percent capacity and bake until no hard core",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "取出后按熟度要求静置，使用干净用具分装；易腐剩菜及时冷藏。 剩饭或含饭馅料尽快用浅容器降温后冷藏。",
+        "text_en": "Rest as appropriate after baking, portion with clean utensils and refrigerate perishable leftovers promptly. Cool leftover cooked rice or rice filling quickly in shallow containers, then refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-1b072e2283fc566a86fc": {
+    "name": "西西里酿甜椒",
+    "original_sha256": "ee18072c231442fc4c94b9af7edf9c2b5fa700b0dd8a05d27851b6243a2b53e1",
+    "staged_sha256": "7ee6a27f75883c474ded6e1f8bfb5e0cabc44dc5540ac2ee624a2d0cfab1816f",
+    "basis": "moist cheese breadcrumb stuffing with tomatoes and capers, serve piping hot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-171e85f1fdcdd7eab4fe": {
+    "name": "意大利西葫芦酿肉",
+    "original_sha256": "d7b44762e0c08fe1f2295f37c7584a0f4267e5045713cc1b99752ac87a5e592e",
+    "staged_sha256": "af73ce1c3c8644fc3e374d81009c27d23481ad5df6e37eb33dfa097f5bf14c4c",
+    "basis": "mince and egg baked to 71°C, fully tender zucchini",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至190°C。西葫芦纵剖挖芯留1厘米壳，芯剁碎挤水；蒜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。 若西葫芦有异常苦味，整根弃去。",
+        "text_en": "Preheat oven to 190°C. Halve courgettes, scoop out leaving 1 cm shells; chop and squeeze pulp, mince garlic. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward. Discard any zucchini that tastes unusually bitter."
+      },
+      "3": {
+        "text_zh": "放中层烤架，烤至肉馅≥71°C、西葫芦柔软、表面上色。 用食品温度计测最厚处，中心至少71°C。",
+        "text_en": "Bake on the middle rack. Bake until meat filling reaches 71°C, courgettes soften and tops brown. Check the thickest part with a food thermometer. The center must reach at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-37f6c73216523309ec4f": {
+    "name": "德式酿甜椒",
+    "original_sha256": "ea0c07916bb86113f6776193a62a367674801fed0d205223f2a82fe9dd36487e",
+    "staged_sha256": "56858b9b833b975bcc21ebcdbababcf7ee8ef3e4c31c5396217f51d2e0bef455",
+    "basis": "freshly cooked or safe chilled rice; meat filled peppers center 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至185°C。甜椒切顶去籽，洋葱切末，米饭使用新鲜或安全冷藏熟饭。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 185°C. Cut pepper tops and remove seeds, chop onion; use freshly cooked or safely chilled rice. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "放中层烤架，盖箔烤25分钟，揭箔烤至馅中心≥74°C、椒软透。 用食品温度计测最厚处，中心至少74°C。",
+        "text_en": "Bake on the middle rack. Bake covered 25 minutes, uncover and finish until filling reaches 74°C and peppers tender. Check the thickest part with a food thermometer. The center must reach at least 74°C."
+      },
+      "4": {
+        "text_zh": "取出后按熟度要求静置，使用干净用具分装；易腐剩菜及时冷藏。 剩饭或含饭馅料尽快用浅容器降温后冷藏。",
+        "text_en": "Rest as appropriate after baking, portion with clean utensils and refrigerate perishable leftovers promptly. Cool leftover cooked rice or rice filling quickly in shallow containers, then refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "德式酿甜椒",
+      "German meat and rice stuffed peppers"
+    ],
+    "identity": "Baked mixed ground meats and rice in tomato sauce; distinct from breadcrumb-filled Sicilian peppers."
+  },
+  "v4d-a18e917d2fe0b64ae1f1": {
+    "name": "茄子帕尔马干酪",
+    "original_sha256": "bcfa519ffd510fa72078a9cb21ceda07e2cad5b3517269138ad54f9d1898d915",
+    "staged_sha256": "1614894a304db461d3f1a44ca15b03491e0baf7981e2482ee59f8ab72b63ca15",
+    "basis": "eggplant fully pan tender then layer and bake with tomato two cheeses",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "saucepan",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i9"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-59d993d58e8b4e1ea87e": {
+    "name": "荷兰韭葱火腿焗烤",
+    "original_sha256": "3b25f53e1e7090bd8d82fd5583e31c6fd0f02541c2a76b383bf3bb44cddf4749",
+    "staged_sha256": "db996c61851e1527c5a00fbda0e8f8c06624dab79ebcff3fcae1b43f2b590aac",
+    "basis": "pre-cook potato and leek, layer fully cooked ham, bake thickened roux gratin to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至190°C。韭葱洗净切环、土豆切5毫米片，火腿切条奶酪擦丝。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 190°C. Wash and slice leek, slice potatoes 5 mm, cut ham and grate cheese. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "装入耐热烤盘放中层，烤至土豆完全软、奶酪金黄，中心≥74°C。 用食品温度计测最厚处，中心至少74°C。",
+        "text_en": "Place the filled ovenproof dish on the middle rack. Bake until potatoes tender, cheese golden and center at least 74°C. Check the thickest part with a food thermometer. The center must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-617a7c83d419af302ee5": {
+    "name": "荷兰花椰菜奶酪焗烤",
+    "original_sha256": "1dc64ea35799bf4924f3ac86b799a12736d1451cdf1f3830465a6f1259e9e4af",
+    "staged_sha256": "f601123f3bc6905d114127bd639cc22063dd9e90b9835249e660db61c15a09d2",
+    "basis": "parboil cauliflower, measured half cheese in mustard roux and rest on top",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "saucepan"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "wheat",
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i8"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-306ec58bc7d9f936d19c": {
+    "name": "瑞典奶油土豆焗菜",
+    "original_sha256": "2576f6bff68f654ec2dd6dbe0490e762004235aa3d70809dc42c7313e6063569",
+    "staged_sha256": "782045397b7afc7efaeaba725fd345eb0fc1b53717abb04922147d1333b62830",
+    "basis": "Swedish spiced cured sprat form, mostly covered until potatoes tender and then brown top",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "fish",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至190°C。土豆去皮切约5毫米细条，洋葱切丝，鱼沥干切条。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 190°C. Peel potatoes and cut 5 mm matchsticks, slice onion and drain and cut sprats. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "装入耐热烤盘放中层，盖箔烤约25分钟后揭箔，烤至土豆无硬芯、面金黄，液体浓稠。 用食品温度计测最厚处，中心至少63°C。",
+        "text_en": "Place the filled ovenproof dish on the middle rack. Bake covered about 25 minutes, uncover until potatoes tender, top golden and liquid thick. Check the thickest part with a food thermometer. The center must reach at least 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-2f8c406cc5491bef1a20": {
+    "name": "瑞典三文鱼土豆焗菜",
+    "original_sha256": "a137734a04ac521137ace6d0a115bdf8f3c38c4a91173ae868cdc469639e3ccf",
+    "staged_sha256": "58f726009699478e80be2d229985d588ac7005e685bb33b5683a4fb7b51d8e93",
+    "basis": "parboiled potatoes, cooked salmon and egg mixture both hot through at 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "fish",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至185°C。鱼去刺切片，土豆去皮切5毫米片，洋葱切丝莳萝切碎。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 185°C. Debone and slice salmon, peel and slice potatoes 5 mm, slice onion and chop dill. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "装入耐热烤盘放中层，烤至蛋奶液凝固、中心≥74°C、土豆软鱼熟。 用食品温度计测最厚处，中心至少74°C。",
+        "text_en": "Place the filled ovenproof dish on the middle rack. Bake until custard sets and center reaches 74°C, potatoes tender and fish cooked. Check the thickest part with a food thermometer. The center must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-9130b1b0fd92c5f59af9": {
+    "name": "芬兰肉末通心粉焗菜",
+    "original_sha256": "468b7a2db4747617b2b2515db3bf09251ea11688e912b5aa035d37419bc506b9",
+    "staged_sha256": "2b7a8928e565976306afc6315688796614ab9c180dcc74cb1ff86a6388000ca8",
+    "basis": "mince 71°C at sauté stage, bake meat casserole to 74°C, fully set custard",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "saucepan",
+      "frying_pan"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至185°C。洋葱切末奶酪擦丝。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Preheat oven to 185°C. Mince onion and grate cheese. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "烤盘放入烤箱中层，烤至表面金黄且蛋奶液完全凝固。用食品温度计测中心至至少74°C。",
+        "text_en": "Bake on the middle rack until golden and fully set. Use a food thermometer to verify the center reaches at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-ec164b5f85ec5b6e0940": {
+    "name": "法式烤汤汁土豆",
+    "original_sha256": "879f1512238788a6bfe33fc417c76259bb844f0ed5c5e0c350d62d445e14bf06",
+    "staged_sha256": "3a06320060e6a535c021d95b094a9c03e984ad21d12c8165e0cbd9e400e8ff3f",
+    "basis": "butter split 25 g to soften onion, 15 g dot slices, bake covered and reduce stock",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "saucepan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用25克黄油炒软洋葱。土豆片与洋葱交替铺入焗盘，以百里香、盐和胡椒调味。倒入热高汤至约原料高度的三分之二，表面点上余下15克黄油。",
+        "text_en": "Soften onions in 25 g butter. Layer with the potato slices and season with thyme, salt and pepper. Add hot stock to about two-thirds the height of the layers and dot with the remaining 15 g butter."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

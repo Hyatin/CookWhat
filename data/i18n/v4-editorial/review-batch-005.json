@@ -1,0 +1,721 @@
+{
+  "v4a-e2bd0b709faabbeccb24": {
+    "name": "剁椒蒸金针菇",
+    "original_sha256": "46828e37f914d021d9933a277cb200a0733709591c86180ed4b38637e4697ee3",
+    "staged_sha256": "b8084c638fbd28d44b1e6a0c581f7eafe20e904027fe59d34361c8f9a1047d77",
+    "basis": "steam thoroughly, clean everything after raw enoki, doneness before serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "金针菇切去根部，分小束洗净，摆入耐热盘。 生金针菇远离即食食物，处理后洗手并清洗接触过生菇的用具及台面。",
+        "text_en": "trim enoki roots, separate and wash and arrange in a heatproof dish. Keep raw enoki away from ready-to-eat foods. Wash hands and clean equipment and surfaces that touched raw enoki."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-52a6be4dfb6a6ce42ddb": {
+    "name": "紫薯馒头",
+    "original_sha256": "86ea85f4023498f7f10f90f1eb222c6b45eb2089362e6b38bcdcd7de769bc22b",
+    "staged_sha256": "03d5db9ca0cd493b6ccb187c6182b297b58ddf0834bebd34c21742688232e911",
+    "basis": "cooked purple mash cooled before mixing, two rises and finished steam",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ea36883b51bd436c99a5": {
+    "name": "全麦馒头",
+    "original_sha256": "83c0b8420899d2a67f237625af7d2a4a84121014edc1ad9272907ff3671db19d",
+    "staged_sha256": "7be42c13d8b8c891f3c8166dd41f60be8d982484e486d2a6a23f6f749222da97",
+    "basis": "60 percent hydration with 40 percent whole wheat, two rises and finished steam",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e89b560d588d299bae8f": {
+    "name": "南瓜馒头",
+    "original_sha256": "d322fe3897700163aa935692e2a8cb253d4ceb4222c65cb3b1e7c07f3357fdd1",
+    "staged_sha256": "e2c7818a5b8df1a3bba16dce31f101a6012647740dcd679d57f35055446c533f",
+    "basis": "cook and drain pumpkin, knead cooled mash into dough and steam through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-66eb907d4d33ba6d474c": {
+    "name": "奶香馒头",
+    "original_sha256": "fc357b17fe86da1bde9e71f49129868551d79f1cdbacbdbafb28e2e6d7de9b5c",
+    "staged_sha256": "0771d7107cc7c425cf5b6b195bbd114c50f84a9ab1547a2cee36b28c2faffff5",
+    "basis": "warm dairy included in water balance, fermented shaped dough steamed through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-965151f590ed3c20a392": {
+    "name": "凉拌海带丝",
+    "original_sha256": "58df5b4bac4c93f8e9b82bbb9c4e59ac1a47f97a7dd9fc079455450f682b9fd3",
+    "staged_sha256": "159d54c351ca2feebd6593b757b4836114a6c8ec47bd0fbd2d36e3b57f4d52ea",
+    "basis": "food-grade rehydrated kelp boiled tender, serve chilled or immediately",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": [
+      "按泡发、沥干后的海带重量称量。",
+      "Weigh the kelp after rehydrating and draining."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9e366ee6e2bcd386abb5": {
+    "name": "泡菜炒魔芋",
+    "original_sha256": "7e6f09e0cbb09628be16802c72ce8e4cb9401ea1591eada7442ff4ecff4ffe6b",
+    "staged_sha256": "5083369ee5c659425e87fc55374d7218afa1c362a9e69d73f37e615b7a73eb63",
+    "basis": "commercial processed konjac block only, prepared by package and pan heated through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，放菜籽油。",
+        "text_en": "Preheat a wok over medium-high heat, then add the rapeseed oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e7eaf1183e02af691567": {
+    "name": "葱花拌豆腐",
+    "original_sha256": "ef7caf607705fb250260705716ce5e47149d97fdd642fbbb4da5d6890cdb763f",
+    "staged_sha256": "33b92a7f72a382f880bb99b4c5b318980657e4084dab23ef29f4f35c1b220943",
+    "basis": "ready-to-eat fresh tofu, blanched per label, cool and immediately serve with washed scallion",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-08135d56c0bdfdfd47d1": {
+    "name": "凉拌西葫芦丝",
+    "original_sha256": "be5abe0270726d2e85767c541727069a6b792501587aaa4c13b38ec06e75c91b",
+    "staged_sha256": "293cf3e1160d15cc56704eb0de0399f84a5e1bc0e7f1cafea73f80533be16d69",
+    "basis": "explicit bitter squash discard, fine shreds blanched first and served promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7a06ca13dbe5ab615084": {
+    "name": "盐水毛豆",
+    "original_sha256": "501dbebfd443af6a026989e331cba0210230edfac2646f7bc96853e90d2db564",
+    "staged_sha256": "ad6d83478e426136161f228c302cc67703be89fd1e5238c8ae4f8837b8a7e7b0",
+    "basis": "separate full boil for at least 10 minutes until tender, discard pods",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-55619bca50c2f7e0e1d0": {
+    "name": "姜撞奶",
+    "original_sha256": "73ede0f4bcf6d3bf93ff3b43dbddfd47f64731215a1adb72d627f18e3aae5c56",
+    "staged_sha256": "f148581c4c1dec3c66e9ef4d66e0c1bc431c64527232e7c42ff3627b5346e1de",
+    "basis": "warm pasteurized milk checked by thermometer and served promptly, chill leftovers",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "grater",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将巴氏杀菌全脂牛奶和糖加热到约75°C，用食品温度计测量。搅匀后从低处立即冲入姜汁，不再搅动。",
+        "text_en": "Heat the pasteurized whole milk and sugar to about 75°C, checking with a food thermometer. Stir and promptly pour from a short height into the ginger juice without mixing again."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-16a087346c5802d8dd6f": {
+    "name": "豆豉辣椒",
+    "original_sha256": "43a57437348837fa6f0e8444078e7d65b87c73f8069dde6eef8e98a318881d52",
+    "staged_sha256": "241640aa68460894f88192df5515445abc529589fddcdf7998dc924a8b702e23",
+    "basis": "pepper softened and cooked thoroughly with aromatics and dou chi",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ba61e2db5107e96171bc": {
+    "name": "葱油蚕豆",
+    "original_sha256": "1cb248ddd9a88300a8737714d5d7bca63be006fc4639cb08f17edbc086b7877e",
+    "staged_sha256": "3617ec26f92df1ead5de63a33ac65653a84692d377f904a380a3445681c2844d",
+    "basis": "fava bean avoidance note for G6PD deficiency, full simmer until soft through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": [
+      "葡萄糖-6-磷酸脱氢酶缺乏者应避免食用蚕豆。",
+      "People with glucose-6-phosphate dehydrogenase deficiency should avoid fava beans."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-743ab16d3066f7c41014": {
+    "name": "糟毛豆",
+    "original_sha256": "a2986bd50b2998b3c5b4cbe575aaaf13995f9754beeeb93b69916fecf5f2f048",
+    "staged_sha256": "2b8c08e2b081ae89d7433f7e4d1eea58e83cc7c51f2878e627b16ddb8722bf04",
+    "basis": "edamame boiled thoroughly before refrigerated soak and pods discarded",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用配方中的水煮沸，放毛豆，水再次沸腾后持续煮至少10分钟，至豆粒全熟软嫩。沥干并尽快冷却。",
+        "text_en": "Bring the measured water to a boil, add the edamame and boil for at least 10 minutes after the water returns to a boil, until the beans are fully cooked and tender. Drain and cool promptly."
+      },
+      "3": {
+        "text_zh": "用糟卤浸没毛豆，冷藏至少1小时。即取即吃，只吃豆粒，豆荚弃去。",
+        "text_en": "Cover the edamame with the seasoned brine and chill for at least 1 hour. Serve directly from the refrigerator and eat only the beans, discarding the pods."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-4eddd48a323d1e2128e7": {
+    "name": "陕西锅盔",
+    "original_sha256": "4a77360e8841fafabf0f39afbbe3e6dcb1aec898bb747da686b2c78da94da725",
+    "staged_sha256": "f69ca152d883bd6a0c5e0edda82a5e3f60ce4856146b22774c98e32b9db38583",
+    "basis": "50 percent hydration dough, fermentation and 2 cm thickness, 200°C until baked through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "rolling_pin",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将整形后的面饼盖住，待轻按能缓慢回弹。烤箱预热至200°C。",
+        "text_en": "Cover the shaped bread until a gentle indentation springs back slowly. Preheat the oven to 200°C."
+      },
+      "5": {
+        "text_zh": "将面饼放入烤箱，烤至表面金黄、剖开中心没有湿生面团。",
+        "text_en": "Bake until golden and cooked through, with no wet raw dough in the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-e1f451d4a2d68acd4a29": {
+    "name": "芝麻糖",
+    "original_sha256": "5bc38c30a0d7e9224c59d7031729909e76ecb83b8d5b1bca7d36d82edab5d31e",
+    "staged_sha256": "275978425653a5ccf3ab3a78530bcd4cafc90fb4b22d38c54363027559dcee27",
+    "basis": "toasted sesame and pale caramel, heatproof spreading, cool completely",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "frying_pan",
+      "baking_sheet"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-43c2af4d4f72526cbb72": {
+    "name": "花生糖",
+    "original_sha256": "b1622b8057b86b58308403ec27a913f4b41a07bef12cb2625ca2bb9a314727e9",
+    "staged_sha256": "8bd156f02f7db9772a258962438db1d1b50531e9de8182c311dcd74e82bbbe63",
+    "basis": "peanuts toasted through and mixed off heat, cool completely",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "frying_pan",
+      "baking_sheet"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "peanut"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-e2a063ac64a67bcac8b1": {
+    "name": "豌豆黄",
+    "original_sha256": "ded89ddb171cefdebfe174b24d54d37ea4e39d2b8830108466cbe434925819a9",
+    "staged_sha256": "c0dd1d5fe39dd74429eadc6d29791bb397851320850ccf74d078b6fceb80a8dd",
+    "basis": "refrigerated soak, boil split peas through, purée and chill promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender",
+      "steaming_mold",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "关火后，用手持搅拌机小心搅成泥。加糖，转小火不停搅拌，至锅铲刮过能短暂留下痕迹。",
+        "text_en": "Turn off the heat and carefully purée with an immersion blender. Add the sugar and stir continuously over low heat until the spatula leaves a brief trail."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-df1fba33d8dec82e86ec": {
+    "name": "糯米藕",
+    "original_sha256": "3c5ca09d6d9c0e79009f29dfbf4b02f2ecd2dc358df36f2045014eab6b839b34",
+    "staged_sha256": "79544972b3a5721b3381dce99539dc283a7907700cd948b968f23f2c13178453",
+    "basis": "chilled soak, simmer to rice cooked in holes, remove toothpicks and chill promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-3e9c0b3dfe5e5f947568": {
+    "name": "西藏糌粑",
+    "original_sha256": "18fa550cd0204305372ad4257fc780dd0243150a5f09dc7183eb6389b9cb2575",
+    "staged_sha256": "0949c0da5d39b5f9a0f50d23c4977caa1fa7e9a7514af5ec4317b94c8a756cd2",
+    "basis": "ready-to-eat roasted barley with hot tea and butter, correctly marks barley gluten",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "tool_72158a07af69eaa9",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "barley",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-3860bdc20260dcba9c6e": {
+    "name": "澳门木糠布甸",
+    "original_sha256": "b859057efd65db5e3c5e648541798d2eebe02af8595564c172cc1ff151ff8c4c",
+    "staged_sha256": "f97984b0a73fa93324fa70305eccaed8ff963b7d9fc8436ecaabce2ed61d49d0",
+    "basis": "pasteurized chilled whipping cream with biscuit crumbs, covered cold holding",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "whisk",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将冷藏的巴氏杀菌淡奶油打至软峰，加入炼乳再打至能挤花，避免打过头。",
+        "text_en": "Whip the chilled pasteurized cream to soft peaks, add condensed milk and whip until pipeable without overwhipping."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-241935729df8d874c2bf": {
+    "name": "厦门花生汤",
+    "original_sha256": "f489660d55539d84d76180eb6fa22661329fa5f1d6f1c073f0eacded648b6e74",
+    "staged_sha256": "15a96361ede683489b947fcf776f432e860f7ea586012944c4ea034827de5205",
+    "basis": "refrigerated soak, boil in fresh water and simmer until crushably tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "peanut"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-103d6fe9e5f39ca5ccf6": {
+    "name": "潮州反沙芋头",
+    "original_sha256": "58aa518a8c761980b54919aef4933842f2e55b271f158c6a8a40d38e60ee8263",
+    "staged_sha256": "027ae045d7f43648558a4c5ce55c790ed13221c34415e9dc1ec0468b7a2c41a8",
+    "basis": "dry raw taro cut evenly, fully cook in small batches, syrup tossed off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油至160–170°C，分批炸至外表浅黄且内部完全软熟无生硬芯，沥油。 用食品温度计测油温，芋头表面擦干后再分批下锅。",
+        "text_en": "Fry in batches at 160–170°C until pale golden and completely tender inside, drain. Check the oil with a thermometer and pat the taro dry before frying in batches."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-852fe14089fe7dc624f9": {
+    "name": "陈皮红豆沙",
+    "original_sha256": "a632a9ffb80a7bd0de811b75a349fb0c6853a2b29a4dae9eac25c6cd12f618ab",
+    "staged_sha256": "26fc29d0b38155fa96bb8ebe6f3a47ff09d8018a23b3395467b86a57acb09732",
+    "basis": "cold soak, 10-minute full boil and simmer to fully tender before sugar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-11d32f61747e3b5c2cbc": {
+    "name": "糖不甩",
+    "original_sha256": "b7f8bdb2c2892236c382a3abe51424719f5cb18d6e33b8040993fdbd8acff870",
+    "staged_sha256": "60f0184219e2b58a431ab76f1be3a4b620c5b504faa8dea0affbaedec5bac4b1",
+    "basis": "fully boil small rice balls, syrup from separate water and cooked peanut garnish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "peanut"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-1b36fbae238a8dcf73aa": {
+    "name": "宁波苔菜花生",
+    "original_sha256": "f2f00e45ebc99dc155bacab1b064f1d1c8286c040acb708e30da5c626fada56a",
+    "staged_sha256": "b33a7509cb05f7cd2ca0d5997420db33ea19b33c1e48dcd2d0de3464d19bdbd5",
+    "basis": "food-grade dry seaweed and peanuts roasted through, dry cooling",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "peanut"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-7f672defb35e25ba6f19": {
+    "name": "长沙糖油粑粑",
+    "original_sha256": "b40f1e36bdd76f1eb26632eff606848389f46f5998d5b072fb9834a4a09903d4",
+    "staged_sha256": "177e91ee95f3a39923de321fa50b734099a75fae428556e3e15e7e3af7d888ce",
+    "basis": "distinct 130 mL and 90 mL water uses, fry and braise until no wet dough",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "糯米粉与130毫升水揉匀，做成8块约8毫米厚的圆饼。将红糖与90毫升水拌匀。",
+        "text_en": "Knead the glutinous rice flour with 130 mL water and shape 8 discs about 8 mm thick. Mix brown sugar with 90 mL water."
+      },
+      "3": {
+        "text_zh": "用菜籽油中小火煎至两面定型呈金黄色。加糖浆翻煮，至米饼中心熟透无生粉、挂上浓糖汁。",
+        "text_en": "Pan-fry in rapeseed oil over medium-low heat until set and golden on both sides. Add the syrup and simmer, turning until the centers are cooked through with no raw flour and the glaze is thick."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

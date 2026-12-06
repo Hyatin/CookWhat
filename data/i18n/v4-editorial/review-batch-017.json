@@ -1,0 +1,1380 @@
+{
+  "v4d-cecd40f967f9999da3a6": {
+    "name": "法式格勒诺布尔核桃挞",
+    "original_sha256": "8d1925b1217c8cf3c4740ccdd20426b6b375013d4e127a4cd2b18ef84e13c5c4",
+    "staged_sha256": "bff1bc29cca09a446eb8d6a0e40244777858e645e8f6dd07f479a3e323bf0e77",
+    "basis": "walnut with honey caramel filled into blind-baked open shell; warm cream for lower splatter",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "saucepan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "milk",
+      "walnut"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "糖和蜂蜜小火加热，加入奶油及黄油搅成均匀焦糖酱，拌核桃后铺挞底。 加奶油前先关火，分次倒入温奶油，手和脸避开热气与飞溅。",
+        "text_en": "Heat sugar and honey gently, stir in cream and butter to make a smooth caramel sauce, mix in walnuts and spread in shell. Turn off the heat before adding warm cream in stages, keeping hands and face clear of rising steam and splashes."
+      }
+    },
+    "notes": [
+      "含蜂蜜，勿给未满1岁的婴儿食用。",
+      "Contains honey. Do not serve to infants under 1 year old."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式格勒诺布尔核桃挞",
+      "Grenoble walnut tart"
+    ]
+  },
+  "v4d-b363db355fbb0564ad6d": {
+    "name": "法式梨杏仁挞",
+    "original_sha256": "4c17b91f4c02a8604eb40298c7aa7d94201ee07bbee5628e7356bc87eb547eda",
+    "staged_sha256": "efb1d5ff2f7713152260461b79aa12a62f31785ae868a91f0af7e3a4fac68c68",
+    "basis": "egg almond filling covered with pear, fully set at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "refrigerator",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "milk",
+      "almond",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放入180°C烤箱，烤至杏仁馅鼓起金黄、中心≥71°C且无湿生蛋糊。 用食品温度计测馅心。",
+        "text_en": "Place in the 180°C oven. Bake until almond filling is puffed and golden, center at least 71°C and no wet raw egg batter remains. Measure the filling at the center with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式梨杏仁挞",
+      "Pear and almond tart"
+    ]
+  },
+  "v4d-57daf98e8b50da4b5ead": {
+    "name": "法式苹果挞",
+    "original_sha256": "c31b79429c1d18b30ce080eab69e76a407ff2f9ef8804d5109569920d3e93326",
+    "staged_sha256": "8a484e1ae5f82e507fab7198447372b2006e0c21ca976bb83145724fcfcefd1c",
+    "basis": "apple purée and sliced apples with apricot glaze after full bake",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "5": {
+        "text_zh": "放架上降温至可以切片，在苹果上刷25克杏子果酱。",
+        "text_en": "Cool on a rack until sliceable, then brush 25 g apricot jam over the apples."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式苹果挞",
+      "Apple tart"
+    ]
+  },
+  "v4d-68d4e5feb35bac3e4fb1": {
+    "name": "法式杏子挞",
+    "original_sha256": "65afb186f87cffba4bb6e8fe4f9fefc639a6a53ee9e9d52e4ac149aecaeb17ca",
+    "staged_sha256": "d6ad1ffc1a0f7a1bf1a7b70348f68165224945da4fe76ac723cff2dfe865b32d",
+    "basis": "pitted halves with almond flour under fruit and golden shell",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "milk",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式杏子挞",
+      "Apricot tart"
+    ]
+  },
+  "v4d-98a0758002f4b07b987d": {
+    "name": "法式梅子挞",
+    "original_sha256": "7518ac2c15543f2e4dc0c1360c479fc40a321ed67dcf60a1b31ab92419d87242",
+    "staged_sha256": "17e707d8e561963c54e1708cdf00bfbe035c5afef0237111ec1d8a7987a34cff",
+    "basis": "quartered pitted plums over almond meal with cinnamon sugar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式梅子挞",
+      "Plum tart"
+    ]
+  },
+  "v4d-5bf827ee06f3b5e5f797": {
+    "name": "法式蓝莓挞",
+    "original_sha256": "00913a2388577b0faae6558615c9ddc604e63937362f77afa0f93ce4a67a54bf",
+    "staged_sha256": "96389ada6bfdd5127864db982e3cd08908903ac4e99cdeab3c0da12d9e92d42f",
+    "basis": "washed blueberries and starch heated until bubbling at center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "pastry_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式蓝莓挞",
+      "Blueberry tart"
+    ]
+  },
+  "v4d-0004a271c3436482818c": {
+    "name": "法式巧克力挞",
+    "original_sha256": "8c73541abbe06810e75666c59791b254d99bfe9bb8364ae8662e4644655ccd87",
+    "staged_sha256": "9232238468f236015b71d41450bf6a1c3d1240583d8e6281776d6a511d100557",
+    "basis": "hot cream melts chocolate, cool slightly before egg, center 71°C then chill",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "saucepan",
+      "refrigerator",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "milk",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放入160°C烤箱，用较低烤温烤至边缘定形、中心微颤且≥71°C，不要烤裂。 用食品温度计测馅心。",
+        "text_en": "Place in the 160°C oven. Bake until edges set, center slightly wobbles but reaches 71°C, without cracking. Measure the filling at the center with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式巧克力挞",
+      "Chocolate tart"
+    ]
+  },
+  "v4d-6edbb7694d7cda7d240c": {
+    "name": "法式奶油蛋挞",
+    "original_sha256": "597352a205739a4c226acc9aa58317dda6467921a216e21909ebf4fe6b24afc5",
+    "staged_sha256": "b622dfa62dca2f1e7936affb40a62d812f877c283d29adc885c4626a1eaf73fd",
+    "basis": "gently mixed egg custard in baked shell to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "refrigerator",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放入165°C烤箱，烤至边缘凝固且中心仅轻晃，蛋馅中心≥71°C。 用食品温度计测馅心。",
+        "text_en": "Place in the 165°C oven. Bake until edges set and center just wobbles, at least 71°C inside. Measure the filling at the center with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式奶油蛋挞",
+      "French custard tart"
+    ]
+  },
+  "v4d-25b4e9f5d34c53d6a787": {
+    "name": "法式菠菜奶酪咸派",
+    "original_sha256": "ac6de8a563f9fa1a59d8059675355a325b538ab5bd1465b1edd79dcdeb795ba4",
+    "staged_sha256": "7a07d21425a11b1d809f71f42e07846420d0565b7c1922c5f708ad8af8d4cdee",
+    "basis": "washed, blanched and squeezed spinach with Gruyère, egg center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "grater",
+      "saucepan",
+      "refrigerator",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放入180°C烤箱，烤至馅凝固、中心≥71°C、表面浅金黄。 用食品温度计测馅心。",
+        "text_en": "Place in the 180°C oven. Bake until filling sets, center reaches 71°C and top is light golden. Measure the filling at the center with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式菠菜奶酪咸派",
+      "Spinach and cheese tart"
+    ]
+  },
+  "v4d-6e174d56394a968d6e6a": {
+    "name": "法式三文鱼咸派",
+    "original_sha256": "7284a9706f4e307fabf95e2347bb0709563009295160db53e83ec88e933555a6",
+    "staged_sha256": "c69fef675e6557996b83e04cd0c9bb0d95adb3013347a74cc8244823eda0a2bf",
+    "basis": "trim bones, soften leek, salmon opaque while custard center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "frying_pan",
+      "refrigerator",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "fish",
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放入180°C烤箱，烤至中心完全凝固且≥71°C，鱼肉不透明易分离。 用食品温度计测馅心。",
+        "text_en": "Place in the 180°C oven. Bake until center sets and reaches 71°C; fish should be opaque and flake. Measure the filling at the center with a food thermometer."
+      },
+      "1": {
+        "text_zh": "烤箱预热至180°C。将预制咸酥皮铺入约22厘米挞模，压实边角，叉刺底部；三文鱼去刺切2厘米丁；韭葱洗净切丝炒软，莳萝切末。 碰过生鱼的手、刀板及台面要清洗，避免接触即食食物。",
+        "text_en": "Preheat oven to 180°C. Line a roughly 22 cm tart tin with Ready-rolled plain shortcrust pastry, press into edges and prick base; remove pin bones, dice salmon 2 cm; wash, slice and soften leek, chop dill. Wash hands, knives, boards and work surfaces after handling raw fish. Keep raw fish separate from ready-to-eat food."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式三文鱼咸派",
+      "Salmon tart"
+    ]
+  },
+  "v4d-d41aeea13721757eac26": {
+    "name": "意式乳清奶酪挞",
+    "original_sha256": "b6669afe608cf6c8c8a903e51e1866f4ccc479449c1dfe8bd4888b360bdd6485",
+    "staged_sha256": "654b91ab9beb4aaa3b1012b651764c0502b480c9b467d4d06dc3234a96a57e44",
+    "basis": "drained sweetened ricotta and zest, eggs baked to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "refrigerator",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放入180°C烤箱，烤至馅中心≥71°C、表面微金黄；放凉再切。 用食品温度计测馅心。",
+        "text_en": "Place in the 180°C oven. Bake until center reaches 71°C and top is lightly golden; cool before slicing. Measure the filling at the center with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "意式乳清奶酪挞",
+      "Ricotta tart"
+    ]
+  },
+  "v4d-7319d41b77cff8904562": {
+    "name": "意式柠檬奶油挞",
+    "original_sha256": "e1709d1d6109b1a00a77768bb2e5740512cd6e1207bae8a99055e0ebde24d5a6",
+    "staged_sha256": "fbdc882714f8451a5453ec2ffe04fe5bbb14ed95350bbe005a7ce66708fe882d",
+    "basis": "double boiler lemon curd cooked to 71°C then butter and chill after bake",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "saucepan",
+      "refrigerator",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放入160°C烤箱，只短烤至馅面平整不流动，勿煮沸；冷却后冷藏定形。 用食品温度计测馅心。",
+        "text_en": "Place in the 160°C oven. Bake briefly until surface is settled, not bubbling; cool and refrigerate to set. Measure the filling at the center with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "意式柠檬奶油挞",
+      "Lemon cream tart"
+    ]
+  },
+  "v4d-0dfbae1c1171f14bc399": {
+    "name": "瑞士坚果焦糖挞",
+    "original_sha256": "cf5dfd124580a25fd4ba32efe33a35aa65ae94e8809baee19d84db9ddac51fb6",
+    "staged_sha256": "819d4139bec2b97f876c2ec95820c90abfdee47a108506f381d16944ef61c3e6",
+    "basis": "closed pastry top over caramel, honey, cream and walnuts",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "saucepan"
+    ],
+    "cuisine": "swiss",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "milk",
+      "walnut"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "糖加热至浅琥珀色，小心加入奶油、蜂蜜和黄油煮匀，拌核桃，稍冷却后填壳并盖余酥皮封边。 加奶油前先关火，分次倒入温奶油，手和脸避开热气与飞溅。",
+        "text_en": "Caramelize sugar to pale amber, carefully add cream, honey and butter and stir smooth; mix in nuts, cool slightly and fill shell, cover and seal with reserved pastry. Turn off the heat before adding warm cream in stages, keeping hands and face clear of rising steam and splashes."
+      }
+    },
+    "notes": [
+      "含蜂蜜，勿给未满1岁的婴儿食用。",
+      "Contains honey. Do not serve to infants under 1 year old."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "瑞士坚果焦糖挞",
+      "Swiss caramel nut tart"
+    ]
+  },
+  "v4d-2d98670ef6bccc3b7027": {
+    "name": "英式金糖浆挞",
+    "original_sha256": "e072c892c31e73d6eea35ff926c792ffeadee2034910b37372ffc176ce97544c",
+    "staged_sha256": "4a31567ea96a74f89f3f626790c6a6ab75aa90693ff5dfc8145fe15cf37e5883",
+    "basis": "golden syrup, crumbs and lemon bind, pre-baked shell",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "saucepan"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "wheat",
+      "pastry_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "英式金糖浆挞",
+      "Treacle tart"
+    ]
+  },
+  "v4d-3c073622e87b493188ff": {
+    "name": "英式贝克韦尔挞",
+    "original_sha256": "23355b2bf1babc2f7b09291b0529bb4a9f633ddde69e482cd89e16f49b5682a0",
+    "staged_sha256": "6de060a471a8cfc45300ddbdb7be66e4b0295cb3e57a2977749518d3693766a9",
+    "basis": "jam layer and egg almond filling, roasted almonds on top, 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "refrigerator",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "egg",
+      "milk",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放入180°C烤箱，烤至杏仁馅中心≥71°C且轻按回弹。 用食品温度计测馅心。",
+        "text_en": "Place in the 180°C oven. Bake until almond filling reaches 71°C and springs back lightly. Measure the filling at the center with a food thermometer."
+      },
+      "5": {
+        "text_zh": "在架上降温至可切，撒上烤香的20克杏仁片。剩余挞尽快冷藏。",
+        "text_en": "Cool on a rack until sliceable, then top with 20 g toasted flaked almonds. Refrigerate leftovers promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "英式贝克韦尔挞",
+      "Bakewell tart"
+    ]
+  },
+  "v4d-550c69070d3ce6958bf7": {
+    "name": "美式山核桃派",
+    "original_sha256": "1a47f2155971e22a9a0f18b374206449887d93ad1e56da21268f7606c55afa2e",
+    "staged_sha256": "f6061ee84fc1b79307a569dfc2ce9bd2599ebb3cc7ff7a147446d4aff65ae52d",
+    "basis": "pecans in mixed syrup and egg, slight wobble only after 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "refrigerator",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "egg",
+      "milk",
+      "pecan"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放入175°C烤箱，烤至中心≥71°C、边缘定形中心微晃；必要时遮边防焦。 用食品温度计测馅心。",
+        "text_en": "Place in the 175°C oven. Bake until edges set and center reaches 71°C with a slight wobble; shield crust edges if needed. Measure the filling at the center with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "美式山核桃派",
+      "Pecan pie"
+    ]
+  },
+  "v4d-d477850d6830ee4380e1": {
+    "name": "美式南瓜派",
+    "original_sha256": "bb57c420c0e9dd627d57353d540d33d85270d05ae230204f16f4ef91bce8b341",
+    "staged_sha256": "41c58dad3041440fc48176d341350e7d7bc651626d4713d9383a5dcc8b3cd89c",
+    "basis": "cooked smooth pumpkin, evaporated milk, cinnamon/ginger, custard 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "refrigerator",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放入175°C烤箱，烤至馅边凝固，中心≥71°C；冷却后冷藏。 用食品温度计测馅心。",
+        "text_en": "Place in the 175°C oven. Bake until edges set and center reaches 71°C; cool and refrigerate. Measure the filling at the center with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "美式南瓜派",
+      "Pumpkin pie"
+    ]
+  },
+  "v4d-0a06ccbc2aaa5efa981f": {
+    "name": "美式蓝莓派",
+    "original_sha256": "17d6791d96815976e51ceb1e4b28f64046162101c68f7c86cf169073b066e193",
+    "staged_sha256": "b122063a46e94fece78e7289698070d25cee192d6c9c1a1d2ea4d8b872d1a466",
+    "basis": "washed fruit and starch filling, lattice and bake until center bubbles",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放架上完全冷却，待馅料定型后再切。",
+        "text_en": "Cool completely on a rack before slicing to let the filling set."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "美式蓝莓派",
+      "Blueberry pie"
+    ]
+  },
+  "v4d-17bffbbcbef813af401f": {
+    "name": "美式樱桃派",
+    "original_sha256": "5a28e0cb32557c7e87b5826907d5be5ccafedcf2d9c9f4d69cf074b5a429f31b",
+    "staged_sha256": "8421135b3b6007b97f076b1df87b965e4534651ab3af761a718997a93313d8a3",
+    "basis": "pit check, vented lid, filling bubbles through center before setting cool",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放架上完全冷却，待馅料定型后再切。",
+        "text_en": "Cool completely on a rack before slicing to let the filling set."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "美式樱桃派",
+      "Cherry pie"
+    ]
+  },
+  "v4d-6a63a2abf398f2f158ae": {
+    "name": "加拿大黄油挞",
+    "original_sha256": "60111a86929c4da37ed179a70ac464fc6a2ba897bc60a444d62e87a553cb2f24",
+    "staged_sha256": "b9dde343414902d89884514a430ed1347f0f037959ca0548a074f8110c315e2d",
+    "basis": "individual cups, 71°C syrup-egg filling, remove gently after cooling",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "saucepan",
+      "refrigerator",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "pastry_label",
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "放入185°C烤箱，烤至馅边凝固且中心≥71°C，冷却至可脱模。 用食品温度计测馅心。",
+        "text_en": "Place in the 185°C oven. Bake until edges set and centers reach 71°C; cool enough to unmold. Measure the filling at the center with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": "Six-well tart pan geometry needs a confirmed canonical tool ID and separate release review.",
+    "titles": [
+      "加拿大黄油挞",
+      "Canadian butter tarts"
+    ]
+  },
+  "v4d-af5783dabb6c449380d7": {
+    "name": "法式布列塔尼李子布丁",
+    "original_sha256": "71f830529abf551a7b9799c1faef8d233c37b89fd22b3aeb589934fd6cfca70a",
+    "staged_sha256": "a346885ba360b3ee2f963f30be866a8549d3f611663500062a911a982e0691a0",
+    "basis": "pitted prune base, milk batter poured; 71°C at center then promptly chill",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "baking_dish",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤40–55分钟至边缘鼓起、中心凝固不流动，蛋奶糊中心至少71°C。 用食品温度计确认中心温度。",
+        "text_en": "Bake 40–55 minutes until edges puff and center no longer flows; custard center at least 71°C. Use a food thermometer to confirm the center temperature."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-f481c74eed4081bed111": {
+    "name": "法式梨蛋奶烤布丁",
+    "original_sha256": "101a9bbe112921748d4e6eb712ced3cbda851539684a988d66817dedf09d5a8b",
+    "staged_sha256": "ff9c3e202be764b1b5678d29387cc80a941d26b4761fb1989f917df08937ef92",
+    "basis": "8 mm pear slices, custard bake 71°C and refrigerated leftovers",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "baking_dish",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤30–40分钟，边缘金黄且中心凝固≥71°C。 用食品温度计确认中心温度。",
+        "text_en": "Bake 30–40 minutes until golden edges and set center at least 71°C. Use a food thermometer to confirm the center temperature."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-2a3da1ecc64c9fe3"
+  },
+  "v4d-c7b99fb68c167760d916": {
+    "name": "意式玉米蛋糕",
+    "original_sha256": "dd1cc9f2933cf096c3387435e3f3738f156f5689115f50bb049fa5c7bc27b32d",
+    "staged_sha256": "79edd3b1d7e8236441043060b2921579ecea2a2ab2a404831fbaa8e8bb872098",
+    "basis": "fine cornmeal and wheat mixed after creaming and eggs, 175°C without wet batter",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "cake_tin"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-fbfe6bfd5c32f15e38d2": {
+    "name": "意式那不勒斯粗麦奶酪蛋糕",
+    "original_sha256": "9ddd54ef0e0b9ad9bad9fd53cd8f15b16e101b3b1dd3c3f5466d52565502a453",
+    "staged_sha256": "f42e572d5d068c12da9e72d1702fddc932e691f154444e896fe6b5987e196cde",
+    "basis": "semolina paste cooked and cooled before ricotta and egg, temperature checked then chill",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "cake_tin",
+      "saucepan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤50–65分钟，表面金黄中心凝固、≥71°C。 用食品温度计确认中心温度。",
+        "text_en": "Bake 50–65 minutes until golden and center set, at least 71°C. Use a food thermometer to confirm the center temperature."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-7249587738cbe7468b34": {
+    "name": "那不勒斯米饭蛋糕",
+    "original_sha256": "e532c4c44a44a22341635f907d5f50e86795ba6ae4902bd5bc45db31eb981f83",
+    "staged_sha256": "8545fd85ce49efa0b1e9c50ff763b1b8c1b72ffd844993265101c37304c02118",
+    "basis": "rice cooked in milk, quickly cooled for mixing, 71°C and refrigerated",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "cake_tin",
+      "saucepan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "倒模烤35–45分钟，中心凝固≥71°C，边缘微黄。 用食品温度计确认中心温度。",
+        "text_en": "Bake 35–45 minutes until set center at least 71°C and lightly golden edges. Use a food thermometer to confirm the center temperature."
+      },
+      "4": {
+        "text_zh": "放凉切块，及时冷藏。 剩余米糕分入浅容器，尽快降温后冷藏。",
+        "text_en": "Cool, slice and refrigerate promptly. Cool any leftover rice cake promptly in shallow containers and refrigerate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-ff6d06259484cd7a"
+  },
+  "v4d-e2aa83b8d4059fa64625": {
+    "name": "美式菠萝翻转蛋糕",
+    "original_sha256": "a449d300f60e1612071570a4c9e93bb7cdb0d54719dd2293da439bd971274495",
+    "staged_sha256": "95599dd974eb067887a47bccbf063b60ebbeb70b4df65bd9ef487013d01aacbe",
+    "basis": "drained pineapple over 30 g butter caramel, solid tin and dry baked center",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "cake_tin",
+      "saucepan"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-cc26dfbb79d5bf1426b5": {
+    "name": "瑞士胡萝卜蛋糕",
+    "original_sha256": "50dad6382030edaa9d8acf76d38e2eca198264ba97132468d04993f40b6724dc",
+    "staged_sha256": "517e6c4fe4b6ff1795a8d34444e8a5a6c2d0a5eb7c493f3fc5cb2fd58a065fac",
+    "basis": "high almond and low flour aerated carrot sponge, lemon icing after cool",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "cake_tin",
+      "grater"
+    ],
+    "cuisine": "swiss",
+    "allergens": [
+      "egg",
+      "wheat",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-cd0fd357cd21661d28cd": {
+    "name": "德式奶酪蛋糕",
+    "original_sha256": "c684283d282aac4ffd02184abaa1de25fd1e3db466620820a3a19cc8b55fef8b",
+    "staged_sha256": "d4360c70fbe2802679c1951552f70961cf269c4f5df3a167906829ccfb021359",
+    "basis": "quark rich cake with crust, split 145 g sugar and eggs, center 71°C",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "cake_tin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤55–70分钟，边缘定形中心仅轻晃，蛋奶馅≥71°C；关炉留门缝10分钟。 用食品温度计确认中心温度。",
+        "text_en": "Bake 55–70 minutes until edges set and center slightly wobbles, filling reaches 71°C; switch off oven and leave door ajar 10 minutes. Use a food thermometer to confirm the center temperature."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-c5ea33d3f1956811e153": {
+    "name": "波兰芝士蛋糕",
+    "original_sha256": "f898e5637dd9e39250ed3a95430a51cca193c5fc29ecf3b8847c81070b3cf4cf",
+    "staged_sha256": "46ad68a8d441b462d1b34430c207a25738ccaa6e19b58d2643376d97abc124c9",
+    "basis": "quark and orange/raisin without pastry crust, center 71°C, chill",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "cake_tin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "polish",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤60–75分钟至中心≥71°C、只轻晃。 用食品温度计确认中心温度。",
+        "text_en": "Bake 60–75 minutes until center reaches 71°C and wobbles only slightly. Use a food thermometer to confirm the center temperature."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-73185d5fd80a4934bccf": {
+    "name": "纽约芝士蛋糕",
+    "original_sha256": "98933e54d5f903f989e6c936aba39c16c7d9b056e108ce1812509292c5446f4f",
+    "staged_sha256": "f0d054c0d306a64988242b42f87e837f8a5bc1f890ed458e4729096faccbba44",
+    "basis": "biscuit base pre-baked, cream cheese and sour cream baked to 71°C",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "cake_tin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "降至150°C烤60–75分钟，中心≥71°C且微晃，关炉稍开门10分钟。 用食品温度计确认中心温度。",
+        "text_en": "Reduce to 150°C, bake 60–75 minutes until center at least 71°C and slightly wobbly; turn off oven and crack door 10 minutes. Use a food thermometer to confirm the center temperature."
+      },
+      "2": {
+        "text_zh": "拌匀饼干碎和融化黄油，压成底，烤10分钟。轻拌奶油奶酪与糖，逐个拌入鸡蛋，再加酸奶油、玉米淀粉和柠檬汁，倒入模中。",
+        "text_en": "Mix the biscuit crumbs and melted butter, press into the base and bake for 10 minutes. Gently mix cream cheese and sugar, add the eggs one at a time, then stir in sour cream, cornstarch and lemon juice and pour into the tin."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-6a50261e5d2da5993b37": {
+    "name": "西班牙巴斯克芝士蛋糕",
+    "original_sha256": "0ff2a4f6cc10be742b59114c94714683c1ca338a89c736999f93ff461ff923e7",
+    "staged_sha256": "2dd91c3b1c0832ce95dd3a6ad632f07b7ee694808c5209b808dfbfe02bc98586",
+    "basis": "deep tin, no crust, high heat and brown top; center 71°C then chill",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "cake_tin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤30–40分钟至顶面深褐但不焦炭，中心≥71°C且轻晃；必要时降温续烤。 用食品温度计确认中心温度。",
+        "text_en": "Bake 30–40 minutes until deep brown but not charred and center at least 71°C with slight wobble; lower heat if additional baking is needed. Use a food thermometer to confirm the center temperature."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-5ec6349dd5537ab617d6": {
+    "name": "葡萄牙椰子蛋糕",
+    "original_sha256": "30b5de0b3a65397154c46162d353f94ad185d1b347245b3c0c05dfe9e6b65b96",
+    "staged_sha256": "ac037fb920b9c90d5d7a38db9feb98f347020f2a384fdd770a88d0c2c9a2c115",
+    "basis": "coconut and melted butter mixed into aerated eggs, dry cooked center",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "cake_tin"
+    ],
+    "cuisine": "portuguese",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-2e505f3c95cb0a1de578": {
+    "name": "希腊橙皮蛋糕",
+    "original_sha256": "90f5a718be4722489ff424944fa63354c261b13827f598a62e3bef47fb829a20",
+    "staged_sha256": "464a7e1a4c3d525371a64d12ef39e7ff8f34eed68816a34e034a7b6d82a61d6f",
+    "basis": "dried filo with yogurt-egg mixture, separately boiled orange syrup",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "baking_dish",
+      "saucepan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤35–45分钟，中心凝固熟透≥71°C。 用食品温度计确认中心温度。",
+        "text_en": "Bake 35–45 minutes until set and center at least 71°C. Use a food thermometer to confirm the center temperature."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-b4be3cc65e76272ec59d": {
+    "name": "法式布列塔尼黄油蛋糕",
+    "original_sha256": "1cc4384398d50ebfd13241016b224de028c474c9607406f3982968e21a29d6cc",
+    "staged_sha256": "b7ecc1719050b31ecf26038a897ce554febc936a2fa52a058248f2fbb8b42f06",
+    "basis": "half-salted butter and yolks, one reserved yolk glaze, no raw center",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "cake_tin"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "揉匀黄油、糖和4个蛋黄，拌入面粉成团，压进模中。用剩余1个蛋黄刷表面，划出交叉花纹。",
+        "text_en": "Mix the butter and sugar with 4 yolks. Blend in the flour to form a dough and press into the tin. Brush the surface with the remaining 1 yolk and score a crosshatch."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式布列塔尼黄油蛋糕",
+      "Breton salted butter and yolk cake"
+    ]
+  },
+  "v4d-705dcd4450e09fae8073": {
+    "name": "意大利柠檬饼干",
+    "original_sha256": "8d5b809e77f69ac6b10b01179e85b58767b58f66be4ffc3fe19dda6a9d19f9fa",
+    "staged_sha256": "a7708d1f9fe4e8d8309aab98bf3ee400117b3f045843d7ad0e59d67a52320856",
+    "basis": "lemon juice and zest dough, chilled prior to icing sugar coating, baked fully",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "baking_sheet"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-0675aaa3535817fb9b18": {
+    "name": "英式水果司康",
+    "original_sha256": "77274d6e43fbc4b63f1fba76d59a390fa17f31195056c81d5cdc1a219cf9765e",
+    "staged_sha256": "f00891cbe37dc9198d27817589825c43144f838f502f34b983f000a6c4524410",
+    "basis": "cold rubbed butter, raisins, partial egg for brushing, fully baked",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "baking_sheet"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-2b39132edaed3792d512": {
+    "name": "英式奶酪司康",
+    "original_sha256": "3c13141b2bcbe89b03153badff174fecc2b3c145642760b94503a3a51cf5492f",
+    "staged_sha256": "7b7cc4fa1d4523d14364bc53037cbb2e3f71527a52d7bc5a81de07681eb666c4",
+    "basis": "mustard seasoning and 90/30 g cheddar split; tall dough baked through",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "baking_sheet"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "milk",
+      "wheat",
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-c8dafbe6e01661ed2bf1": {
+    "name": "美式巧克力玛芬",
+    "original_sha256": "8998952c30faad543997dfa964b21c33dba87d11c9d6ab2f50aa67128cbeb0c8",
+    "staged_sha256": "146fa8d2c73c1dd5e3e3064530dd31ea749b2cec2b051a671a68341c417625a5",
+    "basis": "12 individual muffin wells with chocolate distinct from raw batter on skewer",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "cake_tin"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i8"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": "The twelve-cup muffin pan required for original bake geometry has no confirmed canonical ID."
+  },
+  "v4d-af84c94bcd444c6ab394": {
+    "name": "美式胡桃布朗尼",
+    "original_sha256": "d9adcf1035f5d05f9f03633bf70642a57eb27e367d2698c38b53bb16934e70b0",
+    "staged_sha256": "44d01c7b263f198446b20f5bdc4fcc00a155525077ceef8cf2a4288c9104f70a",
+    "basis": "pecans, cocoa and dark chocolate batter, 71°C center with moist crumbs",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "whisk",
+      "baking_dish",
+      "saucepan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "pecan",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤22–30分钟，边缘定形，中心可有湿屑但无流动生糊，中心至少71°C。 用食品温度计确认中心温度。",
+        "text_en": "Bake 22–30 minutes until edges set, center has moist crumbs but no liquid batter, center at least 71°C. Use a food thermometer to confirm the center temperature."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

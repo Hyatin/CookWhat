@@ -1,0 +1,1230 @@
+{
+  "v4d-8e0207b2ebadbe09cd66": {
+    "name": "诺曼底贻贝浓汤",
+    "original_sha256": "2dfa2f08d0d0995995daaf6f5d99ae8559fb47941952738e59fcd6cdb9c05bcb",
+    "staged_sha256": "2d16ffa8dfb9e61b275ab37fa71c4ef72dbddd7b3235d62ab6f44b14412533a6",
+    "basis": "cold thaw of mussel meat, butter specified instead of unlisted oil, potatoes tender and fully cooked mussels",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "mollusc",
+      "fish",
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入淡奶油、欧芹、食盐，土豆软后加奶油盐，煮至贝肉完全熟透、汤浓而不沸溢；撒欧芹。 用食品温度计测最厚处中心，至少达到63°C；若有骨，探针避开骨头。",
+        "text_en": "Add Whipping cream, Parsley, Salt. When potatoes are tender, add cream and salt, heat until mussels are fully cooked and soup thick, then garnish with parsley. Check the center of the thickest piece with a food thermometer. It must reach at least 63°C. Keep the probe clear of bone where applicable."
+      },
+      "2": {
+        "text_zh": "汤锅中火热黄油，放韭葱、红葱头炒香，再加贻贝肉翻动2–3分钟。",
+        "text_en": "Melt the measured butter in a soup pot over medium heat, sauté Leek, Shallot until fragrant, add Mussel meat and stir 2–3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-4c5de503692e6a96a6cf": {
+    "name": "加斯科涅蔬菜豆汤",
+    "original_sha256": "04146ed5b4db1f1475dcab281d5447f2055d0e020262895a8cc7f5111f41c95a",
+    "staged_sha256": "5e0aad6697ec931aa76cab530c7aadf15b32ac3317519aa32721ce36aa59e8bc",
+    "basis": "commercial cooked ham and canned white beans simmer and heat fully, remove bay",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i9"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-6479b5ff06c002a8bba2": {
+    "name": "德式韭葱奶酪汤",
+    "original_sha256": "d54d9bd4e02a115d2032695782f78623e4a6deff5164a6ecc4bdd1f4077c2272",
+    "staged_sha256": "a33c369c02a82dbcecac00998058190f6e1154919238234f495fa347fd960fea",
+    "basis": "mince broken up and checked to 71°C, add cream cheese off high heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入奶油奶酪、黑胡椒粉，确认肉末≥71°C，转小火搅入奶油奶酪至融化，汤均匀浓稠。 用食品温度计测最厚处中心，至少达到71°C；若有骨，探针避开骨头。",
+        "text_en": "Add Cream cheese, Black pepper. Ensure ground meat reaches 71°C, reduce heat and stir in cream cheese until melted and soup is smooth. Check the center of the thickest piece with a food thermometer. It must reach at least 71°C. Keep the probe clear of bone where applicable."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-45c2db1ac8c817a362c0": {
+    "name": "德式豆角汤",
+    "original_sha256": "ed630f76598b66a42387689536885b0105da4d36c69e4dca7e92231d4c20ed89",
+    "staged_sha256": "34baf4b0675468b5a8786bebf4c5e8406bcf3f8b047a76482f3a6a01bc839610",
+    "basis": "green beans full boil for at least 10 minutes and bacon cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "汤重新沸腾后持续煮四季豆至少10分钟，至完全熟透、土豆软嫩、培根熟透。加欧芹和黑胡椒。",
+        "text_en": "After the soup returns to a full boil, boil the green beans for at least 10 minutes, until fully cooked, potatoes tender and bacon cooked through. Add parsley and black pepper."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-d519884b2fee896fc7af": {
+    "name": "荷兰番茄肉丸汤",
+    "original_sha256": "81d376e0a46f1fa32a6204034c803039bf2c6ee1f5b1c34b78224ed5355c4945",
+    "staged_sha256": "9811b1a1904b3a1edad283dba457f89cc7d1cb9038c5121ea4f82d800f251a4b",
+    "basis": "form 2 cm balls then poach without breaking, tomato stock and vermicelli, 71°C center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入细面条、欧芹、食盐，下细面按包装煮熟，肉丸中心≥71°C；盐和欧芹调味。 用食品温度计测最厚处中心，至少达到71°C；若有骨，探针避开骨头。",
+        "text_en": "Add Vermicelli pasta, Parsley, Salt. Cook vermicelli as directed, ensure meatballs reach 71°C; season with salt and parsley. Check the center of the thickest piece with a food thermometer. It must reach at least 71°C. Keep the probe clear of bone where applicable."
+      },
+      "2": {
+        "text_zh": "用菜籽油炒香洋葱和蒜，加入切块的番茄，炒2–3分钟。",
+        "text_en": "Sauté onion and garlic in rapeseed oil, add diced tomatoes and cook for 2–3 minutes."
+      },
+      "3": {
+        "text_zh": "加入200克罐装番茄碎和700毫升牛高汤，煮开后放牛肉丸，转小火煮。",
+        "text_en": "Add 200 g canned tomatoes and 700 mL beef stock. Bring to a boil, add the beef meatballs and reduce to a gentle simmer.",
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-9651613bdba3d88b7fd7": {
+    "name": "荷兰蔬菜肉丸汤",
+    "original_sha256": "1cbac73985555007a205729cb1e48e570226123eefdbc0f9c4dad7a37ae81467",
+    "staged_sha256": "71d6ea4c7517a7e1b2883e6ea409587c7030438d25632b1fe01bb7e2c44283ff",
+    "basis": "form beef balls then poach after vegetable base, vermicelli 71°C and bay removed",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "wheat",
+      "celery",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入细面条、欧芹，细面煮熟，肉丸中心≥71°C；去月桂叶，撒欧芹。 用食品温度计测最厚处中心，至少达到71°C；若有骨，探针避开骨头。",
+        "text_en": "Add Vermicelli pasta, Parsley. Cook vermicelli and check meatball centers reach 71°C; remove bay leaf and garnish. Check the center of the thickest piece with a food thermometer. It must reach at least 71°C. Keep the probe clear of bone where applicable."
+      },
+      "2": {
+        "text_zh": "用菜籽油炒香洋葱，加入胡萝卜、芹菜和韭葱炒2–3分钟。",
+        "text_en": "Sauté onion in rapeseed oil, then add carrot, celery and leek and cook 2–3 minutes."
+      },
+      "3": {
+        "text_zh": "加入950毫升牛高汤和1克月桂叶煮开，放入牛肉丸。转小火煮。",
+        "text_en": "Bring 950 mL beef stock and 1 g bay leaf to a boil. Add the beef meatballs and reduce to a gentle simmer.",
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-938c382623135197ce70": {
+    "name": "西班牙加利西亚甘蓝汤",
+    "original_sha256": "2dc3464912744db0ea46c000aeb8b631f7578d1e24ee94da56175bbfbf608dce",
+    "staged_sha256": "bc53353faf6f61ff9e13027554073381d2d56e8f2b3f0afff4ad770fd06db265",
+    "basis": "sliced sausage, cooked beans and roots, raw sausage checked 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入熟白豆罐头，加入豆煮至热透，香肠若生制中心≥71°C；土豆软、汤略稠。 按包装确认香肠是否为生制；若为生制，用食品温度计确认中心至少71°C。",
+        "text_en": "Add Canned cooked white beans, drained. Heat beans through; any raw sausage must reach 71°C; potatoes should soften and broth thicken slightly. Check the sausage label. If raw, use a food thermometer to ensure the center reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-b9e9841a2151edee8ab7": {
+    "name": "西班牙蒜香面包汤",
+    "original_sha256": "b81569d7243f7d7b63ae6c6814fbab3cad4603709523fadf62fb0e0cfd3495b0",
+    "staged_sha256": "4c856bcfa614d1e15e9eab2bf3e227bf8c281edb89e9985e8aba22a21e5fe7bc",
+    "basis": "stale sound bread, garlic and paprika, fully set egg 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "egg",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入鸡蛋，将鸡蛋分别打入汤中，小火加盖煮到蛋白蛋黄均凝固（≥71°C）。 用食品温度计测最厚处中心，至少达到71°C；若有骨，探针避开骨头。",
+        "text_en": "Add Eggs. Crack eggs separately into soup, cover and gently simmer until whites and yolks set (at least 71°C). Check the center of the thickest piece with a food thermometer. It must reach at least 71°C. Keep the probe clear of bone where applicable."
+      },
+      "1": {
+        "text_zh": "只用无霉点、无异味的隔日面包，切成1.5厘米丁，大蒜切薄片。",
+        "text_en": "Use day-old bread without mold or off odors. Cut into 1.5 cm cubes and thinly slice garlic."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-f1f62cc8835c2d27dfac": {
+    "name": "葡萄牙土豆卷心菜汤",
+    "original_sha256": "763b0ce9f800cccb937b29b967752ae361b0d5e68d249f7e5915a4da6e7bdbba",
+    "staged_sha256": "d0a7a3e0523e2fdbce9793631ab36e2b8cb5693def48389655eca2cdd06f14cd",
+    "basis": "shredded kale with partially mashed potato, raw sausage 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "portuguese",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入羽衣甘蓝，土豆用勺压碎使汤稠，甘蓝煮至柔软；香肠若生制中心≥71°C。 按包装确认香肠是否为生制；若为生制，用食品温度计确认中心至少71°C。",
+        "text_en": "Add Kale. Mash some potatoes into broth, cook kale until tender; ensure raw sausage reaches 71°C. Check the sausage label. If raw, use a food thermometer to ensure the center reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-f292830f7834598a180e": {
+    "name": "挪威炖牛肉汤",
+    "original_sha256": "8c7c8939dbd875d9676d08f8bee055444d5b3ba1030f27c30b4d884fc9fec35e",
+    "staged_sha256": "99651c5684c8a0d884a776b13380c02fa33bb648dd4f6898693b8b421eac5dd6",
+    "basis": "stewed beef with turnip and bay, vegetables fork-tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i9"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入土豆、胡萝卜、芜菁，根茎煮至叉软；若5–12分钟仍硬继续煮，牛肉应叉软且安全熟透。 用食品温度计测最厚处中心，至少达到74°C；若有骨，探针避开骨头。 取出月桂叶或整粒多香果后再盛出。",
+        "text_en": "Add Potatoes, Carrot, Turnip. Cook roots until fork-tender, extending beyond 5–12 minutes if needed; beef should be tender and safely cooked. Check the center of the thickest piece with a food thermometer. It must reach at least 74°C. Keep the probe clear of bone where applicable. Remove any bay leaves or whole allspice before serving."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-0955393859add6f47043": {
+    "name": "芬兰牛肉蔬菜汤",
+    "original_sha256": "ca84d259635f3345ce6aa22a8e377b5100c3181d63cb6e22fbd1d227a6abf137",
+    "staged_sha256": "56971d20e091c61162f33b4c87b3ab9b072279cd7f614615a12a01dd90f84cc7",
+    "basis": "allspice and leek beef soup, remove whole allspice, add parsley after doneness",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入土豆、胡萝卜、韭葱、欧芹，蔬菜续煮至柔软（必要时延长时间），牛肉叉软且安全熟透，捞多香果撒欧芹。 用食品温度计测最厚处中心，至少达到74°C；若有骨，探针避开骨头。 取出月桂叶或整粒多香果后再盛出。",
+        "text_en": "Add Potatoes, Carrot, Leek, Parsley. Cook vegetables until tender, extending as needed; beef fork-tender and safely cooked. Remove allspice and add parsley. Check the center of the thickest piece with a food thermometer. It must reach at least 74°C. Keep the probe clear of bone where applicable. Remove any bay leaves or whole allspice before serving."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-465c1c8bdb27fe204c43": {
+    "name": "俄罗斯白菜汤",
+    "original_sha256": "40064da5aacb4b45b6985032a55ae1a6637bd829aa29cd6bd872758eb2f20602",
+    "staged_sha256": "a2b38359a88a2ed05ad699c6770d6bf48286d38a61a3c1b11373538d96241cbd",
+    "basis": "beef and cabbage, tomato adds acidity, warm potatoes and sour cream dill finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入土豆、酸奶油、莳萝，土豆煮至软、牛肉叉软安全熟透，盛碗后点酸奶油和莳萝。 用食品温度计测最厚处中心，至少达到74°C；若有骨，探针避开骨头。 取出月桂叶或整粒多香果后再盛出。",
+        "text_en": "Add Potatoes, Sour cream, Dill. Cook potatoes until tender and beef fork-tender and safely cooked; bowl and top with sour cream and dill. Check the center of the thickest piece with a food thermometer. It must reach at least 74°C. Keep the probe clear of bone where applicable. Remove any bay leaves or whole allspice before serving."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-8e012c2138aa8d01b53c": {
+    "name": "美式曼哈顿蛤蜊汤",
+    "original_sha256": "d7a896736b7ac9794b318afa3c665dd9cb10e205bbfa5c753218e68ff0fe5639",
+    "staged_sha256": "d869c2f1f2244bf8a12c5b243a8fd70ff33d0410576f6fffc75138bcc2cccd51",
+    "basis": "tomato and clam juice base, check shucked clams fully cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "celery",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i6",
+      "i7",
+      "i9"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入蛤蜊肉、欧芹，蛤蜊煮至全熟且不透明，土豆软；撒欧芹。 用食品温度计测最厚处中心，至少达到63°C；若有骨，探针避开骨头。",
+        "text_en": "Add Clam meat, Parsley. Cook clams until fully cooked and opaque, potatoes tender; garnish with parsley. Check the center of the thickest piece with a food thermometer. It must reach at least 63°C. Keep the probe clear of bone where applicable."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-58d91cc7eabb458cf855": {
+    "name": "美式鸡肉玉米浓汤",
+    "original_sha256": "6e5ae251d1b9420c5ed606af23345f3c5e931568056783b046c55228a73d6440",
+    "staged_sha256": "be0ee857b4642a95f8021d7e4bf567f9807601b86c31b18d81a3a94217849ddb",
+    "basis": "74°C chicken and soft corn, reduced low heat dairy finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "celery",
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入玉米粒、淡奶油、黑胡椒粉，煮至玉米软、鸡肉≥74°C，压碎少量土豆增稠；低火加奶油及胡椒。 用食品温度计测最厚处中心，至少达到74°C；若有骨，探针避开骨头。",
+        "text_en": "Add Sweetcorn kernels, Whipping cream, Black pepper. Cook until corn softens and chicken reaches 74°C; crush a few potatoes to thicken, add cream and pepper over low heat. Check the center of the thickest piece with a food thermometer. It must reach at least 74°C. Keep the probe clear of bone where applicable."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-d6514b69afdda92f0598": {
+    "name": "新英格兰蛤蜊浓汤",
+    "original_sha256": "a6206b9c3937f6de45bbce8b4aa7597b9d7863127d27bf4422f70604026e1c8f",
+    "staged_sha256": "0ed98e74ce96b00aaa4875807841dc58cd6053252a778118cdc55d32179b20c7",
+    "basis": "render bacon in measured butter, no unlisted oil, thoroughly cook clams and reduce dairy gently",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "milk",
+      "celery",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入蛤蜊肉、淡奶油、黑胡椒粉，小火加蛤蜊煮全熟，土豆软后压部分；加奶油胡椒至汤浓，避免剧烈沸腾。 用食品温度计测最厚处中心，至少达到63°C；若有骨，探针避开骨头。",
+        "text_en": "Add Clam meat, Whipping cream, Black pepper. Simmer clams until fully cooked, mash some tender potato, add cream and pepper to thicken without vigorous boiling. Check the center of the thickest piece with a food thermometer. It must reach at least 63°C. Keep the probe clear of bone where applicable."
+      },
+      "2": {
+        "text_zh": "汤锅中火融化配方中的黄油，煎培根至出油并熟透，加洋葱和芹菜炒香，再加土豆炒2–3分钟。",
+        "text_en": "Melt the measured butter in a soup pot over medium heat and fry bacon until cooked and rendered. Add onion and celery and sauté, then add potatoes and cook 2–3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-a6520e44e143eb9b5902": {
+    "name": "爱尔兰海鲜杂烩汤",
+    "original_sha256": "1a9d490b6a10211db347f7d4713dc15956bbcd4596ca4f8f4b54fa969b99d685",
+    "staged_sha256": "ad144361fad2aee86a2dbec115efd66100d33421cb4482b957d5df766e27c612",
+    "basis": "use butter, not generic oil; boneless cod and salmon poached to 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "fish",
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i8",
+      "i9",
+      "i10"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入鳕鱼、三文鱼、淡奶油、欧芹，鱼轻放汤中煮至≥63°C且肉可分离，再加奶油、欧芹，不猛烈搅动。 用食品温度计测最厚处中心，至少达到63°C；若有骨，探针避开骨头。",
+        "text_en": "Add Cod, Salmon, Whipping cream, Parsley. Gently poach fish until it reaches 63°C and flakes; add cream and parsley without vigorous stirring. Check the center of the thickest piece with a food thermometer. It must reach at least 63°C. Keep the probe clear of bone where applicable."
+      },
+      "2": {
+        "text_zh": "汤锅中火热黄油，放韭葱、洋葱炒香，再加土豆、胡萝卜翻动2–3分钟。",
+        "text_en": "Melt the measured butter in a soup pot over medium heat, sauté Leek, Onion until fragrant, add Potatoes, Carrot and stir 2–3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-e4cc2704f9beecf4b50a": {
+    "name": "日式鸡肉丸汤",
+    "original_sha256": "125051640c55f34baa95f2dab6891b1c47d07fd18bd644845b45208ff870cc80",
+    "staged_sha256": "0f679fc546434cb1aa61c537810d379743c37c0f81c54280ef22f6dc3f35c946",
+    "basis": "poach intact chicken balls instead of generic mince frying, center 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入大白菜、香菇，菜和菇煮熟，鸡肉丸中心≥74°C，汤清热。 用食品温度计测最厚处中心，至少达到74°C；若有骨，探针避开骨头。",
+        "text_en": "Add Chinese cabbage, Shiitake mushrooms. Cook cabbage and mushrooms until tender; chicken meatballs must reach 74°C, and broth should be hot and clear. Check the center of the thickest piece with a food thermometer. It must reach at least 74°C. Keep the probe clear of bone where applicable."
+      },
+      "2": {
+        "text_zh": "用菜籽油炒香葱花。",
+        "text_en": "Sauté scallions in rapeseed oil."
+      },
+      "3": {
+        "text_zh": "加入800毫升出汁、20毫升生抽和20毫升味醂煮开，放鸡肉丸，转小火煮。",
+        "text_en": "Bring 800 mL dashi, 20 mL light soy sauce and 20 mL mirin to a boil. Add the chicken meatballs and reduce to a gentle simmer.",
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-543497f4a655038f13ed": {
+    "name": "泰式豆腐猪肉汤",
+    "original_sha256": "9fb6d36a7cadb71227850f8cd5bb2aee83ff16c2d527775ef467b62111561d8d",
+    "staged_sha256": "f37139620354ea901506d36467cb24e7afb0eee1f07d682d83ffa1d565cdc143",
+    "basis": "poach intact pork balls at 71°C, tofu added gently then cabbage",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "soy",
+      "fish",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入大白菜、小葱，白菜煮软，肉丸中心≥71°C，豆腐热透，撒葱。 用食品温度计测最厚处中心，至少达到71°C；若有骨，探针避开骨头。",
+        "text_en": "Add Chinese cabbage, Scallion. Cook cabbage tender, ensure pork reaches 71°C and tofu is hot; add scallion. Check the center of the thickest piece with a food thermometer. It must reach at least 71°C. Keep the probe clear of bone where applicable."
+      },
+      "2": {
+        "text_zh": "用菜籽油炒香大蒜和香菜根。",
+        "text_en": "Sauté garlic and coriander roots in rapeseed oil."
+      },
+      "3": {
+        "text_zh": "加入750毫升鸡高汤、15毫升鱼露和1克白胡椒粉煮开。小心放猪肉丸和嫩豆腐，转小火煮。",
+        "text_en": "Boil 750 mL chicken stock, 15 mL fish sauce and 1 g white pepper. Gently add the pork meatballs and soft tofu and reduce to a gentle simmer.",
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-336e3dfa6a05af357457": {
+    "name": "越南酸鱼汤",
+    "original_sha256": "a0dd5cc827a71de3955a9b3b8e501dfdfdba7b0b39bc0137c417490aae6da71c",
+    "staged_sha256": "b7e26c3f98d08bbb600d269906d7226e2eea80ee005a03c6803f836d731a9240",
+    "basis": "fish in tamarind and pineapple broth, center 63°C and bones removed",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入菠萝、秋葵、香菜，秋葵柔软、鱼中心≥63°C即可，撒香菜并注意鱼刺。 用食品温度计测最厚处中心，至少达到63°C；若有骨，探针避开骨头。",
+        "text_en": "Add Pineapple, Okra, Coriander leaves. Cook until okra is tender and fish reaches 63°C; garnish with coriander and watch for bones. Check the center of the thickest piece with a food thermometer. It must reach at least 63°C. Keep the probe clear of bone where applicable."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-5a206088e6cdb5fbda88": {
+    "name": "哥伦比亚鸡肉土豆汤",
+    "original_sha256": "d84dada3cb8cd76c6edfb249232e9c86c87805300221e997f031be1170715760",
+    "staged_sha256": "9a32d0b9bc76b52611dd9bab48cdad3b85e8f82de895b8a9d5f159924a32be45",
+    "basis": "guascas, sliced and diced potatoes, chicken fully cooked and capers and cream at table",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入玉米、瓜斯卡草、淡奶油、酸豆，玉米煮至嫩，鸡肉≥74°C，土豆薄片部分化开；撒瓜斯卡草，奶油和酸豆随碗加入。 用食品温度计测最厚处中心，至少达到74°C；若有骨，探针避开骨头。",
+        "text_en": "Add Corn on the cob, Dried guascas, Whipping cream, Capers. Cook corn tender, ensure chicken reaches 74°C and sliced potatoes partially dissolve; add guascas and serve with cream and capers. Check the center of the thickest piece with a food thermometer. It must reach at least 74°C. Keep the probe clear of bone where applicable."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-f44ed6605d9addeddb7c": {
+    "name": "加纳花生汤",
+    "original_sha256": "67afc0ccbe82d18e2a81f268112137e824ab4c2f4ad87166410e5e7a325ef4e0",
+    "staged_sha256": "2130248e053f60978fc4f00976817a6ffd4474ca939cf36cd7994e74a085b4f5",
+    "basis": "temper peanut butter with broth, stir and simmer, chicken center 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "peanut",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i9"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入无糖花生酱，将花生酱先用热汤调匀再倒回，低火煮至浓稠且鸡肉≥74°C，频繁搅拌防糊。 用食品温度计测最厚处中心，至少达到74°C；若有骨，探针避开骨头。",
+        "text_en": "Add Unsweetened peanut butter. Temper peanut butter with hot broth, stir back and simmer until thick and chicken reaches 74°C, stirring frequently. Check the center of the thickest piece with a food thermometer. It must reach at least 74°C. Keep the probe clear of bone where applicable."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-2e3636fd3d109f0ce9bb": {
+    "name": "埃及黄麻叶汤",
+    "original_sha256": "1719e848810dbf96065b2e53ed30a957dae4328b9cebbc196edb75bcd4edddf5",
+    "staged_sha256": "b1d02cc9e59f38f7833517abcccbb3dbac43aba2d57661d0413a6441d5724410",
+    "basis": "thaw marked leaves refrigerated, butter for garlic coriander, gentle simmer with stock",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "middle_eastern",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "汤锅中火热黄油，放大蒜、芫荽籽粉炒香，再加冷冻黄麻叶翻动2–3分钟。",
+        "text_en": "Melt the measured butter in a soup pot over medium heat, sauté Garlic, Ground coriander seed until fragrant, add Frozen chopped molokhia leaves and stir 2–3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-4415a1c9e1499396ce9e": {
+    "name": "尼斯沙拉",
+    "original_sha256": "43b43d44db5c210807954d35bd581e3d82e405808e3735e01048c33cc08b5575",
+    "staged_sha256": "9b874c9f60ff270c0ca8f1f81e07968ddb25eadee2543793ae9810b291a8892e",
+    "basis": "fully boiled beans and eggs, commercial cooked fish and washed vegetables",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "fish",
+      "egg",
+      "mustard",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6",
+      "i12"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "鸡蛋沸水煮10–12分钟至蛋黄蛋白全熟，冷却剥壳切瓣；四季豆沸水持续煮至少10分钟至熟透，冷却沥干。 四季豆煮制时间从水重新沸腾后开始计算，煮至完全熟透。",
+        "text_en": "Boil eggs 10–12 minutes until whites and yolks set, cool, peel and quarter; boil green beans at least 10 minutes until fully cooked, cool and drain. Time the green beans after the water returns to a full boil and cook them through."
+      },
+      "4": {
+        "text_zh": "生菜铺底，加菜、蛋、鱼和橄榄，淋汁即食；这是加熟豆角的家庭版。 剩余沙拉尽快冷藏。",
+        "text_en": "Layer lettuce, vegetables, eggs, fish and olives, dress and serve; this is a home adaptation with cooked green beans. Refrigerate any leftover salad promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-873c2cf7511c172ad571": {
+    "name": "法式鸡蛋土豆沙拉",
+    "original_sha256": "135e4a8d6e876c513c7b5e11d704b3ee9bafa2352176d1d492299b1926c264ab",
+    "staged_sha256": "1a35dab085344de9d18b268066e53477ab361ba389590c49b680bda87ee2dde4",
+    "basis": "commercial mayo, cool fully cooked eggs and potato promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "celery",
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "土豆蛋和蔬菜拌汁，撒欧芹，立即吃或冷藏。 剩余沙拉尽快冷藏。",
+        "text_en": "Toss potatoes, eggs and vegetables with dressing, add parsley and serve or refrigerate. Refrigerate any leftover salad promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-b0045dd25567e361f37b": {
+    "name": "巴伐利亚土豆沙拉",
+    "original_sha256": "cfb773631919f3c53084214140bfcd15d2afae335bf83a73f346312debc82c15",
+    "staged_sha256": "4d18b3d337fb00c7f6e3269e9520a3a5802d74f2f767ba4011738459c2e44127",
+    "basis": "warm potato thin slices absorb hot vinegar and stock dressing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "mustard",
+      "sulfites_possible",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-cdca3f2daa87cd288f6c": {
+    "name": "西班牙俄式土豆沙拉",
+    "original_sha256": "b2b4a617bf432628d5be891d931d5fd6f38efecae847b47decd04091f3ad1a48",
+    "staged_sha256": "fd6153258d5516d5e948d5f51872f02fb14bf99a7613583d62d5f14f9d250162",
+    "basis": "commercial mayo, room-temperature holding avoided and cold serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "fish",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-afb3e03822a0e032e6cc": {
+    "name": "西班牙豆子金枪鱼沙拉",
+    "original_sha256": "aa9eac6c2d1855fdb7ca53376fb1f8fc15cdba24d720e9dcdfefdb5fa10a1191",
+    "staged_sha256": "14677af6f2e035d07844f191d5972801dae64bca72ba94533c8682ff6fb239f4",
+    "basis": "commercial cooked beans and tuna from intact cans, distinct white bean pepper salad",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "fish",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-685e4e70f47aa0db078e": {
+    "name": "葡萄牙金枪鱼豆沙拉",
+    "original_sha256": "ab3a2cc00fb646574e8257f15125ae955fba73d7e04a5bfb87817a758d3b68fa",
+    "staged_sha256": "775febc8a65681de866663f7ccae2912a04c1ecb4a9bc454e2cf4e940b1122b8",
+    "basis": "chickpea and fully hard-cooked eggs distinct from Spanish white bean salad",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot"
+    ],
+    "cuisine": "portuguese",
+    "allergens": [
+      "fish",
+      "egg",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "豆鱼菜拌汁，蛋放顶部撒欧芹。 剩余沙拉尽快冷藏。",
+        "text_en": "Toss beans, tuna and vegetables with dressing, top with eggs and parsley. Refrigerate any leftover salad promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "葡萄牙金枪鱼豆沙拉",
+      "Portuguese tuna and chickpea salad"
+    ]
+  },
+  "v4d-939b4821d9af6f5cf839": {
+    "name": "意式土豆绿豆沙拉",
+    "original_sha256": "77936b87e228c8fd88e9e8ad20754d6f445d53b274001f08fa0884df7eec2ccb",
+    "staged_sha256": "e2129ec480dabc3c2b40197632ba18f171834b5c3d2866b8c62c05a867b90175",
+    "basis": "boil green beans separately, hot potatoes and prompt chilling",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "土豆煮至叉软；豆角另锅沸水持续煮至少10分钟至熟透，沥水。 四季豆煮制时间从水重新沸腾后开始计算，煮至完全熟透。",
+        "text_en": "Boil potatoes tender; separately boil green beans at least 10 minutes until fully cooked, drain. Time the green beans after the water returns to a full boil and cook them through."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-2540fbe9dd9b9bbf36c3": {
+    "name": "意大利油醋豆角",
+    "original_sha256": "eb4e56a701dfe6b4bdcc3253529d17a16aaf1fe33c0394d799fec4f3cd480ccd",
+    "staged_sha256": "678c41dad863fb43730e3ba077c3373d913d93f669e45c34d4251941606b1d78",
+    "basis": "fresh green beans fully boiled before tossing with herbs and vinegar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "沸水持续煮豆角至少10分钟至完全熟透，沥干。 四季豆煮制时间从水重新沸腾后开始计算，煮至完全熟透。",
+        "text_en": "Boil green beans at least 10 minutes until fully cooked, then drain. Time the green beans after the water returns to a full boil and cook them through."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-3a06c4eab390777bb6c9": {
+    "name": "意式海鲜沙拉",
+    "original_sha256": "ef7e9857212a55234f3703c7f889164c63c343f704cc7a433669b4aeb83da2c7",
+    "staged_sha256": "c3b72fc97106295aeb736ec502ee10682e1b8219b498e7fdc0a635d0e6875723",
+    "basis": "each seafood boiled separately to opaque and 63°C before rapid chilling",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "crustacean",
+      "mollusc",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "分批沸煮各海鲜至全部不透明、结实且完全熟透，沥干快速冷却；不要生腌。 用食品温度计确认最厚的海鲜中心达到至少63°C。",
+        "text_en": "Boil seafood separately until opaque, firm and fully cooked, drain and cool rapidly; do not marinate raw seafood. Use a food thermometer at the thickest part of the seafood to confirm it reaches at least 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "意式海鲜沙拉",
+      "Italian cooked seafood salad"
+    ]
+  },
+  "v4d-3532046b84aa20527730": {
+    "name": "荷兰虾鸡尾酒沙拉",
+    "original_sha256": "0fed1eba21ac74ec70d26f2c0c0cb5789e5e5a27882a3b6a162f3aa80b432489",
+    "staged_sha256": "db70fb0ccb955d39eb8397bb853f1dad6ea7cf3474f5de62a1900a26c4429da8",
+    "basis": "only commercially cooked shrimp, verify cold chain, kept cold",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "crustacean",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "仅用标明熟制即食、一直冷藏的小虾。备料期间将虾与切好的菜放回冰箱。",
+        "text_en": "Use only fully cooked ready-to-eat shrimp kept under refrigeration. Keep the shrimp and cut vegetables in the refrigerator during preparation."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-a6b743f1dc5e38fccd57": {
+    "name": "比利时列日沙拉",
+    "original_sha256": "abbd8a307325a46e61177f226f4a615831f683bf87392e679ff2fcd7f945cfc7",
+    "staged_sha256": "a3f8bb389c6852e24ec400f04ea7186b4e84330131cb1ecdd18079de512923ad",
+    "basis": "fully boil beans, fry bacon and potatoes separately before dressing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "土豆煮软，豆角另锅沸煮至少10分钟至全熟；培根煎熟红葱炒香。 四季豆煮制时间从水重新沸腾后开始计算，煮至完全熟透。",
+        "text_en": "Boil potatoes tender, separately boil beans at least 10 minutes until fully cooked; fry bacon thoroughly and sauté shallot. Time the green beans after the water returns to a full boil and cook them through."
+      },
+      "4": {
+        "text_zh": "将热土豆豆角培根红葱拌温醋汁，撒欧芹。 剩余沙拉尽快冷藏。",
+        "text_en": "Toss warm potatoes, beans, bacon and shallot with dressing and parsley. Refrigerate any leftover salad promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-6a681f8c16db4c012b57": {
+    "name": "越南青芒果虾沙拉",
+    "original_sha256": "2491f9421310c78420ba0c6d6d2fc359b353108a389cf14da290866aaca149f0",
+    "staged_sha256": "4ed9bec8e0671b66d86a87d323a9a731ad8860d400ee7896277def6210372409",
+    "basis": "shrimp fully cooked and cooled, washed aromatics, peanuts and fish sauce finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "fish",
+      "crustacean",
+      "peanut"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "虾沸水煮至不透明结实且全熟，沥干迅速冷却。 用食品温度计确认最厚的海鲜中心达到至少63°C。",
+        "text_en": "Boil shrimp until opaque, firm and fully cooked, drain and cool quickly. Use a food thermometer at the thickest part of the seafood to confirm it reaches at least 63°C."
+      },
+      "4": {
+        "text_zh": "芒果蔬菜虾拌汁，撒花生薄荷，冷食。 剩余沙拉尽快冷藏。",
+        "text_en": "Toss mango, vegetables and shrimp with dressing, add peanuts and mint and serve chilled. Refrigerate any leftover salad promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-eab1bb55ad73cc2e9e24": {
+    "name": "泰式凉拌玻璃粉",
+    "original_sha256": "5c404faac988fb7363b486ecca258a3929b40cc96ef9595dfc762378bb5e8225",
+    "staged_sha256": "7ddf2d914ab1bfaab790a6796de8c12077ca69f2020b15949a9b2be0aaa2050c",
+    "basis": "cook pork and shrimp separately before mixing with fully cooked noodles",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish",
+      "crustacean",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "粉丝煮至透明柔软，虾煮至不透明结实，肉末另锅煮散至≥71°C；全部沥干。 用食品温度计确认最厚的海鲜中心达到至少63°C。",
+        "text_en": "Cook noodles translucent and tender, boil shrimp opaque and firm, cook pork separately to 71°C; drain all. Use a food thermometer at the thickest part of the seafood to confirm it reaches at least 63°C."
+      },
+      "4": {
+        "text_zh": "趁温拌菜和汁，撒香菜，即食或快速冷却冷藏。 剩余沙拉尽快冷藏。",
+        "text_en": "Toss warm components with vegetables and dressing, add coriander and serve or cool rapidly. Refrigerate any leftover salad promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-e84e128bc0b517e41b4a": {
+    "name": "泰式凉拌牛肉",
+    "original_sha256": "d5d51020966213637c276160d00f2531e9a07a545172e91246263a9d0851cafd",
+    "staged_sha256": "1f8fe36c7a181bd2932b7d0d674386043c9d624700d17682e74adf9453064832",
+    "basis": "sirloin to 63°C and three-minute rest; slice over washed salad",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "不粘锅煎牛排两面，中心≥63°C并静置3分钟，逆纹切薄片。 用食品温度计确认最厚的牛排中心达到至少63°C。",
+        "text_en": "Sear steak on both sides in a nonstick pan to at least 63°C, rest 3 minutes and slice across grain. Use a food thermometer at the thickest part of the steak to confirm it reaches at least 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-502569a520bab546541b": {
+    "name": "凉拌海蜇",
+    "original_sha256": "8ed25c802b09e1f71b7c9c5c481e622d4359136599b774f099d7a5d9ca70f8cc",
+    "staged_sha256": "6334d1534566bcd9136438e0de63c09fa6efcbb74b34c0712c3a8c6540fbd984",
+    "basis": "only prepared commercial jellyfish and package instructions, cold serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

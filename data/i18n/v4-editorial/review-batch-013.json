@@ -1,0 +1,897 @@
+{
+  "v4a-349edda3b406a17fd43d": {
+    "name": "锅塌豆腐",
+    "original_sha256": "73f6a1020b2f796871df77a46f72b32f8540b6f2a6f08a4fd70fa96d67eba3eb",
+    "staged_sha256": "b0f745049e95430ab4ad8db2276735cdf45045ecd2893baac258b19ee891d5fe",
+    "basis": "1 cm tofu slices, light flour and egg coat, part-cook then braise until egg fully set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_shandong",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "原锅炒香葱姜，加鸡汤、生抽和盐，放回豆腐小火煨至汁少且蛋衣完全凝固。 用食品温度计确认裹蛋最厚处至少达到71°C，无流动蛋液。",
+        "text_en": "Fry scallion and ginger in the same pan, add stock, soy sauce and salt. Return tofu and simmer gently until liquid reduces and egg coating is fully set. Check the thickest egg-coated piece reaches at least 71°C with a food thermometer, with no liquid egg remaining."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-14499938a50357f13512": {
+    "name": "葱爆羊肉",
+    "original_sha256": "463a5ec7fbbbf0f1e8f56b46fb83b69b395d0a20aa5ad3a0e320ad8549075cfd",
+    "staged_sha256": "a80a5b1111cf42dc994ab596c87db516a4811cdf507f6267d0312876bdd75bc8",
+    "basis": "split 25 mL oil, lamb 63°C plus 3-minute rest, scallion charring and vinegar flash",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火加15毫升油，分批将肉片摊开炒散，至至少63°C并静置3分钟，盛出。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Heat 15 mL oil over medium-high heat. Stir-fry lamb in batches until at least 63°C, then transfer out and rest 3 minutes. Measure the center of the thickest portion with a food thermometer."
+      },
+      "1": {
+        "text_zh": "羊肉逆纹切约2毫米薄片，加料酒、生抽、淀粉和5毫升油拌匀；葱白斜切约1厘米段。 腌制时冷藏。处理生肉或海鲜后洗手并洗净刀板。",
+        "text_en": "Slice lamb against the grain about 2 mm thick; coat with wine, soy sauce, starch and 5 mL oil. Cut scallion whites into 1 cm diagonal pieces. Marinate in the refrigerator. Wash hands, knives and boards after handling raw meat or seafood."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1140b49c68aa06de7968": {
+    "name": "葱爆牛肉",
+    "original_sha256": "fd90d139870d204238a7b298829d35e4680e71c3d952ffa02b00414a2ccb5246",
+    "staged_sha256": "be2b50294f24ebc2d04b6b02d38db0722153e0899e3af7f10469aef8de8062f7",
+    "basis": "split 25 mL oil, beef 63°C plus 3-minute rest and brief scallion toss",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅内15毫升油烧热，中大火分批炒牛肉至表面变色且至少63°C，出锅静置3分钟。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Heat 15 mL oil and stir-fry beef in batches over medium-high heat until browned and at least 63°C. Remove and rest for 3 minutes. Measure the center of the thickest portion with a food thermometer."
+      },
+      "1": {
+        "text_zh": "牛肉逆纹切薄片，加生抽、料酒、淀粉、胡椒及糖抓匀，拌5毫升油；大葱斜切。 腌制时冷藏。处理生肉或海鲜后洗手并洗净刀板。",
+        "text_en": "Thinly slice beef across the grain, mix with soy sauce, wine, starch, pepper and sugar, then 5 mL oil. Cut scallions diagonally. Marinate in the refrigerator. Wash hands, knives and boards after handling raw meat or seafood."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-008aeb87a9154013a829": {
+    "name": "软炸虾仁",
+    "original_sha256": "4bc67385e1edfc5a8a4ea824fa5130e2dc753c47eb3a2fd5654478d0d7673b10",
+    "staged_sha256": "112cbc9b111aa1c4b59b501505a92535737b1b3c005251ee6f7e19e291918c19",
+    "basis": "small batches and dry shrimp, 170°C oil and opaque shrimp center 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "wheat",
+      "crustacean",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "小深锅油升至170°C，虾逐只蘸糊分批炸约2–3分钟，翻动至淡金色，虾肉不透明且中心63°C。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Heat oil in a small deep pan to 170°C. Dip shrimp individually and fry in batches for 2–3 minutes, turning until pale golden and opaque with a center temperature of 63°C. Measure the center of the thickest portion with a food thermometer."
+      },
+      "1": {
+        "text_zh": "虾仁去肠线吸干，加料酒、胡椒和一半盐腌5分钟；鸡蛋、淀粉、面粉、余盐与水搅成可挂虾的糊。 腌制时冷藏。处理生肉或海鲜后洗手并洗净刀板。",
+        "text_en": "Devein and pat shrimp dry. Marinate 5 minutes with wine, pepper and half the salt. Mix egg, starch, flour, remaining salt and water into a coating batter. Marinate in the refrigerator. Wash hands, knives and boards after handling raw meat or seafood."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7b0bbd6b60e47d73707a": {
+    "name": "干炒牛河",
+    "original_sha256": "d2a7d0e2ceba2cdd05665b5013242f692e411fa363bde2131baba1a7ef01fd8b",
+    "staged_sha256": "488bc5eb60306db0b38d7533636971d53117f1a5e7b64b575b4aed6380f6ea9c",
+    "basis": "beef thermometer and rest, separately fully cooked sprouts and hot fresh rice noodles",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "中大火加10毫升油炒牛肉至至少63°C，盛出静置3分钟。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Stir-fry beef in 10 mL oil over medium-high heat until at least 63°C; remove and rest 3 minutes. Measure the center of the thickest portion with a food thermometer."
+      },
+      "1": {
+        "text_zh": "用鲜宽河粉，轻轻拨散；牛肉逆纹切薄片，用10毫升生抽、料酒、淀粉及5毫升油拌匀；葱切段、豆芽洗净。 豆芽另锅煮至完全熟透、整体冒热气，沥水备用。",
+        "text_en": "Use fresh wide rice noodles and gently separate them. Thinly slice beef across the grain and coat with 10 mL soy sauce, wine, starch and 5 mL oil. Cut scallions and wash sprouts. Boil the sprouts separately until fully cooked and steaming hot throughout, then drain."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b1cf3bd8393ba74ef6e7": {
+    "name": "豉汁蒸鱼",
+    "original_sha256": "31daa177302a9cd60bebc451bda16298df279db05dcf7ab47bd08b4d7719edcf",
+    "staged_sha256": "7923c22365f36af8886af463cb4baf6aad2d450d7aa925565b111781497d43eb",
+    "basis": "whole fish scored, steamed over boiling water to 63°C and bones removed",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "蒸锅水沸后放鱼盘，中大火蒸10–15分钟至最厚处63°C、肉可轻易分片。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Put fish plate in boiling steamer and steam over medium-high heat 10–15 minutes until thickest flesh reaches 63°C and flakes easily. Measure the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-246639e306b0798c2160": {
+    "name": "滑蛋虾仁",
+    "original_sha256": "2dbeaa5ca47ab14edd5d06761d88daf93311a37e16e57104b63f09d20f992713",
+    "staged_sha256": "4d7845518781452a443205def00f639264839776dd25f520951126d908a0c7e4",
+    "basis": "precook shrimp to 63°C; fold into custard and cook until 71°C and fully set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅中火加5毫升油，炒虾仁至不透明且63°C，盛出。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Heat 5 mL oil over medium heat and stir-fry shrimp until opaque and 63°C; transfer out. Measure the center of the thickest portion with a food thermometer."
+      },
+      "3": {
+        "text_zh": "余油中小火加热，倒蛋液，用锅铲从边缘推向中心，放虾继续折叠至蛋液完全凝固而仍嫩，撒葱出锅。 蛋液须完全凝固，中心达到至少71°C。",
+        "text_en": "Heat remaining oil over medium-low heat. Add egg, push from edges toward center, fold in shrimp and continue until eggs are fully set but tender. Add scallions. Cook until the eggs are fully set and the center reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3b6c55faf56e9e0f2358": {
+    "name": "油焖笋",
+    "original_sha256": "709a74be5a492655495336749ac0fe06c614b9419a1ddb6fffc89314b3c1c10d",
+    "staged_sha256": "52d3b2365e96211d1faee82f475174ee7c5243477928cf8228d14515762542d9",
+    "basis": "commercially precooked bamboo only, then heat covered in soy and sugar, reduce to glaze",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e74d65c1d3ce5f9d1def": {
+    "name": "龙井虾仁",
+    "original_sha256": "73802aee30ef996598ea4f5601599f951328f41cec211ff3d161c5e6fe93bbaf",
+    "staged_sha256": "b23f7a49192814cd388c85c039f8af4935227e2830c71e7a5f43318c049a06dd",
+    "basis": "chilled marinade with egg white, tea steeped separately, opaque shrimp and coating fully cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "crustacean",
+      "egg",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "中火热油下虾仁快速拨散炒至不透明，中心63°C。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Heat oil over medium heat and stir-fry shrimp quickly until opaque and 63°C internally. Measure the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3895b2af647970f08905": {
+    "name": "油爆虾",
+    "original_sha256": "368cb8db4692b47ac21ab842259eebef186ce9fa013cd5341fa9078db441f42c",
+    "staged_sha256": "7b3bc1b49c28607499efb5a8691c21d9ec1daee7093779497017ea150c43a28b",
+    "basis": "dry shrimp and fry 170°C to 63°C, only measured oil portion retained for sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "wok",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "crustacean",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "小锅油烧至170°C，分批炸虾2–3分钟至壳脆、肉不透明且中心63°C，捞出沥油。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Heat oil in a small pan to 170°C. Fry shrimp in batches for 2–3 minutes until shells crisp and flesh opaque at 63°C; drain. Measure the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2e0f6d86b5a8181cde54": {
+    "name": "剁椒鱼头",
+    "original_sha256": "aaa21f27fdb5b674a6b120da894d87c7be0fd4c93a69cd5fddbaf227285d74d0",
+    "staged_sha256": "9e7bc5438751d2d1977089d51d7e523c9832c45ed1756a6eb3cf6210ab442d37",
+    "basis": "head cleaned and steamed flat, thickest flesh 63°C, remove small bones and safe hot oil handling",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_hunan",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "水沸后大火蒸15–22分钟，依鱼头厚度调整，确认可食肉最厚处63°C。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Steam over boiling water for 15–22 minutes, adjusting for thickness, until thickest edible flesh reaches 63°C. Measure the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2caa5f277b979f31e227": {
+    "name": "外婆菜炒蛋",
+    "original_sha256": "9b4d3624e5c3004b1ae0ba5e93045851b8de051ec9b312cc2bfff716c9dc6dbb",
+    "staged_sha256": "503ba51d3206e2d9dcf6b4ab3103ef399e4974cdae0bec4cb93a3522828a9a91",
+    "basis": "ready-to-eat mixed pickle, egg fully set before hot toss with chilies and scallions",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_hunan",
+    "allergens": [
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b2f8ba45697f21b50e0c": {
+    "name": "擂辣椒皮蛋",
+    "original_sha256": "e178e7219f3df1bb219b228521b23d8dbe3c4b2a76ceb966fb3ca2e126e511ec",
+    "staged_sha256": "f0d23286ec4d6c5548604e2c7c331e335d78dfd72a69cbe69fe42fb3b1ff6e60",
+    "basis": "commercial ready-to-eat century egg and fully softened chili, leftover chill",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mortar",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_hunan",
+    "allergens": [
+      "egg",
+      "sesame",
+      "sulfites_possible",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5ce445fd375f5248ea84": {
+    "name": "酸豆角炒肉末",
+    "original_sha256": "905e36a6b6983c67d81691c2b94c68c9b1c40506651826c3e74f0884deb51352",
+    "staged_sha256": "2a6ab8d6663d7f7e78647046a1f6880301ce35fe36bad44026f6d19c9210f313",
+    "basis": "commercial edible pickled long beans reheated thoroughly and ground pork 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅热油，中大火炒散肉末至71°C，加入姜蒜辣椒炒香。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Heat oil and fry pork over medium-high heat, breaking it up until it reaches 71°C. Add ginger, garlic and chili until fragrant. Measure the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c30fff0a73ce9c4f011f": {
+    "name": "海蛎煎",
+    "original_sha256": "b371d0ffa02201f6b70d18dda54477323648d8dad5e5e0f840cdeb6d91c1c0c2",
+    "staged_sha256": "6860f8ffa28b50a2cbd114589c704477af7120d5106d5931d8208b7fdc948c96",
+    "basis": "traceable oysters and fully cooked starch; separate 63°C oyster and 71°C egg endpoint",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "mollusc",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "打散鸡蛋淋面，翻面煎至蛋完全凝固、两面微焦，牡蛎充分熟透且至少63°C；厚块延时。 用食品温度计测量最厚部分的中心。 蛋液须完全凝固，中心达到至少71°C。",
+        "text_en": "Beat eggs and pour over. Flip and fry until eggs fully set, both sides lightly browned and oysters fully cooked to at least 63°C; extend time for thick pieces. Measure the center of the thickest portion with a food thermometer. Cook until the eggs are fully set and the center reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-956f11c9b3c9ceeccd1f": {
+    "name": "京酱肉丝",
+    "original_sha256": "cbe334581476d50bfede609d5a513f08045f6f6ba43bd3ecbe30a6a27310a829",
+    "staged_sha256": "6d62e20e3777adec65b1b6b9f8e1f2dc2d17eb2d3412319c18f6aee7dbaf216c",
+    "basis": "pork rests after 63°C, then measured sweet bean sauce, ready-to-eat wrappers and washed scallions",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "soy",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅内10毫升油中大火炒散肉丝，至至少63°C，盛出静置3分钟。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Stir-fry pork in 10 mL oil over medium-high heat until at least 63°C; remove and rest 3 minutes. Measure the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5acdad50c3d6d2b38c74": {
+    "name": "黑三剁",
+    "original_sha256": "ba84c13c0e977a41410569e20334ddaf3c6d66eee6a2c8d4008e7eb453c496c1",
+    "staged_sha256": "ab2dffd0c1f55133d1f461ef49c4c0c892afecb7a0f331f171a7c04e3aaf39e9",
+    "basis": "fully brown ground pork to 71°C before pickled greens and hot fresh pepper",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅热油中大火炒散肉末至71°C，放蒜和小米辣炒香。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Heat oil and fry minced pork over medium-high heat until 71°C, breaking up lumps. Add garlic and chili. Measure the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e1eff09d160f7cf79f19": {
+    "name": "柳州酸笋炒肉",
+    "original_sha256": "8d232cbf04efefb74c0a7079059fa22ebea7f360cc7729f75c4a2633e329ed2e",
+    "staged_sha256": "2eba1f2ebe3f0710da65eec6fc5a9c1dd75a7a06ee92b696e48aa07e5b6131f4",
+    "basis": "use cooked commercial fermented bamboo; pork 63°C with 3-minute rest and heat through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅加12毫升油中大火炒肉至至少63°C，盛出静置3分钟；余油炒香蒜辣椒。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Stir-fry pork in 12 mL oil over medium-high heat until at least 63°C, remove and rest 3 minutes. Fry garlic and chili in remaining oil. Measure the center of the thickest portion with a food thermometer."
+      },
+      "1": {
+        "text_zh": "用合规商业酸笋，沥干切丝；猪肉切细丝，用料酒、生抽一半和淀粉拌匀，蒜辣椒切碎。 腌制时冷藏。处理生肉或海鲜后洗手并洗净刀板。 确认包装注明酸笋已熟制。",
+        "text_en": "Drain commercially prepared fermented bamboo shoots and shred. Cut pork into thin strips and coat with wine, half the soy sauce and starch. Chop garlic and chili. Marinate in the refrigerator. Wash hands, knives and boards after handling raw meat or seafood. Check the package that the fermented bamboo shoots are fully cooked."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4eb07db38cc355eac7f5": {
+    "name": "红烧鸡翅",
+    "original_sha256": "a5053cdf87197f1b9c468e2aab74dbf37ce5bd080d9a13064aa01c5841b44185",
+    "staged_sha256": "ff0fab1b38e5275368ecabf128f6031e7df7292e181a6bfff4b88415592d38f3",
+    "basis": "brown first then cover and braise to 74°C away from bone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加水煮沸，盖锅小火炖20–25分钟至中心74°C，揭盖转中大火收至汁浓，期间翻动防糊。 用食品温度计测量最厚部分的中心。 探针避开骨头。",
+        "text_en": "Add water, boil, cover and simmer 20–25 minutes until centers reach 74°C. Uncover and reduce over medium-high heat, turning to prevent scorching. Measure the center of the thickest portion with a food thermometer. Keep the probe clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8cdcf60af75a9ae3408e": {
+    "name": "蒜蓉粉丝蒸扇贝",
+    "original_sha256": "d18ac66ce51cc51de6e70e2d98511340e2be06fb58979f987ebadceaae94e82c",
+    "staged_sha256": "6a3e8c83321a6e58dce59140b0c77b5fa3900098e947409c73d5a2172155ca1d",
+    "basis": "commercial scallop muscle cleaned; cook to opaque 63°C, noodles tender, split garlic and oil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "蒸锅沸水大火蒸至贝柱不透明且中心63°C，粉丝软透；撒葱，淋剩余热油。 用食品温度计测量最厚部分的中心。 热油不要烧到冒烟，少量淋入。",
+        "text_en": "Steam over boiling water until scallops are opaque at 63°C and noodles tender. Add scallion and carefully drizzle remaining hot oil. Measure the center of the thickest portion with a food thermometer. Do not let the oil smoke and drizzle it carefully in small amounts."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d2814a7de3f3a2215cd5": {
+    "name": "蒜蓉开背虾",
+    "original_sha256": "e0617e1c5404e620906969a22bc2d98fb8b476473ac881718f0781700f62a5d8",
+    "staged_sha256": "dc73395d52692be32ef05cf9631d00a52bf6ab0f0cc66ca30d9cab61bf04e16c",
+    "basis": "butterflied and deveined, two stages of garlic and oil, steam shrimp to opaque 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "crustacean",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "水沸后蒸约6–9分钟至虾肉不透明且63°C；撒葱，淋余热油，马上食用。 用食品温度计测量最厚部分的中心。 热油不要烧到冒烟，少量淋入。",
+        "text_en": "Steam over boiling water 6–9 minutes until shrimp are opaque and reach 63°C. Add scallion, drizzle remaining hot oil and serve immediately. Measure the center of the thickest portion with a food thermometer. Do not let the oil smoke and drizzle it carefully in small amounts."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-cd3d81a6d6dc7e128e5b": {
+    "name": "蚝油香菇",
+    "original_sha256": "820055cbc007276997d7c5077629ee1e16df5c88568589fc34d351f5538277ba",
+    "staged_sha256": "1f83c752507626bd854fee00904e5da8b4c5136e09395db53ade439ca9167d4a",
+    "basis": "shiitake fully cooked until released liquid evaporates; bring oyster sauce starch slurry to boil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b4717695b7805e0b3aac": {
+    "name": "豇豆炒肉末",
+    "original_sha256": "3f593f313e5caf9bc08f7ea47951223ddfe13fb47030268485d1c49388582438",
+    "staged_sha256": "827687ecb1d6c9c25a42cfd6826c0a108513392fa60282732b5e8891f4240a91",
+    "basis": "yardlong beans fully boiled first, ground pork 71°C and both pipingly hot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪肉末铺成单层炒散，至中心达到71°C，盛入干净盘。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread ground pork in a single layer and stir-fry until reach 71°C. Transfer to a clean plate. Measure the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-debe51ed37289c5c2eec": {
+    "name": "腰果鸡丁",
+    "original_sha256": "98409fd51d94996e4bffe4bd621a38002afcbec3a44c3b5f9c40ec6640cba70d",
+    "staged_sha256": "d0fcc8747a55644d100494deb919c90ca637df85a4a4a3f0862c7452089ecef9",
+    "basis": "toasted cashews added after controlled 74°C chicken and tender-crisp pepper",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "frying_pan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "cashew",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i9"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鸡胸肉铺成单层炒散，至中心达到74°C，盛入干净盘。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread chicken breast in a single layer and stir-fry until reach 74°C. Transfer to a clean plate. Measure the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d9523662695738043d09": {
+    "name": "辣炒鸡胗",
+    "original_sha256": "292b033c74d892a192089443bd97bc94fb826b21a4e849130dde9260042a3193",
+    "staged_sha256": "ab8c2539a944652f009f9b68fedd126e404ded27355d9c29e7d3a226026feb1b",
+    "basis": "trimmed thin gizzard chilled marinade and cook to 74°C, pepper fully heated",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鸡胗铺成单层炒散，至中心达到74°C，盛入干净盘。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread chicken gizzard in a single layer and stir-fry until reach 74°C. Transfer to a clean plate. Measure the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ec37632dcb268b3a6f9e": {
+    "name": "猪肉白菜锅贴",
+    "original_sha256": "d6092e1e35ae0a74e0244cca03f18167d6b32f15a6bebd35a9b65b6cde324d46",
+    "staged_sha256": "c74250170a3f57367cebd0ca9e3014eb9a3ba7313214b56db044cbcf381d758d",
+    "basis": "use allocated salt for cabbage then raw refrigerated filling, steam fry to center 71°C and finish crisp",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "sesame",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "从锅边小心倒水至饺子约1/3高度，立即盖锅中小火焖8–12分钟，至馅心71°C。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Carefully pour water around the edge to about one-third the dumpling height, immediately cover and steam-fry over medium-low heat for 8–12 minutes until center reaches 71°C. Measure the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-33d01f7611a068775361": {
+    "name": "牛肉锅贴",
+    "original_sha256": "67de9e7ae3d8b421953e3f69491b55dfe29136e594beefc84400b53288b322e0",
+    "staged_sha256": "1e59e4d82dea5ee8d20649a97b81d8595dc5b49feadaff4eb39e0235bf91c2a1",
+    "basis": "refrigerated beef filling, evenly portioned and cooked through to 71°C before uncovering",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "sesame",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "从锅边小心倒水至饺子约1/3高度，立即盖锅中小火焖8–12分钟，至馅心71°C。 用食品温度计测量最厚部分的中心。",
+        "text_en": "Carefully pour water around the edge to about one-third the dumpling height, immediately cover and steam-fry over medium-low heat for 8–12 minutes until center reaches 71°C. Measure the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

@@ -1,0 +1,1251 @@
+{
+  "v4a-bd06928af16e6ac42acc": {
+    "name": "腊肠炒饭",
+    "original_sha256": "9f12ed006e696f5d44c10971b8de0dc708447603e10b38fa7b2b7c5a6799d0c9",
+    "staged_sha256": "972e95d3955b1d8a026cbd984cac83aca87aaac496139ad5aa174081f629e16f",
+    "basis": "熟米饭, 熟腊肠, 胡萝卜: reviewed oil split and order, protein endpoint and exact ingredients returned for hot service. Rice uses same-day properly chilled batch when applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "使用当天现煮后迅速冷却、1小时内冷藏的米饭，拨散结块；勿使用长时间室温存放的剩饭。将商业已熟熟腊肠切5毫米丁。胡萝卜切5毫米丁。鸡蛋打散。",
+        "text_en": "Use rice cooked the same day, cooled rapidly and refrigerated within 1 hour; break up clumps. Do not use rice left at room temperature for a long time. Dice commercially fully cooked chinese sausage into 5 mm pieces. Dice carrot into 5 mm pieces. Beat eggs."
+      },
+      "5": {
+        "text_zh": "将熟米饭、炒蛋、炒好的熟腊肠和胡萝卜放入锅中，加生抽与盐，中大火翻炒至整体滚热，用食品温度计确认米饭达到至少74°C。马上吃。",
+        "text_en": "Return the cooked rice, scrambled egg, cooked chinese sausage and carrot to the pan. Toss with soy sauce and salt over medium-high heat until piping hot. Use a food thermometer to ensure the rice reaches at least 74°C. Serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e1b9a3d7b7f630632bdb": {
+    "name": "虾仁炒饭",
+    "original_sha256": "1fbc6d5540f4d73c010725ffa9ebbf31cef15a9139ada0899992b16f2e31cd1f",
+    "staged_sha256": "3ba242a38fdf1a73da90ca5b81d7f98854c68bd5e11943318ef4fb30a691c08e",
+    "basis": "熟米饭, 生虾仁, 豌豆: reviewed oil split and order, protein endpoint and exact ingredients returned for hot service. Rice uses same-day properly chilled batch when applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "使用当天现煮后迅速冷却、1小时内冷藏的米饭，拨散结块；勿使用长时间室温存放的剩饭。生虾仁：去肠线、吸干表面水。豌豆用沸水煮熟约3–5分钟沥水。鸡蛋打散。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Use rice cooked the same day, cooled rapidly and refrigerated within 1 hour; break up clumps. Do not use rice left at room temperature for a long time. Prepare raw peeled shrimp: devein and pat dry. Boil peas until cooked, about 3–5 minutes, and drain. Beat eggs. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "5": {
+        "text_zh": "将熟米饭、炒蛋、炒好的生虾仁和豌豆放入锅中，加生抽与盐，中大火翻炒至整体滚热，用食品温度计确认米饭达到至少74°C。马上吃。",
+        "text_en": "Return the cooked rice, scrambled egg, raw peeled shrimp and green pea to the pan. Toss with soy sauce and salt over medium-high heat until piping hot. Use a food thermometer to ensure the rice reaches at least 74°C. Serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c799775bf9c5b53b9988": {
+    "name": "鸡肉炒饭",
+    "original_sha256": "42a676cfb46b8b56ba01d30946c0b456d53bbdcf971370d712dc67dad7adf0da",
+    "staged_sha256": "1c4eae04448310db201bfa1861ae20bfbdd35d9c8674a40b9ab95d4057b63751",
+    "basis": "熟米饭, 鸡胸肉, 胡萝卜: reviewed oil split and order, protein endpoint and exact ingredients returned for hot service. Rice uses same-day properly chilled batch when applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "使用当天现煮后迅速冷却、1小时内冷藏的米饭，拨散结块；勿使用长时间室温存放的剩饭。鸡胸肉：切1.5厘米丁，厚度尽量一致。胡萝卜切5毫米丁。鸡蛋打散。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Use rice cooked the same day, cooled rapidly and refrigerated within 1 hour; break up clumps. Do not use rice left at room temperature for a long time. Prepare chicken breast: cut into uniform 1.5 cm pieces. Dice carrot into 5 mm pieces. Beat eggs. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "5": {
+        "text_zh": "将熟米饭、炒蛋、炒好的鸡胸肉和胡萝卜放入锅中，加生抽与盐，中大火翻炒至整体滚热，用食品温度计确认米饭达到至少74°C。马上吃。",
+        "text_en": "Return the cooked rice, scrambled egg, chicken breast and carrot to the pan. Toss with soy sauce and salt over medium-high heat until piping hot. Use a food thermometer to ensure the rice reaches at least 74°C. Serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d89c3d6bdde349b0d24d": {
+    "name": "牛肉炒饭",
+    "original_sha256": "a145731e8765c62440863ad10df40f39c82914ee7c60f02f5f61b86dc647dc7b",
+    "staged_sha256": "c37c2cd7f2a1967e28f3448885296f77e8b1306f149323c6e048c6f9f5af5e57",
+    "basis": "熟米饭, 牛里脊, 洋葱: reviewed oil split and order, protein endpoint and exact ingredients returned for hot service. Rice uses same-day properly chilled batch when applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "使用当天现煮后迅速冷却、1小时内冷藏的米饭，拨散结块；勿使用长时间室温存放的剩饭。牛里脊：逆纹切3毫米薄片。洋葱切5毫米丁。鸡蛋打散。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Use rice cooked the same day, cooled rapidly and refrigerated within 1 hour; break up clumps. Do not use rice left at room temperature for a long time. Prepare beef tenderloin: slice across the grain 3 mm thick. Dice onion into 5 mm pieces. Beat eggs. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "中大火加8毫升油，翻炒牛里脊。用食品温度计确认最厚处中心至少为63°C，盛入干净盘中静置至少3分钟。",
+        "text_en": "Heat 8 mL oil over medium-high heat. Stir-fry the beef tenderloin until the center of the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      },
+      "5": {
+        "text_zh": "将熟米饭、炒蛋、炒好的牛里脊和洋葱放入锅中，加生抽与盐，中大火翻炒至整体滚热，用食品温度计确认米饭达到至少74°C。马上吃。",
+        "text_en": "Return the cooked rice, scrambled egg, beef tenderloin and onion to the pan. Toss with soy sauce and salt over medium-high heat until piping hot. Use a food thermometer to ensure the rice reaches at least 74°C. Serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-078209896ff4b760d788": {
+    "name": "火腿鸡蛋炒饭",
+    "original_sha256": "9214379eb355297fc074082440639e6cf791bc0e457d98256906da6950b12e7a",
+    "staged_sha256": "f46c821761e9be92d3333d4138e1f56cb3114cfac9dc5c6814a0eb76b45f1c9a",
+    "basis": "熟米饭, 熟火腿, 豌豆: reviewed oil split and order, protein endpoint and exact ingredients returned for hot service. Rice uses same-day properly chilled batch when applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "使用当天现煮后迅速冷却、1小时内冷藏的米饭，拨散结块；勿使用长时间室温存放的剩饭。将商业已熟熟火腿切5毫米丁。豌豆用沸水煮熟约3–5分钟沥水。鸡蛋打散。",
+        "text_en": "Use rice cooked the same day, cooled rapidly and refrigerated within 1 hour; break up clumps. Do not use rice left at room temperature for a long time. Dice commercially fully cooked ham into 5 mm pieces. Boil peas until cooked, about 3–5 minutes, and drain. Beat eggs."
+      },
+      "5": {
+        "text_zh": "将熟米饭、炒蛋、炒好的熟火腿和豌豆放入锅中，加生抽与盐，中大火翻炒至整体滚热，用食品温度计确认米饭达到至少74°C。马上吃。",
+        "text_en": "Return the cooked rice, scrambled egg, cooked ham and green pea to the pan. Toss with soy sauce and salt over medium-high heat until piping hot. Use a food thermometer to ensure the rice reaches at least 74°C. Serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b65f6a705b7fce5124e8": {
+    "name": "菠萝虾仁炒饭",
+    "original_sha256": "d7a1d76cfde95ac88be5733b6454b73d0674cea7f672a92964d2b9a9cd2bd911",
+    "staged_sha256": "f736e06e60fb144d498ceb25b58c3e06886a66fbcf81aa007e309df13d883ce2",
+    "basis": "熟米饭, 生虾仁, 菠萝: reviewed oil split and order, protein endpoint and exact ingredients returned for hot service. Rice uses same-day properly chilled batch when applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "使用当天现煮后迅速冷却、1小时内冷藏的米饭，拨散结块；勿使用长时间室温存放的剩饭。生虾仁：去肠线、吸干表面水。菠萝去皮和硬芯切1厘米丁，沥水。鸡蛋打散。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Use rice cooked the same day, cooled rapidly and refrigerated within 1 hour; break up clumps. Do not use rice left at room temperature for a long time. Prepare raw peeled shrimp: devein and pat dry. Peel and core pineapple, dice into 1 cm pieces and drain. Beat eggs. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "5": {
+        "text_zh": "将熟米饭、炒蛋、炒好的生虾仁和菠萝放入锅中，加生抽与盐，中大火翻炒至整体滚热，用食品温度计确认米饭达到至少74°C。马上吃。",
+        "text_en": "Return the cooked rice, scrambled egg, raw peeled shrimp and pineapple to the pan. Toss with soy sauce and salt over medium-high heat until piping hot. Use a food thermometer to ensure the rice reaches at least 74°C. Serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3e0eb4259829feb325a0": {
+    "name": "蛋炒米粉",
+    "original_sha256": "e9ffd491c398ff7e85764c17f02a410e41620389e38e9253127a3ccab0b35684",
+    "staged_sha256": "ff6336aaba0c0520a99bc6772ffbd1f23b49574bb057acb7270f0c5b32b1721e",
+    "basis": "米线, 鸡蛋, 豆芽: reviewed oil split and order, protein endpoint and exact ingredients returned for hot service. Rice uses same-day properly chilled batch when applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "用余油炒豆芽至熟；确保无大量积水。 持续加热至豆芽整体冒热气并完全熟透。",
+        "text_en": "Fry mung bean sprouts in remaining oil until cooked; ensure no liquid pools. Continue cooking the bean sprouts until they are steaming hot and fully cooked throughout."
+      },
+      "4": {
+        "text_zh": "将煮好的米线与炒熟的鸡蛋和豆芽放入锅里，加生抽和盐，用中大火拌炒至热透、面条柔软散开，立即食用。",
+        "text_en": "Add the cooked rice vermicelli, cooked chicken egg and mung bean sprouts to the wok. Toss with soy sauce and salt over medium-high heat until piping hot, tender and separated. Serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4e72a534ddb97d05653e": {
+    "name": "肉丝炒米粉",
+    "original_sha256": "4a409b8184ac4060da3a267ba996017b6f3fc68c1e06fdf1bebc57246b139ea0",
+    "staged_sha256": "1de2afcc897936f5ad91b7df850515885f57faf3e82a5ea92a341918477fe802",
+    "basis": "米线, 猪里脊, 胡萝卜: reviewed oil split and order, protein endpoint and exact ingredients returned for hot service. Rice uses same-day properly chilled batch when applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "面条按包装预煮至刚熟，沥干，摊开防粘。猪里脊：逆纹切约3毫米片或细丝。胡萝卜切5毫米丁。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cook noodles according to package until just tender, drain and spread out to avoid sticking. Prepare pork tenderloin: slice across the grain into 3 mm slices or strips. Dice carrot into 5 mm pieces. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "2": {
+        "text_zh": "中大火加8毫升油，翻炒猪里脊。用食品温度计确认最厚处中心至少为63°C，盛入干净盘中静置至少3分钟。",
+        "text_en": "Heat 8 mL oil over medium-high heat. Stir-fry the pork tenderloin until the center of the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      },
+      "4": {
+        "text_zh": "将煮好的米线与炒熟的猪里脊和胡萝卜放入锅里，加生抽和盐，用中大火拌炒至热透、面条柔软散开，立即食用。",
+        "text_en": "Add the cooked rice vermicelli, cooked pork tenderloin and carrot to the wok. Toss with soy sauce and salt over medium-high heat until piping hot, tender and separated. Serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-74068d2b8b54a0338863": {
+    "name": "鸡蛋炒面",
+    "original_sha256": "e5a856fc4a124bd0267dadb09506d245ade198eb3016494e9150f9d00603ad11",
+    "staged_sha256": "123e3e8582ab25553ebf3e56ed7f0f35db0c3d6e6ff54fac46cc152e2377c5b5",
+    "basis": "中式小麦面条, 鸡蛋, 上海青: reviewed oil split and order, protein endpoint and exact ingredients returned for hot service. Rice uses same-day properly chilled batch when applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将煮好的中式小麦面条与炒熟的鸡蛋和上海青放入锅里，加生抽和盐，用中大火拌炒至热透、面条柔软散开，立即食用。",
+        "text_en": "Add the cooked wheat noodles, cooked chicken egg and baby bok choy to the wok. Toss with soy sauce and salt over medium-high heat until piping hot, tender and separated. Serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7907071d83a7576eaf13": {
+    "name": "肉丝炒面",
+    "original_sha256": "c8e7e8d468e03a7fe4cd594fdf8dace8785c394a19286173e9ada311f886d8e5",
+    "staged_sha256": "f4241e2086fd6be3f9de617ca868ae914d790581ce427fad3a8b8d6e6e227d7d",
+    "basis": "中式小麦面条, 猪里脊, 卷心菜: reviewed oil split and order, protein endpoint and exact ingredients returned for hot service. Rice uses same-day properly chilled batch when applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "面条按包装预煮至刚熟，沥干，摊开防粘。猪里脊：逆纹切约3毫米片或细丝。卷心菜切细段，梗叶分开。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cook noodles according to package until just tender, drain and spread out to avoid sticking. Prepare pork tenderloin: slice across the grain into 3 mm slices or strips. Chop white cabbage, separating stems and leaves. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "2": {
+        "text_zh": "中大火加8毫升油，翻炒猪里脊。用食品温度计确认最厚处中心至少为63°C，盛入干净盘中静置至少3分钟。",
+        "text_en": "Heat 8 mL oil over medium-high heat. Stir-fry the pork tenderloin until the center of the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      },
+      "4": {
+        "text_zh": "将煮好的中式小麦面条与炒熟的猪里脊和卷心菜放入锅里，加生抽和盐，用中大火拌炒至热透、面条柔软散开，立即食用。",
+        "text_en": "Add the cooked wheat noodles, cooked pork tenderloin and white cabbage to the wok. Toss with soy sauce and salt over medium-high heat until piping hot, tender and separated. Serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-efe65790e9d6a8d3a856": {
+    "name": "牛肉炒面",
+    "original_sha256": "93c1b1a7d893d5b1ae6d2bffca7441cc80dd31fb2b2a4b97ee830762e7174932",
+    "staged_sha256": "5bc3464ad4b90645e86b251f74be326806efaa11a592e4a31617ee7d2f53195f",
+    "basis": "中式小麦面条, 牛里脊, 洋葱: reviewed oil split and order, protein endpoint and exact ingredients returned for hot service. Rice uses same-day properly chilled batch when applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "面条按包装预煮至刚熟，沥干，摊开防粘。牛里脊：逆纹切3毫米薄片。洋葱切5毫米丁。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cook noodles according to package until just tender, drain and spread out to avoid sticking. Prepare beef tenderloin: slice across the grain 3 mm thick. Dice onion into 5 mm pieces. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "2": {
+        "text_zh": "中大火加8毫升油，翻炒牛里脊。用食品温度计确认最厚处中心至少为63°C，盛入干净盘中静置至少3分钟。",
+        "text_en": "Heat 8 mL oil over medium-high heat. Stir-fry the beef tenderloin until the center of the thickest piece reaches at least 63°C. Transfer to a clean plate and rest for at least 3 minutes."
+      },
+      "4": {
+        "text_zh": "将煮好的中式小麦面条与炒熟的牛里脊和洋葱放入锅里，加生抽和盐，用中大火拌炒至热透、面条柔软散开，立即食用。",
+        "text_en": "Add the cooked wheat noodles, cooked beef tenderloin and onion to the wok. Toss with soy sauce and salt over medium-high heat until piping hot, tender and separated. Serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f4adce3e2ca7ddf36fc9": {
+    "name": "什锦炒饭",
+    "original_sha256": "a69794b5c527a945008fb201cabd17b81b5532c66030c5b518d921e9d043609d",
+    "staged_sha256": "d45051d22ecd339599d0aacdf68c0536ffe6e8c69c8df3b7b21ab9d43de17940",
+    "basis": "Carrot, peas and scallion distinguish this ham fried rice variant. Use same-day correctly refrigerated rice or freshly cooked; both split oil and 74°C endpoint explicit.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "米饭用现煮的，或用当天煮好、1小时内快速冷却并冷藏的。胡萝卜和即食熟火腿切丁，小葱切碎，鸡蛋打散。",
+        "text_en": "Use freshly cooked rice, or same-day rice cooled quickly and refrigerated within 1 hour of cooking. Dice the carrots and ready-to-eat cooked ham, chop the scallions and beat the eggs."
+      },
+      "2": {
+        "text_zh": "用一半菜籽油将鸡蛋炒至完全凝固，盛出。用余油翻炒胡萝卜和豌豆至熟软，再加入火腿和米饭炒散。",
+        "text_en": "Scramble the eggs in half the rapeseed oil until set and set aside. Fry the carrots and peas in the remaining oil until tender. Add the ham and rice and break up the clumps."
+      },
+      "3": {
+        "text_zh": "加入生抽、炒蛋和葱花，翻炒至整体滚热，用食品温度计确认米饭达到至少74°C，立即食用。",
+        "text_en": "Toss in the soy sauce, scrambled eggs and scallions. Stir-fry until piping hot throughout and verify with a food thermometer that the rice reaches at least 74°C. Serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-e5a1367a1f5df77b"
+  },
+  "v4a-d0d416749aa86d2796c2": {
+    "name": "梅菜蒸肉饼",
+    "original_sha256": "01db3fa220cc9eaf7b6d30233f58104fe52af7b94e7d92bb969b855331f94dcf",
+    "staged_sha256": "76e38c1d33fadf9bb7c8511d2e8edbf6c04a557233f7de7fbf846cc9ce2b778f",
+    "basis": "梅干菜: named filling and prep, spread pork 2 cm or thinner, validated thermometer use and condition for fully cooked egg if applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "梅干菜洗去泥沙、泡软挤干后切细。 姜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rinse preserved mustard greens, soak until soft, squeeze and chop. Mince ginger. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "蒸锅水沸后上盘，盖紧中大火蒸至最厚处至少71°C。 用食品温度计确认肉饼最厚处。",
+        "text_en": "Set plate over boiling water and steam covered over medium-high until thickest part reaches at least 71°C. Check the thickest part of the patty with a food thermometer."
+      },
+      "2": {
+        "text_zh": "将肉末、姜、生抽、玉米淀粉和水搅至起黏，拌入处理好的梅干菜。摊在耐热盘上，厚度不超过2厘米。",
+        "text_en": "Mix the ground pork, ginger, soy sauce, cornstarch and water until tacky, then fold in the prepared dried preserved mustard greens. Spread on a heatproof plate no more than 2 cm thick."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0c660104cd19f2bc7a08": {
+    "name": "咸鱼蒸肉饼",
+    "original_sha256": "2881644386c3550b9e0b181b0417056da3d5eec43e0fe495bb2d547cbbdcc5b9",
+    "staged_sha256": "d608e650e6a7fe0b2c6b67a6d248c842d073e385caaa8f83e743531f668757d6",
+    "basis": "盐鳕鱼（干）: named filling and prep, spread pork 2 cm or thinner, validated thermometer use and condition for fully cooked egg if applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "咸鱼按包装冷藏浸泡脱盐、去刺切碎。 姜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Soak salt fish under refrigeration per package, debone and chop. Mince ginger. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "蒸锅水沸后上盘，盖紧中大火蒸至最厚处至少71°C。 用食品温度计确认肉饼最厚处。",
+        "text_en": "Set plate over boiling water and steam covered over medium-high until thickest part reaches at least 71°C. Check the thickest part of the patty with a food thermometer."
+      },
+      "2": {
+        "text_zh": "将肉末、姜、生抽、玉米淀粉和水搅至起黏，拌入处理好的盐鳕鱼（干）。摊在耐热盘上，厚度不超过2厘米。",
+        "text_en": "Mix the ground pork, ginger, soy sauce, cornstarch and water until tacky, then fold in the prepared dried salted cod. Spread on a heatproof plate no more than 2 cm thick."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7089b5bae796989db8cb": {
+    "name": "冬菇蒸肉饼",
+    "original_sha256": "ab523a54ed6aebea41151027009cf94c9b96a145a36c0b5fd6e3e701b8162491",
+    "staged_sha256": "bfe46d628044b55283800bbf91d12430a58d6fad2e290964bd6fe28347a6dab1",
+    "basis": "干香菇: named filling and prep, spread pork 2 cm or thinner, validated thermometer use and condition for fully cooked egg if applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "干香菇用冷水泡软，去蒂切小丁。 姜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Soak dried shiitake in cold water until soft, stem and dice. Mince ginger. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "蒸锅水沸后上盘，盖紧中大火蒸至最厚处至少71°C。 用食品温度计确认肉饼最厚处。",
+        "text_en": "Set plate over boiling water and steam covered over medium-high until thickest part reaches at least 71°C. Check the thickest part of the patty with a food thermometer."
+      },
+      "2": {
+        "text_zh": "将肉末、姜、生抽、玉米淀粉和水搅至起黏，拌入处理好的干香菇。摊在耐热盘上，厚度不超过2厘米。",
+        "text_en": "Mix the ground pork, ginger, soy sauce, cornstarch and water until tacky, then fold in the prepared dried shiitake. Spread on a heatproof plate no more than 2 cm thick."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-64e0eb3a9620261a1947": {
+    "name": "马蹄蒸肉饼",
+    "original_sha256": "2e7bdbb4e7538bb621b42107df26bf2e73b8dd6cf43c7a93469fa2417c470ae4",
+    "staged_sha256": "72a4b2dcf1a3eb1ec642326b59b143038ff6a9a8ea0848b44077cb39381a8cdd",
+    "basis": "马蹄: named filling and prep, spread pork 2 cm or thinner, validated thermometer use and condition for fully cooked egg if applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "马蹄去皮洗净，切5毫米丁。 姜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Peel and wash water chestnuts, dice 5 mm. Mince ginger. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "蒸锅水沸后上盘，盖紧中大火蒸至最厚处至少71°C。 用食品温度计确认肉饼最厚处。",
+        "text_en": "Set plate over boiling water and steam covered over medium-high until thickest part reaches at least 71°C. Check the thickest part of the patty with a food thermometer."
+      },
+      "2": {
+        "text_zh": "将肉末、姜、生抽、玉米淀粉和水搅至起黏，拌入处理好的马蹄。摊在耐热盘上，厚度不超过2厘米。",
+        "text_en": "Mix the ground pork, ginger, soy sauce, cornstarch and water until tacky, then fold in the prepared water chestnut. Spread on a heatproof plate no more than 2 cm thick."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d9c9f381d99c53643287": {
+    "name": "咸蛋蒸肉饼",
+    "original_sha256": "539fa0aef19b82338f25456606b035cac357d2364b64dde829dc10a9407da586",
+    "staged_sha256": "55025cc21275038eeebbefbb6e541be7eb443590c76ba043100106b0b382d965",
+    "basis": "咸鸭蛋: named filling and prep, spread pork 2 cm or thinner, validated thermometer use and condition for fully cooked egg if applicable.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "打开咸鸭蛋，蛋黄对半切。留少量蛋白拌肉，其余蛋白在另一个耐热碗中一同蒸至凝固。姜切末。处理生肉和蛋壳后洗手并清洗刀板。",
+        "text_en": "Crack the salted duck egg and halve the yolk. Reserve a little white for the pork. Steam the remaining white in a separate heatproof bowl until set. Mince the ginger. Wash hands and equipment after handling raw pork and the eggshell."
+      },
+      "3": {
+        "text_zh": "蒸锅水沸后上盘，盖紧中大火蒸至最厚处至少71°C。若用咸蛋，蛋黄须凝固。 用食品温度计确认肉饼最厚处。",
+        "text_en": "Set plate over boiling water and steam covered over medium-high until thickest part reaches at least 71°C; salted yolk must be set if used. Check the thickest part of the patty with a food thermometer."
+      },
+      "2": {
+        "text_zh": "将肉末、姜、生抽、淀粉、水及第一步保留的少量咸蛋白搅至黏稠，平铺耐热盘厚不超过2厘米，咸蛋黄放在表面。 剩余蒸熟的蛋白可与肉饼一起食用。",
+        "text_en": "Mix pork, ginger, soy, starch, water and reserved salted egg white until tacky; spread on a heatproof plate no more than 2 cm thick, place salted yolks on top. Serve the rest of the cooked white with the pork patty."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f11a653e40b455ce8835": {
+    "name": "南瓜蒸排骨",
+    "original_sha256": "5284a318cea4a0294735ac004fd7f8970a42af3b6b727a52887024b487bddbe4",
+    "staged_sha256": "4f5d30386caf26a5b914047190f9d06788112e8becc24cff415f9b90b393c48b",
+    "basis": "南瓜: short ribs, cooled marinade, distinct preparation and garnish, thermometer positioned away from bone and companion fully cooked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "小排切3厘米段，吸干；姜切丝。南瓜去籽皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut ribs into 3 cm pieces and pat dry; shred ginger. Peel and seed pumpkin, cut 3 cm. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "水烧开后加盖蒸，水量不足时补热水。用食品温度计探入最厚肉块中心、避开骨头，确认温度至少71°C且肉质软嫩，同时南瓜中心应完全软熟。",
+        "text_en": "Steam covered over boiling water and top up with hot water if needed. Use a food thermometer away from bone to check that the thickest piece reaches at least 71°C and is tender and the pumpkin is tender through the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9b699daa42f54599e5f4": {
+    "name": "香芋蒸排骨",
+    "original_sha256": "b16a5b562462b778601c78c50208d7fb83b111c3d9ab95766ac46f9e036ba863",
+    "staged_sha256": "e4b044bbf1cecd71d9d5260794ccd3cd9d370d8433415fd7c67165b5ee3cc5c1",
+    "basis": "芋头: short ribs, cooled marinade, distinct preparation and garnish, thermometer positioned away from bone and companion fully cooked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "小排切3厘米段，吸干；姜切丝。戴手套去芋头皮，切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut ribs into 3 cm pieces and pat dry; shred ginger. Wear gloves to peel taro and cut 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "水烧开后加盖蒸，水量不足时补热水。用食品温度计探入最厚肉块中心、避开骨头，确认温度至少71°C且肉质软嫩，同时芋头中心须完全软熟，无生硬处。",
+        "text_en": "Steam covered over boiling water and top up with hot water if needed. Use a food thermometer away from bone to check that the thickest piece reaches at least 71°C and is tender and the taro must be fully tender through the center, with no firm raw core."
+      },
+      "2": {
+        "text_zh": "排骨与姜、生抽、料酒、油拌匀，冷藏腌15分钟。芋头铺底，排骨铺上。",
+        "text_en": "Toss ribs with ginger, soy, wine and oil; marinate refrigerated 15 minutes. Place ribs over taro. Steam until taro is fully tender; never eat raw."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-696cf5d40ebc66e5ff8c": {
+    "name": "糯米蒸排骨",
+    "original_sha256": "f4446157cb7b345ee752f65912d835ec31283bd81fd3cc0cd65b7ebe84a7e4f4",
+    "staged_sha256": "f2880f0b93d70ab0d045870191b047fd54a27c129c270d8d337ab999825ae40c",
+    "basis": "糯米: short ribs, cooled marinade, distinct preparation and garnish, thermometer positioned away from bone and companion fully cooked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "小排切3厘米段，吸干；姜切丝。糯米冷藏浸泡4小时以上，沥干。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut ribs into 3 cm pieces and pat dry; shred ginger. Soak glutinous rice refrigerated for at least 4 hours, drain. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "水烧开后加盖蒸，水量不足时补热水。用食品温度计探入最厚肉块中心、避开骨头，确认温度至少71°C且肉质软嫩，糯米应半透明且无硬芯。",
+        "text_en": "Steam covered over boiling water and top up with hot water if needed. Use a food thermometer away from bone to check that the thickest piece reaches at least 71°C and is tender and the rice must be translucent and tender, with no hard center."
+      },
+      "2": {
+        "text_zh": "排骨与姜、生抽、料酒、油拌匀，冷藏腌15分钟。排骨裹糯米，余米铺底。",
+        "text_en": "Toss ribs with ginger, soy, wine and oil; marinate refrigerated 15 minutes. Coat ribs in rice and spread remaining rice underneath."
+      },
+      "4": {
+        "text_zh": "静置1分钟，防烫取出，趁热吃。 剩饭尽快用浅容器降温后冷藏。",
+        "text_en": "Rest 1 minute, remove safely and serve hot. Cool any leftover rice quickly in a shallow container and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f40714acc2ebc3e22a51": {
+    "name": "蒜蓉豆豉蒸排骨",
+    "original_sha256": "a81eeeeb0fafdbbd5dd360086898af984725ad1c29ee10e6871b462174160300",
+    "staged_sha256": "aeae22f1585b411bfc4ac8d25a75361a4ccb50888f213e1853a01118bee53047",
+    "basis": "豆豉: short ribs, cooled marinade, distinct preparation and garnish, thermometer positioned away from bone and companion fully cooked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "小排切3厘米段，吸干；姜切丝。豆豉快速冲洗切碎，蒜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut ribs into 3 cm pieces and pat dry; shred ginger. Rinse and chop fermented black beans; mince garlic. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "水烧开后加盖蒸，水量不足时补热水。用食品温度计探入最厚肉块中心、避开骨头，确认温度至少71°C且肉质软嫩。",
+        "text_en": "Steam covered over boiling water and top up with hot water if needed. Use a food thermometer away from bone to check that the thickest piece reaches at least 71°C and is tender."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6f41ffcad67af70e06b3": {
+    "name": "浏阳豆豉蒸排骨",
+    "original_sha256": "b976e5461cf6869f838f8f9d9d9c97cfad875ac46c61406a902becc2e82e5b26",
+    "staged_sha256": "f453ce247932dec20e9cedf36e511e9112b22f1f31e6dfa86be5a4c7757e7a0a",
+    "basis": "豆豉: short ribs, cooled marinade, distinct preparation and garnish, thermometer positioned away from bone and companion fully cooked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "小排切3厘米段，吸干；姜切丝。豆豉冲洗，小米辣切圈。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut ribs into 3 cm pieces and pat dry; shred ginger. Rinse fermented beans and slice chilies. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "水烧开后加盖蒸，水量不足时补热水。用食品温度计探入最厚肉块中心、避开骨头，确认温度至少71°C且肉质软嫩。",
+        "text_en": "Steam covered over boiling water and top up with hot water if needed. Use a food thermometer away from bone to check that the thickest piece reaches at least 71°C and is tender."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bec4ea5e4b16bd155d40": {
+    "name": "川味粉蒸排骨",
+    "original_sha256": "ce1ff78c1239eaa747cc38cc7d5793ce683c7f94db109a3aee91dd57d6d45ce1",
+    "staged_sha256": "03de519f85bca1dc2646b16c0785be598c7c9b818a4d56beeeaf806f94bfebd0",
+    "basis": "米粉蒸肉粉: short ribs, cooled marinade, distinct preparation and garnish, thermometer positioned away from bone and companion fully cooked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "小排切3厘米段，吸干；姜切丝。土豆去皮切厚片；豆瓣酱切碎。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut ribs into 3 cm pieces and pat dry; shred ginger. Peel and thickly slice potatoes; mince chili bean paste. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "水烧开后加盖蒸，水量不足时补热水。用食品温度计探入最厚肉块中心、避开骨头，确认温度至少71°C且肉质软嫩，土豆及裹粉均须完全熟透。",
+        "text_en": "Steam covered over boiling water and top up with hot water if needed. Use a food thermometer away from bone to check that the thickest piece reaches at least 71°C and is tender and both the potatoes and the flour coating must be thoroughly cooked."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-456246e5081a8ea88411": {
+    "name": "江西粉蒸排骨",
+    "original_sha256": "6aa278a38dd4e157fb3f7e534c86c0d2bf320d70e1b1a3501327e8e04289a6fe",
+    "staged_sha256": "ce7a906d3d60416ee96822c49b5b388a45ffe5d7b1be28895744d68eeefc0370",
+    "basis": "米粉蒸肉粉: short ribs, cooled marinade, distinct preparation and garnish, thermometer positioned away from bone and companion fully cooked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "小排切3厘米段，吸干；姜切丝。红薯去皮切厚片；干辣椒切碎。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut ribs into 3 cm pieces and pat dry; shred ginger. Peel and thickly slice sweet potato; chop dried chili. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "水烧开后加盖蒸，水量不足时补热水。用食品温度计探入最厚肉块中心、避开骨头，确认温度至少71°C且肉质软嫩，红薯及裹粉均须完全熟透。",
+        "text_en": "Steam covered over boiling water and top up with hot water if needed. Use a food thermometer away from bone to check that the thickest piece reaches at least 71°C and is tender and both the sweet potato and flour coating must be thoroughly cooked."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d3399dce0af187a251fb": {
+    "name": "肉末蒸蛋",
+    "original_sha256": "278cca6949cfc29ff73d8601ad3153235b6a2aeb9671cb354b498e98d92dff6c",
+    "staged_sha256": "824a9a2bd02f12c400450edfd1ff2e151553c0720c0be85935cfb5dca7162226",
+    "basis": "ground pork: check separate prep and fully cooked endpoint; custard or vegetables must be cooked through before garnish.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "frying_pan",
+      "whisk",
+      "tool_a16b26f2b0c6c7d6",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "小锅加油中火炒散肉末至71°C，盛出；放耐热碗。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Fry pork in oil over medium heat, breaking it up until 71°C; remove. Transfer to heatproof bowl. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "蒸锅另加水烧沸，蛋碗盖耐热盘防滴水，中小火蒸12–18分钟至中心完全凝固且至少71°C，无流动蛋液。 用食品温度计测量蛋羹中心。",
+        "text_en": "Bring additional steamer water to a boil. Cover bowl with a heatproof plate; steam over medium-low heat 12–18 minutes until fully set at least 71°C, with no liquid egg remaining. Use a food thermometer to check the center of the custard."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4cace697962e243be97e": {
+    "name": "豆腐肉末蒸蛋",
+    "original_sha256": "f7c1f5dd91b6d6e754ad36e9af22886ec172ac68488d82a6e200c40818137eef",
+    "staged_sha256": "f0f668955a3aced92d4024b303fbe9135462d0ee90137c38b7c4161c7e09280c",
+    "basis": "ground pork, tofu and egg: check separate prep and fully cooked endpoint; custard or vegetables must be cooked through before garnish.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "frying_pan",
+      "whisk",
+      "tool_a16b26f2b0c6c7d6",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "小锅加油中火炒散肉末至71°C，盛出；嫩豆腐切块铺碗底。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Fry pork in oil over medium heat, breaking it up until 71°C; remove. Cube soft tofu and line bowl. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "蒸锅另加水烧沸，蛋碗盖耐热盘防滴水，中小火蒸12–18分钟至中心完全凝固且至少71°C，无流动蛋液。 用食品温度计测量蛋羹中心。",
+        "text_en": "Bring additional steamer water to a boil. Cover bowl with a heatproof plate; steam over medium-low heat 12–18 minutes until fully set at least 71°C, with no liquid egg remaining. Use a food thermometer to check the center of the custard."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f88fe64ba86324a58405": {
+    "name": "肉末蒸豆腐",
+    "original_sha256": "0e5fb3d489942fe1244d74608115f91dfe025002544ea0e06e946ac3e872bb09",
+    "staged_sha256": "9ad926da54ed119e8f0409ce87cf9046ab55f15340955a11580d20b795894d17",
+    "basis": "ground pork and tofu: check separate prep and fully cooked endpoint; custard or vegetables must be cooked through before garnish.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "豆腐切片铺耐热盘，姜葱切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Slice tofu into heatproof dish, mince ginger and scallion. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "沸水上锅蒸12–18分钟至肉末中心71°C，撒葱。 用食品温度计确认最厚处。",
+        "text_en": "Steam over boiling water 12–18 minutes until pork center 71°C, scatter scallion. Use a food thermometer to check the thickest part."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-170f155806056852810b": {
+    "name": "芋头蒸肉末",
+    "original_sha256": "350472909b32eb61f0a6f440d832623cdee57c8ac886f7f4f57b62364672e972",
+    "staged_sha256": "3b144d22c61af0064e0e76604d06aa18f5b094eb454a9edb281305ae8159380e",
+    "basis": "ground pork and taro: check separate prep and fully cooked endpoint; custard or vegetables must be cooked through before garnish.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "戴手套削芋头切1厘米片铺盘，姜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Wear gloves to peel taro, slice 1 cm and arrange; mince ginger. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "沸水蒸25–35分钟至芋头完全软熟、肉71°C。 用食品温度计确认最厚处。",
+        "text_en": "Steam 25–35 minutes until taro fully tender and pork reaches 71°C. Use a food thermometer to check the thickest part."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b37faeefb3519db7e4f6": {
+    "name": "虾仁蒸豆腐",
+    "original_sha256": "683909900701240bdcdff717216fd028db9406ca91e026fcb0d77eb571f03dbe",
+    "staged_sha256": "c3d6f4f04a278868efc50b23c732d1b4581ad37f8500e583172acd4aa56536f0",
+    "basis": "shrimp and tofu: check separate prep and fully cooked endpoint; custard or vegetables must be cooked through before garnish.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "crustacean",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "豆腐切厚片铺盘，虾去肠线，姜切细丝。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Slice tofu thickly into dish, devein shrimp, shred ginger. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "沸水蒸8–12分钟至虾63°C且豆腐热透，撒葱淋香油。 用食品温度计确认最厚处。",
+        "text_en": "Steam over boiling water 8–12 minutes to shrimp 63°C and hot tofu, top scallion and sesame oil. Use a food thermometer to check the thickest part."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-283273e8e88edee2f2ba": {
+    "name": "法式黄油四季豆",
+    "original_sha256": "2c131fdb31f55fac1570be39e203050c28c9389700c334acdc040225db68a1db",
+    "staged_sha256": "152b77e03369a7e0f6f0acefa5618dd6fb9ea62109feef0069c42dcf3bf051d7",
+    "basis": "Separate full boil from the finishing pan; full boil timer begins at reboil, companion ingredients cooked before mixing.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用煮锅烧开一锅水。",
+        "text_en": "Bring a pot of water to a full boil."
+      },
+      "3": {
+        "text_zh": "放四季豆，水重新沸腾后持续煮至少10分钟至全熟，必要时延长。沥干后下平底锅，中火与黄油拌匀，用盐调味。",
+        "text_en": "Add the green beans and boil for at least 10 minutes after the water returns to a full boil, extending until fully cooked. Drain, then toss in butter in a frying pan over medium heat and season with salt."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-62b046d5e0387c08374c": {
+    "name": "法式蒜香四季豆",
+    "original_sha256": "99d0230cede80272a312ab91af83ec11d649153fecc9ecd0379c729ae4e75416",
+    "staged_sha256": "0a11d99658eae9c431afbc4d98b11d197870acc5d3fc2f5eaaa5fb9324891bac",
+    "basis": "Separate full boil from the finishing pan; full boil timer begins at reboil, companion ingredients cooked before mixing.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用煮锅烧开一锅水。",
+        "text_en": "Bring a pot of water to a full boil."
+      },
+      "3": {
+        "text_zh": "放四季豆，水重新沸腾后持续煮至少10分钟至全熟，必要时延长。沥干。平底锅用黄油小火炒香蒜末，加四季豆、欧芹和盐拌匀。",
+        "text_en": "Add the green beans and boil for at least 10 minutes after the water returns to a full boil, extending until fully cooked. Drain. Gently fry minced garlic in butter in a separate pan, then toss with beans, parsley and salt."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fec34123a5214baa51f7": {
+    "name": "荷兰培根四季豆",
+    "original_sha256": "77e085ff98b6df2017d0a49e38ac9ed3cb3256c39120b6b6a3429ba669c402a2",
+    "staged_sha256": "90f782c95c7fedfa4c3b984c53a765f0fc41d6765ebf639258f5fe592755f1f0",
+    "basis": "Separate full boil from the finishing pan; full boil timer begins at reboil, companion ingredients cooked before mixing.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用煮锅烧开一锅水。",
+        "text_en": "Bring a pot of water to a full boil."
+      },
+      "3": {
+        "text_zh": "放四季豆，水重新沸腾后持续煮至少10分钟至全熟，必要时延长。沥干。另用平底锅将培根条煎熟出油，加洋葱丁炒软，再拌入四季豆及黑胡椒。",
+        "text_en": "Add the green beans and boil for at least 10 minutes after the water returns to a full boil, extending until fully cooked. Drain. Fry the bacon strips in a separate pan until cooked and rendered. Soften diced onion in the fat and toss with the beans and black pepper."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

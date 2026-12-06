@@ -1,0 +1,1553 @@
+{
+  "v4a-1aaf8daa2039552f9d79": {
+    "name": "法式香草卡仕达",
+    "original_sha256": "b3cb2c88c1c68a1d0359fc2ab46406d887e5e2bf03bcd9e511164ae6ace4e7df",
+    "staged_sha256": "4b2eba6d08679ed705ebb53604abb011987934cb2b1297188074ca17708cdf52",
+    "basis": "tempered yolks and starch, keep stirring to 71°C, add vanilla off heat and chill quickly",
+    "equipment": [
+      "saucepan",
+      "whisk",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "卡仕达变稠并开始冒泡后继续搅煮约1分钟，中心至少71°C；离火加香草，覆面快速冷却冷藏。 用食品温度计确认至少达到71°C。",
+        "text_en": "Once thick and bubbling, stir about 1 minute to at least 71°C, add vanilla off heat; cover surface, cool quickly and refrigerate. Use a food thermometer to verify the custard reaches at least 71°C.",
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7df9f1f694049f19281e": {
+    "name": "荷兰米布丁",
+    "original_sha256": "4d15e8db5169fa5315c0bb59d3fac15cfbc2f0bc2cb1218724614240b11dc331",
+    "staged_sha256": "ceab99eba3efcc49831679d436be1011d6c243f4eedbccfa1b11fced1d7dcbc3",
+    "basis": "short rice simmer in milk with finished Ceylon cinnamon, chill leftovers promptly",
+    "equipment": [
+      "saucepan",
+      "refrigerator"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "米无硬芯且汤稠，盛碗撒肉桂。 剩余米布丁放入浅容器，尽快降温后冷藏。",
+        "text_en": "When rice tender and milk thickened, bowl and scatter cinnamon. Cool any leftover rice pudding quickly in a shallow container and refrigerate promptly.",
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "荷兰米布丁",
+      "Dutch cinnamon rice pudding"
+    ],
+    "identity": "This plain Dutch milk pudding with cinnamon differs from the cream-and-almond and condensed milk recipes."
+  },
+  "v4a-d3626b3b18421e156838": {
+    "name": "荷兰香草蛋奶冻",
+    "original_sha256": "582690a63560f00da79e196028a8eeac07c9a91b0f379846d788edef1c1edafd",
+    "staged_sha256": "7193289fad8d0d5729b942ba7f4e7a1edbe3b78329a741ade5682eeeefdc4d61",
+    "basis": "larger milk and lower yolk ratio than French pouring sauce, starch vanilla pudding chilled",
+    "equipment": [
+      "saucepan",
+      "whisk",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "持续搅煮约1分钟至至少71°C，拌香草，快速冷却冷藏。 用食品温度计确认至少达到71°C。",
+        "text_en": "Stir and cook about 1 minute to at least 71°C, mix vanilla, cool quickly and refrigerate. Use a food thermometer to verify the custard reaches at least 71°C.",
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3dbff32155e030976247": {
+    "name": "荷兰巧克力蛋奶冻",
+    "original_sha256": "acc73b526f6cb7764a485084038a5ea49fc0a0cc25cf942037230176c169cec7",
+    "staged_sha256": "e15f405c9d3a2302b1d9f193cfd54e8b5bb3c1f10342962e9b81959f1cf98edd",
+    "basis": "cocoa specifically whisked into cold milk and egg before tempering, then 71°C",
+    "equipment": [
+      "saucepan",
+      "whisk",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "煮至冒泡浓稠、至少71°C，快速冷却冷藏。 用食品温度计确认至少达到71°C。",
+        "text_en": "Cook until thick and bubbling, at least 71°C; cool quickly and refrigerate. Use a food thermometer to verify the custard reaches at least 71°C."
+      },
+      "1": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-54b30d4e41e7a4446327": {
+    "name": "西班牙牛奶米布丁",
+    "original_sha256": "55f2a8ff428b87ede15af2beffbf7d6bb4fb6984aca5c54fec5f007dd44d57e2",
+    "staged_sha256": "d3b7f72103873682339c1dd445cc8bd5fa9d39979ca62b5e9b56a1a87f02ca8f",
+    "basis": "yellow lemon zest and cinnamon simmer in milk with rice and removed",
+    "equipment": [
+      "saucepan",
+      "refrigerator"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入糖煮至溶化，去肉桂皮屑，温食或快速冷却冷藏。 剩余米布丁放入浅容器，尽快降温后冷藏。",
+        "text_en": "Dissolve sugar, remove cinnamon and peel, serve warm or cool and refrigerate promptly. Cool any leftover rice pudding quickly in a shallow container and refrigerate promptly."
+      },
+      "1": {
+        "added_refs": [
+          "i5"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-9d95b15f214425d09e4b": {
+    "name": "丹麦米布丁杏仁",
+    "original_sha256": "7040bb10c9b1ff8000cf53a834ea5623a3c07b0cf6c9f4905e46e6f13d1c8965",
+    "staged_sha256": "dbf871405925e1e9167d881d761a7aa264119a9702e04f7d082e6b1df2fbcd97",
+    "basis": "vanilla used before rapid cooling, cream folded in only after custard cold",
+    "equipment": [
+      "saucepan",
+      "whisk",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "冷奶油打软峰，折入冷米粥及杏仁，冷藏食用。 剩余米布丁放入浅容器，尽快降温后冷藏。",
+        "text_en": "Whip chilled cream to soft peaks, fold into cold rice pudding with almonds, serve chilled. Cool any leftover rice pudding quickly in a shallow container and refrigerate promptly."
+      },
+      "2": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-dfaca0b107c4f48a550d": {
+    "name": "墨西哥米布丁",
+    "original_sha256": "254e68a77ad0d178986f3f6fb96e65bc1a946f92cfbfb7dd58081c8a1736c5a7",
+    "staged_sha256": "9f4d469131c7e6453e32229c8b6a7193fd16f47e0bdc91cf3f3b909ed79e479d",
+    "basis": "rice begins in water and cinnamon, then dairy and sweetened condensed milk",
+    "equipment": [
+      "saucepan",
+      "refrigerator"
+    ],
+    "cuisine": "mexican",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "拌炼乳煮至稠，去肉桂，温食或快速冷却冷藏。 剩余米布丁放入浅容器，尽快降温后冷藏。",
+        "text_en": "Stir condensed milk, cook until thick, remove cinnamon, serve warm or chill promptly. Cool any leftover rice pudding quickly in a shallow container and refrigerate promptly.",
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-82b3adb540318bbc6b2d": {
+    "name": "印度牛奶米布丁",
+    "original_sha256": "fe82d9c660689f8b647621f342fd3656fa0cc086bb99fe32495defcb2d23d775",
+    "staged_sha256": "a28f80703ff6671dea6ddf67710d164e8ddcc6ce4fdc18c123d075d41294442c",
+    "basis": "cardamom pods explicitly crushed and removed, basmati is soft before raisins and nuts",
+    "equipment": [
+      "saucepan",
+      "refrigerator"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加糖杏仁葡萄干煮5分钟，去豆蔻壳，温食或冷藏。 剩余米布丁放入浅容器，尽快降温后冷藏。",
+        "text_en": "Cook sugar, almonds and raisins 5 minutes, remove cardamom pods, serve warm or chilled. Cool any leftover rice pudding quickly in a shallow container and refrigerate promptly."
+      },
+      "1": {
+        "added_refs": [
+          "i4"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5a12a5bb772f793e64d6": {
+    "name": "印度粗麦甜点",
+    "original_sha256": "d6aa5d5d08bbb68fd5659211dac16c77d6337af9d0ca40f0c7ddb19611faef20",
+    "staged_sha256": "1d31e307bbd156bc36a358ab42dd09a471e41ef4a894ab9061c61a1250d91406",
+    "basis": "toast semolina with ghee, heat syrup off heat to prevent splatter, cook semolina fully",
+    "equipment": [
+      "saucepan",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "cashew",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i7"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-3219f2d05296cff57da8": {
+    "name": "印度胡萝卜甜点",
+    "original_sha256": "108760a4e7ee1c8b6557c844215805a1c0312a9ce31eea829eacf95d3a8a46b2",
+    "staged_sha256": "ca1681d28dca0ee43b1fc2ad6a8678278f04718336c6e82d6a5da76336753de6",
+    "basis": "carrot soft in reduced milk and ghee; crushed cardamom and nuts before serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "grater",
+      "saucepan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "cashew"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-1f2dbce3e0e593ecfb98": {
+    "name": "法式焦糖布丁",
+    "original_sha256": "22b8b946f5386d50a3e8e50307b14c2ba7c3f5ad1a33d1e60f136007010154ec",
+    "staged_sha256": "988563bdcf54823ae84bae9ec6633e8e22d18fd202cd6f2f1dbbe03cb04a0e34",
+    "basis": "160°C water bath, measured 60 g sugar for caramel and remainder for vanilla custard, centers 71°C",
+    "equipment": [
+      "oven",
+      "saucepan",
+      "baking_dish",
+      "steaming_mold",
+      "whisk",
+      "tool_72158a07af69eaa9",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "160°C烤箱水浴烤至中心刚凝固约71°C，无流动蛋液；放凉冷藏至少2小时脱模。 用食品温度计测布丁中心，至少达到71°C。",
+        "text_en": "Bake in water bath at 160°C until set, about 71°C, no liquid egg; cool and chill at least 2 hours before unmolding. Check the custard center with a food thermometer. It must reach at least 71°C."
+      },
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-d21c7b267be9988b17be": {
+    "name": "越南焦糖布丁",
+    "original_sha256": "bb9c80d6adc3d49d6f4c00ff4d2851550bceec2a957d9b27ffa129e1d0179ba3",
+    "staged_sha256": "0a79f21128926e34af2d16c1fcd3893970009772672ebfa87479fb9c93d5d729",
+    "basis": "condensed-milk variation, warm tempering and 150°C water bath until center reaches 71°C",
+    "equipment": [
+      "oven",
+      "saucepan",
+      "baking_dish",
+      "steaming_mold",
+      "whisk",
+      "tool_72158a07af69eaa9",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "150°C水浴烤至蛋奶中心约71°C凝固，快速冷却后冷藏2小时脱模。 用食品温度计测布丁中心，至少达到71°C。",
+        "text_en": "Bake in 150°C water bath until custard set about 71°C, cool promptly and chill 2 hours before unmolding. Check the custard center with a food thermometer. It must reach at least 71°C."
+      },
+      "2": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-1b69087333812f228333": {
+    "name": "墨西哥焦糖布丁",
+    "original_sha256": "f298aa4ead9444ffb6c9f024715af825124068e9d4d7341d66d7014d52189dd5",
+    "staged_sha256": "3b94fcf6aeccd081d4fea3468a80c00b4950f8d38bb3aef4837c4f2df3a0323f",
+    "basis": "evaporated and condensed milk are distinct formula, 160°C water bath, centers fully set then refrigerate",
+    "equipment": [
+      "oven",
+      "saucepan",
+      "baking_dish",
+      "steaming_mold",
+      "whisk",
+      "tool_72158a07af69eaa9",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "mexican",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "160°C水浴烤至中心凝固约71°C，冷却后冷藏至少2小时脱模。 用食品温度计测布丁中心，至少达到71°C。",
+        "text_en": "Bake at 160°C in water bath until set about 71°C, cool and refrigerate at least 2 hours before unmolding. Check the custard center with a food thermometer. It must reach at least 71°C."
+      },
+      "2": {
+        "added_refs": [
+          "i2",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-4a6a1af0a997d8f1c1a5": {
+    "name": "荷兰炖梨",
+    "original_sha256": "277234c1cb2306bcd82d0068169bda6e38590e903999ec3aa6a42b7c33f94e09",
+    "staged_sha256": "030228acf7c8b9737570ad3f974ef15b2097949e55f4933b724002afca03fcd2",
+    "basis": "firm pears slowly simmered in wine and cinnamon, reduce sauce separately",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a2c87518890950f5741f": {
+    "name": "西班牙加那利皱皮土豆",
+    "original_sha256": "b70dc4da7162a2474462afeb64d14fcddfe07866bd5ca77020d3d47b739d9b25",
+    "staged_sha256": "74e73fed94da2503bff92fda7f505eda8e5da3353a7abca6814628ea2fa76a78",
+    "basis": "coarse brine fully drains after potatoes cooked; dry briefly over low heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "spanish",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "将发绿或大量发芽的土豆整颗弃去。余下小土豆刷洗干净，保留外皮放入小煮锅。",
+        "text_en": "Discard any green or heavily sprouted potatoes. Scrub the remaining small potatoes and place them in a small saucepan with skins on."
+      },
+      "2": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-e1d42665e0f793a9e184": {
+    "name": "西班牙番茄面包",
+    "original_sha256": "b0f94ce2e9587ad980e7913b3fc2034fae52cfcd06907c99d2974d05a1654dd5",
+    "staged_sha256": "a5214009a327267a972d4a99aa368d72e3db0c4131c22b9b1c08e2fbc7d44e9e",
+    "basis": "toast and rub garlic then ripe tomato, serve promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5e99ab4b723261b5f250": {
+    "name": "希腊酸奶黄瓜酱",
+    "original_sha256": "d711f0b3966f325dd338c963f912cfc232e53eff99a3e3128062fc71a0403c09",
+    "staged_sha256": "420044b18a1a1c6aa2d83f28cf47da5cda27ba4ec0efb7c55edd8b3105b9e853",
+    "basis": "rinsed cucumber squeezed, Greek yogurt base chilled promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "grater",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a803d567af84b8797ef4": {
+    "name": "墨西哥牛油果酱",
+    "original_sha256": "59b74cb7099a4c7b63a18cd81184de37a71ed67bd7ba10f54cdf07d52f40c605",
+    "staged_sha256": "86735573ed051cc82b938d9b7da34b904ba4c4a8158258e2b5565cacc5755525",
+    "basis": "rinsed produce diced and lime juice used, refrigerated leftovers",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "mexican",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "洗净牛油果、青辣椒、番茄和香菜。牛油果去核去皮，洋葱、番茄、青辣椒和香菜切细。",
+        "text_en": "Wash the avocado, green chili, tomato and cilantro. Pit and peel the avocado, then finely chop the onion, tomato, green chili and cilantro.",
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "2": {
+        "text_zh": "牛油果加青柠汁和盐粗压，拌入洋葱、番茄、香菜与青辣椒。",
+        "text_en": "Mash the avocado coarsely with lime juice and salt and fold in the onion, tomato, cilantro and green chili.",
+        "added_refs": [
+          "i2",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0c8833df70e8461d7db1": {
+    "name": "意式鹰嘴豆薄饼",
+    "original_sha256": "b6729c80686917f2cf884e9a69aa0b553ed9853dbff84395b2a5b7d3f85ed95e",
+    "staged_sha256": "b3aee431f2ddf49417be99abebcbfdc55541d13dce2aa56e55dbe70a57b9b19f",
+    "basis": "3 parts water to 1 part chickpea flour, thin heated pan bake to set all the way",
+    "equipment": [
+      "oven",
+      "baking_sheet",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-dc86d92bb77c66120d01": {
+    "name": "西西里鹰嘴豆炸片",
+    "original_sha256": "01b14c8686f68dbff2bbb7dfd63cdbe8a030637e905681104303e1fbe16f2c6d",
+    "staged_sha256": "5426eed50d18a1349ba29012d9d1e329260ec34e6527162fb6adf409189cc14d",
+    "basis": "cook flour to thick paste, chill to set, fry thin slices at 170°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "saucepan",
+      "baking_sheet",
+      "whisk",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d60a069c4f91355e6021": {
+    "name": "法式暖山羊奶酪沙拉",
+    "original_sha256": "bf33be29bcf62af7f2064dd11e89a9ecd2265350690e018a16d31fe2f63e7c03",
+    "staged_sha256": "6a962cfbc996b77093900e1ee29433c4aae4c9f188ae7f30fa1dbb0ad951c4e6",
+    "basis": "washed greens under toasted baguette, walnut and thoroughly hot cheese",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "mixing_bowl"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "walnut",
+      "wheat",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "生菜洗净甩干，法棍切4片厚片，巴氏杀菌山羊奶酪切片。",
+        "text_en": "Wash and spin the lettuce dry. Cut the baguette into 4 thick slices and slice the pasteurized goat cheese.",
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f3e396a5641ab181825b": {
+    "name": "法式香草鲜奶酪",
+    "original_sha256": "344f968bf3b60a2c083033f221b4d6eb88ffe424e708d73a713c89b56f4f14ef",
+    "staged_sha256": "0bc1f5d50982d8d4eb58df212d45ed4fcba577f9bbc7e82ee6c02c0158b36ab6",
+    "basis": "parsley and chives specifically washed and added to pasteurized cheese, chilled",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "grater",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "沥干巴氏杀菌鲜奶酪。洗净并切碎细香葱和欧芹，磨细大蒜。",
+        "text_en": "Drain pasteurized fresh cheese. Wash and mince the chives and parsley and grate the garlic.",
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "text_zh": "将奶酪搅软，拌入细香葱、欧芹和大蒜。",
+        "text_en": "Beat the cheese until soft and fold in the chives, parsley and garlic.",
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6d03f6a3b7cd37f1e113": {
+    "name": "法式扁豆沙拉",
+    "original_sha256": "6f8311e7b323769cf72990148eb46146b3e64a163ec194357914f9cd05c7b3c4",
+    "staged_sha256": "91235db4badd9a1fa831a910229ff1b924d4d960abae16472f4e5962e2bed722",
+    "basis": "lentils fully cooked then drained, dressed and promptly chilled",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "mustard",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1df76f0b2da90aeade03": {
+    "name": "韩式拌茄子",
+    "original_sha256": "9443b2a1a77bb0ff4bf721a4b4e10b3742fa724e18cb575913f2f4a1aac7932d",
+    "staged_sha256": "087fbf5fb0938e925b9a77483c4391534ea19b99ce344270ff9b068c23305534",
+    "basis": "steam eggplant until tender through, sesame oil and seeds both in finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0dea032e7cd66318f8e6": {
+    "name": "韩式辣炖豆腐",
+    "original_sha256": "67ead3dd5a0877f1cc8094b46e3e3315ee7b984e763b511029f2ae8a923a21ee",
+    "staged_sha256": "4cfd60d0175f36fbe80adc87215a213b7bb40b4d89486cef708bd509a6901d61",
+    "basis": "brown dry tofu then simmer onion, chili and sauce until fully hot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c967f0617eb30a8c1007": {
+    "name": "印度红腰豆咖喱",
+    "original_sha256": "d75afa4e98d33d2b61135131be606fc79e1c699973e64feb78b58fb0c922f150",
+    "staged_sha256": "1c584b9bfbcdb2182c155ed7cc256cfa49cfd3bcfa117a4e1d319e42a7f86cbc",
+    "basis": "commercial precooked canned beans only; explicitly mince and fry ginger and garlic before tomato",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "只用商业熟红腰豆罐头，将豆沥水冲洗。洋葱、姜和蒜切末。",
+        "text_en": "Use only commercially cooked canned kidney beans. Drain and rinse the beans. Mince the onion, ginger and garlic.",
+        "added_refs": [
+          "i4",
+          "i5"
+        ]
+      },
+      "2": {
+        "text_zh": "用油炒香洋葱、姜、蒜和印度综合香料。放入罐装番茄煮浓，再加豆和少量水。",
+        "text_en": "Sauté onion, ginger, garlic and Indian spice blend in oil. Add canned tomatoes and reduce, then add beans and a little water.",
+        "added_refs": [
+          "i4",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ca9e6e4e84834b03842b": {
+    "name": "印度黄扁豆咖喱",
+    "original_sha256": "06a1e7319454f3171f03f657e191a9f60638c0f6a6e7b99e18f7c51aafd3a7b8",
+    "staged_sha256": "269d7fd9d60c1a9c65b70cd05a535d84a72fe19178f3b566976aa9a080ca1348",
+    "basis": "yellow lentils cooked fully soft; cumin onion and tomato tempered separately",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-75f2a342bc64a5d2ca0c": {
+    "name": "印度绿豆咖喱",
+    "original_sha256": "3f92aca5f96d4e8e6368e2560b2d92834e87d4a332281e6a60ec76b178598855",
+    "staged_sha256": "f66c06ff194c60db7d3e6e2825879f5c54a741fa2b77cb387f2358d50ed68762",
+    "basis": "dehulled mung beans fully boiled and softened, tempered tomato and spices",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "去皮绿豆加配方水煮沸，保持充分沸腾，再转小火煮至完全软熟、无硬芯，必要时延长。",
+        "text_en": "Bring the dehulled mung beans and measured water to a full boil, then reduce heat and simmer until completely soft without hard centers, extending as needed.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7d6a0b796d2d6c1b6bdf": {
+    "name": "印度扁豆菠菜",
+    "original_sha256": "ef76afcc8bcd7ae4a4af08d00786cff30e3f2bcb35b1daf1659b54d0430d1495",
+    "staged_sha256": "b2b97afa310412b6af2ec2807ea4bd73c1165a8018c461d6500af060e6619d3c",
+    "basis": "red lentils fully boiled then simmer with washed spinach, add onion at tempering",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-40255ffa5992d6cdc637": {
+    "name": "斯里兰卡椰奶扁豆",
+    "original_sha256": "ffa997a045927819e23f54e1dc26df38eb1fca2c7f2e2873e6bb27ed231b399f",
+    "staged_sha256": "0ae81f623746b64fde515baf3ef17364c565f0b76e9f1541f977384695628d56",
+    "basis": "coconut oil, mustard and curry leaf temper distinguishes this version",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入椰奶煮透。另用椰子油爆香黑芥末籽与咖喱叶，拌入扁豆并调盐。",
+        "text_en": "Heat the lentils through with the coconut milk. Separately temper the black mustard seeds and curry leaves in coconut oil, stir into the lentils and season with salt.",
+        "added_refs": [
+          "i7",
+          "i8"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Base coconut dal with black mustard and coconut oil. Regional flavor explanation has been limited to supported ingredients."
+  },
+  "v4a-4bf60ffc6a49b6af9076": {
+    "name": "斯里兰卡红扁豆咖喱",
+    "original_sha256": "984ead63fd05a1b9c21e6e1133ed2b607c16112225f27b683b51da984dde6852",
+    "staged_sha256": "ac199c8e23bb9dda2fb790bd75233eaddc0b77dcd96879cd47a97aa25fac0d1d",
+    "basis": "red lentils cooked fully, sautéed curry leaf, turmeric and chili, no mustard",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "用菜籽油炒香洋葱、咖喱叶、姜黄粉与辣椒粉，拌入熟扁豆和椰奶，煨8分钟后用盐调味。",
+        "text_en": "Fry onion, curry leaves, ground turmeric and chili powder in the rapeseed oil. Stir into the cooked lentils with coconut milk, simmer for 8 minutes and season with salt.",
+        "added_refs": [
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Same coconut lentil dish family, but chili and rapeseed oil take the place of black mustard and coconut oil.",
+    "existing_dish": "dish-e6ec2c3422cd96f5"
+  },
+  "v4a-435e181e0417571ca6c9": {
+    "name": "印度黑扁豆咖喱",
+    "original_sha256": "b1e52dd10c38594b92dd39e564563367da49a0d8078022852e5ddcda781b6825",
+    "staged_sha256": "411bf3f6d6e048b7a5e452d239531564cde8b6375eafd1ca62e79dbafba42e39",
+    "basis": "whole black gram chilled soak, boiled until fully soft with no hard center, dairy finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "refrigerator"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "spice_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "浸泡水倒掉，黑绿豆放入配方水煮沸，保持充分沸腾，再煮至豆粒完全软熟、无硬芯。",
+        "text_en": "Discard the soaking water. Bring the black gram and measured fresh water to a full boil, then simmer until fully tender with no hard centers.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-68c9814f1becd86ce593": {
+    "name": "日式土豆炖肉",
+    "original_sha256": "e7262d4c7bc061fce17792298c3529a4055b28e84df22817acd9cb4a0e444039",
+    "staged_sha256": "d3509f1a0c5c60c9f4388b154baca440055b2a402f91b1cb4a055afea626feee",
+    "basis": "beef and onion fried before dashi and roots, beef 71°C and potato fork tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅中加热菜籽油。",
+        "text_en": "Heat the rapeseed oil in a pot."
+      },
+      "4": {
+        "text_zh": "土豆叉嫩、牛肉至少71°C，汤略收浓。 用食品温度计从侧面测最厚一块的中心。",
+        "text_en": "Potatoes fork-tender, beef at least 71°C, reduce broth slightly. Insert the food thermometer from the side into the center of the thickest piece."
+      },
+      "3": {
+        "text_zh": "炒香牛肉和洋葱，加入土豆、胡萝卜、出汁、日式酱油、味醂及白糖，加盖煨。",
+        "text_en": "Fry the beef and onion, then add potatoes, carrots, dashi, Japanese soy sauce, mirin and sugar. Cover and simmer.",
+        "added_refs": [
+          "i1",
+          "i6",
+          "i7",
+          "i8",
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e624db4145bba0120479": {
+    "name": "日式味噌鲭鱼",
+    "original_sha256": "1f64bf5954f56d257872ba9af9a72ee2bd2d49c864daae2483d575e5249da229",
+    "staged_sha256": "d2e9e1508d55ccfa72a90a16d41291d05cb6fcd726c9f888599e4f619bd96d5f",
+    "basis": "red miso loosened in water, fish cooked to 63°C before serving with bones removed",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "fish",
+      "soy",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "赤味噌汁留到最后加入。",
+        "text_en": "Reserve the loosened red miso for the end."
+      },
+      "4": {
+        "text_zh": "鱼肉63°C、汤汁浓稠后盛盘。 食用前检查并去除鱼刺。",
+        "text_en": "Serve once fish reaches 63°C and sauce thickens. Check for and remove fish bones before eating."
+      },
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fae99eddd6fdf82e5da1": {
+    "name": "日式茶碗蒸",
+    "original_sha256": "65b2644854861f54642102e252fff2456b8378db64c0c1f810eec118876a4418",
+    "staged_sha256": "96539f0565c04d1e227b9155fe80cdd09eb14910a038e9bf8f1e7316905f21c1",
+    "basis": "shrimp and chicken precooked, cooked mushroom added before steaming egg center to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan",
+      "steaming_mold",
+      "tool_297b602617bb66e7",
+      "tool_72158a07af69eaa9",
+      "whisk"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "egg",
+      "fish",
+      "crustacean",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "准备耐热杯，将蛋液滤入干净的量杯。",
+        "text_en": "Prepare heatproof cups and strain the egg mixture into a clean measuring cup."
+      },
+      "3": {
+        "text_zh": "分别预煮鸡肉至74°C、虾仁至63°C且肉不透明，香菇煮至全熟软嫩。分装杯中，再加入蛋液。",
+        "text_en": "Precook the chicken to 74°C, the shrimp to 63°C and opaque, and the shiitake until cooked through and tender. Divide among the cups and add the egg mixture.",
+        "added_refs": [
+          "i5"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1b4f2c7164de333aceba": {
+    "name": "韩式豆芽汤",
+    "original_sha256": "f77855d61c9b7abb1c621a543b3fefd5953c52992517ef3bd6bb9522e6225b7d",
+    "staged_sha256": "6fad571a7dc2c96a26cde3aa37baede494f66ef7446c37a3d76a702ea2b2b22d",
+    "basis": "discard damaged sprouts, boil in broth and simmer until steaming hot and fully cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "豆芽全熟无生豆味，撒葱。 确认黄豆芽整体冒热气并完全熟透再食用。",
+        "text_en": "Sprouts must be fully cooked without raw bean flavor; top scallion. Make sure the soybean sprouts are steaming hot and fully cooked throughout before serving."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-29122211e72c8f9971d4": {
+    "name": "韩式嫩豆腐汤",
+    "original_sha256": "47dc1e0fae1a4010d28ed8405340818cddc55ed98db555fe069677d7c724e16a",
+    "staged_sha256": "8f5b8757380e4268b369eac9bcd9674cc9af4a2b694157f2926b88dba7c1a63c",
+    "basis": "shrimp 63°C and egg cooked to fully set at 71°C, hot tofu",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "egg",
+      "crustacean",
+      "soy",
+      "sesame",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "added_refs": [
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c1df024ef1c0e394c906": {
+    "name": "韩式牛排骨汤",
+    "original_sha256": "a33522dc50750a9177336c871e490717051fc4a4ce66a2c3b637dc5003561fce",
+    "staged_sha256": "94706556113d7995dfcea920f486df0cf8af90747891efcf70a607f524508d30",
+    "basis": "short rib separately blanched then gently simmered, 25-minute final radish phase",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "中小火保持轻微沸腾，按食材熟度延长。 用食品温度计测最大肉块中心，避开骨头，至少达到74°C。",
+        "text_en": "Maintain a gentle simmer, extend as needed for doneness. Measure the center of the largest piece away from bone with a food thermometer. It must reach at least 74°C."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2e86ab754e12d761f96f": {
+    "name": "泰式椰奶鸡汤",
+    "original_sha256": "24ec40d41d757a0fb20d7a6a163f8fc3e936bc12038619af6a0b079b74973c43",
+    "staged_sha256": "f0a763a5be69d407fe5539c704026ce236c9fb263b850158aff689efd0dfe39d",
+    "basis": "galangal lemongrass and makrut lime leaves infuse coconut broth, chicken 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将椰奶、鸡高汤、南姜、柠檬草和马蜂橙叶小火煮到微沸，加入鸡肉及蘑菇。",
+        "text_en": "Bring the coconut milk, chicken stock, galangal, lemongrass and makrut lime leaves to a gentle simmer. Add the chicken and mushrooms.",
+        "added_refs": [
+          "i1",
+          "i6"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3e477bca8dfc109258ff": {
+    "name": "泰式冬阴功汤",
+    "original_sha256": "dca3b344f7a086b7adfe954059c52c13553f6e5ea164999906ae229aa93df72f",
+    "staged_sha256": "0f8af3d483afba89087f39fd3311aca7d45d42a7cb3d699649d693b37c8f6c78",
+    "basis": "lime leaves in simmer with galangal, shrimp opaque and 63°C, remove tough aromatics",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "crustacean",
+      "fish",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "在鸡高汤中加入南姜、柠檬草、马蜂橙叶与小米辣，煨5分钟。煮熟草菇，再放虾仁。",
+        "text_en": "Simmer galangal, lemongrass, makrut lime leaves and chilies in the chicken stock for 5 minutes. Cook the straw mushrooms through, then add the shrimp.",
+        "added_refs": [
+          "i5"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6cbdef2ca60239a676c5": {
+    "name": "泰式绿咖喱鸡",
+    "original_sha256": "983ec88df6952288f6d7b0bf763021fbfbb9eb6f1a514a6fafb108e16d3821dd",
+    "staged_sha256": "7d15a11bd4a58764f2dd0961a09c7a70801f36f58e599e1f6c837245a4cb2e6c",
+    "basis": "paste and coconut phase, chicken 74°C, eggplant fully cooked before basil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "用食品温度计确认鸡肉最厚处达到74°C，继续煮至茄子完全软熟。关火拌入鱼露和泰国罗勒。",
+        "text_en": "Use a food thermometer to check the thickest chicken pieces reach 74°C. Cook until the eggplant is fully tender. Turn off the heat and stir in fish sauce and Thai basil.",
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c4d06da0bd8ebae6d4a9": {
+    "name": "泰式红咖喱鸭",
+    "original_sha256": "9827a2886289be5a57b1e00af76f2188f68904573fce9b171b628972ce507ce3",
+    "staged_sha256": "ebafe1b77ee5c586c9271db52063648cdce48621296cb9d9228f0e76964dca66",
+    "basis": "duck cubes at 74°C, late fruit addition and basil finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "最后5分钟加菠萝和小番茄。确认鸭肉最厚处达到74°C，再用鱼露及泰国罗勒调味。",
+        "text_en": "Add pineapple and cherry tomatoes for the last 5 minutes. Verify the thickest duck pieces reach 74°C, then season with fish sauce and Thai basil.",
+        "added_refs": [
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

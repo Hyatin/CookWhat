@@ -1,0 +1,1256 @@
+{
+  "v4d-bc4ed1792387c2ee48c5": {
+    "name": "意式热那亚佛卡夏",
+    "original_sha256": "8d4a87a425f8df8f7a2d34a34eefcd097f6d09510a1434b0afa99bafb5da2141",
+    "staged_sha256": "6bc67e4cb569c2cae5eda9d8987cd6f2ac149d7ea32472fa1ac95c22a545b7d0",
+    "basis": "71 percent dough hydration, separate oil-water brine and coarse salt",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至220°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 220°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      },
+      "3": {
+        "text_zh": "面团在烤盘中摊到约1.5厘米厚，用指尖压出凹点。拌匀作表面用的25毫升橄榄油和30毫升水，淋上后撒粗海盐。",
+        "text_en": "Spread the dough in a baking pan about 1.5 cm thick and dimple it with your fingertips. Mix the 25 mL olive oil for topping with 30 mL water, drizzle over the dough and scatter coarse sea salt.",
+        "added_refs": [
+          "i6",
+          "i7",
+          "i8"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-ce4a44752bd78e27"
+  },
+  "v4d-2ab536c442dfd317d7b2": {
+    "name": "意式洋葱佛卡夏",
+    "original_sha256": "4fc9ece1c9385e4e86b3495f1f715c330556fb2a3949b2fd0cad28cfad559eb0",
+    "staged_sha256": "13029ca642ba611469a2645c348a140b21db0c2ef890670719977e63f188f5d7",
+    "basis": "70 percent hydration, separate oil and salt for onion topping",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至210°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 210°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      },
+      "3": {
+        "text_zh": "洋葱切薄片，加表面用的25毫升橄榄油和2克盐拌匀。将面团在烤盘中摊平并压凹点，铺上洋葱。",
+        "text_en": "Slice the onion thinly and toss with the 25 mL olive oil and 2 g salt for the topping. Spread and dimple the dough in the pan and top with onion.",
+        "added_refs": [
+          "i6",
+          "i7",
+          "i8"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-ce4a44752bd78e27"
+  },
+  "v4d-1e5070c51a1ca4024002": {
+    "name": "意式葡萄佛卡夏",
+    "original_sha256": "53aac947100bec0586a943c23c6f50285cd1bafae5e0b5af839de210f7fff882",
+    "staged_sha256": "37489a9687777ca5e3b9c7d6d14e5c0c061d0896d55782cf7190805dd1fbca1a",
+    "basis": "two layers and grapes between and above, separate sugars and oils",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至200°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 200°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      },
+      "3": {
+        "text_zh": "把面团分成两片，第一片铺一部分洗净沥干的葡萄，盖第二片后压上余下葡萄。撒表面用的25克糖，淋15毫升橄榄油。",
+        "text_en": "Divide dough into two sheets. Layer some washed and drained grapes on the first, cover with the second, and press the rest of the grapes on top. Sprinkle the 25 g sugar for topping and drizzle over 15 mL olive oil.",
+        "added_refs": [
+          "i7",
+          "i8",
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-ce4a44752bd78e27"
+  },
+  "v4d-9ffdf4fc4df08211fe78": {
+    "name": "意式恰巴塔",
+    "original_sha256": "cef0fbfbc25c074ee3f9ad185808a7c3b6ab50163b4abacffd200837cef7b222",
+    "staged_sha256": "2fb652aa16f630787245debe394e02075f777923d25ad6ba1497686613eacf36",
+    "basis": "80 percent hydration and three folds, cut and lift without crushing",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至225°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 225°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-7acdcac41d8c228d4224": {
+    "name": "意式托斯卡纳无盐面包",
+    "original_sha256": "648caa23cdb1a473a050afdea1de060e36aeb73cfc2733cbedbaf28e61ba592e",
+    "staged_sha256": "ac6acc8d4bf05341b5d7e67925539ad9ef0c581d4a273be3fc287bcefc13442b",
+    "basis": "66 percent hydration and knowingly unsalted, dust using reserved flour",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至220°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 220°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-cd486cf6181cb60fcd8c": {
+    "name": "意式格里西尼面包棒",
+    "original_sha256": "f763aa3fe4046b7016bca630c1890fbf349a24d4bab82a44ed145ce05152205e",
+    "staged_sha256": "fca5249ae93d3616e5a956dce9147e6c4db0ab0c246911be561806c4e2d0c9ec",
+    "basis": "stretch 1 cm strips to 25 cm and roll in semolina, crisp endpoint",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "knife",
+      "chopping_board",
+      "rolling_pin"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将面包棒稍醒至面筋松弛，保持细长。烤箱预热至200°C。",
+        "text_en": "Let the breadsticks rest until relaxed while retaining their slender shape. Preheat the oven to 200°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-60612c39190ca2e2a71c": {
+    "name": "意大利橄榄面包",
+    "original_sha256": "7de7d79346dd59d334aee75d69732351354a1d8f4080323ab1b0b801b00aad8d",
+    "staged_sha256": "3e5ec6ad26ba7a3dff359712f95bfcfcfbc0d3e9099c6d074a94f185cea45676",
+    "basis": "drained black olives folded in after development, score flour-dusted boule",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至215°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 215°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-961edfb1750cbed03c8c": {
+    "name": "法式香草橄榄面包",
+    "original_sha256": "35740597b2de14dfe7544138a3ca53eccd53e26627bf856e9097b46eaaf90328",
+    "staged_sha256": "36d44fde3750bb4d47a37656380282d04eb01655076a30e61dda5fa4f4bb2fd7",
+    "basis": "green olives and thyme/rosemary, leaf shaped slits, split finishing oil",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至210°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 210°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-584343965d055da02721": {
+    "name": "法式核桃面包",
+    "original_sha256": "0010a7a9e76bde4453d474a3cee9db52a04c74186206282dd4f1e456c624415c",
+    "staged_sha256": "12a7e7d9b8e3a3ae304698b3aea2435369dbf045a9c4199bf0a03de5ef62af6d",
+    "basis": "70 percent hydration, whole wheat and chopped walnuts",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "walnut"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至215°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 215°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-edc0c7940a2fc01756d3": {
+    "name": "德式混合面包",
+    "original_sha256": "8afa9f6bcb8782a5775e1e59c54afb19e2c2cf32a3ed32982fe2641fcdfc82c1",
+    "staged_sha256": "278af3d4d7c8032c0736fae42652947b590f4ffe71f527af061c90082d5f68f8",
+    "basis": "40 percent rye, wet-hand tray shape, distinct from majority rye loaf pan formulation",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "wheat",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至210°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 210°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-894341ded56734e2b8a4": {
+    "name": "德式小圆面包",
+    "original_sha256": "559f296b6518c67f0182e730b741d41835e38601b37bb0abbc6ab9ed83d014ff",
+    "staged_sha256": "688f2cdaef2d0f80e373afae3d0c26c94e5d4d6cc0025f029f654eee2a55c646",
+    "basis": "eight small rolls and reserved water for surface brushing",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至220°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 220°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-928e1c59053e745f91f6": {
+    "name": "德式葡萄干面包",
+    "original_sha256": "78a2f193329f777c55c4637df79e4471e4809a519c17341e48eaf8144002a03d",
+    "staged_sha256": "970555347858ba2dbb939d636e98948344b7e5478dc600af7573acd1e3beeea0",
+    "basis": "enriched egg raisin dough, milk brush after final proof",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至180°C。 入炉前刷上留用的牛奶。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 180°C. Brush with the reserved milk just before baking.",
+        "added_refs": [
+          "i9"
+        ]
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      },
+      "3": {
+        "text_zh": "轻轻排气并整成长条，放入烤模。",
+        "text_en": "Gently deflate and shape into a loaf. Set it in the baking dish."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-6dc2cc1cdb4d95a4dcf8": {
+    "name": "瑞典藏红花面包",
+    "original_sha256": "f81d17bf78400c33cb4bb24b82a59330da5f3aee6aa84033bf9606515cbc87a1",
+    "staged_sha256": "139b0f0027ebe2663c9a79e0b5e74dbe29b84c6f29c5d174dee09e9246c36ad4",
+    "basis": "saffron steeped, S-shaped rolls and raisins placed before final egg wash",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至205°C。 入炉前刷上留用的打散鸡蛋。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 205°C. Brush with the reserved beaten egg just before baking.",
+        "added_refs": [
+          "i9"
+        ]
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      },
+      "3": {
+        "text_zh": "面团分成8份，搓长后两头反向卷成S形，两端各嵌葡萄干。",
+        "text_en": "Divide into 8 ropes and curl both ends in opposite directions to make S shapes. Press raisins into each end."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-4f8408d4d3f8194dd48b": {
+    "name": "罗马葡萄干面包卷",
+    "original_sha256": "7ff92992d2ae0add44ba2b7de6861c36676578123a7130d0924ad731dfbbf9bc",
+    "staged_sha256": "62819c60c14191e25d7ce79a7aec1483ca6197fcdcc0a3dc00f12ab5a2493519",
+    "basis": "raisins and orange zest in olive oil dough, brush milk after proof",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至190°C。 入炉前刷上留用的牛奶。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 190°C. Brush with the reserved milk just before baking.",
+        "added_refs": [
+          "i9"
+        ]
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      },
+      "3": {
+        "text_zh": "分成8份，整形成椭圆小面包，排在烤盘上。",
+        "text_en": "Divide into 8 and shape into oval rolls on a baking sheet."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-8a6f387378bd79e24e52": {
+    "name": "葡萄牙甜面包",
+    "original_sha256": "0257c21ee94cf1ef4654087e84bd81ee916cc656b8c0c239b92b9fd0bc74e7a2",
+    "staged_sha256": "2d72c6aaecfff5695210ba0f9cfdd162d24640b23e9a0e0200c577af1939d476",
+    "basis": "two eggs in dough and one reserved for after-proof egg wash",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish"
+    ],
+    "cuisine": "portuguese",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至180°C。 入炉前刷上留用的打散鸡蛋。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 180°C. Brush with the reserved beaten egg just before baking.",
+        "added_refs": [
+          "i9"
+        ]
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      },
+      "3": {
+        "text_zh": "整形成圆面包，放在模中。",
+        "text_en": "Shape into a round loaf and place in the baking dish."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-785db2112bc7f48f437a": {
+    "name": "馕",
+    "original_sha256": "f3ba3ad2579f2071c33338d8b558e265d7fea12192db4e849d4ba4dbafe4a53d",
+    "staged_sha256": "76919fb320a225f0c3d5a233d038a6fd4a10a72b0c6ebb92f118836030745844",
+    "basis": "firm dough with 5 mm crisp center and sesame, water allocated for brushing",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至230°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 230°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-a73ef10d02f121106aec": {
+    "name": "陕西乾州锅盔",
+    "original_sha256": "e595020e9baf602c946baaa3e513a92a7f052d473263be806b10b65aeafbe224",
+    "staged_sha256": "6c58aceaed91ec5900061e8305b20350fb94e5c4bfc0cdc62144f7986a347e00",
+    "basis": "50 percent hydration as Shaanxi family, no oil and lower oven flip bake",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "rolling_pin"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至195°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 195°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      },
+      "3": {
+        "text_zh": "用留出的10克面粉撒板，擀成约1.5–2厘米厚的大圆饼，划浅纹。",
+        "text_en": "Dust the work surface with the reserved 10 g flour. Roll into a large round about 1.5–2 cm thick and score shallow marks.",
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-bf42185d91cf1ea6"
+  },
+  "v4d-863f03ebc78e4646fc87": {
+    "name": "内蒙古焙子",
+    "original_sha256": "4e95b5f81700ec77b526decfdd053ea0840d58d9cc668f1d14f0109b391b4c2a",
+    "staged_sha256": "0e12c901371a1f2beb27320db13111d43f7266a5ba7988034411cc464a4e956c",
+    "basis": "six thicker sesame rounds, separate brushing water",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好整形后的面团，醒发至明显膨松。烤箱预热至205°C。",
+        "text_en": "Cover and proof the shaped dough until visibly puffy. Preheat the oven to 205°C."
+      },
+      "6": {
+        "text_zh": "移到晾架，冷却至面包组织定型再切。",
+        "text_en": "Transfer to a rack and let the crumb set as the bread cools before slicing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-38689c398854b8ac5261": {
+    "name": "萝卜焖牛腩",
+    "original_sha256": "42cc22fdd093a152829550a53824e6fc4eaac3993495bb234aea1944bbcdcd6f",
+    "staged_sha256": "39036ad9c9bd23a5d25737f1ba6a0069ceb69d8e6485f8b1548bb2a4924a3e8a",
+    "basis": "Cantonese chu hou sauce differs from basic red-braised brisket; daikon added later",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "切3厘米块；姜葱及其他配料洗净切配。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut 3 cm brisket cubes; wash and cut aromatics and other ingredients. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "最后25分钟加萝卜，至萝卜透明软熟、牛肉易用叉分开。 用食品温度计确认最厚肉块中心至少达到74°C。",
+        "text_en": "Add radish for final 25 minutes, cook until translucent and beef fork-tender. Use a food thermometer to ensure the center of the thickest meat reaches at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Cantonese chu hou sauce differs from basic red-braised brisket; daikon added later"
+  },
+  "v4a-c6cf57dcbb0d93df56e8": {
+    "name": "柱侯牛腩",
+    "original_sha256": "98718e2a2cb391f902fe24ff461d39506eeef0febd7ae3fc8def0973a1df5a0d",
+    "staged_sha256": "a02d6b6e454b8e6dbdc093405b8e7169dbf6c468b4327b52d8c20b5ead937254",
+    "basis": "same chu hou base, no daikon and star anise, offer as variant",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "切3厘米块；姜葱及其他配料洗净切配。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut 3 cm brisket cubes; wash and cut aromatics and other ingredients. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "牛腩软嫩时取出八角并收汁。 用食品温度计确认最厚肉块中心至少达到74°C。",
+        "text_en": "Once brisket is tender, discard star anise and reduce sauce. Use a food thermometer to ensure the center of the thickest meat reaches at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "same chu hou base, no daikon and star anise, offer as variant",
+    "existing_dish": "dish-1c730c0913fafda4"
+  },
+  "v4a-8105fe1e4696a6b4f911": {
+    "name": "法式红酒炖牛尾",
+    "original_sha256": "81cf505f95b0bb75565dbee5d87fab48e96842a9b36f7600aed1500f82316540",
+    "staged_sha256": "5579de4f780950713383ad57ce5812b8befa16a3c31d02d8bc8d9801f40ca917",
+    "basis": "celery and carrot mirepoix with 450 mL stock, slow simmer to tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "celery",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛尾切关节段，蔬菜切丁。 肉撒盐胡椒。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut oxtail at joints, dice vegetables. Season meat with salt and pepper. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "肉软易脱骨，撇浮油并收汁。 用食品温度计确认最厚肉块中心至少达到74°C。",
+        "text_en": "When meat falls from bone, skim fat and reduce sauce. Use a food thermometer to ensure the center of the thickest meat reaches at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "celery and carrot mirepoix with 450 mL stock, slow simmer to tender"
+  },
+  "v4b-b78892365fc34375228f": {
+    "name": "西班牙红酒炖牛尾",
+    "original_sha256": "c6291066540d7cd6bfc15a2353d539f3a9df5d22fde10e9e86866bf7ddec7105",
+    "staged_sha256": "306084384280cec5682de3a10a42fdedd8d40bb6b9f1f0cbae25a30b5b36d1fe",
+    "basis": "bay and garlic rather than celery, different vegetables and stock amount, group alongside wine braise",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛尾擦干，按关节切段。洋葱胡萝卜切丁，蒜拍破；牛尾煎香后炒蔬菜番茄膏，用红酒刮锅底，加入高汤月桂盐。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Pat the meat dry; cut at joints. Dice onion and carrot, crush garlic; brown oxtail, fry vegetables and tomato paste, deglaze with wine and add stock, bay and salt. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "牛尾肉易脱骨后去月桂，撇浮油并收浓汁。 用食品温度计确认最厚肉块中心至少达到74°C。",
+        "text_en": "Once meat easily separates from bone remove bay, skim fat and reduce. Use a food thermometer to ensure the center of the thickest meat reaches at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "bay and garlic rather than celery, different vegetables and stock amount, group alongside wine braise",
+    "existing_dish": "dish-0fb08a2b62adc20c"
+  },
+  "v4b-cb36bcd067d346d802c3": {
+    "name": "法式香草烤鸡",
+    "original_sha256": "cba55e6070de94316e2eea204c9f967b295bff7ba92d369d1a4149a7ac7b0e25",
+    "staged_sha256": "334833293e6d139365e9650c811fc5c086473331626aa5d9998cda958a645323",
+    "basis": "Provençal blend and cavity lemon, check whole bird in three places",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡擦干，橄榄油和香草蒜末盐混成膏涂鸡身，柠檬切半放腹腔。 烤箱预热至190°C。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Dry chicken, mix oil, herbs, minced garlic and salt and rub all over; halve lemon into cavity. Preheat oven to 190°C. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "2": {
+        "text_zh": "放烤箱中层以190°C烤，按实际厚度调整时间；用食品温度计确认鸡胸腿最厚处74°C。 用食品温度计再测最内侧的鸡翅根，至少达到74°C，探针避开骨头。",
+        "text_en": "Roast on middle rack at 190°C, adjust time for thickness; use a food thermometer to confirm 74°C in thickest breast and thigh. Also check the innermost part of the wing with the food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Provençal blend and cavity lemon, check whole bird in three places"
+  },
+  "v4b-1021dd8d73ff1b38a6bb": {
+    "name": "意式香草烤鸡",
+    "original_sha256": "ac67ad16a14257f1d308e0c874c0b2550cee7e58d25c9253dbe2ce4faecb00a8",
+    "staged_sha256": "c8c445e526d11691f6281246688e566f016b3afea04cf51309c0243e7ba5f7da",
+    "basis": "fresh rosemary and sage, no lemon, distinct rub under skin in same whole chicken family",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡擦干，迷迭香鼠尾草蒜切末拌油盐，涂鸡皮及皮下，烤盘铺少量水。 烤箱预热至190°C。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Dry chicken; mince rosemary, sage and garlic, mix with oil and salt; rub over and under skin; add a little water to tray. Preheat oven to 190°C. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "2": {
+        "text_zh": "放烤箱中层以190°C烤，按实际厚度调整时间；用食品温度计确认鸡胸腿最厚处74°C。 用食品温度计再测最内侧的鸡翅根，至少达到74°C，探针避开骨头。",
+        "text_en": "Roast on middle rack at 190°C, adjust time for thickness; use a food thermometer to confirm 74°C in thickest breast and thigh. Also check the innermost part of the wing with the food thermometer held clear of bone. It must reach at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "fresh rosemary and sage, no lemon, distinct rub under skin in same whole chicken family",
+    "existing_dish": "dish-f50e44efbe947c06"
+  },
+  "v4b-8c92510026a873100886": {
+    "name": "法式蒜香烤羊腿",
+    "original_sha256": "6a50c700746b01596e008d25c2d6a096ad3898ba275a21f8529a29b91bc4b89b",
+    "staged_sha256": "f9a6b1bb21b05bd4c99537b6b6bffcb4943d25d84cad2d2ff1c11adfa20df3d4",
+    "basis": "garlic rosemary whole leg and short temperature-plus-rest, baseline for related recipe",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "garlic rosemary whole leg and short temperature-plus-rest, baseline for related recipe"
+  },
+  "v4b-1e0c10f1a128489b8849": {
+    "name": "西班牙烤羊腿",
+    "original_sha256": "3e4c571fc9e32e90cfbcfd7ec758b0b27a42e13a7e9a1c3e8aa415289a97aae4",
+    "staged_sha256": "c7c00572f0d0b51662bb8eb24e8f533cb5fe774dea119f867e02231b69319b48",
+    "basis": "thyme, wine and basting instead of rosemary rub, distinct variant",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "羊腿放烤箱中层以180°C烤制，中途用盘汁淋两次。用食品温度计测最厚处中心至少为63°C。",
+        "text_en": "Roast on the middle rack at 180°C, basting twice with the pan juices. Measure the thickest part with a food thermometer and cook to at least 63°C."
+      },
+      "3": {
+        "text_zh": "出炉后静置10分钟，再切片。撇去盘汁浮油后随肉上桌。",
+        "text_en": "Rest for 10 minutes before carving. Skim the fat from the pan juices and serve them with the meat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "thyme, wine and basting instead of rosemary rub, distinct variant",
+    "existing_dish": "dish-1b8f30c8f93f5742"
+  },
+  "v4a-5afa26b5e4ccddd32b52": {
+    "name": "韩式泡菜汤",
+    "original_sha256": "4ddc34f6d7c684725dce032ff57058587725bb8d55d14e681e607e0dff92b37a",
+    "staged_sha256": "cba348c5caa1d3b10e90dc77c1e7a6b1fa0a04165f6c7731998d44b079f04d1b",
+    "basis": "kimchi with pork and tofu, add tofu last, base for scallion version",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "泡菜切段，五花肉切薄片，豆腐切块蒜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Chop kimchi, slice pork belly, cube tofu, mince garlic. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "最后8分钟加豆腐，猪肉至少71°C，豆腐热透。 用食品温度计确认最厚肉块中心至少达到71°C。",
+        "text_en": "Add tofu for final 8 minutes; pork at least 71°C and tofu hot. Use a food thermometer to ensure the center of the thickest meat reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "kimchi with pork and tofu, add tofu last, base for scallion version"
+  },
+  "v4a-420b7d6e745a70b580d2": {
+    "name": "韩式泡菜猪肉汤",
+    "original_sha256": "2b3a443db7f056767d2cc59c0901e91ed3188a624794a938db1913966679362f",
+    "staged_sha256": "31bd3d542bfcd9423fa4952352e55b686453ac233847b013522cf7cffa6985c1",
+    "basis": "same pork tofu kimchi base, scallion replaces garlic; recipe variant",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "泡菜切段五花薄切，豆腐切块，葱切段。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut kimchi, thinly slice pork, cube tofu and cut scallion. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward.",
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "3": {
+        "text_zh": "炖20分钟后放豆腐葱再煮8分钟，猪肉71°C以上。 用食品温度计确认最厚肉块中心至少达到71°C。",
+        "text_en": "Simmer 20 minutes, add tofu and scallions 8 minutes, pork at least 71°C. Use a food thermometer to ensure the center of the thickest meat reaches at least 71°C.",
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "same pork tofu kimchi base, scallion replaces garlic; recipe variant",
+    "existing_dish": "dish-8c1addfddf311186"
+  },
+  "v4a-d69c8eb06d5656fbc0e7": {
+    "name": "韩式海带汤",
+    "original_sha256": "162c609fec97334c8c9af3a9a9c78fbf4aeec4c139e6006f10c51ffb209325d1",
+    "staged_sha256": "fcd557318d6982eecf1c9ec3a0fd2b15196dcda83401aa125555a487d7fd2f8a",
+    "basis": "rehydrated edible seaweed and thin beef, hot sesame stock",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "食用干海带按包装泡软，洗净切段，牛肉切薄片蒜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rehydrate food-grade dried seaweed per package, rinse and chop; slice beef thinly, mince garlic. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "牛肉全熟至少71°C，海带软熟。 用食品温度计确认最厚肉块中心至少达到71°C。",
+        "text_en": "Cook beef through to at least 71°C, seaweed tender. Use a food thermometer to ensure the center of the thickest meat reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "rehydrated edible seaweed and thin beef, hot sesame stock"
+  },
+  "v4a-f417c6ff871ad91df9d4": {
+    "name": "印度黄油鸡",
+    "original_sha256": "4b3a9cf249efc1d8144465c106b3762e52ca3d5d820bdae2b664f5c690b718de",
+    "staged_sha256": "f33fa4b60d379333b8f541757c42125db2cef9c860c1236c622b04e01a557b77",
+    "basis": "marinate separately refrigerated, chicken 74°C, cream off vigorous heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot",
+      "refrigerator",
+      "blender",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "关火，用手持搅拌机小心把番茄酱搅匀。放回鸡肉和淡奶油，小火加热至热透再调盐。",
+        "text_en": "Turn off the heat and carefully blend the tomato sauce with an immersion blender. Return the chicken and add cream, heat through gently and season with salt."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "marinate separately refrigerated, chicken 74°C, cream off vigorous heat"
+  },
+  "v4a-a4492c8fa7f3b3f38392": {
+    "name": "法式焗菊苣火腿",
+    "original_sha256": "e9973f07c25de0f39c516a6ace1fa8b27d0d29155cec75fe3e8463e977380f37",
+    "staged_sha256": "1bbfc4ac522eeff82d2045a4b6f6c059389075d1070eeff49c26c12632b151b8",
+    "basis": "classic ham wrapped cooked endive with Gruyère white sauce, center 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "baking_dish",
+      "oven",
+      "whisk",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "放烤皿淋白汁撒奶酪，190°C烤20–25分钟至起泡金黄热透。 用食品温度计确认中心至少达到74°C。",
+        "text_en": "Put in dish, cover with sauce and cheese, bake at 190°C 20–25 minutes until bubbling and hot. Use a food thermometer to confirm the center reaches at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "classic ham wrapped cooked endive with Gruyère white sauce, center 74°C"
+  },
+  "v4c-05f66a2801ebf3ef6ce6": {
+    "name": "荷兰菊苣火腿焗烤",
+    "original_sha256": "6ae734e873e98f412329c1c00ad47ba755f42481536510e8bfdf8b16af8f4ca4",
+    "staged_sha256": "7bf69a6c923acdbd705014b2931c900807ed163f8bf550ed4f23177c14b5a977",
+    "basis": "Gouda split in and on sauce plus nutmeg, otherwise same process",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "baking_dish",
+      "oven",
+      "whisk",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Gouda split in and on sauce plus nutmeg, otherwise same process",
+    "existing_dish": "dish-13ee15cee00d9b5d"
+  },
+  "v4d-11b1e7da9725e464b042": {
+    "name": "法式番茄炒蛋",
+    "original_sha256": "f7405f6b24b95c069b263652b24b9726d40f3b9c85bab4366b3bb78e041ca66f",
+    "staged_sha256": "5f6e5397d3b916f0210caebf79506ab4245e2dd9d674c67eaa51906411e0ba83",
+    "basis": "shallot, butter and parsley distinguish scrambled eggs from covered Chinese tomato egg pancake",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "洗净并切碎欧芹，备好盐和胡椒。",
+        "text_en": "Wash and mince the parsley. Set out the salt and pepper."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "shallot, butter and parsley distinguish scrambled eggs from covered Chinese tomato egg pancake",
+    "titles": [
+      "法式番茄炒蛋",
+      "French butter scrambled eggs with tomato and shallot"
+    ]
+  },
+  "v4b-ead7fd386cf7bc119082": {
+    "name": "英式烤羊腿",
+    "original_sha256": "6d393aea0f3c8b121ed81353696b37405cda4715f4887e1674358fe48727379c",
+    "staged_sha256": "709698a1344339707ad692348ad21611c9e2565cabc780101a733de96b811e59",
+    "basis": "Same whole lamb leg, rosemary, garlic, olive oil and oven/rest method; minor ratios only.",
+    "equipment": [
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": "法式蒜香烤羊腿",
+    "hold": null,
+    "identity": "Same whole lamb leg, rosemary, garlic, olive oil and oven/rest method; minor ratios only."
+  },
+  "v4a-74af31fb37e53d472c1f": {
+    "name": "韩式海带牛肉汤",
+    "original_sha256": "f8c1d12aa7e3c610914f4a0d7c16d42d98f2cc442be86a130d1221c7cdbd2a66",
+    "staged_sha256": "dd0dd5e8447d66f763b20578e1a1092f034bef44347bcde14d0845af3abdc526",
+    "basis": "Same beef, seaweed, sesame oil, garlic and soy formula, same boil and beef endpoint. Only quantity differs.",
+    "equipment": [
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": "韩式海带汤",
+    "hold": null,
+    "identity": "Same beef, seaweed, sesame oil, garlic and soy formula, same boil and beef endpoint. Only quantity differs."
+  }
+}

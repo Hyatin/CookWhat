@@ -1,0 +1,964 @@
+{
+  "v4a-164e8de0716e03926fb2": {
+    "name": "法式龙蒿奶油鸡",
+    "original_sha256": "9a80ec02f354ced77d46933017d9c4e5105c4aeef827812d87ce699916d99283",
+    "staged_sha256": "7ed5d517fe099a55c24d4ab0c019677760a92a93276360fbb506e02f51becb20",
+    "basis": "tarragon off heat after cream and stock reduction. Browned chicken held separately and returned to gentle covered cook until fully done.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿肉拍干，切大块，以盐胡椒调味。红葱头切碎，龙蒿摘叶。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Pat chicken dry, cut into large pieces and season with salt and pepper. Chop shallots and pick tarragon leaves. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "放回鸡肉，转中小火加盖轻煮，翻动一次；鸡肉最厚处达到74°C。 用食品温度计确认最厚鸡肉中心达到74°C。",
+        "text_en": "Return chicken, cover and gently simmer over medium-low, turning once; cook thickest part to 74°C. Use a food thermometer to confirm the center of the thickest chicken piece reaches 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6c05ee657ba2d9d711c8": {
+    "name": "法式第戎芥末鸡",
+    "original_sha256": "267e28dcba707df789d4c24718e8f98204831e3080d90eb4766196bc8840ae2c",
+    "staged_sha256": "fc99a9a07642b9a9c68b89317f99fa5cd5b1dd277e7b23596bc0d70d4c7fcf71",
+    "basis": "half mustard in sauce, half added off heat. Browned chicken held separately and returned to gentle covered cook until fully done.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "mustard",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿肉拍干，切大块，以盐胡椒调味。红葱头切碎。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Pat chicken dry, cut into large pieces and season with salt and pepper. Chop shallots. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "放回鸡肉，转中小火加盖轻煮，翻动一次；鸡肉最厚处达到74°C。 用食品温度计确认最厚鸡肉中心达到74°C。",
+        "text_en": "Return chicken, cover and gently simmer over medium-low, turning once; cook thickest part to 74°C. Use a food thermometer to confirm the center of the thickest chicken piece reaches 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9799c4a3f62e91660b5a": {
+    "name": "法式诺曼底苹果鸡",
+    "original_sha256": "013b0439dd0b04e023f647548259b57eacac34f8ccd52623234eb95409b9c115",
+    "staged_sha256": "9e9f9f00c29e228d5a87e1991f3a351a61956afa37334591fd8ecdb5c23fbbf4",
+    "basis": "apples browned separately in butter and returned with cream after cider braise. Browned chicken held separately and returned to gentle covered cook until fully done.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿肉拍干，切大块，以盐胡椒调味。苹果去芯切瓣，洋葱切丝。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Pat chicken dry, cut into large pieces and season with salt and pepper. Core and wedge apples, slice onion. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "放回鸡肉，转中小火加盖轻煮，翻动一次；鸡肉最厚处达到74°C。 用食品温度计确认最厚鸡肉中心达到74°C。",
+        "text_en": "Return chicken, cover and gently simmer over medium-low, turning once; cook thickest part to 74°C. Use a food thermometer to confirm the center of the thickest chicken piece reaches 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c2daf567cbfb5fef47c8": {
+    "name": "法式巴斯克鸡",
+    "original_sha256": "9ea964960b97089f97e8c1d0446908b997c3a06207386e40b2ac72ef36d79a74",
+    "staged_sha256": "7946dc8aa5b5b02c1b2d61f4070a2fd6ccee9001f7ef08738a107d68bacd397c",
+    "basis": "peppers, paprika and tomato cooked tender. Browned chicken held separately and returned to gentle covered cook until fully done.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿肉拍干，切大块，以盐胡椒调味。甜椒切条，番茄切丁，洋葱蒜切碎。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Pat chicken dry, cut into large pieces and season with salt and pepper. Slice pepper, dice tomato, chop onion and garlic. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "放回鸡肉，转中小火加盖轻煮，翻动一次；鸡肉最厚处达到74°C。 用食品温度计确认最厚鸡肉中心达到74°C。",
+        "text_en": "Return chicken, cover and gently simmer over medium-low, turning once; cook thickest part to 74°C. Use a food thermometer to confirm the center of the thickest chicken piece reaches 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b9521eeb8fb9c532c1e4": {
+    "name": "法式普罗旺斯鸡",
+    "original_sha256": "b36ae8f25b1fa6b889581f99b37ed0383fc311bff6220eac2c76f8578f38d6fe",
+    "staged_sha256": "972ef2bd98ef3599c3ae06713d900601a5e6a023989160b1817303454149c1dc",
+    "basis": "tomato, black olive and thyme base reduced to coating consistency. Browned chicken held separately and returned to gentle covered cook until fully done.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i5",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿肉拍干，切大块，以盐胡椒调味。番茄切块，蒜洋葱切碎，橄榄对半切。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Pat chicken dry, cut into large pieces and season with salt and pepper. Chop tomatoes, mince garlic and onion, halve olives. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "放回鸡肉，转中小火加盖轻煮，翻动一次；鸡肉最厚处达到74°C。 用食品温度计确认最厚鸡肉中心达到74°C。",
+        "text_en": "Return chicken, cover and gently simmer over medium-low, turning once; cook thickest part to 74°C. Use a food thermometer to confirm the center of the thickest chicken piece reaches 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-359cb86afd80a247fff2": {
+    "name": "法式马伦哥鸡",
+    "original_sha256": "e6a38d2220f482ebe4565d2ad287ea4296d00dcf5c4cc1f9cefc5f40cb16643c",
+    "staged_sha256": "80ef97be70feb31ae41ad595203b08fbe91422cce3c5e49fae6d58f3ecd09221",
+    "basis": "mushrooms browned and cooked, white wine and tomato braise; parsley finish. Browned chicken held separately and returned to gentle covered cook until fully done.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿肉拍干，切大块，以盐胡椒调味。蘑菇切片、番茄切块，蒜欧芹切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Pat chicken dry, cut into large pieces and season with salt and pepper. Slice mushrooms, chop tomatoes and mince garlic and parsley. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "放回鸡肉，转中小火加盖轻煮，翻动一次；鸡肉最厚处达到74°C。 用食品温度计确认最厚鸡肉中心达到74°C。",
+        "text_en": "Return chicken, cover and gently simmer over medium-low, turning once; cook thickest part to 74°C. Use a food thermometer to confirm the center of the thickest chicken piece reaches 74°C."
+      },
+      "5": {
+        "text_zh": "开盖把酱汁收浓，撒欧芹上桌。",
+        "text_en": "Reduce the sauce uncovered, then finish with parsley and serve."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4f148def54bcccd710b0": {
+    "name": "法式橄榄鸡",
+    "original_sha256": "730a96ed1fdac867fc149baf1f3a0d60efe073c5c8cf013fb997c8dcb1b93533",
+    "staged_sha256": "7989c9f9bffa8ced3c48ab43a509e92ba5b46caf1dfc3e2e95150fa69459a2bd",
+    "basis": "olive and chicken stock braise finished with prepared lemon. Browned chicken held separately and returned to gentle covered cook until fully done.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i9"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿肉拍干，切大块，以盐胡椒调味。洋葱蒜切碎，橄榄冲洗，柠檬榨汁。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Pat chicken dry, cut into large pieces and season with salt and pepper. Chop onion and garlic, rinse olives and juice lemon. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "放回鸡肉，转中小火加盖轻煮，翻动一次；鸡肉最厚处达到74°C。 用食品温度计确认最厚鸡肉中心达到74°C。",
+        "text_en": "Return chicken, cover and gently simmer over medium-low, turning once; cook thickest part to 74°C. Use a food thermometer to confirm the center of the thickest chicken piece reaches 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f39f46c050331e2d931b": {
+    "name": "法式白汁蘑菇鸡",
+    "original_sha256": "a0936b242dde94e52eef5d9bb41402bb641d7fbf9d87d3a6d910cd1239cfa1f9",
+    "staged_sha256": "637834a74faddcd531fa1add0f5cc9b68cf7b2be8be63a70fc872e905c5ee745",
+    "basis": "mushrooms and butter roux followed by stock and cream. Browned chicken held separately and returned to gentle covered cook until fully done.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i9"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿肉拍干，切大块，以盐胡椒调味。蘑菇切片。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Pat chicken dry, cut into large pieces and season with salt and pepper. Slice mushrooms. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "放回鸡肉，转中小火加盖轻煮，翻动一次；鸡肉最厚处达到74°C。 用食品温度计确认最厚鸡肉中心达到74°C。",
+        "text_en": "Return chicken, cover and gently simmer over medium-low, turning once; cook thickest part to 74°C. Use a food thermometer to confirm the center of the thickest chicken piece reaches 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-78511ffe457777101cb5": {
+    "name": "法式黄油柠檬煎鳎鱼",
+    "original_sha256": "c4e17ee423e8f611c35b8863977db18e5f5991e50cb83c6169705d6ae80b9233",
+    "staged_sha256": "b172ac3bae406d53cdf3091c9d3b2cff48d7e8dd527e0acbef9115ab5f50c7d5",
+    "basis": "floured sole cooked in half butter, lemon parsley browned butter added afterward. Reviewed individual cut, pan sequence, fish doneness at 63°C and bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "fish",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "鱼薄裹面粉，半量黄油中火煎两面至金黄且鱼肉63°C。盛出，余黄油小火煮香，离火挤柠檬、加欧芹浇鱼。 用食品温度计测鱼肉最厚处，避开鱼骨。",
+        "text_en": "Dust fish with flour, pan-fry both sides in half butter until golden and 63°C internally. Remove; gently brown remaining butter, add lemon and parsley off heat and spoon over fish. Check the thickest flesh with a thermometer held clear of bones."
+      },
+      "2": {
+        "text_zh": "柠檬洗净切开，洗净并切碎欧芹。",
+        "text_en": "Wash and cut the lemon in half. Wash and mince the parsley."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f628e2d1da89b921bf8f": {
+    "name": "法式黄油杏仁鳟鱼",
+    "original_sha256": "424504ca51aff951155186487209c93104f56fc5adc93d377ba6af5ec49ec6a1",
+    "staged_sha256": "73726a76ac26d8fc4a3bba4390ab034c65269702c2e403370b0cef8cff775124",
+    "basis": "trout flour coating, almond and lemon butter finish. Reviewed individual cut, pan sequence, fish doneness at 63°C and bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "fish",
+      "milk",
+      "wheat",
+      "almond"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "鱼薄裹面粉，半量黄油中火煎熟至63°C取出；余黄油小火煎杏仁至金黄，离火加柠檬汁淋鱼。 用食品温度计测鱼肉最厚处，避开鱼骨。",
+        "text_en": "Dust trout with flour, fry in half butter until 63°C and remove; gently toast almonds in remaining butter, add lemon off heat and spoon over fish. Check the thickest flesh with a thermometer held clear of bones."
+      },
+      "2": {
+        "text_zh": "柠檬洗净切开，量好杏仁片和面粉。",
+        "text_en": "Wash and halve the lemon. Measure the flaked almonds and flour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-744c0e688f7def1f068c": {
+    "name": "法式煎鳟鱼",
+    "original_sha256": "7c727ee1626727ccf5e4f2980587defbbf3e9a87ae039bdf22fcfc7f4e067042",
+    "staged_sha256": "bd92290d03658cc7cd0e875ec6fe3fde20ef6af201e064814e82dcc15795604e",
+    "basis": "cooked trout in butter with parsley and lemon, distinct plain pan preparation. Reviewed individual cut, pan sequence, fish doneness at 63°C and bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "fish",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "鱼裹薄粉，黄油中火煎至两面金黄且鱼最厚处63°C。离火加柠檬汁及欧芹。 用食品温度计测鱼肉最厚处，避开鱼骨。",
+        "text_en": "Dust fish with flour, fry in butter until both sides golden and thickest flesh 63°C. Add lemon and parsley off heat. Check the thickest flesh with a thermometer held clear of bones."
+      },
+      "2": {
+        "text_zh": "洗净柠檬和欧芹，切碎欧芹。",
+        "text_en": "Wash the lemon and parsley, and mince the parsley."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5e21ce1663d24e7ed59a": {
+    "name": "法式韭葱鳕鱼",
+    "original_sha256": "c37472a016670f2a77caf2ebb5840d221b5c35b8078aceeb861b140d5578b4e6",
+    "staged_sha256": "2ed69dfdcef0654d0e4bf68f0d63a784320c2e5d2a4cee53710e3a5f562c5027",
+    "basis": "leeks washed and softened before wine reduction and covered cream poach. Reviewed individual cut, pan sequence, fish doneness at 63°C and bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "fish",
+      "milk",
+      "wine_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "黄油炒韭葱丝至软，入白酒收浓，加奶油；放鱼盖锅小火焖至63°C。 用食品温度计测鱼肉最厚处，避开鱼骨。",
+        "text_en": "Soften shredded leek in butter, reduce wine, add cream; cover fish and poach gently to 63°C. Check the thickest flesh with a thermometer held clear of bones."
+      },
+      "2": {
+        "text_zh": "韭葱纵向切开，充分冲净夹泥，切丝。",
+        "text_en": "Split the leek lengthwise, rinse out any grit and shred."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b0a4af52d57cd5749f0c": {
+    "name": "法式普罗旺斯鳕鱼",
+    "original_sha256": "24cc699d5649a7e1bac0ed222a0db07dd2d76a0b37fe446ecb66fef184b7274a",
+    "staged_sha256": "8916e7c6960859f0be531271403a63b897fd124ff4228ee9e0bce8006103f336",
+    "basis": "cod gently poached in garlic, reduced tomato, black olive and herb sauce. Reviewed individual cut, pan sequence, fish doneness at 63°C and bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "fish",
+      "spice_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "油炒蒜末，番茄、橄榄、香草微沸煮浓，放鳕鱼盖锅焖至63°C且可片状分离。 用食品温度计测鱼肉最厚处，避开鱼骨。",
+        "text_en": "Fry garlic in oil, reduce tomato, olives and herbs, cover cod and poach until 63°C and flaky. Check the thickest flesh with a thermometer held clear of bones."
+      },
+      "2": {
+        "text_zh": "大蒜切末，橄榄对半切。",
+        "text_en": "Mince the garlic and halve the olives."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1f29233ff940b58dac9c": {
+    "name": "意式番茄橄榄鱼",
+    "original_sha256": "2394136a1f24392149b0a19f2fb1933a96a1c693621a1342b16ba1e515f201fa",
+    "staged_sha256": "5e887974c2cba9447ae16b27943ad01a2430c8b8ae44bcc69599829a09735652",
+    "basis": "sea bass warmed in cooked tomato sauce with capers and olives. Reviewed individual cut, pan sequence, fish doneness at 63°C and bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "油炒蒜，放番茄橄榄酸豆煨浓，将鱼皮向上置酱中盖锅煮至63°C。 用食品温度计测鱼肉最厚处，避开鱼骨。",
+        "text_en": "Fry garlic in oil, simmer tomatoes, olives and capers until thickened, place fish skin-up in sauce and cover until 63°C. Check the thickest flesh with a thermometer held clear of bones."
+      },
+      "2": {
+        "text_zh": "大蒜切末，橄榄对半切，酸豆沥水。",
+        "text_en": "Mince the garlic, halve the olives and drain the capers."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-52f1a37d32434e81da1a": {
+    "name": "荷兰煎鲽鱼",
+    "original_sha256": "7e7deb3035a2f4321b284e798c05248f0bff80b6adfffbf4204ec3f4a058f5cf",
+    "staged_sha256": "5ca3f62ea0f3b230cdbc7c024e0c7ed0a753b00bc15a8b8420dd040e8e3669b2",
+    "basis": "whole cleaned plaice with flour coating, both sides browned and bones removed. Reviewed individual cut, pan sequence, fish doneness at 63°C and bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "fish",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "鱼薄裹面粉，黄油中火两面煎至金黄、鱼肉63°C。配柠檬角。 用食品温度计测鱼肉最厚处，避开鱼骨。",
+        "text_en": "Dust fish with flour, pan-fry in butter over medium until golden both sides and 63°C; serve with lemon wedges. Check the thickest flesh with a thermometer held clear of bones."
+      },
+      "2": {
+        "text_zh": "柠檬洗净后切角。",
+        "text_en": "Wash the lemon and cut into wedges."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-96e8719eab54562a9e80": {
+    "name": "黑椒三文鱼",
+    "original_sha256": "d67cada2cd8d895c1386ec1fb971e1b46fdd5208d07d732b73d34ab1cee051ae",
+    "staged_sha256": "761b1cb6d986b58d8a1260a5ad8f640536f7b1ad8493de059d4400f5ebeee229",
+    "basis": "ginger and wine pre-seasoning, ground black pepper and salmon pan fry. Reviewed individual cut, pan sequence, fish doneness at 63°C and bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "鱼两面抹盐和现磨黑胡椒。锅热油中火煎鱼，每面约4–6分钟，按厚度调整，至最厚处63°C。 用食品温度计测鱼肉最厚处，避开鱼骨。",
+        "text_en": "Season both sides of fish with salt and freshly ground black pepper. Heat oil over medium heat, pan-fry fish about 4–6 minutes per side, adjusting for thickness, until 63°C at thickest point. Check the thickest flesh with a thermometer held clear of bones."
+      },
+      "3": {
+        "text_zh": "鱼表面微焦，内肉不透明可轻易分片即盛出。 食用前检查并去除鱼刺。",
+        "text_en": "Serve when exterior is lightly browned and flesh opaque and easily flaked. Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-86d5441f21c5b610dd4a": {
+    "name": "照烧三文鱼",
+    "original_sha256": "cdaf95a45557a1b08ec1ad0961611a17ebe610326c4f3d5861dceadddf66d87f",
+    "staged_sha256": "8056323ccea9599d293f82d545bd50b02c4c83b55a7ddf44ea60e7d420a7a3f8",
+    "basis": "soy, mirin and sugar glaze after salmon reaches target. Reviewed individual cut, pan sequence, fish doneness at 63°C and bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将生抽、糖、味醂和水混匀。锅热油中火煎鱼，每面约4–6分钟，按厚度调整，至最厚处63°C。 用食品温度计测鱼肉最厚处，避开鱼骨。",
+        "text_en": "Mix soy sauce, sugar, mirin and water. Heat oil over medium heat, pan-fry fish about 4–6 minutes per side, adjusting for thickness, until 63°C at thickest point. Check the thickest flesh with a thermometer held clear of bones."
+      },
+      "3": {
+        "text_zh": "倒入调汁小火煮至鱼裹薄汁。 食用前检查并去除鱼刺。",
+        "text_en": "Add mixed sauce and simmer gently until lightly glazed. Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-da97c31b9299b8b825cd": {
+    "name": "茄汁鲭鱼",
+    "original_sha256": "5f19f2dab2460e66fa6be703989b9959b7bd4280eb629b9e7e2fffb7907678b8",
+    "staged_sha256": "6ea4b372f32b358c34393b14c4d1d6b4d67c687bae453b6b9ae37b47e63cae9e",
+    "basis": "seared mackerel steaks braised with fresh tomato and paste. Reviewed individual cut, pan sequence, fish doneness at 63°C and bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "炒香蒜末，加切块番茄、番茄膏和盐及水，煮开后盖锅中小火焖10–15分钟，至鱼肉63°C。 用食品温度计测鱼肉最厚处，避开鱼骨。",
+        "text_en": "Fry minced garlic, add chopped tomatoes, tomato paste and salt and water. Bring to a boil, cover and gently braise 10–15 minutes until fish reaches 63°C. Check the thickest flesh with a thermometer held clear of bones."
+      },
+      "4": {
+        "text_zh": "揭盖收汁至略稠，舀汁浇鱼，保持鱼肉完整。 食用前检查并去除鱼刺。",
+        "text_en": "Uncover and reduce sauce until lightly thickened, spooning over fish and keeping flesh intact. Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4ca6c6195c79a5eeb093": {
+    "name": "酱焖鲭鱼",
+    "original_sha256": "5bfcbaadfcb73f5db6fc4edd6f4f61120fb372f812dff4c2867d28a90257a49d",
+    "staged_sha256": "57882b98bb1be5007e63a206ef0816092303bcc28874b9fcf82f0bc272999a3c",
+    "basis": "seared mackerel steaks gently braised with soybean paste. Reviewed individual cut, pan sequence, fish doneness at 63°C and bone check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "炒香蒜末，加黄豆酱和糖及水，煮开后盖锅中小火焖10–15分钟，至鱼肉63°C。 用食品温度计测鱼肉最厚处，避开鱼骨。",
+        "text_en": "Fry minced garlic, add yellow bean paste and sugar and water. Bring to a boil, cover and gently braise 10–15 minutes until fish reaches 63°C. Check the thickest flesh with a thermometer held clear of bones."
+      },
+      "4": {
+        "text_zh": "揭盖收汁至略稠，舀汁浇鱼，保持鱼肉完整。 食用前检查并去除鱼刺。",
+        "text_en": "Uncover and reduce sauce until lightly thickened, spooning over fish and keeping flesh intact. Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ed66aa864042fc3949e8": {
+    "name": "清炒杏鲍菇",
+    "original_sha256": "3ea698304c50426c64b681a3162f37c0a282090102d4447abaad8578da4c8c98",
+    "staged_sha256": "a14fcfbc3a762ff6f8ca0b6a7b689459c96112e24f9002eccafc9c80d7899f3f",
+    "basis": "cultivated mushroom sliced uniformly and fully cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅内油热，中大火下杏鲍菇，不断翻炒5–7分钟；如锅干加少量水。",
+        "text_en": "Heat oil in a wok; add king oyster mushroom over medium-high heat. Stir-fry 5–7 minutes, adding a splash of water if dry."
+      },
+      "3": {
+        "text_zh": "放盐翻匀，菜熟而不软烂即盛出。 杏鲍菇须炒至完全熟透、能轻松咬断。",
+        "text_en": "Season with salt and serve when tender but not mushy. Cook the mushrooms until fully cooked and easy to bite through."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6511ae8b055643d9eb4a": {
+    "name": "黑椒杏鲍菇",
+    "original_sha256": "8cbb9fefb7f7ee88e8c1b309d9929cf787bc63969229ed49ce5d5188e4593e58",
+    "staged_sha256": "c858fc1d4d9293103230362ec619e608f6fd33eb7d9b14091b118d68a70461b7",
+    "basis": "garlic first and black pepper as final seasoning; sliced cultivated mushrooms fully cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油热后中火炒蒜末约20秒，中大火下杏鲍菇，不断翻炒5–7分钟；如锅干加少量水。",
+        "text_en": "Fry minced garlic in hot oil over medium heat for 20 seconds; add king oyster mushroom over medium-high heat. Stir-fry 5–7 minutes, adding a splash of water if dry."
+      },
+      "3": {
+        "text_zh": "加盐和现磨黑胡椒炒匀。 杏鲍菇须炒至完全熟透、能轻松咬断。",
+        "text_en": "Season with salt and freshly ground black pepper. Cook the mushrooms until fully cooked and easy to bite through."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f65a7e722ef663b4e87f": {
+    "name": "木耳炒腐竹",
+    "original_sha256": "e2caed8a7c524e5c257f9d1b9b6632a24c167d59f5c720117ac63c4bb2a2cb4c",
+    "staged_sha256": "b5384cb09757edd90d17192e27422dc4628a5615152754eb880fe5aff7942752",
+    "basis": "refrigerated soak and prompt boiling, separate sauté and measured starch slurry",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "腐竹用冷水按包装说明冷藏泡至无硬芯，沥水切4厘米段。干木耳另用冷水冷藏泡发，倒掉泡发水，冲净，撕小朵并立即煮至熟透，沥干。大蒜切末。",
+        "text_en": "Soak the bean curd sticks in cold water in the refrigerator according to the package until no hard core remains. Drain and cut into 4 cm lengths. Separately rehydrate the wood ear in cold water in the refrigerator. Discard its soaking water, rinse, tear into pieces and immediately boil until fully cooked. Drain. Mince the garlic."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7afde61046354805af92": {
+    "name": "香菇烧豆腐",
+    "original_sha256": "54eb349efd9e83c7270b515d480441bc9a3d5bb13e6b71c5e8166522568fdcd1",
+    "staged_sha256": "eeb1b2f409ec531e0fcee1e4a88be9d08ffa8a665806b6df858de26ce4c8b1b9",
+    "basis": "tofu browned, mushroom cooked through before oyster soy starch sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e0782611b2bcba3decb0": {
+    "name": "西芹百合",
+    "original_sha256": "4663b68f4ab2fd0aececc6e60bb461b2549d06254ced303736dacbcf52e48312",
+    "staged_sha256": "80b271f2458b5109d4f70ccca9cd33d16fb6ce0ca3f18c81c9aad5289da7de84",
+    "basis": "separate and wash culinary lily scales, fry until fully tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，放菜籽油。",
+        "text_en": "Preheat a wok over medium-high heat, then add the rapeseed oil."
+      },
+      "1": {
+        "text_zh": "西芹去粗筋后斜切。只用食品级鲜百合，分瓣冲洗。",
+        "text_en": "Remove tough celery strings and cut diagonally. Use only culinary fresh lily bulbs. Separate the scales and rinse."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6fb1265cbcb62b94d9c0": {
+    "name": "荷塘小炒",
+    "original_sha256": "bc2bee5f85c05d02efe2c885a3cbc650eb35a6ac3d655c2c286108f660df975b",
+    "staged_sha256": "1a7fc13e7dcae7d88bd9dd096bc4332eb9c88d3791657e21b5a00ebf6b1d78c6",
+    "basis": "brief refrigerated soak and prompt boil for wood ear, separate vegetable boil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "藕去皮切薄片，荷兰豆去筋，胡萝卜切薄片；木耳冷藏泡软去蒂，煮熟。 泡木耳的水倒掉，泡发后尽快冲洗并煮熟。",
+        "text_en": "Peel and slice lotus root, trim snow peas, slice carrot; soak fungus refrigerated, trim and boil until cooked. Discard the wood ear soaking water. Rinse and cook the mushrooms promptly after soaking."
+      },
+      "2": {
+        "text_zh": "炒锅预热至中大火，放菜籽油。",
+        "text_en": "Preheat a wok over medium-high heat, then add the rapeseed oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a4bc1af4de2f9a0859a9": {
+    "name": "白菜炒木耳",
+    "original_sha256": "3a35a6ac2dd59fbde4906a48a7e87f0f43ddcc2c2a63b16b0057bff6b0c792b9",
+    "staged_sha256": "9dbe1209c3488737b65848f0a2bda2c990296d53f672d7573662213f1ed2a1aa",
+    "basis": "wood ear fully cooked and reheated with stems then leaves",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "白菜梗叶分切，木耳冷藏泡软后煮熟，蒜切末。 泡木耳的水倒掉，泡发后尽快冲洗并煮熟。",
+        "text_en": "Chop cabbage stems/leaves separately, soak fungus refrigerated and boil until cooked, mince garlic. Discard the wood ear soaking water. Rinse and cook the mushrooms promptly after soaking."
+      },
+      "2": {
+        "text_zh": "炒锅预热至中大火，放菜籽油。",
+        "text_en": "Preheat a wok over medium-high heat, then add the rapeseed oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-612e49165590fb94294e": {
+    "name": "木耳炒山药",
+    "original_sha256": "97bff2e48eae52f398517fa2e78cb744b015d469e417ad6faf904f5f2afd5da7",
+    "staged_sha256": "7865340a1baa789bbd722f4b2b92a49caef7da83c23169f7eb72d4fcd9aebe32",
+    "basis": "gloves for yam, parboil, wood ear cooked promptly after refrigerated soak",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "木耳冷藏冷水泡软后去蒂，立即煮熟；戴手套削山药切4毫米片，蒜切片。 泡木耳的水倒掉，泡发后尽快冲洗并煮熟。",
+        "text_en": "Rehydrate wood ear refrigerated, trim and boil promptly; peel yam with gloves, slice 4 mm; slice garlic. Discard the wood ear soaking water. Rinse and cook the mushrooms promptly after soaking."
+      },
+      "2": {
+        "text_zh": "炒锅预热至中大火，放菜籽油。",
+        "text_en": "Preheat a wok over medium-high heat, then add the rapeseed oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-878e80691a7b6c11aa82": {
+    "name": "莴笋炒木耳",
+    "original_sha256": "e572049c3a4826e921210cca668d6a7c191a42d4a346ee6d9019b8b75dddc19e",
+    "staged_sha256": "e7a1b7e1b498b098d886e26d23b784fd31a53026eb2d3f2b54a3ab765f200c4e",
+    "basis": "celtuce stems tender-crisp, fully cooked wood ear",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "莴笋削厚皮切3毫米片；木耳冷藏泡软去蒂煮熟，蒜切片。 泡木耳的水倒掉，泡发后尽快冲洗并煮熟。",
+        "text_en": "Peel lettuce stem and slice 3 mm; soak fungus refrigerated, trim and boil; slice garlic. Discard the wood ear soaking water. Rinse and cook the mushrooms promptly after soaking."
+      },
+      "2": {
+        "text_zh": "炒锅预热至中大火，放菜籽油。",
+        "text_en": "Preheat a wok over medium-high heat, then add the rapeseed oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-41dfadebe70d0f6bf0b7": {
+    "name": "酱烧茄子",
+    "original_sha256": "f9cd15368dd7f44b2d1a39e7360727336c1459f7b1b2b14a2c3591e75230c87c",
+    "staged_sha256": "c732ade6d299fbc87c9999d2f693c1e86000a8b1bc1fedce8ee3d5f8d9537c70",
+    "basis": "softened aubergine then garlic, bean paste and covered liquid braise",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用菜籽油炒软茄子，加入蒜末和黄豆酱炒香，再加水和生抽。盖锅焖煮。",
+        "text_en": "Fry the eggplant in rapeseed oil until softened. Add minced garlic and soybean paste and fry until fragrant, then add water and light soy sauce. Cover and simmer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

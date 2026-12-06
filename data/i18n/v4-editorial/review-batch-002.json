@@ -1,0 +1,2166 @@
+{
+  "v4a-106a114670137a5db689": {
+    "name": "丝瓜鸡蛋汤",
+    "original_sha256": "0aa6ea0878e83f38f73ad52a3a054ba97adef4338a8ea076fc02892c76ee65bf",
+    "staged_sha256": "4aea4464f8c2be02ab53f998cad1660c657af5e4e2431fa11c1510781031d446",
+    "basis": "丝瓜 and 鸡蛋: broth and vegetable sequence, ingredient-specific doneness in step 3 and final reboil checked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "丝瓜：去粗皮切2厘米块。鸡蛋打匀。姜切丝，葱切末。",
+        "text_en": "Prepare loofah gourd: peel and cut 2 cm chunks. Beat eggs. Julienne ginger and chop scallion."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ac73eec4872ac0f30b39": {
+    "name": "冬瓜虾皮汤",
+    "original_sha256": "a077b5c592d8c0fd08e718c1177bed82b326b45374b8b87dd1a038a2e1c37d06",
+    "staged_sha256": "1ef46aa5ceb981497980e530090018237ac2f315d6e0b59c18f577590319e1fd",
+    "basis": "冬瓜 and 虾皮: broth and vegetable sequence, ingredient-specific doneness in step 3 and final reboil checked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "冬瓜：去皮籽切约1厘米片。虾皮冲洗后沥水。姜切丝，葱切末。",
+        "text_en": "Prepare winter melon: peel, deseed and cut 1 cm slices. Rinse dried shrimp and drain. Julienne ginger and chop scallion."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7bb051598982ffea1a8e": {
+    "name": "冬瓜丸子汤",
+    "original_sha256": "99c404014624325c51e6b54272d97540d9a913c03c91265d958ffb6c3cf3337f",
+    "staged_sha256": "10b1908acaccae4ff8a142bb371be83c310f15d3a38f68e25293611957a93c00",
+    "basis": "冬瓜 and 猪肉末: broth and vegetable sequence, ingredient-specific doneness in step 3 and final reboil checked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "冬瓜：去皮籽切约1厘米片。肉末加少量配方中的盐和水拌至发黏，团成约2厘米丸子。姜切丝，葱切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare winter melon: peel, deseed and cut 1 cm slices. Mix pork with a little measured salt and water until sticky; form 2 cm balls. Julienne ginger and chop scallion. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "保持微沸，逐个下丸子煮7–10分钟至中心71°C。 用食品温度计测量最大的肉丸中心。",
+        "text_en": "Maintain a gentle boil, add balls one by one and cook 7–10 minutes until centers reach 71°C. Use a food thermometer to measure the center of the largest meatball."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-273d1fc1e519b75104c9": {
+    "name": "冬瓜蛤蜊汤",
+    "original_sha256": "281451c00c201c26c618415843c996e41d393aecb25bb303fad9deaa74fa0fc0",
+    "staged_sha256": "26f974ee0200af683f7a83a5857f44903ea72895543661526279b973bc309bc7",
+    "basis": "冬瓜 and 蛤蜊: broth and vegetable sequence, ingredient-specific doneness in step 3 and final reboil checked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "冬瓜：去皮籽切约1厘米片。使用来源可追溯的活蛤蜊，刷净，丢弃破壳及触碰后不闭壳的个体。姜切丝，葱切末。",
+        "text_en": "Prepare winter melon: peel, deseed and cut 1 cm slices. Use traceable live clams, scrub and discard cracked shells and any that do not close when tapped. Julienne ginger and chop scallion."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d84853a25a0a30c6c041": {
+    "name": "萝卜丸子汤",
+    "original_sha256": "0365d88ff5f18412fc8fd590a492d723c399c23d33cffa7afcf8c7937313efed",
+    "staged_sha256": "6b89e5bb0e2d6c15ff9329b7f22b10e23bbc1d1e2c5b6ccccb46eabac40eeb5b",
+    "basis": "白萝卜 and 猪肉末: broth and vegetable sequence, ingredient-specific doneness in step 3 and final reboil checked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "白萝卜：去皮切1厘米薄块。肉末加少量配方中的盐和水拌至发黏，团成约2厘米丸子。姜切丝，葱切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare daikon radish: peel and cut into 1 cm pieces. Mix pork with a little measured salt and water until sticky; form 2 cm balls. Julienne ginger and chop scallion. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "保持微沸，逐个下丸子煮7–10分钟至中心71°C。 用食品温度计测量最大的肉丸中心。",
+        "text_en": "Maintain a gentle boil, add balls one by one and cook 7–10 minutes until centers reach 71°C. Use a food thermometer to measure the center of the largest meatball."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-62891c85583e244e1fb3": {
+    "name": "平菇鸡蛋汤",
+    "original_sha256": "5e3ea6e74596a93c62f672285215762f3cd66e7cc3fff31020e1012eaf19366a",
+    "staged_sha256": "6a2305ae508e779ea7f8817568bfb872efbfdfe2799931ecd0bfc6a71265d4e7",
+    "basis": "平菇 and 鸡蛋: broth and vegetable sequence, ingredient-specific doneness in step 3 and final reboil checked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "平菇：撕2厘米宽条洗净。鸡蛋打匀。姜切丝，葱切末。",
+        "text_en": "Prepare oyster mushroom: tear into 2 cm strips and wash. Beat eggs. Julienne ginger and chop scallion."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-36611e154a20fb949ddb": {
+    "name": "豆腐鱼丸汤",
+    "original_sha256": "6ae6b190398fe8564155b92a60b362fdc37ab5e253c6cd4f2e7f3db29c2affb7",
+    "staged_sha256": "5d96f9e0698266a7c32184255f128877795adfc83d42493b5abaa9a9ace32a92",
+    "basis": "北豆腐 and 鱼丸: broth and vegetable sequence, ingredient-specific doneness in step 3 and final reboil checked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "packaged_label",
+      "soy"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "北豆腐：切2厘米方块。鱼丸按包装解冻，切大块或对半。姜切丝，葱切末。",
+        "text_en": "Prepare firm tofu: cut into 2 cm cubes. Thaw fish balls as directed and halve large ones. Julienne ginger and chop scallion."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-675ec99c32be6d1d70c1": {
+    "name": "蛤蜊豆腐汤",
+    "original_sha256": "000bad3407659187880c9c3b3ba005b21f314c5726d0b3626bddafed67796234",
+    "staged_sha256": "a61ad6041c9c74a7f75b2f575a10454704a1a699fc2ac292a9f1f32fa76a933a",
+    "basis": "北豆腐 and 蛤蜊: broth and vegetable sequence, ingredient-specific doneness in step 3 and final reboil checked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "mollusc",
+      "soy"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "北豆腐：切2厘米方块。使用来源可追溯的活蛤蜊，刷净，丢弃破壳及触碰后不闭壳的个体。姜切丝，葱切末。",
+        "text_en": "Prepare firm tofu: cut into 2 cm cubes. Use traceable live clams, scrub and discard cracked shells and any that do not close when tapped. Julienne ginger and chop scallion."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1af3bc10bd1e5f6dbacf": {
+    "name": "杏鲍菇炒肉片",
+    "original_sha256": "0b06ebe51dead9fbab2ad60b3df06d9487f8dfc6794c7d284b8f2543075b06a2",
+    "staged_sha256": "a4f7e518300a8c88ec0c00044d295837788f2f55f3b8cb304138fade4ce2b5a2",
+    "basis": "猪里脊 with 杏鲍菇: ingredient preparation, refrigerated marinade, 63°C endpoint, companion texture and final sauce reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层炒散。用食品温度计确认最厚处中心至少达到63°C，盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread pork tenderloin in a single layer and stir-fry. Check that the thickest piece reaches at least 63°C with a food thermometer. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-803441f6c4d98c84fbeb": {
+    "name": "香菇炒肉",
+    "original_sha256": "07cee3f1a9c0701633622a1a0fefb1444675dfcddc09809d613286cb6113ac9f",
+    "staged_sha256": "d5afc2f4fe798216f02db7088cf379daefeda973e7629b2ce897b772f6b0a78b",
+    "basis": "猪里脊 with 香菇: ingredient preparation, refrigerated marinade, 63°C endpoint, companion texture and final sauce reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层炒散。用食品温度计确认最厚处中心至少达到63°C，盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread pork tenderloin in a single layer and stir-fry. Check that the thickest piece reaches at least 63°C with a food thermometer. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-383e8506daaab2ad6ced": {
+    "name": "芥蓝炒牛肉",
+    "original_sha256": "5cc41837cd41e0c3d1ee31cf4462eabb6a023a8173c56a570b2e3debe59ff451",
+    "staged_sha256": "ea7925bbf9a8d62c3c0458c21493ce9deadf0a385417f72940f2b14d7599758e",
+    "basis": "牛里脊 with 芥蓝: ingredient preparation, refrigerated marinade, 63°C endpoint, companion texture and final sauce reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，牛里脊铺成单层炒散。用食品温度计确认最厚处中心至少达到63°C，盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread beef tenderloin in a single layer and stir-fry. Check that the thickest piece reaches at least 63°C with a food thermometer. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-dff5803367f622a0218a": {
+    "name": "杏鲍菇炒鸡丁",
+    "original_sha256": "5467191f8dc8ce3cac6f2bdfab5ec7ad3b171dd0c624fe0972186fbed14d77cd",
+    "staged_sha256": "9ccca3a46198112adbbb0e55d97b4c96bbb67d129ee0e09a64fd80dd40838ea3",
+    "basis": "鸡胸肉 with 杏鲍菇: ingredient preparation, refrigerated marinade, 74°C endpoint, companion texture and final sauce reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鸡胸肉铺成单层炒散，至中心达到74°C，盛入干净盘。 用食品温度计从侧面测最厚一块的中心。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread chicken breast in a single layer and stir-fry until reach 74°C. Transfer to a clean plate. Insert the food thermometer from the side into the center of the thickest piece."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c219f9a92d7713c6c328": {
+    "name": "口蘑炒肉",
+    "original_sha256": "859688a3a44bf91ad0dc5d2a8dda4946fa2984571ae5659f08a05c1511d6194d",
+    "staged_sha256": "4bcfa9f52bb4e187ac3167020d28047ff149a16247f02127600b12820b04378c",
+    "basis": "猪里脊 with 双孢蘑菇: ingredient preparation, refrigerated marinade, 63°C endpoint, companion texture and final sauce reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，猪里脊铺成单层炒散。用食品温度计确认最厚处中心至少达到63°C，盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread pork tenderloin in a single layer and stir-fry. Check that the thickest piece reaches at least 63°C with a food thermometer. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5f4776f0ccf1687f4518": {
+    "name": "双孢菇炒牛肉",
+    "original_sha256": "8b11836a926631e4d164449e3a8ce99a37113497e9b1457295a1b97af1adb0d8",
+    "staged_sha256": "0a3d47c5a00698f84a571cd0af82d98fc5cea42899eb6bf54db25c51cf029d4c",
+    "basis": "牛里脊 with 双孢蘑菇: ingredient preparation, refrigerated marinade, 63°C endpoint, companion texture and final sauce reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，牛里脊铺成单层炒散。用食品温度计确认最厚处中心至少达到63°C，盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread beef tenderloin in a single layer and stir-fry. Check that the thickest piece reaches at least 63°C with a food thermometer. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c1ff112e887d9a4c4fc3": {
+    "name": "黑椒牛肉粒",
+    "original_sha256": "a927a3fa4541a96695768034af28fe0010405bbb0f2ba7b4aaefa03006206e99",
+    "staged_sha256": "491c8e6a6c0d9a7c586641fe8f694b2454ea34428fdfc804686bdbf048f7e9dd",
+    "basis": "牛西冷 with 洋葱: ingredient preparation, refrigerated marinade, 63°C endpoint, companion texture and final sauce reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i9"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，牛西冷铺成单层炒散。用食品温度计确认最厚处中心至少达到63°C，盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread sirloin steak in a single layer and stir-fry. Check that the thickest piece reaches at least 63°C with a food thermometer. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-191234a5f75bc052cf3a": {
+    "name": "孜然羊肉",
+    "original_sha256": "bc45064b24ad11106d770093ae7f0d3ae7b2886d7c2a18d00b011a0d7eabd65c",
+    "staged_sha256": "f3abd480c2866c8065277a0ffad7788115481a9cb6d5fd2d79486d4547d9c59f",
+    "basis": "羊腿 with 洋葱: ingredient preparation, refrigerated marinade, 63°C endpoint, companion texture and final sauce reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i9"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，羊腿铺成单层炒散。用食品温度计确认最厚处中心至少达到63°C，盛入干净盘，静置至少3分钟。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread leg of lamb in a single layer and stir-fry. Check that the thickest piece reaches at least 63°C with a food thermometer. Transfer to a clean plate and rest for at least 3 minutes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6a86ccbce8a60c1472d7": {
+    "name": "孜然鸡心",
+    "original_sha256": "f215734922f46302ad001d9fe08cbe179931426529af86fb1d129c5db32149b1",
+    "staged_sha256": "16cb4c347ff479a662cafb2130a478d93c554d88476c7e03efec6f71d124adae",
+    "basis": "鸡心 with 洋葱: ingredient preparation, refrigerated marinade, 74°C endpoint, companion texture and final sauce reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i9"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鸡心铺成单层炒散，至中心达到74°C，盛入干净盘。 用食品温度计从侧面测最厚一块的中心。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread chicken heart in a single layer and stir-fry until reach 74°C. Transfer to a clean plate. Insert the food thermometer from the side into the center of the thickest piece."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-44c6cee576680f399672": {
+    "name": "孜然鱿鱼",
+    "original_sha256": "e5be50136118d3466f873bd23135836f12ff6e4b865709d05f3cc0ca86f140dc",
+    "staged_sha256": "f3a590d26f6d7b5ea1d6f7c390899d289f9a479c32c3f45b717bab182f447e07",
+    "basis": "鱿鱼 with 洋葱: ingredient preparation, refrigerated marinade, 63°C endpoint, companion texture and final sauce reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i9"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅中大火烧热，倒12毫升油，鱿鱼铺成单层炒散，至不透明且中心63°C，盛入干净盘。 用食品温度计从侧面测最厚一块的中心。",
+        "text_en": "Heat a wok over medium-high heat, add 12 mL oil, spread squid in a single layer and stir-fry until opaque and 63°C internally. Transfer to a clean plate. Insert the food thermometer from the side into the center of the thickest piece."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-874c52b3e086bf851d2b": {
+    "name": "鸡蛋羹虾仁",
+    "original_sha256": "48b085354b4854d5a3a3efd5396cfd8dd10da3632d9b48dbff10b50b5b538f4c",
+    "staged_sha256": "8ec3826b383bcba8c256d146cf60d6fe33d787c79c62d854ac08c20344dcd569",
+    "basis": "生虾仁: topping preparation and precooking where needed, 225 mL water for three eggs, covered steam and 71°C without liquid egg checked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_a16b26f2b0c6c7d6",
+      "tool_33b6347ca0cc147f",
+      "tool_72158a07af69eaa9",
+      "whisk",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "sesame",
+      "soy",
+      "wheat_possible",
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "蒸锅另加水烧沸，蛋碗盖耐热盘防滴水，中小火蒸12–18分钟至中心完全凝固且至少71°C，无流动蛋液。 用食品温度计测蛋羹中心。",
+        "text_en": "Bring additional steamer water to a boil. Cover bowl with a heatproof plate; steam over medium-low heat 12–18 minutes until fully set at least 71°C, with no liquid egg remaining. Measure the center of the custard with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7599f9e958b769c3c9dd": {
+    "name": "蛤蜊蒸蛋",
+    "original_sha256": "2bc290467661aa6eece961960fbdb98c4bdd4bdd038f7b5d84d569765c633b20",
+    "staged_sha256": "1802bab35c4cca46248a9e890060ea0dae9907e932807336ac145429c5c65837",
+    "basis": "蛤蜊: topping preparation and precooking where needed, 225 mL water for three eggs, covered steam and 71°C without liquid egg checked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_a16b26f2b0c6c7d6",
+      "tool_33b6347ca0cc147f",
+      "tool_72158a07af69eaa9",
+      "whisk",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "sesame",
+      "soy",
+      "wheat_possible",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "蒸锅另加水烧沸，蛋碗盖耐热盘防滴水，中小火蒸12–18分钟至中心完全凝固且至少71°C，无流动蛋液。 用食品温度计测蛋羹中心。",
+        "text_en": "Bring additional steamer water to a boil. Cover bowl with a heatproof plate; steam over medium-low heat 12–18 minutes until fully set at least 71°C, with no liquid egg remaining. Measure the center of the custard with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3301b0d332ef12195db7": {
+    "name": "豆腐蒸蛋",
+    "original_sha256": "683db5f1ac09c0a564343a51c78f81baa501ba5f747fa6c345b811cb8ea30325",
+    "staged_sha256": "6a5e4a29641105051cf4b71454cf0ce7b9ee151b702689ef39045a35c2aa0809",
+    "basis": "南豆腐: topping preparation and precooking where needed, 225 mL water for three eggs, covered steam and 71°C without liquid egg checked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_a16b26f2b0c6c7d6",
+      "tool_33b6347ca0cc147f",
+      "tool_72158a07af69eaa9",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "sesame",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "蒸锅另加水烧沸，蛋碗盖耐热盘防滴水，中小火蒸12–18分钟至中心完全凝固且至少71°C，无流动蛋液。 用食品温度计测蛋羹中心。",
+        "text_en": "Bring additional steamer water to a boil. Cover bowl with a heatproof plate; steam over medium-low heat 12–18 minutes until fully set at least 71°C, with no liquid egg remaining. Measure the center of the custard with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bf90160a4958d2dcadd4": {
+    "name": "秋葵蒸蛋",
+    "original_sha256": "b3654361f7db0fc6e49432a31eefd0c69b1be99d155c8325ee06faa907d0d06a",
+    "staged_sha256": "4761960c145ccd224fd02a5c5e620d844b5896d00f25c3cfa38ef900c3e33ed9",
+    "basis": "秋葵: topping preparation and precooking where needed, 225 mL water for three eggs, covered steam and 71°C without liquid egg checked.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_a16b26f2b0c6c7d6",
+      "tool_33b6347ca0cc147f",
+      "tool_72158a07af69eaa9",
+      "whisk",
+      "tool_297b602617bb66e7",
+      "saucepan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "sesame",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "蒸锅另加水烧沸，蛋碗盖耐热盘防滴水，中小火蒸12–18分钟至中心完全凝固且至少71°C，无流动蛋液。 用食品温度计测蛋羹中心。",
+        "text_en": "Bring additional steamer water to a boil. Cover bowl with a heatproof plate; steam over medium-low heat 12–18 minutes until fully set at least 71°C, with no liquid egg remaining. Measure the center of the custard with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d73488c1d192b90873df": {
+    "name": "土豆丝饼",
+    "original_sha256": "da4f75fe8bc00da15b107fb3dc9b521a5f3bfda3ab6247ef1c3242586740446b",
+    "staged_sha256": "ba2201b4675f28d174378df3f1826a897f4279ce60cffb381c3156e41ceb3cef",
+    "basis": "土豆: shredded to cook through, 100 g flour and 2 eggs bind vegetable; thin pancakes cooked on both sides and center checked for raw batter and temperature.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "确认饼心无湿面糊、蛋完全凝固，蔬菜熟软；若表面过早上色则调小火盖锅继续煎。 用食品温度计确认饼中心至少为71°C，断面无生面糊。",
+        "text_en": "Check that centers have no wet batter, eggs are set and vegetables tender. Lower heat and cover if exteriors brown too quickly. Check that the center reaches at least 71°C with a food thermometer and that a cut pancake shows no wet batter."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-685c028e86b5a9ed280f": {
+    "name": "西葫芦饼",
+    "original_sha256": "3def71812ef40899f48602e89f9749e502b611edb769f6abe47120cd2dcbbabc",
+    "staged_sha256": "2813e35159e05c32a58b04a2b335b098bedbe5d7c2320d85349201e47c393dad",
+    "basis": "西葫芦: shredded to cook through, 100 g flour and 2 eggs bind vegetable; thin pancakes cooked on both sides and center checked for raw batter and temperature.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "确认饼心无湿面糊、蛋完全凝固，蔬菜熟软；若表面过早上色则调小火盖锅继续煎。 用食品温度计确认饼中心至少为71°C，断面无生面糊。",
+        "text_en": "Check that centers have no wet batter, eggs are set and vegetables tender. Lower heat and cover if exteriors brown too quickly. Check that the center reaches at least 71°C with a food thermometer and that a cut pancake shows no wet batter."
+      },
+      "1": {
+        "text_zh": "西葫芦去皮或修整后擦2毫米丝，挤去部分水分。面粉和水先搅匀，打入蛋，放西葫芦，加盐搅成能用勺舀取的厚糊。 若西葫芦有异常苦味，整根弃去。",
+        "text_en": "Peel or trim zucchini, grate into 2 mm shreds and squeeze out some water. Whisk flour and water, add eggs and zucchini, add salt and stir to a thick spoonable batter. Discard the entire zucchini if it tastes unusually bitter."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b17a0dae1d1fd450986a": {
+    "name": "胡萝卜鸡蛋饼",
+    "original_sha256": "fba25f92934036a11b97725a8c1d9ceaec2e772eb416c8497e5975654a6e2595",
+    "staged_sha256": "99aded3e5b6af423777828b4a649c1bbb2ae26eb950427c816fb9cd5b37ea46f",
+    "basis": "胡萝卜: shredded to cook through, 100 g flour and 2 eggs bind vegetable; thin pancakes cooked on both sides and center checked for raw batter and temperature.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "确认饼心无湿面糊、蛋完全凝固，蔬菜熟软；若表面过早上色则调小火盖锅继续煎。 用食品温度计确认饼中心至少为71°C，断面无生面糊。",
+        "text_en": "Check that centers have no wet batter, eggs are set and vegetables tender. Lower heat and cover if exteriors brown too quickly. Check that the center reaches at least 71°C with a food thermometer and that a cut pancake shows no wet batter."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a7b4630249bd4197a57b": {
+    "name": "萝卜丝煎饼",
+    "original_sha256": "86d7369688664e23438c3061322d9f9b672676440765d69a9548eae43298b946",
+    "staged_sha256": "8d0c3f06299f5369deca9cc44c0d10341544502cb28826d62a8a7a95eca4dcf9",
+    "basis": "白萝卜: shredded to cook through, 100 g flour and 2 eggs bind vegetable; thin pancakes cooked on both sides and center checked for raw batter and temperature.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "确认饼心无湿面糊、蛋完全凝固，蔬菜熟软；若表面过早上色则调小火盖锅继续煎。 用食品温度计确认饼中心至少为71°C，断面无生面糊。",
+        "text_en": "Check that centers have no wet batter, eggs are set and vegetables tender. Lower heat and cover if exteriors brown too quickly. Check that the center reaches at least 71°C with a food thermometer and that a cut pancake shows no wet batter."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-be40151b5fe9913c5f21": {
+    "name": "鲜肉馄饨",
+    "original_sha256": "36474501c7914e98fe95a6b95bb1c7090b2ae4586f9d169c50d77ea40742ba7c",
+    "staged_sha256": "c015bf63c04bf20b2a7aa3a9359f2b7fbe4509aaa88ef14ef9bc2e071c93a549",
+    "basis": "猪肉末: reviewed filling weight, sealed wrappers, refrigerated handling, batch simmer with center-temperature check and serving immediately.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "sesame",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪肉末用筷子拨散。姜切末，肉类与蔬菜搅拌，生抽、芝麻油和盐，搅拌至馅能抱团，冷藏待包。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Loosen ground pork with chopsticks. Mince ginger. Mix filling with soy sauce, sesame oil and salt until cohesive; keep refrigerated until wrapping. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "用漏勺捞出，盛入碗中，舀入少量煮馄饨的热汤后立即食用。",
+        "text_en": "Lift out with a slotted spoon, put into bowls, ladle in a little hot cooking broth and serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c0d2fd5767bd2bfba9f1": {
+    "name": "虾仁馄饨",
+    "original_sha256": "8ad51f65d416a916591de543bc8488bed5692fa6e190c8380a90d025d3d480d1",
+    "staged_sha256": "d59d2d5702816f2c5a1296eafe9a51b037b98462572bb907fbf016456436c243",
+    "basis": "生虾仁: reviewed filling weight, sealed wrappers, refrigerated handling, batch simmer with center-temperature check and serving immediately.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "sesame",
+      "packaged_label",
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "虾去肠线吸干后剁粗泥。姜切末，肉类与蔬菜搅拌，生抽、芝麻油和盐，搅拌至馅能抱团，冷藏待包。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Devein shrimp, pat dry and chop coarsely. Mince ginger. Mix filling with soy sauce, sesame oil and salt until cohesive; keep refrigerated until wrapping. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "用漏勺捞出，盛入碗中，舀入少量煮馄饨的热汤后立即食用。",
+        "text_en": "Lift out with a slotted spoon, put into bowls, ladle in a little hot cooking broth and serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-eb75e935814e89712fc1": {
+    "name": "牛肉馄饨",
+    "original_sha256": "a6d9308be4dbbd93da39cba9a8ea5dbaecc47fdee4f956b58af2da637755faa4",
+    "staged_sha256": "d61105b492544be8ccb0fd711c63f8fbac4c27c0ed5071fe74b99fd9e0653f81",
+    "basis": "牛肉末: reviewed filling weight, sealed wrappers, refrigerated handling, batch simmer with center-temperature check and serving immediately.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "sesame",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛肉末用筷子拨散。姜切末，肉类与蔬菜搅拌，生抽、芝麻油和盐，搅拌至馅能抱团，冷藏待包。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Loosen ground beef with chopsticks. Mince ginger. Mix filling with soy sauce, sesame oil and salt until cohesive; keep refrigerated until wrapping. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "用漏勺捞出，盛入碗中，舀入少量煮馄饨的热汤后立即食用。",
+        "text_en": "Lift out with a slotted spoon, put into bowls, ladle in a little hot cooking broth and serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7be522127a7c068ebc1e": {
+    "name": "香菇猪肉饺子",
+    "original_sha256": "ff7ec46daed7936180f9213908ba6538c5e62409392b857c442a9b97f3f9bcc6",
+    "staged_sha256": "611bddc67cfecc9d18f36fd0017fcff9c99714152b22d70327d307fe9e097e85",
+    "basis": "猪肉末: reviewed filling weight, sealed wrappers, refrigerated handling, batch simmer with center-temperature check and serving immediately.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "sesame",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪肉末用筷子拨散。香菇：去硬蒂切细丁。姜切末，肉类与蔬菜搅拌，生抽、芝麻油和盐，搅拌至馅能抱团，冷藏待包。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Loosen ground pork with chopsticks. Prepare shiitake: remove tough stems and finely dice. Mince ginger. Mix filling with soy sauce, sesame oil and salt until cohesive; keep refrigerated until wrapping. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8bc4d037102db567d30f": {
+    "name": "鸡肉香菇饺子",
+    "original_sha256": "b9b90e1f2126b13ff4f5708fe3d5d57bf086f9054799f60b6d288b90110cedd1",
+    "staged_sha256": "cb883febf408afdac5638b89cbe4461ce1cd5ba405b90f836b61369546f6452c",
+    "basis": "鸡肉末: reviewed filling weight, sealed wrappers, refrigerated handling, batch simmer with center-temperature check and serving immediately.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "sesame",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡肉末用筷子拨散。香菇：去硬蒂切细丁。姜切末，肉类与蔬菜搅拌，生抽、芝麻油和盐，搅拌至馅能抱团，冷藏待包。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Loosen ground chicken with chopsticks. Prepare shiitake: remove tough stems and finely dice. Mince ginger. Mix filling with soy sauce, sesame oil and salt until cohesive; keep refrigerated until wrapping. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-46fb3fd348e30cb6e2cc": {
+    "name": "咖喱土豆牛肉",
+    "original_sha256": "a8e2024c7036723a277d3b9c079a6c1439fd28410e3a12c4800989e2091db2ab",
+    "staged_sha256": "4cccfb259e8929f47fc5137075e7d80448dfb69ab7c13e6f5ff3fb44769d897c",
+    "basis": "牛腩: brown in a single layer, then covered liquid braise through 74°C, companion vegetables softened and sauce reduced.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛腩：切3厘米块。姜切片葱切段。土豆：去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare beef brisket: cut into 3 cm chunks. Slice ginger and cut scallions. Prepare potato: peel and cut into 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "加水至基本没过肉，煮开后盖锅小火焖80–120分钟，至牛肉叉子易扎入，防干烧。 用食品温度计确认最厚块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Add water to nearly cover meat. Boil, cover and gently braise 80–120 minutes until beef fork-tender; prevent pot from drying out. Use a food thermometer to check the center of the thickest piece reaches at least 74°C, keeping clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-86cd479ed67824fe51b3": {
+    "name": "咖喱鸡块",
+    "original_sha256": "df7f3427266e52fb951cfe11790a429d9a890c0bd5a15170c591e8e2e6bf850b",
+    "staged_sha256": "728dddee947d144420afd4e4b8ca3ab891527bdaf4d4726875c92ebb38009014",
+    "basis": "鸡大腿肉: brown in a single layer, then covered liquid braise through 74°C, companion vegetables softened and sauce reduced.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡大腿肉：斩3–4厘米块，勿冲洗生禽。姜切片葱切段。土豆：去皮切3厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare chicken thigh: cut into 3–4 cm chunks; do not rinse raw poultry. Slice ginger and cut scallions. Prepare potato: peel and cut into 3 cm chunks. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-148c3f765ab9c4786ff5": {
+    "name": "酱油焖鸡腿",
+    "original_sha256": "28ae15f8b7cfd0303240d40ede2d024f7b00cdab7df4c5b33fa34a5077cc3cd5",
+    "staged_sha256": "994d41a6cc29d13fe27eec8523052ff5c7f4e84ee847218f31c6c0debc4a5af4",
+    "basis": "鸡腿排: brown in a single layer, then covered liquid braise through 74°C, companion vegetables softened and sauce reduced.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿排：剔去多余脂肪，勿冲洗生禽。姜切片葱切段。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare boneless chicken thigh fillet: trim excess fat; do not rinse raw poultry. Slice ginger and cut scallions. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8a691e9b01c6b701078d": {
+    "name": "酱猪蹄",
+    "original_sha256": "d73d748f1491d9141e038ccff7949dc007652023577c591b7baaf155502105d2",
+    "staged_sha256": "5b75cd0d96608a4eeae7556f919c45153fabb8e497d9fbc8b53565f3555011ce",
+    "basis": "猪蹄: brown in a single layer, then covered liquid braise through 74°C, companion vegetables softened and sauce reduced.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪蹄：请肉铺剁约5厘米块，检查残毛。姜切片葱切段。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Prepare pig trotters: have butcher cut into 5 cm pieces; check for bristles. Slice ginger and cut scallions. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "加水至基本没过肉，煮开后盖锅小火焖85–120分钟，至皮筋软糯，骨边肉熟透，防干烧。 用食品温度计确认最厚块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Add water to nearly cover meat. Boil, cover and gently braise 85–120 minutes until skin and tendons tender and meat fully cooked; prevent pot from drying out. Use a food thermometer to check the center of the thickest piece reaches at least 74°C, keeping clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c61f9d513f2dac1e375e": {
+    "name": "番茄煎蛋",
+    "original_sha256": "b7bfda931e37da00cb43cb602274675868250f934cd7695683a197037dcb6879",
+    "staged_sha256": "735c08621cf8a97f250faa3ab5e98f07ef31814f2d71beeea60a7688f11d44f5",
+    "basis": "番茄: measured oil explicit before egg, cooked fully set at 71°C.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用菜籽油炒番茄，至汁液收浓。将番茄铺匀，倒入蛋液。",
+        "text_en": "Fry the tomatoes in the rapeseed oil until the juices reduce. Spread the tomatoes evenly and pour in the beaten eggs."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-94b49f5af513121fe043": {
+    "name": "葱花炒蛋",
+    "original_sha256": "dac21d3d0474283b4e3e71ddfee7301474e4450f19bb7a1501cbc23135c5fb98",
+    "staged_sha256": "f7bf721a907b8cb81eb2ac6ade30c396a5f24410a03480d5045b3f01c49eefd8",
+    "basis": "鸡蛋: measured oil explicit before egg, cooked fully set at 71°C.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "中火热油倒蛋液，底部凝固后用锅铲推成块。 倒蛋液前，先在锅中加热配方中的菜籽油。",
+        "text_en": "Heat oil over medium, add egg, push into curds as base sets. Heat the measured rapeseed oil in the pan before adding the egg mixture."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7e4cadea7c0149fad1a6": {
+    "name": "红烧豆腐",
+    "original_sha256": "13460e0f5e0e91bbe89aaf32ae9c8cc757e121db5a6934664c4d1ab29478ddff",
+    "staged_sha256": "a8df82e37b5304c8acccf5714f2e7a8732068b8f37279eea12918b19daeb4371",
+    "basis": "红烧豆腐: prep made explicit; oil is heated before cooking, listed seasonings retained; checked thorough cooking of the principal ingredients and sauce reduction.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "北豆腐切2厘米方块，吸干表面水分，蒜切末。",
+        "text_en": "Cut the firm tofu into 2 cm cubes and pat dry. Mince the garlic.",
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "2": {
+        "text_zh": "宽底锅中火加热菜籽油。",
+        "text_en": "Heat the rapeseed oil in a wide pan over medium heat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6a211bbd05abf8f86575": {
+    "name": "番茄烧豆腐",
+    "original_sha256": "630e432b4fd6088c55988dd224da2755e5e8d9dec286af7b804b49e7ea214948",
+    "staged_sha256": "cda1e291102dbef0c2faf3c0f6a70f87e8d57440899d2b977a29960ad5292ecd",
+    "basis": "番茄烧豆腐: prep made explicit; oil is heated before cooking, listed seasonings retained; checked thorough cooking of the principal ingredients and sauce reduction.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "北豆腐切2厘米方块，番茄切碎，蒜切末。",
+        "text_en": "Cut the firm tofu into 2 cm cubes. Chop the tomatoes and mince the garlic.",
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      },
+      "2": {
+        "text_zh": "宽底锅中火加热菜籽油。",
+        "text_en": "Heat the rapeseed oil in a wide pan over medium heat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-16d4a31571d30065726a": {
+    "name": "红烧腐竹",
+    "original_sha256": "4ffff41fb358f1746e3c90fdf17050a07937952203bd97795969e867a6024d77",
+    "staged_sha256": "e5b2938755317b4eedcb4969e2b1071cd5b26cd4c57fbd3c5be36071a1b1f1de",
+    "basis": "红烧腐竹: prep made explicit; oil is heated before cooking, listed seasonings retained; checked thorough cooking of the principal ingredients and sauce reduction.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "腐竹用冷水冷藏泡发至无硬芯，沥水切段。香菇去硬蒂切片。",
+        "text_en": "Soak the bean curd sticks in cold water in the refrigerator until no hard center remains. Drain and cut into lengths. Remove tough shiitake stems and slice the caps.",
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "text_zh": "宽底锅中火加热菜籽油。",
+        "text_en": "Heat the rapeseed oil in a wide pan over medium heat."
+      },
+      "3": {
+        "text_zh": "油炒香菇片，放腐竹和酱油糖水煨至腐竹全熟、酱浓。",
+        "text_en": "Fry sliced shiitake, simmer bean curd sticks with light and dark soy sauces, sugar and water until tender and sauce thick."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c10b6efc277de538f2ae": {
+    "name": "红烧土豆",
+    "original_sha256": "e4393ab3fb759ae5e3c103c8c4b02768d02b7b212e55762d583ed857fc5e50fb",
+    "staged_sha256": "ef81b5480e43a3f9e25a1df34a8b8e139a3f1059199da0f47c558d4dd3e789c1",
+    "basis": "红烧土豆: prep made explicit; oil is heated before cooking, listed seasonings retained; checked thorough cooking of the principal ingredients and sauce reduction.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "弃去发绿或大量发芽的土豆。其余土豆去皮切2厘米块，蒜切末。",
+        "text_en": "Discard green or heavily sprouted potatoes. Peel and cut the remaining potatoes into 2 cm cubes. Mince the garlic.",
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "2": {
+        "text_zh": "宽底锅中火加热菜籽油。",
+        "text_en": "Heat the rapeseed oil in a wide pan over medium heat."
+      },
+      "3": {
+        "text_zh": "油炒土豆和蒜，酱油糖水下锅盖煮至叉能穿透，再开盖收汁。",
+        "text_en": "Fry potatoes and garlic, cover with light and dark soy sauces, sugar and water until fork-tender, uncover to reduce."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-510805bc43e6d10733e3": {
+    "name": "酱烧白萝卜",
+    "original_sha256": "e9d743e06fc19acb36b8ec2965c712741c1160a3cf51fe728f44d2232522b2dc",
+    "staged_sha256": "e90d7a60ebec5a14b6b8c2aecb9e9229065bb71d62577ca34c24775697cb46b6",
+    "basis": "酱烧白萝卜: prep made explicit; oil is heated before cooking, listed seasonings retained; checked thorough cooking of the principal ingredients and sauce reduction.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "白萝卜去皮切2厘米块。",
+        "text_en": "Peel the daikon and cut it into 2 cm cubes.",
+        "added_refs": []
+      },
+      "2": {
+        "text_zh": "宽底锅中火加热菜籽油。",
+        "text_en": "Heat the rapeseed oil in a wide pan over medium heat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7eb4e5a471a394927c8c": {
+    "name": "红烧芋头",
+    "original_sha256": "ea99bcbaff9ed5c33a9ca7277a35df3c5710b46a787e06166cef5e9c8020c08d",
+    "staged_sha256": "feda60e2a4bdec18e87ec574878cb769eca46f2b9c1453048a5f57dea193803f",
+    "basis": "红烧芋头: prep made explicit; oil is heated before cooking, listed seasonings retained; checked thorough cooking of the principal ingredients and sauce reduction.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "戴手套给芋头去皮，切3厘米块。",
+        "text_en": "Wear gloves to peel the taro and cut it into 3 cm chunks.",
+        "added_refs": []
+      },
+      "2": {
+        "text_zh": "宽底锅中火加热菜籽油。",
+        "text_en": "Heat the rapeseed oil in a wide pan over medium heat."
+      },
+      "3": {
+        "text_zh": "油煎芋头边缘微黄，加酱油糖水盖煮至内部完全粉软，不得生食，再收汁。",
+        "text_en": "Brown taro edges in oil, simmer covered with light and dark soy sauces, sugar and water until thoroughly tender inside; never eat raw; reduce sauce."
+      },
+      "4": {
+        "text_zh": "确认芋头中心完全软熟、没有生硬处，再盛出。",
+        "text_en": "Serve once the taro is fully tender through the center, with no firm raw core."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0fed499cb5b5526cc4fa": {
+    "name": "茄子烧土豆",
+    "original_sha256": "fd4fe7fdca1b4cb2fb388361935712fc3a196d7dc1b838309607835f0eb96e3c",
+    "staged_sha256": "01eb833a4ff9f97034f9d612ace89e238901034d5b23269afc11b2f3fd97fa6b",
+    "basis": "茄子烧土豆: prep made explicit; oil is heated before cooking, listed seasonings retained; checked thorough cooking of the principal ingredients and sauce reduction.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "茄子切2厘米块，蒜切末。弃去发绿或大量发芽的土豆，其余去皮切块。",
+        "text_en": "Cut the eggplant into 2 cm cubes and mince the garlic. Discard green or heavily sprouted potatoes, then peel and dice the rest.",
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      },
+      "2": {
+        "text_zh": "宽底锅中火加热菜籽油。",
+        "text_en": "Heat the rapeseed oil in a wide pan over medium heat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b54b61038e3d0c5fc8c0": {
+    "name": "西红柿烧茄子",
+    "original_sha256": "205821102a4c5dbb9a8364e31d079584907a4ed373e7c12b782de1d9a8ba1225",
+    "staged_sha256": "64b8eb5ada8f44284d55f54cf6430b7a3bbd344b3a909ffb0e24e89f4d9f2541",
+    "basis": "西红柿烧茄子: prep made explicit; oil is heated before cooking, listed seasonings retained; checked thorough cooking of the principal ingredients and sauce reduction.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "茄子切粗条，番茄切碎，蒜切末。",
+        "text_en": "Cut the eggplant into thick batons. Chop the tomatoes and mince the garlic.",
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      },
+      "2": {
+        "text_zh": "宽底锅中火加热菜籽油。",
+        "text_en": "Heat the rapeseed oil in a wide pan over medium heat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4fcbe35a279eb3d9f0ec": {
+    "name": "豆瓣烧茄子",
+    "original_sha256": "293b4b27926eb47a9573c11ec10aac3cabcaefecc6836e7ad89496131f77b79c",
+    "staged_sha256": "210070f483fc9b4d1aa290a6ea73e864f48240b4aeab86b2f76075e8b0f05edb",
+    "basis": "豆瓣烧茄子: prep made explicit; oil is heated before cooking, listed seasonings retained; checked thorough cooking of the principal ingredients and sauce reduction.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "茄子切粗条，蒜姜切末。",
+        "text_en": "Cut the eggplant into thick batons and mince the garlic and ginger.",
+        "added_refs": [
+          "i4",
+          "i5"
+        ]
+      },
+      "2": {
+        "text_zh": "宽底锅中火加热菜籽油。",
+        "text_en": "Heat the rapeseed oil in a wide pan over medium heat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3598c4b06b92322d820c": {
+    "name": "意式柠檬意面",
+    "original_sha256": "f8edeecf920af7449450841ccaefe29fe8ed793c1ae2cfbc5a83532b76e6fc60",
+    "staged_sha256": "f4ea57e1c6cb1590caac1ca951e7383a6d814366117c8594ee835b7aa48a55e0",
+    "basis": "意式柠檬意面: reviewed measured pasta water, package doneness, separate sauce and off-heat mixing; pot and pan both used.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f3320974bafa51fade46": {
+    "name": "意式南瓜意面",
+    "original_sha256": "e01e7d07341c4f5e9e969e3c1404cb1001ed5947e03565be8d999233413ca9bb",
+    "staged_sha256": "f73d634eb98756982536a2cd593b4d7221c822ae56a6bc00ff9079154f520dc1",
+    "basis": "意式南瓜意面: reviewed measured pasta water, package doneness, separate sauce and off-heat mixing; pot and pan both used.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "南瓜去皮籽切1.5厘米丁，洋葱切末，鼠尾草切碎。 擦碎帕尔马干酪备用。",
+        "text_en": "Peel and seed squash, dice 1.5 cm, mince onion and chop sage. Grate the Parmesan and set it aside."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6d8d83d9bbcb32ea62a7": {
+    "name": "意式芦笋意面",
+    "original_sha256": "6a8e17cd8ec33534de63ebd809175697e4470ba01e8248ba706a1a6764390168",
+    "staged_sha256": "1e8ca69f99adb421284f69eb5ee412e2d85a79d450b6e24fa74369520d80e826",
+    "basis": "意式芦笋意面: reviewed measured pasta water, package doneness, separate sauce and off-heat mixing; pot and pan both used.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c1e45b1ea43e09c81a7e": {
+    "name": "意式朝鲜蓟意面",
+    "original_sha256": "0c8cc016511558a7d971e5c684fe64d29a9483fdc477d6b3289d3b6b294091a2",
+    "staged_sha256": "027bfe21e19dd57dc0d1393ac5efe8b2140f77945d4371ee10fd8100545b8805",
+    "basis": "意式朝鲜蓟意面: reviewed measured pasta water, package doneness, separate sauce and off-heat mixing; pot and pan both used.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-fb1c8abc3a508c4cbe9d": {
+    "name": "皮埃蒙特黄油细面",
+    "original_sha256": "4aa929f4912dcf793556d7305657a1e5396e7c0cedeabb31b78fe27b33e7f365",
+    "staged_sha256": "5696175d0a5119458cf666d8ac69d7e11ff24ce81f594e9c5b76a3284310a7fa",
+    "basis": "皮埃蒙特黄油细面: reviewed measured pasta water, package doneness, separate sauce and off-heat mixing; pot and pan both used.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-399c5c2c0db72a2eb0af": {
+    "name": "法式奶油豌豆",
+    "original_sha256": "6d7be5b46d59d81551bfb51f22c622c5bbdff6f7d4bf6c26fd5aa35b743da6d3",
+    "staged_sha256": "3c3fb1bb441ba8f686d4c4040336eeff7f7813bf02a63582c35451fc097d9564",
+    "basis": "Diced onion softens in butter before peas simmer to tenderness in cream.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "豌豆冲洗挑净，洋葱切丁。",
+        "text_en": "Rinse and pick over the peas. Dice the onion.",
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "text_zh": "小锅内用中小火融化黄油。",
+        "text_en": "Melt the butter in a saucepan over medium-low heat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bfde0ebfb46cc096d667": {
+    "name": "意式蒜香西兰花",
+    "original_sha256": "1020dd742de994e3151b8d6e947f298d1610a3b1b8b0ccd3c238575bbb327583",
+    "staged_sha256": "4b0a4965f04f209b73ae14b3c6fb33b666a46fd1970de03781cd6517ed3b6aa7",
+    "basis": "Florets and stem cooked tender then dressed with sautéed garlic and chili.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "西兰花洗净切小朵，梗去皮切片，蒜切薄片。",
+        "text_en": "Wash and cut the broccoli into small florets. Peel and slice the stems. Thinly slice the garlic.",
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "text_zh": "煮锅烧一锅水。",
+        "text_en": "Bring a pot of water to a boil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-7479d6de5a4cb1281799": {
+    "name": "蒜蓉粉丝蒸娃娃菜",
+    "original_sha256": "d7d5d546f795a3e65cba325c45c809fd30720f3e6a945c1c0ee54921c73c930c",
+    "staged_sha256": "6ad32b50b96673022fe4868f33226a7f381a0ab2929a31f46f79c1288ee4435f",
+    "basis": "Hydrate noodles first, check cabbage stem and noodle center, measured oil used in two stages.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan",
+      "tool_33b6347ca0cc147f"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0048f585a74261b4cbce": {
+    "name": "擂茄子",
+    "original_sha256": "f45658ce4515f345850d2ee0efa68f29973b142e7d3e5fe02fb84ff512a75027",
+    "staged_sha256": "ae5f900455644bf5e24b9a9fbd09901caaaa4b72b1708e43d23014f96edc01ba",
+    "basis": "Eggplants steamed fully soft, pepper blistered and aromatics fried before pounding.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan",
+      "mortar"
+    ],
+    "cuisine": "chinese_hunan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f9bc69a689290eca3eef": {
+    "name": "丹麦焦糖土豆",
+    "original_sha256": "fe839d9f6fc640727727213827912929f7c0950e0b6cd66a17be350674614a57",
+    "staged_sha256": "42ad2f2fae5247d84e22875c4a3c69e45af7e2d14c571c56125c375d7fe70100",
+    "basis": "Cook potatoes through, dry before adding to pale caramel. Off-heat butter addition and hot sugar precautions.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "回小火加土豆轻翻至均匀裹焦糖并热透，不让糖烧黑。 用长柄锅铲翻动，避免热焦糖飞溅；稍放凉再吃。",
+        "text_en": "Return to low heat, turn potatoes gently until coated and hot; do not burn caramel. Turn with a long-handled spatula to avoid hot caramel splashes and let cool slightly before serving."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-738e663f7eb46ceba18a": {
+    "name": "山西醋烧豆腐",
+    "original_sha256": "8627c93000351f833e5ba3c336525bfce144e9f2d53d293b97e66429cd06cc3c",
+    "staged_sha256": "412ba7ea0290c0b322ca6a38959ba3ed656122cc4feb40393dc028b9ecc462b2",
+    "basis": "Tofu browned and simmered until hot in measured vinegar-soy sauce, with scallion whites and greens used at separate stages.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-31d87bbbe2ec92493b61": {
+    "name": "意式托斯卡纳鱼汤",
+    "original_sha256": "0ddee5c003d420a4c64d320f315097f812329a72ce1d6e504bc28f3cf10f2c07",
+    "staged_sha256": "0293b336d988fb3554b53a696a1f29813baeb2640a42aec6334e3ca34863da6e",
+    "basis": "Whole shell-on mussel ID; retain live and traceable purchase requirement. Verify shell opening, cooked opaque shrimp, fish at 63°C and discard unopened mussels.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "mollusc",
+      "crustacean",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "下鱼块与青口贝，盖煮至开壳，最后加虾至虾鱼均达63°C且肉不透明，弃未开壳贝。 确保贻贝开壳后肉完全熟透、整体滚热；用食品温度计测鱼最厚处。",
+        "text_en": "Add fish and mussels, cover until shells open; add shrimp last, cook fish and shrimp to 63°C and opaque, discard unopened mussels. Make sure the mussel flesh is thoroughly cooked and piping hot after the shells open. Check the thickest fish portion with a food thermometer."
+      }
+    },
+    "notes": [
+      "带壳青口贝必须选可追溯的鲜活产品。",
+      "Buy traceable live mussels in the shell."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "mapping": {
+      "i3": "whole_mussels"
+    }
+  },
+  "v4c-e4b899fc7dc38e6f5e86": {
+    "name": "意式焗贻贝",
+    "original_sha256": "07b58ea9e17662945253ca4b5614970dee4e5961f22c788dc238ef60028922e1",
+    "staged_sha256": "3e81fc05efd01c09a83f46746b8fb2bebad347cd340e08e7a42a71c5a3f37424",
+    "basis": "Whole shell-on mussel ID; buy live. Discard damaged and unopened shells, bake the meat-bearing halves until hot and topping gold.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "oven",
+      "baking_sheet",
+      "mixing_bowl"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "mollusc",
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "将面包糠混合物铺在贝肉上。烤箱预热至220°C，烤至表面金黄且贝肉完全熟透、滚热。",
+        "text_en": "Top the mussel meat with the breadcrumb mixture. Preheat the oven to 220°C and bake until golden and the mussels are thoroughly cooked and piping hot."
+      }
+    },
+    "notes": [
+      "选购可追溯的鲜活带壳青口贝。",
+      "Buy traceable live mussels in the shell."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "mapping": {
+      "i1": "whole_mussels"
+    }
+  },
+  "v4d-5cc6236b847a5cd76d5f": {
+    "name": "俄罗斯酸黄瓜汤",
+    "original_sha256": "2bb25658afde4632e28aab57c07d8b7500d68e42cb8cd853ffb2789782e4302d",
+    "staged_sha256": "0bc1fe4cd6a17106c7829295ccbd153aa8eb7ccee72c865b6b7c6ea8e48d311e",
+    "basis": "俄罗斯酸黄瓜汤: reviewed packaged dill-flavored cucumber form and used existing cucumber-pickle parent with explicit flavor requirement. Beef, barley and potato fully cooked before acidic addition.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "barley",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入土豆、酸黄瓜、莳萝，先放土豆至软再加酸黄瓜和莳萝，必要时延长；牛肉叉软、大麦熟透。 用食品温度计确认最大牛肉块中心达到至少74°C。",
+        "text_en": "Add Potatoes, Dill pickles, Dill. Cook potatoes until tender before adding pickles and dill, extending if needed; beef fork-tender and barley cooked through. Check the largest beef piece reaches at least 74°C in the center with a food thermometer."
+      }
+    },
+    "notes": [
+      "请选用莳萝风味腌黄瓜。",
+      "Choose dill-flavored pickled cucumbers."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "mapping": {
+      "i8": "pickled_cucumber"
+    }
+  },
+  "v4d-79c7325b583ea58b8216": {
+    "name": "德式香肠沙拉",
+    "original_sha256": "b32326dc97ee69baf239f6e39a2295ec27fcd38b6fdab10a447bdc3114a7154c",
+    "staged_sha256": "bd78dc1429f4af49a4575e5b010aa42d32ee61863328c00fc4b04d37c3e5c587",
+    "basis": "德式香肠沙拉: reviewed packaged dill-flavored cucumber form and used existing cucumber-pickle parent with explicit flavor requirement. Cooked/ready-to-eat components only and prompt chilled holding.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "mustard",
+      "packaged_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "所有主料拌汁，冷藏10–15分钟入味，撒葱，冷食。 拌好后立即冷藏，食用时再取出。",
+        "text_en": "Toss with dressing, refrigerate 10–15 minutes, garnish with scallion and serve chilled. Refrigerate promptly after mixing and keep chilled until serving."
+      }
+    },
+    "notes": [
+      "请选用莳萝风味腌黄瓜。",
+      "Choose dill-flavored pickled cucumbers."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "mapping": {
+      "i2": "pickled_cucumber"
+    }
+  },
+  "v4d-aa98730cec4e8f0cd903": {
+    "name": "德式蛋黄酱土豆沙拉",
+    "original_sha256": "ae8e480dd0ac9b3dddadfdd54c771112ed68a04d54aa2758b2c570aaa7077a95",
+    "staged_sha256": "94e632fada7e38666d342085cab7a911055c0d4263eb37ee54b141a1096b0674",
+    "basis": "德式蛋黄酱土豆沙拉: reviewed packaged dill-flavored cucumber form and used existing cucumber-pickle parent with explicit flavor requirement. Cooked/ready-to-eat components only and prompt chilled holding.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "egg",
+      "mustard",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "土豆与酸黄瓜洋葱拌汁，撒葱并冷藏至食用。 拌好后立即冷藏，食用时再取出。",
+        "text_en": "Toss potatoes with pickles, onion and dressing, garnish with scallion and refrigerate until serving. Refrigerate promptly after mixing and keep chilled until serving."
+      }
+    },
+    "notes": [
+      "请选用莳萝风味腌黄瓜。",
+      "Choose dill-flavored pickled cucumbers."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "mapping": {
+      "i2": "pickled_cucumber"
+    }
+  },
+  "v4d-d73055ef4ebcd264f13e": {
+    "name": "俄罗斯土豆甜菜沙拉",
+    "original_sha256": "791d8989576d05d27d920daa4a056bee6b6ed8e374a07bbc4bea1391f328fc11",
+    "staged_sha256": "e17891ec707f9ac1974d5bd2a427d229e76c677e00f1ed45b60862953adf48f4",
+    "basis": "俄罗斯土豆甜菜沙拉: reviewed packaged dill-flavored cucumber form and used existing cucumber-pickle parent with explicit flavor requirement. Cooked/ready-to-eat components only and prompt chilled holding.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "用一部分调味汁先拌甜菜，加入土豆、胡萝卜、酸黄瓜、洋葱及熟豌豆和余下调味汁。拌好后立即冷藏，食用时再取出。",
+        "text_en": "Toss the beets with some of the dressing first. Add the potatoes, carrots, pickles, onion, cooked peas and remaining dressing. Refrigerate promptly and keep chilled until serving."
+      }
+    },
+    "notes": [
+      "请选用莳萝风味腌黄瓜。",
+      "Choose dill-flavored pickled cucumbers."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "mapping": {
+      "i4": "pickled_cucumber"
+    }
+  },
+  "v4d-45d0e8a5a53c14e90fa0": {
+    "name": "俄罗斯蛋黄酱土豆沙拉",
+    "original_sha256": "7871cdec91bed3a99bdffc0a3924f2c312cbcc979594e9826c509d83d18984fb",
+    "staged_sha256": "f47be37fd8ee91a54c8d5c80a2845c98c755bfb920bbb58070f6a852c43a768f",
+    "basis": "俄罗斯蛋黄酱土豆沙拉: reviewed packaged dill-flavored cucumber form and used existing cucumber-pickle parent with explicit flavor requirement. Cooked/ready-to-eat components only and prompt chilled holding.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator",
+      "pot"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "所有用料拌蛋黄酱，撒莳萝冷藏。 拌好后立即冷藏，食用时再取出。",
+        "text_en": "Combine all with mayonnaise, garnish with dill and refrigerate. Refrigerate promptly after mixing and keep chilled until serving."
+      }
+    },
+    "notes": [
+      "请选用莳萝风味腌黄瓜。",
+      "Choose dill-flavored pickled cucumbers."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "mapping": {
+      "i5": "pickled_cucumber"
+    }
+  }
+}

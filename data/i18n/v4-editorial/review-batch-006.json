@@ -1,0 +1,850 @@
+{
+  "v4a-1848c94bca155ecddffd": {
+    "name": "白米粥",
+    "original_sha256": "d7d94bcf46081f54a40ec78cf43f126f83a538c01f76d18dd1cbb5214e250004",
+    "staged_sha256": "0c0953165046f8c31f706d4ef4b75c7adaf1dbb42df24d55318c3f620e9f78d1",
+    "basis": "Reviewed water ratio, rice texture and storage; same basic dish as baseline and variation in water controlled by reduction.",
+    "equipment": [
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": 200,
+    "hold": null,
+    "identity": "Legacy rice congee #200 is the same unseasoned white rice and water simmered to soft grains."
+  },
+  "v4a-6fdcc32218eba8ddc23e": {
+    "name": "鸡蛋炒饭",
+    "original_sha256": "a09f1d63793f6f28556642e8b9212df7cb1cd1a72e181f7817bde025b557d8c6",
+    "staged_sha256": "ad853ad25ee4d650b32b4fc5e552216fc7db28307df51be91e64ad35f96640d5",
+    "basis": "Cold rice storage and 74°C reheating, fully set egg, sauces and measured split oil reviewed.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放入熟米饭和炒蛋，用中大火加生抽和盐翻炒。用食品温度计确认米饭达到至少74°C且整体热透，撒上留出的葱花，立即食用。",
+        "text_en": "Add the cooked rice and scrambled eggs. Toss over medium-high heat with soy sauce and salt. Check with a food thermometer that the rice reaches at least 74°C and is hot throughout. Scatter the reserved scallions and serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Baseline egg fried rice dish. Retain the same-day refrigerated cooked rice and explicit temperature procedure as a documented variant.",
+    "existing_dish": "egg_fried_rice"
+  },
+  "v4a-3979098919ddee9df706": {
+    "name": "法式白豆汤",
+    "original_sha256": "dfcf47b3ec5abfb1d512fcb441f442b891aebcd364a7ec2dc5835703146f6d1e",
+    "staged_sha256": "232aa6738cdfbe7f8ce1412c2920af35e9a23ced81106df5b28e584ddf31f2a2",
+    "basis": "cooked white beans in butter with leek, carrot, thyme and vegetable stock",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Compared title and composition. Distinct by main ingredient and flavor profile: cooked white beans in butter with leek, carrot, thyme and vegetable stock.",
+    "titles": [
+      "法式白豆汤",
+      "French white bean soup with leek and thyme"
+    ]
+  },
+  "v4a-e62b76f99bf57860a9cd": {
+    "name": "意式白豆汤",
+    "original_sha256": "f66bc64074694d5aaaa87c5571f7debd189543f50edb3d6231cc381907307c18",
+    "staged_sha256": "b184b1dff82913b8ee6a3824daa4d67d5b0f1400cd6b5f5c332b8353a27f1696",
+    "basis": "canned white beans with olive oil, celery and rosemary, different vegetable base",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "celery",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Compared title and composition. Distinct by main ingredient and flavor profile: canned white beans with olive oil, celery and rosemary, different vegetable base.",
+    "titles": [
+      "意式白豆汤",
+      "Italian white bean soup with rosemary"
+    ]
+  },
+  "v4b-a1692abf5ed34fa988a0": {
+    "name": "德式奶油韭葱",
+    "original_sha256": "9bf13b83b91adaaddf04f64fb4091636d0bf0d7f61ff9772dc1eab475d2dbfdd",
+    "staged_sha256": "d4ed5980e9f0ad4351602ee8e583167b7736d8ab57a355b5e0adc4f69409b770",
+    "basis": "specific leek side rather than a soup or pasta; tender covered, finished with cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Compared title and composition. Distinct by main ingredient and flavor profile: specific leek side rather than a soup or pasta; tender covered, finished with cream.",
+    "titles": [
+      "德式奶油韭葱",
+      "German creamed leeks"
+    ]
+  },
+  "v4a-62cc5d860218e533cb17": {
+    "name": "法式煎蛋卷",
+    "original_sha256": "7638cc692e5f8d5944ad05733ba04708b8be943b6e3ccfdd3a47e2388c99448d",
+    "staged_sha256": "8a1857e756da1f10d463c5b84528125a8154396095274d8e0cc2f5612df289c3",
+    "basis": "Verified pan order and full set at 71°C, no unlisted filling.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "平底锅中小火融化配方中的黄油，倒入蛋液。用铲子轻推至底部定型，将蛋饼对折，盖锅煎至中心凝固。",
+        "text_en": "Melt the measured butter in a frying pan over medium-low heat. Add the eggs and gently push with a spatula until the base sets. Fold, cover and cook until the center sets."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Compare folded butter omelettes and flat Italian frittate. Base record for this preparation.",
+    "titles": [
+      "法式煎蛋卷",
+      "French chive omelette"
+    ]
+  },
+  "v4a-4408a0b8ab8863b0bda6": {
+    "name": "法式香草煎蛋卷",
+    "original_sha256": "566969411e332a6b8aa92df4aea94c9ae814cfcf7f809b7b45eda407cf76ca15",
+    "staged_sha256": "6d9b4af816081bb181d323e697efc66dae591b7d37e470f8cc3ff9ce9a13f29d",
+    "basis": "Verified pan order and full set at 71°C, no unlisted filling.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Compare folded butter omelettes and flat Italian frittate. Additional aromatics or dairy-free formulation justify an alternative under the same dish.",
+    "titles": [
+      "法式香草煎蛋卷",
+      "French omelette with parsley, chives and tarragon"
+    ],
+    "existing_dish": "dish-a8c58aef614349dd"
+  },
+  "v4a-48eb407d3270c25dd3ec": {
+    "name": "意大利煎蛋饼",
+    "original_sha256": "5bf518afc25f4da0a969eedff4c232cb302066e1a2570d37f277f014b9eea916",
+    "staged_sha256": "cfeb91c06acf0834e78dedc653afc30eaa1d68200028aad53b6bc6f69bc18aa8",
+    "basis": "Verified pan order and full set at 71°C, no unlisted filling.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "西葫芦切薄片，奶酪磨细。 鸡蛋打散加盐胡椒。 西葫芦若有异常苦味，整根弃去。",
+        "text_en": "Thinly slice zucchini and grate cheese. Beat eggs with salt and pepper. Discard any zucchini that tastes unusually bitter."
+      },
+      "3": {
+        "text_zh": "平底锅余油中小火加热，倒蛋液铺匀，盖锅小火煎至底部凝固；借助盘子翻面，再煎至中心凝固。 翻面时先关火，用盖盘扶稳锅身，避开热油。",
+        "text_en": "Heat remaining oil over medium-low, spread egg mixture, cover and cook gently until bottom sets; invert using a plate, cook until center fully set. Turn off the heat before flipping with the plate, hold the pan securely and keep clear of hot oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Compare folded butter omelettes and flat Italian frittate. Base record for this preparation.",
+    "titles": [
+      "意大利煎蛋饼",
+      "Zucchini and Parmesan frittata"
+    ]
+  },
+  "v4a-97d31f61d6f295b7a6cc": {
+    "name": "意式西葫芦煎蛋",
+    "original_sha256": "9e137a07741384a60a106c10d6536ae18e1c12b2443dd3400e592bc2f79c7705",
+    "staged_sha256": "6133ff12f627759891f9e432129f1145046355169003db86693fb3244e083556",
+    "basis": "Verified pan order and full set at 71°C, no unlisted filling.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "瓜切薄片、罗勒撕叶。 鸡蛋打散加盐胡椒。 西葫芦若有异常苦味，整根弃去。",
+        "text_en": "Thinly slice zucchini and tear basil. Beat eggs with salt and pepper. Discard any zucchini that tastes unusually bitter."
+      },
+      "3": {
+        "text_zh": "平底锅余油中小火加热，倒蛋液铺匀，盖锅小火煎至底部凝固；借助盘子翻面，再煎至中心凝固。 翻面时先关火，用盖盘扶稳锅身，避开热油。",
+        "text_en": "Heat remaining oil over medium-low, spread egg mixture, cover and cook gently until bottom sets; invert using a plate, cook until center fully set. Turn off the heat before flipping with the plate, hold the pan securely and keep clear of hot oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Compare folded butter omelettes and flat Italian frittate. Additional aromatics or dairy-free formulation justify an alternative under the same dish.",
+    "titles": [
+      "意式西葫芦煎蛋",
+      "Zucchini and basil frittata"
+    ],
+    "existing_dish": "dish-d1ab8ee89e8d106c"
+  },
+  "v4a-8e9ed2475673fa8f8ce5": {
+    "name": "日式凉拌菠菜",
+    "original_sha256": "6545e880d7c77775ec21103c7491a0ab7f0f003cddbbb39d617299eafa631bb2",
+    "staged_sha256": "fbb9452caff82a223a0d6f3520f91edf092d26e58e0dc214bb2c8f4e88808d65",
+    "basis": "Washed and blanched spinach, cool promptly, season and serve cold.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "sesame",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "出汁、酱油拌菠菜，撒芝麻。 拌好后立即食用，或及时冷藏。",
+        "text_en": "Dress with dashi and soy, scatter sesame. Serve immediately after dressing or refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "sesame dressing, relatively little dashi. Both are cooked spinach with dashi; browse as dressing variants.",
+    "titles": [
+      "日式凉拌菠菜",
+      "Japanese spinach with sesame and dashi"
+    ]
+  },
+  "v4a-b22e32b91203c7868a41": {
+    "name": "日式菠菜高汤凉菜",
+    "original_sha256": "134bef3117607cd1b5877b4dd05743f1066e66928c52f20ebd7a4f3f03cff642",
+    "staged_sha256": "2ce3292e78f09f51c2a04bbc2f1eea03ae54ed45b2c0556fea00d41f3893f85c",
+    "basis": "Washed and blanched spinach, cool promptly, season and serve cold.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "出汁酱油浸菠菜，撒鲣鱼片，冷藏10分钟。 拌好后立即食用，或及时冷藏。",
+        "text_en": "Dress spinach with dashi and soy, add bonito flakes, chill 10 minutes. Serve immediately after dressing or refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "dashi-forward with bonito flakes and no sesame. Both are cooked spinach with dashi; browse as dressing variants.",
+    "titles": [
+      "日式菠菜高汤凉菜",
+      "Japanese spinach ohitashi with bonito"
+    ],
+    "existing_dish": "dish-6c9f1d162ca13464"
+  },
+  "v4b-a71b9c125f8a846775f3": {
+    "name": "荷兰杏仁饼",
+    "original_sha256": "6bf3ba7a3296fa50e9c20b549822932f6403ad26fa8212098539f64fe4f37ca8",
+    "staged_sha256": "c96f8a913083c3795cbd0fcd24f69e215f43866ec94450ce11084ab02ff0bfa4",
+    "basis": "wheat-and-butter cookie topped with almond, distinct from flourless almond cookie; fully cooked center and ingredient split checked.",
+    "equipment": [
+      "mixing_bowl",
+      "whisk",
+      "oven",
+      "baking_sheet",
+      "refrigerator"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "边缘金黄且中心熟，冷却后食用。 不要食用生面团。",
+        "text_en": "Bake golden edges and cooked centers, cool. Do not eat the raw dough."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "wheat-and-butter cookie topped with almond, distinct from flourless almond cookie",
+    "titles": [
+      "荷兰杏仁饼",
+      "Dutch butter and almond cookies"
+    ]
+  },
+  "v4d-b099db43a518f430c23e": {
+    "name": "西班牙杏仁饼干",
+    "original_sha256": "7f07a44ec8427e3cdadaebcd254f52e2c0ed51d95890003426c1af50554d30f2",
+    "staged_sha256": "ea2d5d7679f9a820d159369282924b08cbb865be6b8c88a0bd32f4a134115c7b",
+    "basis": "egg white and ground almonds, lemon, no wheat or butter; fully cooked center and ingredient split checked.",
+    "equipment": [
+      "mixing_bowl",
+      "whisk",
+      "oven",
+      "baking_sheet",
+      "refrigerator"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "egg",
+      "almond"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "烤盘静置5分钟再移架冷却。",
+        "text_en": "Rest on tray 5 minutes then cool on rack."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "egg white and ground almonds, lemon, no wheat or butter",
+    "titles": [
+      "西班牙杏仁饼干",
+      "Spanish lemon and almond cookies"
+    ]
+  },
+  "v4b-5671ce03fb9c9661b25b": {
+    "name": "荷兰苹果煎饼",
+    "original_sha256": "cd5100230a6668cab12ab4e72104da02e25d168a3ed5d91951a6d63d134b0b24",
+    "staged_sha256": "ea1f5a3b8d3b45bfbe23e538b73d317b211dba37d958c90110f409ffc4553c23",
+    "basis": "cinnamon apples sautéed first, then unsweetened milk batter; fully cooked center and ingredient split checked.",
+    "equipment": [
+      "mixing_bowl",
+      "whisk",
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "苹果软嫩、无湿糊即出锅，重复用完。 确认煎饼中心达到至少71°C且无生面糊。",
+        "text_en": "Remove when apples tender and batter fully set, repeat. Check that the center reaches at least 71°C and has no wet batter."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "cinnamon apples sautéed first, then unsweetened milk batter",
+    "titles": [
+      "荷兰苹果煎饼",
+      "Dutch apple and cinnamon pancakes"
+    ]
+  },
+  "v4d-d9248242512fbc446386": {
+    "name": "德式苹果煎饼",
+    "original_sha256": "e8fa1bb407e267d2f23f8eb7f21b0572fe6d39ffffdc3fa50d86de8cdeb95ce0",
+    "staged_sha256": "bea7bcbfd6c775d6494f2738359f47ecd0e7357fc62e6bab5c0225527dc2c7c9",
+    "basis": "two measured sugar portions, cinnamon sugar added after cooking; same apple pancake family; fully cooked center and ingredient split checked.",
+    "equipment": [
+      "mixing_bowl",
+      "whisk",
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "平底锅放少量黄油，排苹果薄片倒薄层面糊，中小火两面煎至全熟金黄，分批。 确认煎饼中心达到至少71°C且无生面糊。",
+        "text_en": "Butter pan, arrange apple slices and pour thin batter, fry both sides over medium-low until cooked and golden, in batches. Check that the center reaches at least 71°C and has no wet batter."
+      },
+      "2": {
+        "text_zh": "将面粉、牛奶、打散的鸡蛋、配方中用于面糊的15克糖和盐搅匀。",
+        "text_en": "Whisk together the flour, milk, beaten eggs, the 15 g sugar for the batter and salt."
+      },
+      "3": {
+        "text_zh": "盖好，静置约10分钟。",
+        "text_en": "Cover and rest for about 10 minutes."
+      },
+      "5": {
+        "text_zh": "将肉桂粉和剩下用于撒面的12克糖拌匀，撒在温热煎饼上。",
+        "text_en": "Mix the ground cinnamon with the remaining 12 g sugar for topping and sprinkle over the warm pancakes."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "two measured sugar portions, cinnamon sugar added after cooking; same apple pancake family",
+    "titles": [
+      "德式苹果煎饼",
+      "German apple pancakes with cinnamon sugar"
+    ],
+    "existing_dish": "dish-5068446fd4ff875b"
+  },
+  "v4d-e53d99990762819ebcb6": {
+    "name": "法式蒜香虾",
+    "original_sha256": "3a507fdefe3c28d1f9c3930d1ca4e9da9d41d33e48dce687b74b469c2a773f8e",
+    "staged_sha256": "69bee8268049b8fbb5b525183552e86364a08cefcc9e8516e3eb53f8cdf74c00",
+    "basis": "shrimp seared first, then tossed in butter, garlic, parsley and lemon; explicit doneness and thermometer check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "crustacean",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "处理生虾的刀板和手洗净后再接触熟食。",
+        "text_en": "Wash hands, knives and boards after handling raw shrimp and before touching ready-to-eat food."
+      },
+      "3": {
+        "text_zh": "平底锅放橄榄油12毫升中火加热，虾摊开煎，翻面煎至全体不透明、肉结实。 虾肉完全不透明后，测最厚只虾仁的中心，达到63°C。",
+        "text_en": "Heat 12 mL Olive oil over medium heat in a pan. Sear shrimp in one layer, turning until opaque and firm. Once the shrimp are opaque throughout, measure the center of the thickest shrimp to confirm it reaches 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "shrimp seared first, then tossed in butter, garlic, parsley and lemon",
+    "titles": [
+      "法式蒜香虾",
+      "French garlic shrimp with lemon butter"
+    ]
+  },
+  "v4d-5790799a0a032abd428c": {
+    "name": "蒜香虾",
+    "original_sha256": "37a1293501ef82d9e0792f9529c48c3707d3cbc208424cd2dc01052f5fd33819",
+    "staged_sha256": "34b16257f45eb09863696bdcd8e7c9dcac9c6d4306d0a0d33725c55cb7cfbe13",
+    "basis": "olive oil infused with garlic and chili before shrimp; no butter; explicit doneness and thermometer check.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "处理生虾的刀板和手洗净后再接触熟食。",
+        "text_en": "Wash hands, knives and boards after handling raw shrimp and before touching ready-to-eat food."
+      },
+      "3": {
+        "text_zh": "平底锅放橄榄油50毫升中火加热，橄榄油中低火先煎蒜椒至香不焦，转中火下虾盐翻炒至虾全体不透明、结实。 虾肉完全不透明后，测最厚只虾仁的中心，达到63°C。",
+        "text_en": "Heat 50 mL Olive oil over medium heat in a pan. Gently fry garlic and chili in olive oil until fragrant without scorching; add shrimp and salt, cook until opaque and firm. Once the shrimp are opaque throughout, measure the center of the thickest shrimp to confirm it reaches 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "olive oil infused with garlic and chili before shrimp; no butter",
+    "titles": [
+      "蒜香虾",
+      "Spanish garlic shrimp in chili olive oil"
+    ]
+  },
+  "v4a-95e15ac568fb06e7aa30": {
+    "name": "日式照烧鸡肉饭",
+    "original_sha256": "114e8c811f9f064b9be48ef42456f841fe16ceadea756259cba89c1b752c8b41",
+    "staged_sha256": "bdfcd70b97472dada956bfeae057512db78853551428d851ac198cabd12deae1",
+    "basis": "rice bowl with cooked rice and sesame, grouped with the legacy teriyaki rice bowls; chicken 74°C or pork 71°C and glaze explicitly applied.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "米淘洗沥水，加配方水入锅。鸡去骨切两块，吸干。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rinse and drain rice, add measured water to pot. Divide boneless chicken into two pieces and pat dry. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "鸡切条撒芝麻。 将主料分在两碗热米饭上，趁热吃。 剩饭尽快分装在浅容器里降温并冷藏。",
+        "text_en": "Slice chicken and scatter sesame. Divide topping over two bowls of hot rice; serve immediately. Cool leftover cooked rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "rice bowl with cooked rice and sesame, grouped with the legacy teriyaki rice bowls",
+    "titles": [
+      "日式照烧鸡肉饭",
+      "Teriyaki chicken rice bowl"
+    ],
+    "existing_dish": "照烧鸡腿饭"
+  },
+  "v4a-2d4e450a5f1c26982307": {
+    "name": "日式姜汁烧猪肉",
+    "original_sha256": "943c5b7f5e56a9637c50057b9589307cea725615e25866488fc802c7799e96a7",
+    "staged_sha256": "7686816e6cde6f10417028421bdce8b7c5dff327ce875a5dc133efa6e92c0c4b",
+    "basis": "rice-bowl complete meal with raw shredded cabbage held away from meat; chicken 74°C or pork 71°C and glaze explicitly applied.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "米淘洗沥水，加配方水入锅。猪肉切3毫米片，姜磨泥，白菜切细丝洗净。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rinse and drain rice, add measured water to pot. Slice pork 3 mm, grate ginger, wash and shred cabbage. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "与生卷心菜丝同摆，避免生肉汁接触蔬菜。 将主料分在两碗热米饭上，趁热吃。 剩饭尽快分装在浅容器里降温并冷藏。",
+        "text_en": "Serve with raw cabbage, keeping it away from raw meat juices. Divide topping over two bowls of hot rice; serve immediately. Cool leftover cooked rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "rice-bowl complete meal with raw shredded cabbage held away from meat",
+    "titles": [
+      "日式姜汁烧猪肉",
+      "Japanese ginger pork rice bowl"
+    ]
+  },
+  "v4a-ac84e7996f1b452f01ea": {
+    "name": "日式照烧鸡",
+    "original_sha256": "8972cd317e68a18d31667247348fc6322b183de619f7c845935bddbc9faf9750",
+    "staged_sha256": "0b072bdecd4d200dd3887c1591749ff9377d6e2b2aee6bae3ff83cce8404647b",
+    "basis": "standalone chicken thigh, equivalent to home teriyaki variant but unlike the rice bowl; chicken 74°C or pork 71°C and glaze explicitly applied.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡去骨吸干，厚处浅划。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Debone and pat chicken dry, score thick flesh. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "text_zh": "平底锅中火加热菜籽油。",
+        "text_en": "Heat the rapeseed oil in a frying pan over medium heat.",
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "standalone chicken thigh, equivalent to home teriyaki variant but unlike the rice bowl",
+    "titles": [
+      "日式照烧鸡",
+      "Japanese pan-cooked teriyaki chicken"
+    ]
+  },
+  "v4a-36936bfc9f558b4423af": {
+    "name": "日式猪肉生姜烧",
+    "original_sha256": "b908e58218aa29f34e180470ff1709687b6c78e9d1aa2ebfacf123de7b20cb83",
+    "staged_sha256": "901116f867b7f667b788fa7c9c1d01f82d9c84e898081850180a4edaa3b3b5a4",
+    "basis": "pork and cooked onion standalone, differs in form, companion and plating from the rice bowl; chicken 74°C or pork 71°C and glaze explicitly applied.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪肉切3毫米片，姜磨泥，洋葱切丝。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Slice pork 3 mm, grate ginger, slice onion. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "pork and cooked onion standalone, differs in form, companion and plating from the rice bowl",
+    "titles": [
+      "日式猪肉生姜烧",
+      "Japanese ginger pork with onion"
+    ]
+  },
+  "v4a-736bba0cd2a16db33b03": {
+    "name": "照烧鸡腿",
+    "original_sha256": "fec28658c0ef7b09e0b3bebb800093e0fc623ac922dbdda626bd23dbe32e3d5c",
+    "staged_sha256": "e80996f174e159ac55fe30709ae39654bd92dd482766fdc6ba29e764b46e7706",
+    "basis": "Compared both source formulas side-by-side, equivalent to the standalone version.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": "日式照烧鸡",
+    "hold": null,
+    "identity": "Same boneless chicken, soy, mirin and sugar glaze and pan cook at 74°C; ingredient ratios only differ."
+  },
+  "v4a-48b221003a32c0437367": {
+    "name": "日式盐烤鲭鱼",
+    "original_sha256": "df717ca00678619be55b5a214e04ef1f82e4b0534bd3b9605126f75b6d510088",
+    "staged_sha256": "30a4ba190e923d1f8b70d32e7dadc1672f25e07cd0aba27ac72ac1f2f6675bce",
+    "basis": "Refrigerated salting, roast skin up until thickest flesh 63°C, serve with lemon and check for bones.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "准备烤盘，用烘焙纸垫底。",
+        "text_en": "Line a baking sheet with baking paper."
+      },
+      "4": {
+        "text_zh": "盛盘配柠檬角。 食用前检查并去除鱼刺。",
+        "text_en": "Serve with lemon wedges. Check for and remove fish bones before eating."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "Identical salted mackerel and lemon in both dishes; combine Korean-labelled equivalent."
+  },
+  "v4a-3d57ef5d45db22622427": {
+    "name": "韩式烤鲭鱼",
+    "original_sha256": "26a4dc25c2032a21c4fddb0b212a85bd2cb9efc4a17cd122b07cefbb318fcef7",
+    "staged_sha256": "675953f663d4898d92a02dfc674be165f64fefeb81110cfed77f68bc4f57c5db",
+    "basis": "Equivalent formulation, same oven prep and doneness, no substantive recipe variant.",
+    "equipment": [
+      "oven"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": "日式盐烤鲭鱼",
+    "hold": null,
+    "identity": "Both drafts use the same mackerel fillet, salt and lemon amounts, same oven temperature and same refrigerated pre-salt."
+  }
+}

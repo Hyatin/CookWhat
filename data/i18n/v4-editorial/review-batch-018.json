@@ -1,0 +1,1257 @@
+{
+  "v4d-0472edccf83b3bb23aed": {
+    "name": "济南甜沫",
+    "original_sha256": "233f647552bfcee0049afaeaef435899e6d2597e017c32988a80e2867081de10",
+    "staged_sha256": "0d9f7b6ec4d027a07c8d479cddb4dce0652c030a28d542fb6192f536ddb00e63",
+    "basis": "hot millet slurry and prepared peanuts, chop greens, cook noodles and tofu skin through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "cuisine": "chinese_shandong",
+    "allergens": [
+      "peanut",
+      "soy",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-7d8147e8acf151b5f5d6": {
+    "name": "天津嘎巴菜",
+    "original_sha256": "edeb72e3b6ba0655c66078f5a9f632071e8c30d6db27da2eea6c364c158d9f05",
+    "staged_sha256": "7f96e1ca3251b74d53beaa1a0543fe0d1c9f5d4f6ecad704c3ceb4f5852c8243",
+    "basis": "starch in reserved cold water, star anise strained out before hot mung crepe strips",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-0adc9e3859886fe7ecfa": {
+    "name": "陕西搅团",
+    "original_sha256": "d2a91595b1053209e314bd0a4ce79bcca250e79347d8737209d2558edf1befd2",
+    "staged_sha256": "25d9370d351618c233775ec6cf8b798bf4655f35bda16a91de40714f307bee1f",
+    "basis": "cornmeal slurry in split water, stirred to fully cooked pudding; seasoning added separately",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-5ccb275f2432e3cbbcdc": {
+    "name": "宁夏手抓羊肉",
+    "original_sha256": "6fb71733c649082b3334ed3c78e3eafd3ef2d10ba9ad78791081e219fed30491",
+    "staged_sha256": "4db759089294889640787f1a345af550269e8009310fb260c9e385b7e412ca48",
+    "basis": "bone-in ribs simmered until thoroughly tender, garlic vinegar dipping and bone check",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "大火煮沸撇沫，转小火加盖微沸，煮至肋肉可用筷子轻松刺入，肉中心达安全温度；末15分钟加盐。 用食品温度计确认最厚肉块中心达到至少74°C，探针避开骨头。",
+        "text_en": "Bring to a boil and skim, then cover and gently simmer until fork-tender and safely cooked; add salt in the final 15 minutes. Use a food thermometer to confirm the center of the thickest piece reaches at least 74°C. Keep the probe clear of bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-249c147837e2ab30b125": {
+    "name": "贵州红油米豆腐",
+    "original_sha256": "8a2bc4cce2efd98f4653161e9055144a967a8f931fcc741391909c3e4de67f2e",
+    "staged_sha256": "59526987c18745b7b4c9456c76078932132eba7798c59d573ebdd6c945430596",
+    "basis": "commercial rice tofu cooked according to packaging until piping hot, dress and promptly serve",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-2f8d41fe678a446bdea6": {
+    "name": "潮汕牛肉丸汤",
+    "original_sha256": "431f2c882aa351882aac4269a97204d766fde07fca1f34cf3b66ab803e719e53",
+    "staged_sha256": "b65e87a95882b223f40afe04ec3b4018b40c848f24bfcaaa09ca2b7c8e1108b9",
+    "basis": "raw or prepared meatball package composition and endpoint checked; hot celery finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "celery",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "放牛肉丸按包装要求煮透，若生制中心≥71°C；加芹菜、盐、胡椒，再沸1分钟。 用食品温度计确认中心温度。",
+        "text_en": "Add meatballs and cook thoroughly as directed; if raw, centers must reach at least 71°C. Add celery, salt and pepper and boil for 1 more minute. Check the center temperature with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-d4f8e1f4a3d0805ae374": {
+    "name": "扬州干丝",
+    "original_sha256": "b2583d6de49a7676ea259954be46a7c5a32bd80c2ddc78f278e9a653a4a2c38f",
+    "staged_sha256": "4757d378dfed62af9d689ab77c33969220b96b3f3cb660549dd98c1f082d309e",
+    "basis": "pressed tofu finely cut and batch heated, sesame soy served promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_jiangsu",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-a3d86654ad092d177442": {
+    "name": "陕西菜豆腐",
+    "original_sha256": "55a8b83ed743f54b48464989ea79d4ff70a9e36ad8ca8984a5ce02b63eab7cb7",
+    "staged_sha256": "357592772bd0aec90ce6c3183903a699b2dc53f0eecfb9e7421ed65abdd901fd",
+    "basis": "commercially cooked soy milk and fully heated tofu, simplified editorial home version",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-9a61356ca5addb0f4102": {
+    "name": "台式咸粥",
+    "original_sha256": "39dd391d3126fcf4e3e476dfbfc6ba55f5786938fb7d62cacca5694c61586ddc",
+    "staged_sha256": "90c4b75057499e1376b26a3ac44a697ed5637f50e3802f80d9c504f878b42a61",
+    "basis": "fresh rice cooked to soft grains, ground pork 71°C, celery cooked last and hot serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加米和水煮沸转小火，偶尔搅拌至米粒开花、肉末≥71°C，调盐胡椒。 用食品温度计确认中心温度。",
+        "text_en": "Add rice and water, bring to a boil and simmer, stirring occasionally, until rice breaks down and pork reaches 71°C; season with salt and pepper. Check the center temperature with a food thermometer."
+      },
+      "1": {
+        "text_zh": "米洗净，香菇泡软切丝，芹菜切碎，红葱头切片。 香菇用冷水冷藏泡发并尽快煮；处理生肉后洗手并清洗刀板。",
+        "text_en": "Rinse rice; soak and slice shiitake; chop celery and slice shallot. Soak the shiitake in cold water in the refrigerator and cook promptly. Wash hands and equipment after handling raw pork."
+      },
+      "4": {
+        "text_zh": "放芹菜煮1分钟，热食。 剩粥分入浅容器，尽快降温后冷藏。",
+        "text_en": "Add celery, cook one minute and serve hot. Cool any leftover porridge quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-e42c5f34e1e02677ad39": {
+    "name": "钟水饺",
+    "original_sha256": "b199032a9b710eace0164aeb27f9fc463eaf0ffd74ebb5cc92783e1aab7d798c",
+    "staged_sha256": "1b3b6dfd66dbb7fb2d2c46dbdef11d01c7c8acc2c4cfe6ff4fd3b6197feb4317",
+    "basis": "split light soy between pork filling and chili oil dipping sauce, 10 g filling",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "wheat",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "大锅足水煮沸，分批下饺子轻推防粘，保持沸腾煮6–9分钟至皮熟，肉心≥71°C。 用食品温度计测最大一只饺子的馅心。",
+        "text_en": "Boil ample water in a large pot, add dumplings in batches and stir gently; cook 6–9 minutes until wrappers tender and pork at least 71°C. Use a food thermometer to check the filling of the largest dumpling."
+      },
+      "1": {
+        "text_zh": "姜剁细，肉末保持冷藏；水饺皮盖湿布防干。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Mince ginger; keep pork cold and cover wrappers to prevent drying. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-f20ae365b51e1ecf136d": {
+    "name": "荠菜肉馄饨",
+    "original_sha256": "baa973e552d61fe5f0847a1fc0eaf9707c689d2071bafaf129fec4fecb7ba171",
+    "staged_sha256": "1156734929f7249cd5484e713f1683b2f3242ad33b7b0ead5bb1369e8fab8f8c",
+    "basis": "cultivated shepherd’s purse washed, blanched and squeezed before pork",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "另锅水沸下馄饨，轻推煮5–8分钟至皮软透、肉馅≥71°C。 用食品温度计测最大一只饺子的馅心。",
+        "text_en": "Boil wontons in a separate pot 5–8 minutes, stirring gently, until wrappers are tender and pork reaches 71°C. Use a food thermometer to check the filling of the largest dumpling."
+      },
+      "1": {
+        "text_zh": "荠菜确认可食用，洗净汆熟挤干切末；姜切碎。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Verify edible cultivated greens, wash, blanch, squeeze dry and mince; mince ginger. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-faf740678572db5d0e6b": {
+    "name": "酸菜猪肉水饺",
+    "original_sha256": "e0aebe3e756a5edd8865d2d19080524719075f302f9730907e21eea137499eb8",
+    "staged_sha256": "089c7215bc38d8c5a2084a21910a61931d9e87a366670a41aef8d5bd80124de9",
+    "basis": "commercial pickled cabbage squeezed and added to meat, garlic vinegar dip",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "大锅水沸后分批煮8–10分钟至皮软、肉中心≥71°C。 用食品温度计测最大一只饺子的馅心。",
+        "text_en": "Boil in batches 8–10 minutes until wrappers tender and pork reaches 71°C. Use a food thermometer to check the filling of the largest dumpling."
+      },
+      "1": {
+        "text_zh": "酸菜冲洗去过多盐，挤干切细，姜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rinse excess salt from fermented cabbage, squeeze dry and mince; mince ginger. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-19a4f750a714adc3b881": {
+    "name": "墨鱼水饺",
+    "original_sha256": "224541e081e42a22198922d3fbe0b1765c40a5a5b371736686a7c275b8d847aa",
+    "staged_sha256": "39cd0cd316accd1e7c544c0c7158307e0813dc51705118990e3af8189ff8834c",
+    "basis": "cleaned cuttlefish and pork cooked together safely, no raw center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "mollusc",
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "水沸后分批煮8–10分钟；含猪肉馅中心≥71°C，墨鱼完全熟透。 用食品温度计测最大一只饺子的馅心。",
+        "text_en": "Boil in batches 8–10 minutes until pork-containing filling reaches 71°C and cuttlefish is thoroughly cooked. Use a food thermometer to check the filling of the largest dumpling."
+      },
+      "1": {
+        "text_zh": "墨鱼清理去嘴内脏和软骨，切碎；韭菜洗净切末，肉末保持冷藏。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Clean cuttlefish, remove beak, viscera and bone and mince; wash and chop chives, keep pork cold. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-fc6e92dc00e47efadbe8": {
+    "name": "沙县扁肉",
+    "original_sha256": "3e762eb2d5cef330afbcf8cc84f2cd0c8078e07e0c6d6526bbc2186db57fa9bd",
+    "staged_sha256": "54f8209f20d26777c0713c68dfec112ee5c0565d2f248e569745b509510bbcce",
+    "basis": "lean pork minced and mixed chilled, 71°C and hot stock serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "stock_label",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "水沸后煮扁肉约5–7分钟至皮透、肉馅≥71°C。 用食品温度计测最大一只饺子的馅心。",
+        "text_en": "Boil wontons 5–7 minutes until wrappers tender and pork reaches 71°C. Use a food thermometer to check the filling of the largest dumpling."
+      },
+      "1": {
+        "text_zh": "猪肉去筋，冷藏后剁细或用料理机打细。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Trim sinew, chill and mince pork finely or process. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-97b92e0ce17bf9c82e9d": {
+    "name": "意式肉馅方饺",
+    "original_sha256": "1860038da99115872b2ecc8b0b80117de445f26c83dbb21ca5be618117234794",
+    "staged_sha256": "4fcc6c1f09edd38e98d7a2d26ec156931759c2a2a3694a829f6213646b132779",
+    "basis": "ground beef 71°C before filling, filled pasta reheated to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "pastry_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "用盐水煮4–6分钟，或按包装说明煮至面皮熟透。用食品温度计确认冷却后包入的馅料重新达到至少74°C。",
+        "text_en": "Simmer in salted water for 4–6 minutes or as the pasta package directs, until the pasta is cooked. Use a food thermometer to confirm the cooled cooked filling reheats to at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-8eabdb9132bd60a8b3b6": {
+    "name": "摩德纳南瓜大饺子",
+    "original_sha256": "fe5e3e44a6748a1bb262203fde47899df362a3f4340b0f7863badaec4a5907dd",
+    "staged_sha256": "0fdddfc0482a9dc64e9d5925b8de793f525cdd48d76f607e15c2b9e42adfa9c5",
+    "basis": "roast pumpkin tender, drained filling and sage butter finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "frying_pan",
+      "oven",
+      "baking_sheet",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "pastry_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-b668ec2ef9d40f71a94f": {
+    "name": "撒丁岛土豆薄荷饺子",
+    "original_sha256": "58b2ca9fe25b37358b5a3571ffcd125fa882912214969a774d780b46d33bd0b0",
+    "staged_sha256": "b008a312a2c542d9a59c3a36cde282985b936ab630c6132e393fb9b90dd0f192",
+    "basis": "fully cooked potato, pecorino and mint filling, gently boil and toss with hot tomato sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "pastry_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-303fb25ad5a58994643b": {
+    "name": "佛罗伦萨裸饺",
+    "original_sha256": "a6d606eafb28f3052dd530cc1210481da3e77ddcebd1c43b20f8da8a93a74aa8",
+    "staged_sha256": "45d9c69a2437905b891959193b872afeebbe0bbbc3b3e3f46a896e6ffb1d8c72",
+    "basis": "squeezed spinach and drained ricotta, flour split between mixture and coating, egg 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "微沸水分批下团子，浮起后续煮2–3分钟至内部≥71°C、无生粉。 用食品温度计测最大一只饺子的馅心。",
+        "text_en": "Simmer in batches; cook 2–3 minutes after floating until centers reach 71°C and flour is cooked. Use a food thermometer to check the filling of the largest dumpling."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-cb3e91e3b04a05b54a6c": {
+    "name": "波兰乳酪甜饺",
+    "original_sha256": "3837bfdba53d874099d1d9b02ec3aa4582c4ee4017c0cd3c5c7cf081370f109c",
+    "staged_sha256": "69b14508de5269436414b06a7dc3f7cf37acac4cfeac328ba6311ed3f7ad0d10",
+    "basis": "quark specified, split sugar for filling and topping, heat after shaping",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "grater"
+    ],
+    "cuisine": "polish",
+    "allergens": [
+      "wheat",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将凝乳奶酪、用于馅料的35克糖、香草精与柠檬皮屑拌匀。每张皮包少量馅并封紧。",
+        "text_en": "Mix the quark with the 35 g sugar for the filling, vanilla and lemon zest. Put a small portion into each wrapper and seal well."
+      },
+      "4": {
+        "text_zh": "捞出沥水，配酸奶油及剩余10克糖。",
+        "text_en": "Drain and serve with sour cream and the remaining 10 g sugar."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-d85349fe7be52a31d7ed": {
+    "name": "乌克兰土豆饺",
+    "original_sha256": "261f9a317d1845ffa82f0ebf5094f203b1c526c59ed6615d0c21e759b47f4769",
+    "staged_sha256": "2bd63696ac2493e4c2232da3ccef7955d2532b0c0116a1aa3308a5758c19d373",
+    "basis": "butter split into onion fry and serving, hot potato and fully cooked wrappers",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "frying_pan"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用20克黄油炒洋葱至金黄，拌入土豆泥、盐和黑胡椒。放凉后用饺子皮包好。",
+        "text_en": "Fry onion in 20 g butter until golden. Mix with mashed potato, salt and black pepper. Let cool, then wrap in the dough."
+      },
+      "4": {
+        "text_zh": "捞出沥水，拌入融化的15克黄油并配酸奶油。",
+        "text_en": "Drain, toss with 15 g melted butter and serve with sour cream."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-d7750d6f5e0f8f15903c": {
+    "name": "俄罗斯肉馅饺子",
+    "original_sha256": "6b43e06f742907618ac4a652f7ac4e203c3a1e54387a061238a10fcf0b2fb939",
+    "staged_sha256": "e43e7941715ece02d62e2ef2c55ffb39e97f712de568bdcbc4397d597d2e4e7a",
+    "basis": "cold mixed ground meat and onions, 71°C, served with butter and sour cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "沸水分批煮8–10分钟至皮熟透，中心≥71°C。 用食品温度计测最大一只饺子的馅心。",
+        "text_en": "Boil in batches 8–10 minutes until wrappers are tender and filling reaches 71°C. Use a food thermometer to check the filling of the largest dumpling."
+      },
+      "1": {
+        "text_zh": "洋葱剁细拌肉，保持冷藏。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Mince onion into chilled ground meat. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-ce7b5934b13353249e62": {
+    "name": "格鲁吉亚肉馅汤包",
+    "original_sha256": "4f871fa2ac2bc185356d29910ab5f97f99a03a4814428758de03010c42ea9dec",
+    "staged_sha256": "d029c128a739793e6eaddc8a8d5c4d5f233f072394e5f41ac8d102dfd0388585",
+    "basis": "pleated wrapper retains meat broth, 71°C center and hot broth caution",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "宽锅沸水分批煮12–15分钟，轻搅防粘，肉馅中心≥71°C，皮完全熟。 用食品温度计测最大一只饺子的馅心。",
+        "text_en": "Boil in a wide pot 12–15 minutes in batches, gently stirring, until wrappers are cooked and meat reaches 71°C. Use a food thermometer to check the filling of the largest dumpling."
+      },
+      "1": {
+        "text_zh": "洋葱切细、香菜切碎，肉末冷藏；皮擀成约12厘米圆。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Mince onion and coriander; chill meat and roll wrappers into roughly 12 cm rounds. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-d861c3ce6d83a0210263": {
+    "name": "新疆羊肉抓饭",
+    "original_sha256": "9c54418280ba0cba1bdbaa847a2b161ec6f6acb343ac56574989436a78d689df",
+    "staged_sha256": "3db9892df6bac753cbda508c0d4b0b4db9a0705bd498874a0103c3ee5f2f4a24",
+    "basis": "large lamb pieces simmer separately before pilaf, measured water split",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入剩余配方水、孜然粉和盐，煮开后铺入沥干的长粒米。 转小火煮至米粒软熟、没有生硬芯，若锅太干可补少许热水。",
+        "text_en": "Add the remaining measured water, cumin and salt, bring to a boil and add the drained long-grain rice. Reduce the heat and cook until the grains are tender with no hard core, adding a little hot water if the pan dries."
+      },
+      "1": {
+        "text_zh": "米洗净沥干，羊肉切3厘米块，洋葱切丝胡萝卜切粗条。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rinse and drain rice, cut lamb 3 cm, slice onion and cut carrots into thick strips. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "米吸水时放葡萄干，盖锅焖5–10分钟，羊肉安全熟透后轻翻混匀。 用食品温度计确认最厚食材的中心达到74°C。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Scatter raisins as rice absorbs water, cover and steam 5–10 minutes; ensure lamb is safely cooked and fluff. Use a food thermometer to verify the center of the thickest piece reaches 74°C. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-0c7f64c5eb67fb0552bf": {
+    "name": "新疆碎肉抓饭",
+    "original_sha256": "4515cd0a068778c881c9cd36aa21139d317c1310179fc5bad5daa77a5b73801b",
+    "staged_sha256": "ed9783dda0a1f08ba9884e22385771fdb92583f54925edc626bd723b7acf2671",
+    "basis": "diced lamb browned and braised together with rice, distinct quicker cut variant",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入配方中的370毫升水、3克孜然粉和4克盐。煮开后放长粒米。 转小火煮至米粒软熟、没有生硬芯，若锅太干可补少许热水。",
+        "text_en": "Add the measured 370 mL water, 3 g ground cumin and 4 g salt. Bring to a boil, then add the long-grain rice. Reduce the heat and cook until the grains are tender with no hard core, adding a little hot water if the pan dries."
+      },
+      "1": {
+        "text_zh": "羊肉切1厘米小丁、胡萝卜切细条、洋葱切碎，米洗净沥水。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Dice lamb 1 cm, julienne carrots, chop onion and rinse and drain rice. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "放葡萄干焖5–10分钟，确认肉安全熟透和米无硬芯，翻松。 用食品温度计确认最厚食材的中心达到74°C。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Add raisins, cover and steam 5–10 minutes; ensure lamb safely cooked and grains tender, fluff. Use a food thermometer to verify the center of the thickest piece reaches 74°C. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-c5d686f2db0edb99"
+  },
+  "v4d-8d4b9f7dc981205bca91": {
+    "name": "潮汕砂锅粥",
+    "original_sha256": "88cd999a0344d41fcfd0d086dae47ddcb4790216db82d610480a345b950de2c1",
+    "staged_sha256": "482d35ae391214f0e06b15926c80c29f350caae9e2fe485921cd7facb37b4b0c",
+    "basis": "porridge simmer with rehydrated scallops, chilled shrimp added after grains break down",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "clay_pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "crustacean",
+      "mollusc",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入1050毫升配方水、4克盐和大米，煮沸后小火煮至米粒破开，形成稠粥。",
+        "text_en": "Add the measured 1050 mL water, 4 g salt and the rice. Bring to a boil and simmer until the grains break down into a thick congee."
+      },
+      "4": {
+        "text_zh": "粥米开花时下虾，煮至虾全体不透明结实且干贝充分熟透，撒芹菜胡椒。 用食品温度计确认最厚食材的中心达到63°C。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "When rice breaks down, add shrimp, cook until opaque and firm and scallops thoroughly cooked; add celery and pepper. Use a food thermometer to verify the center of the thickest piece reaches 63°C. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-3de8f3efe859c6f8af0d": {
+    "name": "西班牙鸡肉烩饭",
+    "original_sha256": "01fd062c6ff00ce260e867e10cecf9dd79efa6e79fe954dc466896bfdaae0546",
+    "staged_sha256": "c4c0a790891a4ce18b065cf5bfbb8b00172d65af7ba0835a052b37ce187e7e45",
+    "basis": "tomato pepper base, incorporate saffron and paprika once, peas and lemon finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入650毫升鸡高汤、5克甜椒粉、0.15克藏红花和3克盐，煮沸后拌入短粒米。 转小火煮至米粒软熟、没有生硬芯，若锅太干可补少许热水。",
+        "text_en": "Add 650 mL chicken stock, 5 g sweet paprika, 0.15 g saffron and 3 g salt. Bring to a boil and stir in the short-grain rice. Reduce the heat and cook until the grains are tender with no hard core, adding a little hot water if the pan dries."
+      },
+      "1": {
+        "text_zh": "鸡肉切3厘米块，椒切条、番茄切碎、洋葱蒜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut chicken 3 cm, slice pepper, chop tomatoes and mince onion and garlic. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "末5分钟撒豌豆煮熟，鸡中心≥74°C，米熟后盖布静置5分钟，配柠檬。 用食品温度计确认最厚食材的中心达到74°C。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Cook peas in final 5 minutes, ensure chicken reaches 74°C and rice tender, rest covered 5 minutes and serve with lemon. Use a food thermometer to verify the center of the thickest piece reaches 74°C. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-8fb0fbebe85ecabc362a": {
+    "name": "西班牙海鲜烩饭",
+    "original_sha256": "2849a2b2c0cd08a2cde87d02b6414afb3ccb1ddeba59cf4232f1ad1a9996d10d",
+    "staged_sha256": "a2557d718debae7ae809044f5fe4ceef86e5833d528f579c4836815f6d1b4275",
+    "basis": "add shrimp and commercial shucked mussel late, heat all seafood through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "fish",
+      "crustacean",
+      "mollusc",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i11",
+      "i12"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入670毫升鱼高汤、4克甜椒粉、0.15克藏红花和2克盐，煮沸后拌入短粒米。 转小火煮至米粒软熟、没有生硬芯，若锅太干可补少许热水。",
+        "text_en": "Add 670 mL fish stock, 4 g sweet paprika, 0.15 g saffron and 2 g salt. Bring to a boil and stir in the short-grain rice. Reduce the heat and cook until the grains are tender with no hard core, adding a little hot water if the pan dries."
+      },
+      "4": {
+        "text_zh": "米接近熟时放虾贝，继续加热至所有海鲜全熟、不透明结实，米无硬芯，配柠檬。 用食品温度计确认最厚食材的中心达到63°C。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "When rice nearly tender add shrimp and mussels, cook until all seafood fully cooked, opaque and firm, rice tender; serve with lemon. Use a food thermometer to verify the center of the thickest piece reaches 63°C. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-4368d20f03d9f0d633b1": {
+    "name": "西班牙墨鱼汁烩饭",
+    "original_sha256": "007c6d9c56ab404e4a8032cf4f35a6a94dcb2a6b959befa327b4eb5801030a34",
+    "staged_sha256": "bce40b555f4d5e4736557f8369bdc120157ed2afca94e1ee9668ffed671a5330",
+    "basis": "use food-grade ink and edible cleaned cuttlefish, kept distinct from seafood paella",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "fish",
+      "mollusc",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入650毫升鱼高汤、12克食品级墨鱼汁和2克盐，煮沸后拌入短粒米。 转小火煮至米粒软熟、没有生硬芯，若锅太干可补少许热水。",
+        "text_en": "Add 650 mL fish stock, 12 g food-grade cuttlefish ink and 2 g salt. Bring to a boil and stir in the short-grain rice. Reduce the heat and cook until the grains are tender with no hard core, adding a little hot water if the pan dries."
+      },
+      "4": {
+        "text_zh": "米无硬芯、墨鱼全熟且≥63°C时离火静置，撒欧芹配柠檬。 用食品温度计确认最厚食材的中心达到63°C。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "When rice tender and cuttlefish cooked to at least 63°C, rest off heat, add parsley and lemon. Use a food thermometer to verify the center of the thickest piece reaches 63°C. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-c842bba5564edc6305d2": {
+    "name": "葡萄牙章鱼饭",
+    "original_sha256": "c2d464f7729ec26f6672967ddbaab79ea81351413385a91842f5a58f28aa2768",
+    "staged_sha256": "09a34cd20af7ba26a74b976ba170be460086261b8d0023ff171c295dcbf56503",
+    "basis": "commercial cooked octopus heated through, rice stays moist",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "portuguese",
+    "allergens": [
+      "fish",
+      "mollusc",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入650毫升鱼高汤、90毫升白葡萄酒和3克盐，煮沸后拌入短粒米。 转小火煮至米粒软熟、没有生硬芯，若锅太干可补少许热水。",
+        "text_en": "Add 650 mL fish stock, 90 mL white wine and 3 g salt. Bring to a boil and stir in the short-grain rice. Reduce the heat and cook until the grains are tender with no hard core, adding a little hot water if the pan dries."
+      },
+      "4": {
+        "text_zh": "米煮至软仍带较多汤汁，章鱼复热至74°C，撒香菜。 用食品温度计确认最厚食材的中心达到74°C。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Cook rice tender with some broth remaining, reheat octopus to 74°C and add coriander. Use a food thermometer to verify the center of the thickest piece reaches 74°C. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-707b8ff78259aa0fa460": {
+    "name": "印度鸡肉比尔亚尼饭",
+    "original_sha256": "8b38b67eeb06b78ed31b9f8f1164309d6d8fa8e5170839f9331cdb5435b4a216",
+    "staged_sha256": "074b6e677cdc7ef287e7102f24b2b07cd03b0b76015fd36a7d4d52b8b547b0ef",
+    "basis": "ghee onion and spice phase, yogurt and rice, chicken cooked through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入390毫升水、120克原味酸奶、2克姜黄粉和5克盐，煮沸后放沥干的巴斯马蒂米。 转小火煮至米粒软熟、没有生硬芯，若锅太干可补少许热水。",
+        "text_en": "Add 390 mL water, 120 g plain yogurt, 2 g ground turmeric and 5 g salt. Bring to a boil and add the drained basmati rice. Reduce the heat and cook until the grains are tender with no hard core, adding a little hot water if the pan dries."
+      },
+      "1": {
+        "text_zh": "米洗净浸15分钟沥水；鸡切3厘米块，姜蒜捣泥，洋葱切丝，香草切碎。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rinse rice, soak 15 minutes and drain; cut chicken 3 cm, crush ginger and garlic, slice onion and chop herbs. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "2": {
+        "text_zh": "厚锅用酥油炒洋葱至金黄，加入姜、蒜和加拉姆马萨拉炒香，再煎鸡肉。",
+        "text_en": "Brown the onion in ghee in a heavy pot. Fry the ginger, garlic and garam masala until fragrant, then sear the chicken."
+      },
+      "4": {
+        "text_zh": "保持加盖焖至鸡≥74°C、米无硬芯，离火静置10分钟，轻翻薄荷香菜柠檬汁。 用食品温度计确认最厚食材的中心达到74°C。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Cover until chicken reaches 74°C and rice tender, rest 10 minutes, gently fold in mint, coriander and lemon. Use a food thermometer to verify the center of the thickest piece reaches 74°C. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-031241c8ad672f9e3106": {
+    "name": "印度蔬菜比尔亚尼",
+    "original_sha256": "f9c746ad8222d89bef9802ba6d16feaabc485ebf2a26b85aa766d549bebb4efb",
+    "staged_sha256": "8d01d892bb98b4330a47a43d66189075b43acf1c6e3aada5e8b0930fae331495",
+    "basis": "part-cook cut roots, peas late and all vegetables soft; ghee only",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入380毫升水、90克原味酸奶、2克姜黄粉和5克盐，煮沸后放沥干的巴斯马蒂米。 转小火煮至米粒软熟、没有生硬芯，若锅太干可补少许热水。",
+        "text_en": "Add 380 mL water, 90 g plain yogurt, 2 g ground turmeric and 5 g salt. Bring to a boil and add the drained basmati rice. Reduce the heat and cook until the grains are tender with no hard core, adding a little hot water if the pan dries."
+      },
+      "2": {
+        "text_zh": "厚锅用酥油炒洋葱至金黄，加姜、蒜和加拉姆马萨拉炒香，再炒花椰菜、胡萝卜和土豆。",
+        "text_en": "Brown the onion in ghee in a heavy pot. Fry the ginger, garlic and garam masala until fragrant, then sauté the cauliflower, carrot and potato."
+      },
+      "4": {
+        "text_zh": "末5分钟加豌豆煮熟，米粒软、土豆可刺透后焖5分钟，撒香菜。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Cook peas for final 5 minutes until tender, rice soft and potato fork-tender; rest 5 minutes and garnish. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-82cdeb95a9d9872e1e9b": {
+    "name": "印度绿豆米饭粥",
+    "original_sha256": "bcb3404664a9d1ff5c393e2d00b0fac0da32c930567ec8ab6368ccbbe37b33a2",
+    "staged_sha256": "40670c406b928da1014f12284981338aa87ff64a840e3c3d7bb1a299873eb200",
+    "basis": "ghee split between spice frying and finish, boil dehulled mung dal completely",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入750毫升水、2克姜黄粉和4克盐，大火煮沸后放米和去皮绿豆瓣。转小火煨，煮至绿豆和米粒完全软熟，过稠则补热水。",
+        "text_en": "Add 750 mL water, 2 g ground turmeric and 4 g salt. Bring to a full boil, then add rice and split mung dal. Reduce heat and simmer until lentils and rice are completely tender, adding hot water if too thick."
+      },
+      "2": {
+        "text_zh": "厚锅中加热用于炒香料的10克酥油，炒香孜然籽和生姜，再加土豆丁。",
+        "text_en": "Heat the 10 g portion of ghee for sautéing in a heavy pot. Fry the cumin seeds and ginger until fragrant, then stir in diced potato."
+      },
+      "4": {
+        "text_zh": "煮至米粒和绿豆成浓粥，可按稠度补热水，拌入剩余15克酥油和香菜。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Cook until rice and mung dal form a thick porridge, adding hot water to adjust the consistency. Stir in the remaining 15 g ghee and cilantro. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-fa1ede0dd9501385a9e3": {
+    "name": "中东鸡肉饭",
+    "original_sha256": "e85dacd9888619a77cdf4d0a7d7dc06847bfeda2242f5fc2c4ab577ec4bebaae",
+    "staged_sha256": "17091fb380e1cff705f61e4599d371625dbcf19c99960d80e64677d6d5feed9f",
+    "basis": "spices with chicken and tomato stock, raisin and cooked almond finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "middle_eastern",
+    "allergens": [
+      "almond",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i10",
+      "i11"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入430毫升鸡高汤、120克罐装番茄碎和3克盐，煮沸后拌入巴斯马蒂米。 转小火煮至米粒软熟、没有生硬芯，若锅太干可补少许热水。",
+        "text_en": "Add 430 mL chicken stock, 120 g canned crushed tomatoes and 3 g salt. Bring to a boil and stir in basmati rice. Reduce the heat and cook until the grains are tender with no hard core, adding a little hot water if the pan dries."
+      },
+      "1": {
+        "text_zh": "米淘洗沥干，鸡切块，洋葱蒜切碎。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rinse and drain rice, cut chicken, chop onion and garlic. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "鸡中心≥74°C、米粒熟后加葡萄干焖5分钟，撒杏仁。 用食品温度计确认最厚食材的中心达到74°C。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Ensure chicken reaches 74°C and rice is tender, add raisins and rest 5 minutes; top almonds. Use a food thermometer to verify the center of the thickest piece reaches 74°C. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-d0c4aee32b46794db460": {
+    "name": "东非香料米饭",
+    "original_sha256": "fe8144231470bbc626658a7edf3f42457b799f4bfec254ebb2636d85c84a2a73",
+    "staged_sha256": "771619cd53cade65ca25108c8a7a44aea3962f645be6e247acbde474cc83486b",
+    "basis": "brown and simmer beef with part stock until tender, cook rice with remainder",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入余下的配方牛肉高汤和4克盐，煮开后放巴斯马蒂米。 转小火煮至米粒软熟、没有生硬芯，若锅太干可补少许热水。",
+        "text_en": "Add the remaining measured beef stock and 4 g salt. Bring to a boil and add the basmati rice. Reduce the heat and cook until the grains are tender with no hard core, adding a little hot water if the pan dries."
+      },
+      "1": {
+        "text_zh": "米洗净，牛肉切1.5厘米块；洋葱切丝姜蒜切末。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rinse rice, dice beef 1.5 cm, slice onion and mince ginger and garlic. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "米吸水且牛肉安全熟透后静置5–10分钟，撒香菜。 用食品温度计确认最厚食材的中心达到74°C。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "When rice absorbs liquid and beef safely cooked, rest 5–10 minutes and add coriander. Use a food thermometer to verify the center of the thickest piece reaches 74°C. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-5b5150ce97fb3c930061": {
+    "name": "美式红豆饭",
+    "original_sha256": "fc560a47966f631fca830fafb4902af40d06112101cbc8f20526c8ec9f88a25c",
+    "staged_sha256": "462dd569333c5adb828e392e29dc42452053b486aa955195872008031e3e3d9c",
+    "basis": "precooked canned kidney beans only, sausage temperature depending product label",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "celery",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入500毫升鸡高汤、4克甜椒粉和2克干百里香，煮沸后拌入长粒米。 转小火煮至米粒软熟、没有生硬芯，若锅太干可补少许热水。",
+        "text_en": "Add 500 mL chicken stock, 4 g sweet paprika and 2 g dried thyme. Bring to a boil and add the long-grain rice. Reduce the heat and cook until the grains are tender with no hard core, adding a little hot water if the pan dries."
+      },
+      "4": {
+        "text_zh": "米完全熟、豆热透；若香肠生制中心≥71°C，撒葱，静置5分钟。 若香肠为生制，用食品温度计确认中心至少71°C。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Rice tender, beans hot; any raw sausage must reach 71°C, add scallion and rest 5 minutes. If using raw sausage, check that its center reaches at least 71°C with a food thermometer. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-3c2c11e8791c28e8f59e": {
+    "name": "路易斯安那什锦饭",
+    "original_sha256": "4005dda9119c9145f60cb75024d201e1c9ae0fb4cd51db94744dafe29f474598",
+    "staged_sha256": "d0e3faad170600e9caad67ae3ceb3db1c6771fe38d6fefeb2f3f89e3a570e3f5",
+    "basis": "explicit three protein checks and late shrimp, tomato stock hot rice",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "celery",
+      "crustacean",
+      "stock_label",
+      "spice_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i11"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入450毫升鸡高汤、200克罐装番茄碎和8克卡真香料，煮开后拌入长粒米。 转小火煮至米粒软熟、没有生硬芯，若锅太干可补少许热水。",
+        "text_en": "Add 450 mL chicken stock, 200 g canned crushed tomatoes and 8 g Cajun seasoning. Bring to a boil and stir in long-grain rice. Reduce the heat and cook until the grains are tender with no hard core, adding a little hot water if the pan dries."
+      },
+      "1": {
+        "text_zh": "鸡切块香肠切片，虾去肠，菜切丁。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cut chicken, slice sausage, devein shrimp and dice vegetables. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "末5–7分钟放虾煮至不透明结实，鸡≥74°C、生香肠≥71°C，米熟，撒葱。 用食品温度计确认鸡肉至少74°C、生香肠至少71°C、虾仁至少63°C且肉不透明。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Add shrimp for final 5–7 minutes until opaque and firm, chicken reaches 74°C, raw sausage 71°C and rice tender; add scallion. Use a food thermometer to check chicken at least 74°C, raw sausage at least 71°C and shrimp at least 63°C and opaque. Serve immediately. Cool any leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

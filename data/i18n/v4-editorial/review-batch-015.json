@@ -1,0 +1,473 @@
+{
+  "v4a-9b889245c168c89ee757": {
+    "name": "法式鸡高汤白汁",
+    "original_sha256": "1034b7d8bae4cdf1bd8a04e28dfca570918655a2f8d57f401e2120db1d78b0d9",
+    "staged_sha256": "76d0cd21893adb38b83572dabe385a64814519b280ec4690a0b2c87dd7790424",
+    "basis": "chicken stock-based roux, distinct from milk-based béchamel",
+    "equipment": [
+      "saucepan",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f11e0e609a5da77b4d5d": {
+    "name": "法式白黄油酱",
+    "original_sha256": "0c51580c2698fe0675195a48403ebdf981df505d59a79dcf5b1a756b0f2aa2da",
+    "staged_sha256": "561cc0bfb3451f6c90ea3cce64a2bd4dd4fe2b9cce648304bfedae93f38b1f7a",
+    "basis": "wine and vinegar reduced then cold butter emulsified over very low heat",
+    "equipment": [
+      "saucepan",
+      "whisk",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0525e325fde2184626fe": {
+    "name": "法式胡椒酱",
+    "original_sha256": "3ba1aead9d85d26d123f9df8c3d3055501f0beffbde607b9ae0115d582d146ac",
+    "staged_sha256": "e4fccd6a9d093186b05c5d6e07f0f2fe9f3df3d9416042bebca57f5af0dca978",
+    "basis": "fresh cracked black pepper briefly fried with shallot, reduced stock and cream",
+    "equipment": [
+      "saucepan",
+      "mortar",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-66a1f793e59dc90b97f9": {
+    "name": "法式青胡椒汁",
+    "original_sha256": "fd30c45177781b0f50b25f56356bdb09c97d471465f2b2fcb0edd3b96ef401d4",
+    "staged_sha256": "bf03ef8408cf1be896237aa51ba388d66357f7edbc1cbd101a6853675225f535",
+    "basis": "brined green pepper drained and crushed, distinct variant of black pepper sauce",
+    "equipment": [
+      "saucepan",
+      "mortar",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-91918c3d135a782b"
+  },
+  "v4a-3c3702349215807b8e5d": {
+    "name": "法式波尔多红酒酱",
+    "original_sha256": "2f63ebe50d5372572ef2b9d0d494853bbf5d2bf8f71eb69c5645be7fcc6cd2c0",
+    "staged_sha256": "ec56e260060d817db94c89ee7e04e3781c569f2eae798054387f91947f899082",
+    "basis": "two-stage red wine and stock reductions, strained and mounted with butter",
+    "equipment": [
+      "saucepan",
+      "whisk",
+      "knife",
+      "chopping_board",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3229a84ecc47e9b4db21": {
+    "name": "法式焦糖酱",
+    "original_sha256": "69251e96488996856ca49ec353dff8445c547d74f37960484fc61f1c964bf258",
+    "staged_sha256": "206441d887afc7442a3d90928e22a55b55d4c0fb13dfbb7ab0e2edc669f86b06",
+    "basis": "cream warmed, off-heat addition in stages to avoid caramel burns",
+    "equipment": [
+      "saucepan",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4741b750604dab143852": {
+    "name": "法式鸭油煎土豆",
+    "original_sha256": "8336f0e60154324ba674c6f417524302f9630b13a583cb26eafccf3fe2058227",
+    "staged_sha256": "8008b1ac396d3171a2cc8502e44d327dd7ba2ebca490298b4148c7ac47318065",
+    "basis": "6 mm dried potatoes cooked in duck fat until fork-tender, garlic and parsley late",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8d549a2201bacac68d98": {
+    "name": "香煎鸡胸肉",
+    "original_sha256": "f9ed2a3f8871a40b4b503655b2616475719a8eb6c530b3fc6cab3f4c7697608d",
+    "staged_sha256": "2fc10f72bd3968d1d14cd377b4ac6660e6b59f781495b6affc3782ff1dd8a8ac",
+    "basis": "1.5 cm even pieces, check 74°C directly and rest on clean plate",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡胸纵剖成厚约1.5厘米两片，擦干，撒盐胡椒。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Butterfly chicken into 1.5 cm pieces, dry and season. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "2": {
+        "text_zh": "平底锅中火热油，鸡胸两面各煎3–5分钟，厚处温度74°C。 用食品温度计从侧面测最厚一块的中心。",
+        "text_en": "Heat oil over medium, sear each side 3–5 minutes until thickest part reaches 74°C. Insert the food thermometer from the side into the center of the thickest piece."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7eedf40d93e799aef26e": {
+    "name": "盐煎鸡腿排",
+    "original_sha256": "f1c8dfeac20e6d7a0e11a17bae612c05e57abbbb6af8c5188f32f5997f38204f",
+    "staged_sha256": "7321c4f231e5182051068c162ba2077abbedfb9c22dab81e98c7b97cea457e56",
+    "basis": "boneless skin-on thigh prepared evenly; oil and 74°C probe explicit",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿排去骨吸干，厚肉划浅刀，皮肉两面撒盐胡椒。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Debone and dry thighs, score thick flesh shallowly, season both sides. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "2": {
+        "text_zh": "平底锅放菜籽油，中火加热，鸡皮朝下煎约8分钟至脆，翻面后中小火煎6–9分钟。",
+        "text_en": "Heat the rapeseed oil in a frying pan over medium heat. Fry skin-side down for about 8 minutes until crisp, then turn and cook over medium-low heat for 6–9 minutes."
+      },
+      "3": {
+        "text_zh": "测中心74°C再起锅静置3分钟，切条。 用食品温度计从侧面测最厚一块的中心。",
+        "text_en": "Verify center 74°C, rest 3 minutes and slice. Insert the food thermometer from the side into the center of the thickest piece."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-41d147268fe97d413b03": {
+    "name": "日式牛蒡胡萝卜",
+    "original_sha256": "6078392054d86b4297b9511ad6593846619251574503fa478d898e598a5735b7",
+    "staged_sha256": "85f28a38edd23271fbe85a563564b4959aeb78f512108a985873a7a458aae30f",
+    "basis": "thin roots fully cooked before the reduced soy and sesame finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7446de140c46212d1078": {
+    "name": "日式莲藕金平",
+    "original_sha256": "7a4e82ce2ce6e1c33392807c9bdf19272d2d507c77ac527dc59b475798d29e16",
+    "staged_sha256": "1abc272274478aba3d19679bf3ea9189774a01301bb8292b96d1b3ec0bd91fa5",
+    "basis": "lotus root sliced thin, cooked covered and reduced uncovered",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bc79209a3e8be2347707": {
+    "name": "日式茄子浸煮",
+    "original_sha256": "2da7da20cba03ab2a7d05b8873e60ec027bb153c81024920b089842969fd69db",
+    "staged_sha256": "bae648b819b9efe9874cb4d30a0141e8607f0681ebc4119dee069d7f82e5333a",
+    "basis": "eggplant fried in measured oil, simmer fully tender in dashi before ginger",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用菜籽油将茄子煎至开始变软，加入出汁、日式酱油和味醂，小火煨。",
+        "text_en": "Fry the eggplant in rapeseed oil until it begins to soften, then simmer gently in dashi, Japanese soy sauce and mirin."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d4a5b910bbaa8a28c8ab": {
+    "name": "日式水果三明治",
+    "original_sha256": "9f703fe489b2a675288eb566c290db53a3b9d7cf9ad70676889f29136b11b998",
+    "staged_sha256": "7e1a847512b80d5bdc5a32e3f95f23db77ddfb7e2580fb0cd52964f366f24ce9",
+    "basis": "washed and dried fruit, pasteurized cream kept chilled and promptly served",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "whisk",
+      "refrigerator"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "wheat",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "冷藏的巴氏杀菌淡奶油加糖打至挺立。在面包上抹奶油，铺水果，再盖奶油与面包。",
+        "text_en": "Whip the chilled pasteurized cream and sugar to firm peaks. Spread on bread, arrange the fruit, then cover with more cream and bread."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-a88c59589c772d87471d": {
+    "name": "瑞典巧克力燕麦球",
+    "original_sha256": "111e785cbe1e83a9cead5429021018166fc90c201c883891b9492d106da626a0",
+    "staged_sha256": "390eb1438d5d3418f66f3aeaa54dd1113325e4ee8e8a29c199ccc97826f176ca",
+    "basis": "only ready-to-eat rolled oats in no-bake mix, cooled coffee and chilled holding",
+    "equipment": [
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "oats"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-73f2a1292406888856a2": {
+    "name": "印度芒果酸奶饮",
+    "original_sha256": "6d3d053f253bd89d645d7eabb5eeb96664abe9cde9fd0ee252db70e3a3d6b4a7",
+    "staged_sha256": "33089f70ff90ed9c1eee91d2e1764cbdd97b55ad98a67cbab17d97b3dbdb2997",
+    "basis": "wash mango and use pasteurized yogurt and milk; serve immediately or chill",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "blender",
+      "mortar",
+      "refrigerator"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用搅拌机将芒果、巴氏杀菌酸奶和牛奶、糖、豆蔻粉打匀。",
+        "text_en": "Blend the mango, pasteurized yogurt and milk, sugar and crushed cardamom until smooth."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-33e20db47270e053a453": {
+    "name": "意式西西里杏仁饼",
+    "original_sha256": "2a8cff30c0e03ff695db5fcd44fef8a9e32f6edb427862a79206ee5658f28ef9",
+    "staged_sha256": "81573b70ed518ad0603a6810d56c9d104b93bbfcfa75eb4a0663db99a144e6a1",
+    "basis": "same lemon-almond and white formula family as Spanish version, chilled dough for chewier cookie",
+    "equipment": [
+      "oven",
+      "baking_sheet",
+      "whisk",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "烤至边缘微黄、中心凝固柔软，彻底冷却再移。 确认饼心没有生湿蛋糊再出炉。",
+        "text_en": "Bake until edges pale golden and center set but soft; cool fully before moving. Before removing from the oven, check that the centers have no wet raw egg dough."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-7c3c9b441bebcf5e6302": {
+    "name": "法式焦糖倒扣布丁",
+    "original_sha256": "13194709329037be4a67dd441f547f02fe861252f0ae7798d7da0d39277d1972",
+    "staged_sha256": "9fd4358af4952d2a071997eedd5a453c08440d7fa230d9d0d839e05efd8c8751",
+    "basis": "shared crème caramel, higher vanilla and sugar, 150°C water bath compared with 160°C",
+    "equipment": [
+      "oven",
+      "saucepan",
+      "baking_dish",
+      "steaming_mold",
+      "whisk",
+      "tool_72158a07af69eaa9",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "蛋奶液分模，置热水浴，150°C烤至中心至少71°C、轻晃仅微颤。 用食品温度计测最中心，不能残留流动蛋液。",
+        "text_en": "Divide custard between molds, bake in hot water bath at 150°C until center at least 71°C and just slightly wobbly. Use a food thermometer to measure the center. There must be no remaining liquid egg."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-35748c894ecc6133"
+  }
+}

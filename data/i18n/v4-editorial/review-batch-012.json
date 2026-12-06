@@ -1,0 +1,1146 @@
+{
+  "v4a-01ea575c588477e7baf9": {
+    "name": "西西里沙丁鱼意面",
+    "original_sha256": "53500d8ae007c9a32e033032c34b5e9b698bc9ed0444524b74a3d98f7c93671a",
+    "staged_sha256": "29af2393271e8699596218b19e207ae5dac49e4bb70185054a24c17e520f84f1",
+    "basis": "fennel bulb explicit in sauté, deboned sardine cooked through and anchovy dissolved",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "fish",
+      "pine_nut"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "用少量煮面水拌面，不将鱼块压碎。 食用前检查并去除鱼刺。",
+        "text_en": "Toss pasta with a little cooking water without crushing fish. Check for and remove fish bones before eating."
+      },
+      "1": {
+        "added_refs": [
+          "i5"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-dbe3b1083616ab34684e": {
+    "name": "意式海鲜意面",
+    "original_sha256": "38b0256a41e9f7539e7c693dc40f3a57fed71451979c79014710c632125d8093",
+    "staged_sha256": "ea889ebf40aa1f62530058067120baaf531aefb8e88f18aab5099d5477db9a4d",
+    "basis": "live mussels in wine, discard unopened, shrimp and squid cooked before pasta",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "crustacean",
+      "mollusc",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "倒面翻匀，撒欧芹末。 食用前检查并去除鱼刺。",
+        "text_en": "Toss pasta in sauce and scatter parsley. Check for and remove fish bones before eating."
+      },
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d6e6a721287be5cd9f43": {
+    "name": "普利亚猫耳朵香肠面",
+    "original_sha256": "6a69a8ce8b5a266adeff7e305dcf95788d3825a3bb8ca1e6836fb6c2fb9916d2",
+    "staged_sha256": "9ac4e92b7d6713ed83c32351a2e17830df6f1f66ab6ef19ae408c350b0c66be9",
+    "basis": "turnip greens boiled tender and added to minced sausage at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b81ef49cec893dff9b7e": {
+    "name": "法式公爵土豆",
+    "original_sha256": "001a516f10b9a68bbc1f72ff0867aa61e0ef4b6e4cd873338d3c089ffa65bbe0",
+    "staged_sha256": "071f90caced8acd5a9d53a4005b97f3c5ae4834285c41258a37471b3c8128dc0",
+    "basis": "boil fully cooked potato, dry mash, nutmeg in yolk mix, bake piped portions to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "oven",
+      "baking_sheet",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将土豆煮至软透，沥水，小火蒸去水汽。压成泥稍放凉，拌入黄油、蛋黄、盐和肉豆蔻粉。",
+        "text_en": "Boil the potatoes until tender, drain and dry them over low heat. Mash and cool slightly, then mix in butter, egg yolks, salt and ground nutmeg.",
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-11570b68363d99a0da9c": {
+    "name": "鱼香肉丝盖饭",
+    "original_sha256": "7619ae9d4c16b4684b4369b26a36023b4e8e3768e8b3ca979d589a5fd83fad7b",
+    "staged_sha256": "b87b4f4dda6af7b32871542c0f793031a7085143368ff9473fae61d35e67fb01",
+    "basis": "wood ear chilled and promptly cooked, carrot and pepper explicit, pork 71°C and rice hot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "wok",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "木耳用冷水冷藏泡发，倒掉泡发水，冲净后立即煮熟并切丝。猪肉切丝拌一半淀粉，胡萝卜和青椒切丝，蒜切末。处理生肉后洗手并清洗刀板。",
+        "text_en": "Rehydrate the wood ear in cold water in the refrigerator. Discard its soaking water, rinse, boil promptly and cut into strips. Shred the pork and mix with half the starch. Shred carrots and green pepper and mince the garlic. Wash hands and equipment after handling raw pork.",
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      },
+      "3": {
+        "text_zh": "生抽醋糖余淀粉加少量水调汁倒入，回肉煮沸勾芡，盖热饭。 使用新煮热饭，或将妥善冷藏的熟饭加热至至少74°C后再盛饭。",
+        "text_en": "Mix soy, vinegar, sugar and remaining starch with a little water, add pork and boil to thicken, spoon over hot rice. Use freshly cooked hot rice or reheat properly refrigerated cooked rice to at least 74°C before serving."
+      },
+      "2": {
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9ba9b7b089dc0be398e5": {
+    "name": "咖喱牛肉盖饭",
+    "original_sha256": "bb32358e94ff1d4d607ff0720ab5e4ce9fa9d616859f41b802ec7ef9d2e70728",
+    "staged_sha256": "b141e480a7b66b418689c5d12f271cc299de09fb616b687c9b1695f213358fc8",
+    "basis": "cut root vegetables explicit, curry roux dissolves off heat; beef 71°C, roots tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "spice_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛肉切薄片，根菜切小块，洋葱切丁。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Thinly slice beef, dice roots and onion. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward.",
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      },
+      "2": {
+        "text_zh": "用菜籽油炒香洋葱和牛肉，加土豆、胡萝卜和水，煮至根茎蔬菜完全软熟。",
+        "text_en": "Fry onion and beef in rapeseed oil. Add potatoes, carrots and water and simmer until the root vegetables are tender.",
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      },
+      "3": {
+        "text_zh": "关火溶咖喱块再微沸至稠，牛肉71°C以上，盖热饭。 若使用冷藏熟饭，须重新加热至至少74°C。",
+        "text_en": "Dissolve roux off heat, simmer until thick and beef at least 71°C; serve over hot rice. If using refrigerated cooked rice, reheat it to at least 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bfb24a01ea812457efe7": {
+    "name": "土豆丝卷饼",
+    "original_sha256": "9d2ad6c2cd6e6fcd6affd16dbb9767654d35eabb3294bd3589574ff2e3e96b37",
+    "staged_sha256": "d58a2cf3ec34a2968f34824ec996142047b8280b42dbdaadb55935fb86775c27",
+    "basis": "potato fried fully through with pepper before filling warmed commercial tortillas",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅中加菜籽油，中大火炒土豆丝和青椒丝至土豆断生、中心无硬芯，再加米醋和盐。",
+        "text_en": "Heat rapeseed oil in a wok and stir-fry the shredded potato and green pepper over medium-high heat until the potatoes have no hard raw core, then add rice vinegar and salt."
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1b700ab460e5dddb4bf7": {
+    "name": "鸡蛋豆腐煲",
+    "original_sha256": "21e2d5a5f0b5d3b51c5ceea488f4544f078f12fa4b7abd3f4f4f22e93645a5be",
+    "staged_sha256": "01b21fafe75238f1857426625b14a144ced297e76dc423e227f2b690e761ff80",
+    "basis": "measured oil for egg-coated cubes and mushroom, simmer fully set egg in stock and thicken",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "豆腐裹蛋液，用配方菜籽油分批煎至表面金黄。余下蛋液炒凝固，香菇炒至完全熟透。",
+        "text_en": "Coat the tofu with beaten egg and fry it in batches in the measured rapeseed oil until golden. Scramble the remaining egg until set and fry the shiitake until cooked through.",
+        "added_refs": [
+          "i3",
+          "i7"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e6bd203986583050bc2b": {
+    "name": "皮蛋拌豆腐",
+    "original_sha256": "1c1b0b233ccff4cd7eaf0ed41b54690f3292e83cbd5348673589222f2cd10cd5",
+    "staged_sha256": "7aaaa858f37ce3cd69e1800140edda901004545acd7bee12378336509a30dba2",
+    "basis": "only ready-to-eat fresh tofu and commercial preserved egg, sesame in dressing and prompt chilled holding",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f2ed82ab22e21c041d8e": {
+    "name": "芋头烧肉",
+    "original_sha256": "c977d9e72f361c4cbf0d23ab73df6f56674aa525ec567e90fd8f9bdd586e14fc",
+    "staged_sha256": "07d8e5b8d05802ee0aaf42fc9636a71406f8c6924658d968a4efa2335d6fcdcc",
+    "basis": "gloved taro prep, tag pork belly, taro fully tender and pork 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "戴手套剥芋头切3厘米块，五花切2.5厘米块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Wear gloves to peel taro and cube 3 cm; cube pork belly 2.5 cm. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward.",
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-735b1ce96dc246615e9c": {
+    "name": "意式蘑菇小牛肉片",
+    "original_sha256": "ae7dcd54876bab1efedc60dee58d8cc877816e667bb22e77aa7fc6852d7d49a6",
+    "staged_sha256": "c226ce7f01264c2211b158f76ec1645a343cfb90c7543e93875476fb0b8e37b9",
+    "basis": "dust veal and pan cook to 71°C; preserve half butter for mushrooms and wine reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛肉拍薄擦干裹粉，蘑菇切片，欧芹切末。 肉少量盐胡椒调味。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Pound and dry veal, dust flour; slice mushrooms, mince parsley. Season veal lightly. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fa750d8810b1205118e4": {
+    "name": "意式米兰炸小牛排",
+    "original_sha256": "44aa81c571983faacd35120f245478f2f904601d9d10fcec0f57ed78d8b51405",
+    "staged_sha256": "2af69a208323401c524d2a96eaf7886197c7d844cdb62a7d0bebbdbfb88db672",
+    "basis": "thin pounded veal, staged crumbs and egg, 71°C and discard raw breading",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛排拍至约1厘米厚，擦干；依次裹面粉、打散蛋、面包糠。 肉少量盐胡椒调味。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Pound cutlets to 1 cm, pat dry, coat flour, beaten egg and breadcrumbs. Season veal lightly. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-433841cadf1e193b3e4f": {
+    "name": "法式柠檬小牛排",
+    "original_sha256": "d7cf02d3757efa90a5fe627514c2c00facbf4ab895579e4765d22823cf226a5e",
+    "staged_sha256": "dc84952854c719572e4e7d18501b5b4765af1f7d0aa86be9019e4b7137c0a800",
+    "basis": "veal to 71°C, separate lemon-stock reduction with parsley finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "肉拍薄擦干，柠檬榨汁，欧芹切末。 肉少量盐胡椒调味。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Pound veal thin and dry, squeeze lemon, mince parsley. Season veal lightly. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d1fae5dcb1b34a63bb34": {
+    "name": "法式奶油蘑菇猪里脊",
+    "original_sha256": "11f0038d6602d492cd675d5d3da36f56ba6090889e50f8a1d179e668acbe9e04",
+    "staged_sha256": "795f464422034cd2546eaa23cf8c3690429ba127a2a9b12900de333b432fa54a",
+    "basis": "shallots minced and fried with mushrooms; medallions 71°C, add cream after wine reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪里脊切2厘米厚片，蘑菇切片，葱切末。 肉撒盐胡椒。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Slice tenderloin into 2 cm medallions, slice mushrooms and mince shallot. Season meat. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward.",
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "2": {
+        "text_zh": "用橄榄油煎猪里脊至71°C，盛出。放红葱头和蘑菇炒至水分蒸发，再加入白葡萄酒收至约一半。",
+        "text_en": "Sear pork in olive oil until it reaches 71°C and transfer to a plate. Fry the shallots and mushrooms until their moisture evaporates, then add white wine and reduce by about half.",
+        "added_refs": [
+          "i6",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-07eb782e18112af02b88": {
+    "name": "法式煎牛排配青胡椒酱",
+    "original_sha256": "beea60884b6fd289a1edb8acd493e17fd27c466706d38c5d297090064c871ca3",
+    "staged_sha256": "edab8b59adc9eb8c066b629ffe6e82c957e24c90356798e0e47495cb29cf34b8",
+    "basis": "green pepper and shallot in butter sauce after steak 63°C and 3-minute rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i5",
+          "i6"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i5",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c9938ca840d19bffdf0b": {
+    "name": "意式海鲜烩饭",
+    "original_sha256": "034f8d1bf468540aa290244cc6ea4fd30e7ff8f249fe15a0251069e81795a390",
+    "staged_sha256": "838c2e367fd7346b739c64a232c338a1a7e68c95b7f43443b419ffce754855c4",
+    "basis": "rice hot-service and cooling note, separate seafood endpoints, live mussels opened and unopened discarded",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "crustacean",
+      "mollusc",
+      "wine_label",
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i8",
+      "i9"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "逐勺加入热高汤，每次等待米粒吸收后再加下一勺。边煨边搅至米外软且中心有轻微嚼劲、没有生硬芯。",
+        "text_en": "Add the hot stock a ladle at a time, letting the rice absorb it before adding more. Simmer and stir until the rice is tender with a slight bite and no hard raw center."
+      },
+      "5": {
+        "text_zh": "米熟前拌海鲜和滤汤热透，离火拌黄油和欧芹，不强制加奶酪。 煮好立刻上桌。剩余烩饭用浅容器尽快降温后冷藏。",
+        "text_en": "Fold seafood and strained liquor into rice near end, heat through; finish with butter and parsley, no cheese required. Serve immediately. Cool any leftover risotto quickly in a shallow container and refrigerate promptly.",
+        "added_refs": [
+          "i8"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i8"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1cc7e58998d8b42fa8c2": {
+    "name": "意式香肠玉米糊",
+    "original_sha256": "455c1ec47ceb6c8259d9ccc1baa822df5b25aa24248062ebab4c0f48a7b1901a",
+    "staged_sha256": "df395156c1681e514f36322bf098c628492d7252d31ee5af1b8769c35ef3ca12",
+    "basis": "whisk and simmer polenta fully tender, separate sauté onion with sausage at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-01ea4d595b9ae4eb366a": {
+    "name": "意式西西里焗环形面",
+    "original_sha256": "359b797471f431847124d0ef0bcb54e8f25862ba6aa0cd14174555e7dda8d236",
+    "staged_sha256": "0091e3fa14c87da405852733f41f73fa255777a27a399eb8253bedc1e99758b8",
+    "basis": "ground beef 71°C before baking, partially cooked pasta baked to 74°C and tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "oven",
+      "baking_dish",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-642d0463ec9335dea0f8": {
+    "name": "意式菠菜奶酪卷面",
+    "original_sha256": "a49ea8f75dc5c142c00e45bfd9f4aeb31375e98ddcc138126a93c532bb4f5ad4",
+    "staged_sha256": "dfa217a9669c2cc23e6e1e0a0f0ab4847b925858ab555704241cb1b24a47ed74",
+    "basis": "blanched squeezed spinach and ricotta egg filling, package instructions and center 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8cacda0fa4274e00687b": {
+    "name": "日式筑前煮",
+    "original_sha256": "7f070f034c2d5a95883d92d5fdd29a3eb746d36299ced7df3cef09044b0e0051",
+    "staged_sha256": "33f30e1281ee8eaf6dfa356f78d06c8b0fcd9d28c4580b2da12bc3f035f92d2e",
+    "basis": "processed konjac per package, chicken cooked to 74°C, vegetables fully tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡去骨切块，莲藕胡萝卜切滚刀、菇切半，魔芋按包装焯煮切块。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Cube chicken, chunk lotus root and carrot, halve mushrooms, prepare and cut konjac per package. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward.",
+        "added_refs": [
+          "i1",
+          "i4"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6b5616e167cfff89cd37": {
+    "name": "日式照烧鰤鱼",
+    "original_sha256": "cbcd468d96e897ee3205df17cbec518b44a7664636eed5e65d1e81e3bfeb404e",
+    "staged_sha256": "418e21abb59c7192eff3da8b1d33ea550cefa4d6ae26324c909a3307aa8f3a6b",
+    "basis": "fish deboned and cooked to 63°C then reheated gently in glaze",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "倒汁收至挂鱼，轻翻盛盘。 食用前检查并去除鱼刺。",
+        "text_en": "Reduce sauce to coat, turn gently and serve. Check for and remove fish bones before eating."
+      },
+      "2": {
+        "text_zh": "平底锅中火加菜籽油，煎鰤鱼，最厚处中心用食品温度计测至63°C。",
+        "text_en": "Heat rapeseed oil in a frying pan over medium heat and fry the yellowtail until a thermometer reads 63°C in the center of the thickest part.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e6c4c3f906ba55b8be3e": {
+    "name": "日式鸡肉串",
+    "original_sha256": "cd8477100e4e8a141cb1b018da6522b79cdeae2b997bcf76e77d6b878f4b183d",
+    "staged_sha256": "f748dc1363ee9db1147e68a15fe3b2a579db220f68d092872a7af4935f92182a",
+    "basis": "separate sauce portions and discard any exposed to raw chicken, skewers reach 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡去骨切3厘米块，葱切3厘米段；木串浸水。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Dice boneless chicken 3 cm, cut scallion 3 cm; soak wooden skewers. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1eded438a885b7c40af3": {
+    "name": "日式肉乌冬",
+    "original_sha256": "2a8efddb24c3a1b84c8040cd868f7d5adabc2ba7fc984fef2e6ffd9d673ad77a",
+    "staged_sha256": "d8629c2c4608ea8d495dfd1da49841ca557f3d5f35a21908b48497082323b7f5",
+    "basis": "beef simmer reaches 71°C, hot udon with dashi and scallion",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "wheat",
+      "fish",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "added_refs": [
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d461b3577d7ef592a44b": {
+    "name": "日式鸡肉荞麦面",
+    "original_sha256": "54a6aa31759426de714ae000d42d57f13d29453c742b644af64983961079ab83",
+    "staged_sha256": "d2b5e20e6b885ba721ef2963d1de93bfc17622bd9b33aef215c9cd991bc39f5d",
+    "basis": "cook noodles separately and simmer chicken to 74°C in dashi before serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "wheat",
+      "fish",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-358c818193f411c3e17d": {
+    "name": "日式冷素面",
+    "original_sha256": "1bcc29968b0d62b2f123f9fe4e9e9c4606f7603ac7fbfa0abfaf78a470e09bbc",
+    "staged_sha256": "0367c574850145b7d908defb356884b4e691fac7e1760d4509213d16956b45bb",
+    "basis": "cook somen then use potable water and promptly chill sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "wheat",
+      "fish",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a17bbc192b9ff04693a8": {
+    "name": "韩式凉拌豆芽",
+    "original_sha256": "246838c1a1c4d7dcdc2604556e2611b8dc7f8ce4bec61dde8be4ddde639997b4",
+    "staged_sha256": "4db060ffcbcc5e7e08558d3b23e17dec3671296babd2b0ed4ec05c92afa4ff03",
+    "basis": "boil sprouts 10 minutes until completely cooked, dress and promptly chill",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "sesame"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d5b4de070f191fe3142b": {
+    "name": "韩式海鲜葱饼",
+    "original_sha256": "6a3c768767574abacbc20a9e5317cf5a5ba847be8d0f69d8244ccb6c41967865",
+    "staged_sha256": "3dbf293b80d661a3ff5146f02d1d3a8cbce6dcb34d9b9e76a087086482ff3b45",
+    "basis": "explicit chopped squid and egg, thin pancake; seafood and batter both verified",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "wheat",
+      "egg",
+      "crustacean",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "翻面继续煎，用食品温度计确认虾仁和鱿鱼厚处至少63°C、蛋面糊中心至少71°C。切开检查无生湿面糊。",
+        "text_en": "Flip and continue frying. Confirm the thickest shrimp and squid pieces reach at least 63°C and the batter center reaches at least 71°C. Cut to check that no wet raw batter remains."
+      },
+      "1": {
+        "added_refs": [
+          "i2",
+          "i5"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1673f271e69d54c18263": {
+    "name": "印度鸡蛋咖喱",
+    "original_sha256": "065860aad2d84612c53e1f3d8bd913359d7263269c89aadd7d375b3d8bbc3c6d",
+    "staged_sha256": "da7d546dcbd5226aa8fcfdb946dbd2d415532dded0339c1ac3cddb05fc962571",
+    "basis": "fully boiled peeled eggs added to spiced tomato and onion sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "egg",
+      "spice_label"
+    ],
+    "core": [
+      "i4",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i4",
+          "i5"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

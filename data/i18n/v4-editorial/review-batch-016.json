@@ -1,0 +1,1153 @@
+{
+  "v4a-e2a9a11e4790b3d2354b": {
+    "name": "法式酸奶蛋糕",
+    "original_sha256": "b91a59671b40e7021714bdeb6229a56cf2b07362438ff943e3574c21873b16b4",
+    "staged_sha256": "a48da16c0a6e6af608bccbcd6ab80c0f2c905d1bbd53e35c3b1ef08e22f76391",
+    "basis": "125 g yogurt over 200 g flour, no citrus; compare Italian lemon yogurt distinct variant",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式酸奶蛋糕",
+      "French plain yogurt cake"
+    ]
+  },
+  "v4a-0f523c7eb097cacf5cca": {
+    "name": "法式四分之一磅蛋糕",
+    "original_sha256": "d71efcc251823ca50121e03b33d1ff387a68eaf275b64e7ae1e49dc08eb9cc14",
+    "staged_sha256": "5726317cc09ddf67db7977e1a8370801144378b9d140cec0325a661c5ebd0eb2",
+    "basis": "four equal 150 g components, gradual egg incorporation and 170°C loaf bake",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d0fcb1e642fa700b0486": {
+    "name": "法式萨瓦海绵蛋糕",
+    "original_sha256": "7b4584ea94ec948f6e91033d0838b76f7044b974f6418741e6714d394b4364c7",
+    "staged_sha256": "7b1618b80d31f1ef2a03e681f045731c5d8b2990ee8bbf854a10a63d3c8e0198",
+    "basis": "equal flour-starch portions, whipped whites and yolks separately, gentle fold",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-354287c0344eda8838a9": {
+    "name": "法式南特朗姆蛋糕",
+    "original_sha256": "55b6c1a076d1d9f105ec411d7a5843b03ee1afb99ae3305652febe9940d3ab45",
+    "staged_sha256": "6ab567fc061b83db247df4d9cb20820d8d9cd5ff7a7e48c8f9da65ffde22cee4",
+    "basis": "rum and almond flour make distinct flavor and batter",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "almond",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-edd0ffcb778a79eb3e11": {
+    "name": "法式巧克力蛋糕",
+    "original_sha256": "0a4354def22b5ca8170764cf78f75586b8ab60e72986d4882f688ae429d8b110",
+    "staged_sha256": "3bba25813bfeaf884146f90877e30539e170bfe918577f53f1bce95eb7133a06",
+    "basis": "butter and chocolate melted over water, sift flour into whipped eggs, no wet center",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk",
+      "saucepan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-45d96b66d80641fdf030": {
+    "name": "法式苹果蛋糕",
+    "original_sha256": "07f9c5f50250977dc88ecfce3b2d1b9fe66e589fad1a8b6b855baa5bd9a9beab",
+    "staged_sha256": "afeb8158c2753923b44c5634c812aecbbf03c34435205c571772cd2878c8f125",
+    "basis": "apple cubes mixed through creamed butter batter, distinct from oil and sliced topping",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ffec39b728083615ee01": {
+    "name": "法式橙香蛋糕",
+    "original_sha256": "fd8b94560c0cfa3b879b46212197e430e2867cac179fa1c9c4c4f473ebdadded",
+    "staged_sha256": "0bc81a0b28d861badfb61c5cd3cbe4f6a70321578ab8f735d1be569f5d99c492",
+    "basis": "orange zest and a smaller juice quantity in creamed butter cake, not oil-based Sicilian cake",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk",
+      "grater"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式橙香蛋糕",
+      "French butter and orange cake"
+    ]
+  },
+  "v4a-f7ede6b0e49a9df341ae": {
+    "name": "意式苹果蛋糕",
+    "original_sha256": "7ec37aebf7f48c5949b592b640ac410a59237b5f0ef72163b2932184a271890e",
+    "staged_sha256": "ad61dd2ab8784e3b3b76e4048292ddd4f46c002f07f236ab9ab888e0578f3183",
+    "basis": "thin apples in oil and milk batter plus a top layer, lemon prevents browning",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "鸡蛋与糖打发，拌入牛奶和油，再翻拌入面粉、泡打粉与大部分苹果。将面糊倒入模中抹平，在表面排上余下苹果。",
+        "text_en": "Whisk eggs and sugar and mix in the milk and oil. Fold in the flour, baking powder and most of the apples. Spread the batter in the tin and arrange the remaining apple slices on top."
+      },
+      "3": {
+        "text_zh": "在175°C烤至中心定型，竹签拔出时没有湿生面糊。若表面过早上色可松盖锡纸。",
+        "text_en": "Bake at 175°C until the center sets and a skewer comes out without wet raw batter. Cover loosely with foil if the top browns too early."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-165d64e0ce54e468c84a": {
+    "name": "意式梨巧克力蛋糕",
+    "original_sha256": "ac68c240bdec337b47380d0e799b7fa2fa445fc8f49f8dd414f7944f57bcfad7",
+    "staged_sha256": "a41bf257db6ad34ae1ff35484c5cbcbbbd603c67d45ea3a464528b6d4b603e67",
+    "basis": "diced pear in folded chocolate butter batter, 170°C and cook through",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk",
+      "saucepan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-20ae37804638be7aa7cf": {
+    "name": "意式乳清奶酪蛋糕",
+    "original_sha256": "933c52e7d0e0ce81b2a71a71733fdf1d59ceb95d0a4a6a03807c7d4e7fa8c124",
+    "staged_sha256": "be7a519aee5c61c30b85c8ff274bc2fe7e09d59539336894dc8b84f1295b2796",
+    "basis": "drained ricotta and lemon, 100 g flour with folded leavener and chilled storage",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "出炉静置约10分钟再脱模，置架冷却切份。 剩余成品尽快冷却后冷藏。",
+        "text_en": "Rest about 10 minutes before unmolding, cool on rack and slice. Cool leftovers promptly and refrigerate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-846e62917b6a98b8f737": {
+    "name": "意式栗子蛋糕",
+    "original_sha256": "9b7bb7b94f188556c32bcdf845a46b6256a11def01a8d6ff7b56ddf906c4c996",
+    "staged_sha256": "26a8a00d528cdf27245642da16d41b59667cdfa643202273216d7b13917716f6",
+    "basis": "water-based chestnut flour batter, split oil, raisin, pine nut and rosemary topping",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "pine_nut"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-15eb4b311cba675b66b8": {
+    "name": "意式卡普里巧克力杏仁蛋糕",
+    "original_sha256": "2810c5a80fccce204a5b7a7904870fdd7340c5cb902bbfdf7f7197c01ac92220",
+    "staged_sha256": "734890efd621cd285cd5c125530c14410df2562df623ac009a0964651ffeb12e",
+    "basis": "ground almond and whipped whites, no wheat flour, melt chocolate/butter first",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk",
+      "saucepan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "almond",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-617fbf4a59159f74de39": {
+    "name": "荷兰黄油蛋糕",
+    "original_sha256": "c59186469b2b8ee79a0b0bd41779e185acd9ac71407e659ce8f91e21ef624ffc",
+    "staged_sha256": "7907e4e9024ebd1c9951130b133c3a1d90af9e320f12072a4d241feda4bf9066",
+    "basis": "rich butter dough, half egg in dough and rest glaze, bake to set",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "模具放入烤箱，在175°C烤至表面金黄且中心没有湿生面团。",
+        "text_en": "Bake at 175°C until golden and the center has no wet raw dough."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-993ce82e47037f5e4824": {
+    "name": "法式布列塔尼黄油饼干",
+    "original_sha256": "d938575b9a2ecff727e79028508307998f2d93f347b2dfb8f2004dbfdba99a2b",
+    "staged_sha256": "cc8f6eb14ba12b005a8440dbc1f6ef2d24294869d01a508d19353b42f3e0384d",
+    "basis": "yolk and butter cookie with baking powder, thick rounds and shape control",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "rolling_pin",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "冷藏面团30分钟，擀至8毫米厚，切成小圆片，彼此留空排入铺纸烤盘。",
+        "text_en": "Chill for 30 minutes, roll 8 mm thick, cut small rounds and place spaced apart on the lined baking sheet."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-aebaf78de7750e08d59f": {
+    "name": "法式沙布列饼干",
+    "original_sha256": "8125881957081d377cf53b535d4ab08e9ca21561541e46a9c0ed651f9f95e74b",
+    "staged_sha256": "c73369c26207c96b2807b9e9053fee5b41c89c2b599a40bd9fd5fb2d33852347",
+    "basis": "no leavening, chilled 5 mm rounds, egg yolk and 170°C bake",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "rolling_pin",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0510532ee8293f20670f": {
+    "name": "法式猫舌饼",
+    "original_sha256": "1421c3969e09eca0edb71c7773b19e50f7d5c48974d428be1a54958568df91fb",
+    "staged_sha256": "9b3442fa075df0458a880181da4e0d6f6da5c7b2145bc255dc63d4ef7dd4fafe",
+    "basis": "thin batter strips spaced apart and baked without raw egg",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "用烘焙纸卷成裱花纸锥，将面糊挤成约5厘米的细条，各条之间留足间距。",
+        "text_en": "Make a piping cone from baking paper and pipe strips about 5 cm long, leaving plenty of room between them."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-83fc362829445dddd0a3": {
+    "name": "法式椰子蛋白饼",
+    "original_sha256": "cc23c2759b0f9adb92c0589575bfc19eac97f17b9967ce4bb721d7103f913ad0",
+    "staged_sha256": "4a0d813d9aef4a063f2936fc8c93708a3ced9fcfcadef220fe0ad0823ba91f42",
+    "basis": "coconut soft mounds, foamed rather than stiff egg whites, bake centers",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7c1b036656a54e5c48ad": {
+    "name": "意式杏仁饼干",
+    "original_sha256": "aa01256c98f699daf1f8639e12935450faaf06ea6ceeefc3e01a39f54e729768",
+    "staged_sha256": "020b01a580dae7afa51d0f62513b5651adcda4910cb60909123a0ca95356aa50",
+    "basis": "almond paste with sliced almond topping and no wheat, distinct from twice-baked cantucci",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-91e978841e3f57756637": {
+    "name": "杏仁酥",
+    "original_sha256": "8122bb603617e53c0f264dcee2cc0b6d655c0c229edfc1dd16d82ccaf9264d21",
+    "staged_sha256": "aacbb24908e170c828189757596d0de10b367c3b0715a70ca4558cc17ac83b6d",
+    "basis": "wheat and almond butter cookie, egg allocation and topping",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "whisk"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "almond",
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-59c42eb092ad24720fb7": {
+    "name": "美式蓝莓玛芬",
+    "original_sha256": "4ba6342646fab47cb04f85bf74b657a715ac3aef3cc1b92f10897d802447a199",
+    "staged_sha256": "b8c5114550f77c32d4c59c04a3c405e98894107514790ba928e45b78f73b893c",
+    "basis": "90 g four-component wet/dry ratio checked, six lined cups and 190°C; muffin pan identification needed",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": "The specified muffin or individual pastry mold form has no confirmed canonical equipment ID; published technique depends on cup geometry."
+  },
+  "v4b-c1d8b8f94297936b67d3": {
+    "name": "美式花生酱曲奇",
+    "original_sha256": "13a1a30daf1d9171ea54679e563230707f2ba6b5519e52a7c9fcb5ce7b470522",
+    "staged_sha256": "195d487d8205966e04efdf8df2e8cc3b406db65ad201f9c4825322fae12d2415",
+    "basis": "soft peanut butter dough with 35 g flour, shaped flat, center set before cooling",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "whisk"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "peanut",
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "边缘定型、中心也烤熟时出炉，放凉至酥。勿吃生面团。",
+        "text_en": "Remove once the edges have set and the centers are cooked through. Cool until crisp. Do not eat raw dough."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-08332ef90eac992f5597": {
+    "name": "英式柠檬淋糖蛋糕",
+    "original_sha256": "78c456f6f2575b5975a21e5ef37c74a433d37d10bc5aa5b91684e05472723e1a",
+    "staged_sha256": "b109028d7da42de079f057c496a071ef62d2c2ca7ec52b5bd645a77e5c2a3c06",
+    "basis": "loaf with lemon zest in dough and 35 mL juice in drizzle after baking",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk",
+      "grater"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-be5221f02f2134badc03": {
+    "name": "法式咸味蛋糕",
+    "original_sha256": "8a8fd22bd79d39752f69d142c4c46c18de636fe125920345f261b1b3ad99690f",
+    "staged_sha256": "cbc76749a3d39f69ea222078e0329929774a66a52c948e9220bccfb906736c4c",
+    "basis": "grated and drained zucchini and Gruyère, discard bitter squash, fully bake and refrigerate",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk",
+      "grater",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "西葫芦擦丝挤干，奶酪擦丝；蛋奶油拌，加入粉泡打粉盐菜和奶酪，倒长模。 西葫芦若有异常苦味，整根弃去。",
+        "text_en": "Grate zucchini and squeeze dry; grate cheese; whisk eggs, milk and oil, fold in flour, baking powder, salt, vegetables and cheese, fill loaf pan. Discard any zucchini that tastes unusually bitter."
+      },
+      "3": {
+        "text_zh": "中心凝固无湿糊，温凉后切片。 剩余成品尽快冷却后冷藏。",
+        "text_en": "Cool briefly and slice once center set without raw batter. Cool leftovers promptly and refrigerate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-7450802a90a58ad9d03a": {
+    "name": "橄榄火腿咸蛋糕",
+    "original_sha256": "cb922140c37bf02b3e938c5348ff617b267b4c2c5882abc93378ae1209780d96",
+    "staged_sha256": "949677ef2cfc7cf9c10428b296f2ae6020ec8f9f0d9641baf0988c59aa39c832",
+    "basis": "cooked ham and drained olive included explicitly, chilled leftovers",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk",
+      "grater",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤至中心无湿面糊，冷却切片，剩余冷藏。 剩余成品尽快冷却后冷藏。",
+        "text_en": "Bake until no raw batter in center, cool and slice, chill leftovers. Cool leftovers promptly and refrigerate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ba044eef63defcbed055": {
+    "name": "英式黄油短饼",
+    "original_sha256": "628b2747b4bdc0814fa8cb40af160c52da8b66575984eeedbcb49e486f20cf4a",
+    "staged_sha256": "28db39b7f0b8f773e000451a3351fa1281dcaac6d0adc77713d02ede4b0ba7d5",
+    "basis": "eggless 200:135:65 flour/butter/sugar, 1 cm pieces pale gold",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "rolling_pin"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-de49d027b52af48db87e": {
+    "name": "佛卡夏面包",
+    "original_sha256": "f41aeb87e4f41cc14d4a101d7fca70031cf191563e4d0022eb30d10e301c622e",
+    "staged_sha256": "ddc71bc9118f97a56cbf798efed1b99df08aa73ecaf14c20ef1ef3392fc9eb94",
+    "basis": "77 percent hydration, measured split oil, dimple and rosemary, remove circular proof wording",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好，发至面团明显膨松。",
+        "text_en": "Cover and proof until visibly puffy."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-9c4511f2f02febf69b2d": {
+    "name": "爱尔兰苏打面包",
+    "original_sha256": "7eb77ffb59f9006bf8f431f43bb83a6293fd4e911e544152ee12a5af384e95e0",
+    "staged_sha256": "1f90e7e3f4305597a17b60cd8f4998ae1c9e7975a166e222d0b886d2c2a98fab",
+    "basis": "all-purpose flour and acidic buttermilk distinguish recipe from brown bread",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-90bad03ab92e218e"
+  },
+  "v4c-c98ea19eb1f5e9fae2da": {
+    "name": "意式托斯卡纳杏仁脆饼",
+    "original_sha256": "166ff48512fff24a7b9e1759237d2b3a8effc8fddd64b8a18403ac395e9cd2f0",
+    "staged_sha256": "92354424c255c094fe5c07214ee09000e7c98cba27960306b22cd00f6cf2b4d6",
+    "basis": "twice baked cantucci, shape 2 logs, cool before slice and dry at 150°C",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "whisk",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "egg",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-444544c1c8492805f505": {
+    "name": "意式果酱挞",
+    "original_sha256": "07cb3a0a514225a075b1e70ff0602943b89fea57c97ab00134b45039b2ce257d",
+    "staged_sha256": "67fb7900b7b5a463c00032cee45b0f5ae9ddc543146508aa1b21d9d9a0664fa8",
+    "basis": "chilled short pastry with egg yolk, 22 cm lattice and cooked base",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "rolling_pin",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-a5eadb959843d93fe152": {
+    "name": "意式奶奶蛋糕",
+    "original_sha256": "541ea94550db3287bfb6f7b1952d55e452722745ca9d95560996468f6dd128e4",
+    "staged_sha256": "885dac1feb6142d185b32cb0bb1f712acac4099aa3f5add041a89282bb3efe04",
+    "basis": "pastry and filling sugar and yolks distinct, rapid chilling, baked pine nut top",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "saucepan",
+      "whisk",
+      "rolling_pin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg",
+      "pine_nut"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "余蛋黄、80克糖、淀粉打匀，热牛奶逐渐调入，回锅小火搅至浓稠沸泡，拌余柠檬皮。 用食品温度计确认蛋奶馅至少达到71°C，再倒入浅容器尽快降温、冷藏。",
+        "text_en": "Whisk remaining yolks, 80 g sugar and starch, gradually temper with hot milk, return to low heat and stir until thick and bubbling; add remaining zest. Check that the custard reaches at least 71°C with a food thermometer. Transfer to a shallow container, cool quickly and refrigerate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-69cc7448f1e350c400c0": {
+    "name": "意式牛奶米糕",
+    "original_sha256": "80728e0cc92e48b177bdda1cd69550c73c3b16e2f997273e4cdaadf5dafa6ad2",
+    "staged_sha256": "23e4e338cc2799cce11667b447961ca4421702ccd28a097ae06dd5128677c906",
+    "basis": "rice cooked tender first, quick cooling, baked to 71°C, promptly refrigerate leftovers",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "saucepan",
+      "cake_tin",
+      "whisk",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "egg",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "175°C烤至表面金黄、中心凝固至少71°C，冷却后切块。 剩余成品尽快冷却后冷藏。",
+        "text_en": "Bake at 175°C until golden and center set at 71°C or higher; cool before slicing. Cool leftovers promptly and refrigerate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-d294b79f8ebe9a950625": {
+    "name": "法式番茄芥末挞",
+    "original_sha256": "e41d7415dc02dedcced08b2b8de5c56c1debe2fe0648bc5d8d7ca126e94afa53",
+    "staged_sha256": "bab8fe30b82fa3e1cec5cb1cb16bf5b3e7654c1d021eacdf82e9889b1e9f642a",
+    "basis": "thin salted tomato drained; blind bake pastry and season mustard thyme",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "grater",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "milk",
+      "mustard",
+      "pastry_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-1baeb8bb7ce3a6272c53": {
+    "name": "法式樱桃克拉芙缇",
+    "original_sha256": "88d7f793bbabed3331bed73ba80b6e30e69b94217d70bae583d7b53620ed824e",
+    "staged_sha256": "f00f2e4e6c8b4609548afbdfbc94983c474b01161e25f47db417be26ffb97131",
+    "basis": "pit cherries, thin batter depth and bake egg center to 71°C; chill leftovers",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "180°C烤至边缘金黄膨起、中心凝固至少71°C，稍凉后食用。 剩余成品尽快冷却后冷藏。",
+        "text_en": "Bake at 180°C until golden and puffed at edges and center set at 71°C or higher; cool slightly. Cool leftovers promptly and refrigerate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-590fc1a9910c028e8b45": {
+    "name": "法式苹果克拉芙缇",
+    "original_sha256": "72577f769636499197effc1b1a8092d1512fbbe37d948dc75146585225ea42d6",
+    "staged_sha256": "a39913494cedf5bb7750fae6938a0c77493c421318ef1014fb9f8e2538e1351a",
+    "basis": "apples softened in half butter, cinnamon pairs fruit, egg batter fully cooked",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "180°C烤至表面金黄、中心达71°C并凝固。 剩余成品尽快冷却后冷藏。",
+        "text_en": "Bake at 180°C until golden and center set at 71°C. Cool leftovers promptly and refrigerate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-2a3da1ecc64c9fe3"
+  },
+  "v4c-95a0e74ccd8ee758be27": {
+    "name": "法式玛德琳",
+    "original_sha256": "c9363336ed5d51650456eef1cace750c436b906983bb62bc4f2e0dbe6906a53d",
+    "staged_sha256": "e61769d1abbba0218fe3e9b1282a564b1d91bd42dadd8ddcae918d9f34b302f5",
+    "basis": "proper batter chill and leavener, but explicit shell mold has no matching tool ID",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": "The specified muffin or individual pastry mold form has no confirmed canonical equipment ID; published technique depends on cup geometry."
+  },
+  "v4c-0f642de93e0d724e640b": {
+    "name": "法式费南雪",
+    "original_sha256": "3473330f98476c412c3f9b338dcb48f7685b0b60aadbc3af0d677615bcd1e03b",
+    "staged_sha256": "5e621169b251e24f49dd0b9018906eb5e102be91831be9a9e29eafd5b2f69c05",
+    "basis": "brown butter and almond batter, no wet center, individual rectangular molds need identified tool",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk",
+      "saucepan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": "The specified muffin or individual pastry mold form has no confirmed canonical equipment ID; published technique depends on cup geometry."
+  },
+  "v4c-d6b108ef3b1b3d28d3ed": {
+    "name": "法式巴斯克蛋糕",
+    "original_sha256": "90911103014b8668875b197d7d6c5caf93ee7200badae0a089603ebc95ad6826",
+    "staged_sha256": "c83688996c5638a7a8858df645cc20171ec2a89706b1938a7c4b09b8fe410a35",
+    "basis": "split egg and sugar by dough and custard, temper, heat to 71°C, chill before assembly",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "saucepan",
+      "whisk",
+      "rolling_pin",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "蛋黄余糖淀粉搅匀，逐渐调入热奶香草，回锅搅至浓稠沸泡；浅盒迅速冷却。 用食品温度计确认蛋奶馅至少达到71°C，再倒入浅容器尽快降温、冷藏。",
+        "text_en": "Whisk yolks with remaining sugar and starch, temper with hot milk and vanilla, return to pan and cook until thick and bubbling; cool promptly in shallow container. Check that the custard reaches at least 71°C with a food thermometer. Transfer to a shallow container, cool quickly and refrigerate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-923a9215348219fec99c": {
+    "name": "奥式香草月牙饼",
+    "original_sha256": "699c18f8cb60b8bbe6c565685fe10b980b4fbff316c765e75ae35dee86eb821a",
+    "staged_sha256": "9f97c71661e38174e38dc4f5be43692c6e6f4bc08aeff7dc6bebcb6b80f00fdc",
+    "basis": "chilled dough with butter and almonds, shape crescents and dust warm cookies",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "wheat",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-58bebafcdeefca1b32c6": {
+    "name": "美式玉米面包",
+    "original_sha256": "3a89e42dc7d4a31b7c0469dea6886e6a5c5c1e0bf919423dc82a750028f621b4",
+    "staged_sha256": "72212a8265bd76a89f094c888b0062a4d73470f88e48fef5f1b5a6f96959ad82",
+    "basis": "split 10 g butter for pan, corn and wheat flours, bake until no wet batter",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

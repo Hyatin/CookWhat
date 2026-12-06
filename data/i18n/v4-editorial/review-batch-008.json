@@ -1,0 +1,1184 @@
+{
+  "v4a-2b8efa57a992873f64ab": {
+    "name": "意式柠檬蛋糕",
+    "original_sha256": "c76de5feddeb4fc2f9c9d01d1efdd5641ffb82d276ce1353aa645aceb1a782f3",
+    "staged_sha256": "701236c120d1d25298ec3c98bb659ba347ffeb7d4d09634f55ac4abfbc174c16",
+    "basis": "cream butter and sugar, eggs then zest; alternate flour with baking powder and dairy/lemon. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "黄油与糖打发，逐次拌入鸡蛋和柠檬皮屑。将过筛的中筋面粉和泡打粉与牛奶、柠檬汁交替拌入。",
+        "text_en": "Cream butter and sugar, then beat in the eggs gradually with the lemon zest. Alternate additions of the sifted flour mixed with baking powder and the milk and lemon juice.",
+        "added_refs": [
+          "i2",
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f631ae88a4055c60745b": {
+    "name": "皮埃蒙特榛子蛋糕",
+    "original_sha256": "da1c444a15fbbe71fd0cd74b5fd7dfdb7bbf164353c3bed869b13bdf8f0e6e5b",
+    "staged_sha256": "9a2d1c231f11d0bba801d790b678f6c5831c6ebd4459a5e51dac86af9c19a19a",
+    "basis": "foamed eggs and sugar support hazelnut flour, modest wheat flour and leavener. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "saucepan",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "hazelnut"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "鸡蛋和糖打至浓稠起泡，翻拌入榛子粉、中筋面粉和泡打粉，再拌入放至微温的融化黄油。",
+        "text_en": "Whisk eggs and sugar until thick and foamy, then fold in hazelnut flour, all-purpose flour and baking powder followed by the melted, slightly cooled butter.",
+        "added_refs": [
+          "i1",
+          "i6"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f6f7164b90cb4c73f677": {
+    "name": "意大利酸奶蛋糕",
+    "original_sha256": "e0d4257f91827fff366d008c2df67ecacd8cd28a9566e5413aa24910e3c77922",
+    "staged_sha256": "a56ca2bc2549eaba6dff1618b37c7c5907a3aada663b82699b493e3e904b1a73",
+    "basis": "yogurt and oil batter, baking powder explicitly folded in. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "鸡蛋和糖打匀，拌入酸奶、油和柠檬皮屑，再翻拌入过筛的面粉和泡打粉。",
+        "text_en": "Whisk eggs and sugar, add yogurt, oil and lemon zest, then fold in sifted flour and baking powder.",
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-83003bd5577d1ae81bc1": {
+    "name": "意大利西西里橙子蛋糕",
+    "original_sha256": "8f93848100393452c4351744b8a979b3200d66efb4da7f87948ae50b816dcd7e",
+    "staged_sha256": "039a255e643dc5373725ddc7cbdf2b1e146e266cfca4ae15f56d5ad4e1438c28",
+    "basis": "wash, zest and juice oranges, oil-based batter bake through. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-59bf798904f315a03926": {
+    "name": "荷兰蜂蜜香料蛋糕",
+    "original_sha256": "a9c3d640c942ff5b79f47648be0fc8f91468b0c23524ff153d70cb3a15f2c485",
+    "staged_sha256": "f89d30f5508d36db4d60fae1c76a0ab23817a4ddc6a2c5105e4eda4e301bdd16",
+    "basis": "mix breakfast cake spice with whole wheat flour and baking powder before honey and milk. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "saucepan",
+      "whisk"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "wheat",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至165°C，20厘米长的面包模垫烘焙纸。拌匀全麦面粉、泡打粉和荷兰姜饼香料，将牛奶稍加温。",
+        "text_en": "Preheat the oven to 165°C and line a 20 cm loaf tin with baking paper. Mix whole wheat flour, baking powder and Dutch gingerbread spice, and gently warm the milk.",
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": [
+      "本配方含蜂蜜，勿给未满1岁的婴儿食用。",
+      "Contains honey. Do not serve to infants under 1 year old."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7d0b41c34ddc87623b5e": {
+    "name": "瑞典巧克力黏蛋糕",
+    "original_sha256": "ea2d5b98fb52af7923e186c5ebd1017bbf4bfaae20f9a80df3b5161a13f2f56d",
+    "staged_sha256": "a0da3e3f3cd1e698728519948957258e62018c63a72166567fe0e552440ebc06",
+    "basis": "low-aeration cocoa batter, finish moist with no liquid raw batter. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "saucepan",
+      "whisk"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i2",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至170°C，20厘米圆模垫烘焙纸。黄油融化后稍放凉。中筋面粉、可可粉和盐一起过筛。",
+        "text_en": "Preheat the oven to 170°C and line a 20 cm round tin. Melt butter and let cool slightly. Sift the all-purpose flour, cocoa and salt together.",
+        "added_refs": [
+          "i5",
+          "i6"
+        ]
+      },
+      "3": {
+        "text_zh": "将面糊倒入模中抹平，在170°C烤至边缘定型，中心湿润但无流动生面糊。",
+        "text_en": "Spread the batter evenly in the tin and bake at 170°C until the edges set and the center is moist with no liquid raw batter."
+      },
+      "2": {
+        "added_refs": [
+          "i5",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7b6c66a52ddd46208884": {
+    "name": "美式布朗尼",
+    "original_sha256": "5455a16a645714bca93573137296b10a63f72a5e464c7d64f6be19771e7302f5",
+    "staged_sha256": "c5d284c46000d57bd64189ebc925eedf6c88d4df9d2a34a17c97110a7bc5e239",
+    "basis": "separate melted chocolate, butter and cocoa, baking endpoint allows set moist crumbs only. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "saucepan",
+      "whisk"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-689e98c260e0e77bdcf8": {
+    "name": "意式锡耶纳杏仁软饼",
+    "original_sha256": "8f150bfe8164fbd30f086a8bbf8b474d8b27a2a93d48930bb31036d111e55920",
+    "staged_sha256": "9f7ef3796eaef86bbb26879c5a2c03b181fa8e7d24337f68789c7df17b69e904",
+    "basis": "washed orange zest folded into egg-white almond mixture, finish cooked at center. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i4"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-86095c90b7730f0e6b26": {
+    "name": "意式西西里芝麻饼干",
+    "original_sha256": "c720224285bab55f3f93cf44a21b71f52d1d660d56029754a944ea99875fde90",
+    "staged_sha256": "0372f53c004c89ffda795ff2873c25ce064f9361ff80f6644031bc47eb33ee77",
+    "basis": "sesame coating on milk-dipped logs; egg mixed into dough. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i4"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3eaefb7508a1a634fa70": {
+    "name": "荷兰肉桂饼干",
+    "original_sha256": "9d3da49db167b311b1530e205cfd65829e5fd5d06959ae29887ab8b92d8be4ca",
+    "staged_sha256": "857902e3942b12d41da6ccffdd297bd117fe8ebe8e06ca89103a6bc7d6805a1a",
+    "basis": "Ceylon cinnamon mixed with flour, egg binds 5 mm rolled dough. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "rolling_pin",
+      "whisk"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i5"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i4",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-51b596fbf51fa971f91b": {
+    "name": "美式巧克力曲奇",
+    "original_sha256": "d9d1d29a3b34eb750fd6dd6d38cf53b8b79fd88c41fab6e48ba4e6f11063f4f4",
+    "staged_sha256": "c051dd7bca849e9d498dbcd5f20d83f268fe4b7a416154ee39417fa13f3ba6f0",
+    "basis": "both sugars creamed, egg and chips added at distinct points. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "whisk"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i5",
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-dc237fc210014da99c76": {
+    "name": "桃酥",
+    "original_sha256": "edf7ab443a628468f3f1fa300c38e735e3e942b8c639ec5f12b071941f202ca2",
+    "staged_sha256": "56d0b784a54486187b89a02beee8639efaea66ab593ed5b2a932c06f00817932",
+    "basis": "baking powder explicitly mixed with flour, most egg in dough and rest brushed on. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "whisk"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "wheat",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "烤箱预热至175°C，烤盘垫烘焙纸。鸡蛋打散，将中筋面粉和泡打粉拌匀。",
+        "text_en": "Preheat the oven to 175°C and line a baking sheet. Beat the egg and mix the all-purpose flour with the baking powder.",
+        "added_refs": [
+          "i5"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-95978f7a94b8568927f9": {
+    "name": "核桃酥",
+    "original_sha256": "60648cd1cd2a36c10717780078c3b9e6239170dc6403182c64479a8e9c22cee4",
+    "staged_sha256": "c13304cfb192a5b62800ac6b102422220940fe5370c709d3f68bbb4b9ec2dfc2",
+    "basis": "toasted walnut, egg and baking powder dough cooked through. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "whisk"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "walnut"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "软化黄油与糖打匀，拌入整颗打散的鸡蛋，再加入中筋面粉、泡打粉和烤香的核桃。",
+        "text_en": "Cream the softened butter and sugar. Mix in the whole beaten egg, then the flour, baking powder and toasted walnuts.",
+        "added_refs": [
+          "i5",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-73c7dfb96035bc2bcf5e": {
+    "name": "美式香蕉面包",
+    "original_sha256": "45aefcc1dd67cb4ee24e79d15bbe0d15a4202cfbc9e1d060cca23d2f1775b9b0",
+    "staged_sha256": "60e4e0114c47925e64334d4e7c3767af4088f07dee2bd8450a409033d4bdd346",
+    "basis": "ripe mashed banana and brown sugar in 20 cm loaf; verify no wet batter. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "熟香蕉压泥。黄油融化稍凉，与鸡蛋、红糖和香蕉泥拌匀，翻拌入面粉、小苏打与盐，倒入约20厘米长的面包模。",
+        "text_en": "Mash ripe bananas. Cool the melted butter slightly, whisk with eggs, brown sugar and mashed banana, then fold in flour, baking soda and salt. Pour into a loaf tin about 20 cm long.",
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-352e4d511c1936eb4bed": {
+    "name": "美式南瓜面包",
+    "original_sha256": "0a46845366b715e350072a9dac9797e81a6edfa7c781bb753cad578a97ed72dd",
+    "staged_sha256": "ae38e991c7c38d755b2b6e4ca4601c3f89179e9f2c5d1b387012d997b68a66be",
+    "basis": "already cooked pumpkin puree in wet mix with measured brown sugar. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "whisk"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡蛋、油、红糖和熟南瓜泥搅匀。另拌面粉、泡打粉、肉桂粉和盐，再快速翻拌两种混合物，倒入模具。",
+        "text_en": "Whisk eggs, oil, brown sugar and cooked pumpkin purée. Mix flour, baking powder, cinnamon and salt separately, then fold the two mixtures briefly and pour into the loaf tin.",
+        "added_refs": [
+          "i2",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f83c09ef5a3a1df41a96": {
+    "name": "美式燕麦葡萄干曲奇",
+    "original_sha256": "f2eaeed43cb3248462b6c191f09aa7fca3db810bb712464291763e8cc01f6c4a",
+    "staged_sha256": "af33cce4c4ca3378fa6fa00b868281f5ead9f6740d07e6a07c42ffb3ecc46a16",
+    "basis": "brown sugar creamed, oats and raisins divided into small evenly spaced cookies. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet",
+      "whisk"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "oats"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2ab2bac1c4332150ab34": {
+    "name": "英式咖啡核桃蛋糕",
+    "original_sha256": "72b96e8963268395c4ceb916bf72e0e775b4c8ceb0703944867adc764ac81024",
+    "staged_sha256": "57da43110fa2860ce3a9534e93e899059212843bfa0ecee581c29d8d3d4a02b3",
+    "basis": "coffee dissolved and cooled before folding, walnuts incorporated and center baked. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "walnut"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-9b472481eb38c4a5aff5": {
+    "name": "英式维多利亚海绵蛋糕",
+    "original_sha256": "48452c84559de1142de2ecf2ebeea44763c9ff70ff8524d3dd9b1c4328b7de14",
+    "staged_sha256": "43081b2b4048e752aca76148af4a8e6b0e096539a6e141b63c603cd36aa88cd7",
+    "basis": "equal flour, sugar and butter; shallow layers cooled before jam and whipped cream; keep chilled. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk",
+      "refrigerator"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "蛋糕完全冷却后，夹入草莓果酱和打发的冷藏淡奶油，立即冷藏保存。",
+        "text_en": "When the layers cool completely, sandwich them with strawberry jam and whipped chilled cream. Refrigerate promptly.",
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a056645c9ca0176eb952": {
+    "name": "德式大理石蛋糕",
+    "original_sha256": "0a6314968ff55ff25ccd6c22870c688b1ce0a8bda4ea4e6068a16450f72df329",
+    "staged_sha256": "dbaceba47f468c2b8df320f8b6c5ae29048fc700b9e5975746cd4a8f46c911ef",
+    "basis": "milk split, cocoa mixed only into one-third portion, layered and swirled. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-79bede9b28541a28ea08": {
+    "name": "西班牙杏仁蛋糕",
+    "original_sha256": "e85eeecf7e27bf279854125af46b4d92e93b387de4b61d5953695789b5378d04",
+    "staged_sha256": "d7cb60f7df35bdd0005e04a34f535081b579f28e35106d3e88e3065b5c1fe3c3",
+    "basis": "aerated egg mixture, almond flour, lemon and cinnamon followed by center doneness. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "whisk"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "egg",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-9ed1867cdb51a7dc162b": {
+    "name": "英式燕麦能量条",
+    "original_sha256": "cbcedfe61225540afd897e772e7c7e044542face29296aec7fe8e7846eb571fa",
+    "staged_sha256": "472ac4bfc3cd6da32b8f076ac7c2f05674e5c78a2b14ba2a5d5b4d7b301502b5",
+    "basis": "brown sugar and syrup bind oats, bake pressed in pan, cut after cooling. Reviewed quantities, pan, printed temperature, use of each listed ingredient and baked endpoint.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "cake_tin",
+      "saucepan"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "milk",
+      "oats"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-8bbfc8372298f999bc12": {
+    "name": "法棍",
+    "original_sha256": "7aee0c33126c10b3c80ee90d6cebcfb10b76fe49d84f1e02b3351be1daca509d",
+    "staged_sha256": "944c3157df5cf63e61c6242c08acb0dd6674d2e1c57aa8d80f50349e9414654f",
+    "basis": "70 percent water, fold and proof long loaves; 235°C; verified dough ratio, treatment of leavening, baked interior and no artificial measured timing.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将整形后的面团盖好，继续发至明显膨松。",
+        "text_en": "Cover the shaped dough and let it rise until visibly puffy."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a6ee7aa84baf3a01dddd": {
+    "name": "法式乡村面包",
+    "original_sha256": "280013c3c802760e65230e5d0cb08bcf13a7aebd12486f137b22b4e696e391ac",
+    "staged_sha256": "3cb859a07d00b6cad298d5f2589905e791c16d80245def6c0d97f2e21450901b",
+    "basis": "71 percent water with 21 percent rye, round loaf and cross slash; verified dough ratio, treatment of leavening, baked interior and no artificial measured timing.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将整形后的面团盖好，继续发至明显膨松。",
+        "text_en": "Cover the shaped dough and let it rise until visibly puffy."
+      },
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-25738edcf746338d4e93": {
+    "name": "法式全麦面包",
+    "original_sha256": "ea442f09919a2dc610794230251feeafcde32e142a171323babf98285f13b26f",
+    "staged_sha256": "c4b650cc87b39d9134eab824bb0e473c1248be9c417bb494d5ef4a5cf73691d7",
+    "basis": "72.5 percent water and 60 percent whole wheat flour, loaf mold; verified dough ratio, treatment of leavening, baked interior and no artificial measured timing.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将整形后的面团盖好，继续发至明显膨松。",
+        "text_en": "Cover the shaped dough and let it rise until visibly puffy."
+      },
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-96530bcd608834ac92c2": {
+    "name": "法式牛奶面包",
+    "original_sha256": "fa930518583ad19977de56b1df906e4890c669c0eec57849740530fc18d5cffe",
+    "staged_sha256": "8605ea9b9977a0448ab43d39309d3f7e05d2110275a8fc3fdb0cfa037f0a8d30",
+    "basis": "soft milk and butter dough, eight even rolls; verified dough ratio, treatment of leavening, baked interior and no artificial measured timing.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将整形后的面团盖好，继续发至明显膨松。",
+        "text_en": "Cover the shaped dough and let it rise until visibly puffy."
+      },
+      "3": {
+        "text_zh": "分8条小圆柱，收口朝下盖好醒至轻盈。",
+        "text_en": "Shape 8 rolls, seam-side down, proof covered until light."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2c3d93f429bc1878dd94": {
+    "name": "法式布里欧修",
+    "original_sha256": "418ca847ef8e5afabaf78878450ff996421bd5bf301966c5b8dcf40c2cc065a8",
+    "staged_sha256": "40b2a23922604f397fe6ee34f9cacfb7a852b975246e183652babc7cb910f617",
+    "basis": "enriched bread, butter kneaded after gluten develops; chilled for easier shaping; verified dough ratio, treatment of leavening, baked interior and no artificial measured timing.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将整形后的面团盖好，继续发至明显膨松。",
+        "text_en": "Cover the shaped dough and let it rise until visibly puffy."
+      },
+      "3": {
+        "text_zh": "分8小团放模，盖好醒发至蓬松。",
+        "text_en": "Shape 8 balls in mold and proof covered until puffy."
+      },
+      "1": {
+        "text_zh": "鸡蛋、牛奶、高筋面粉、酵母、糖和盐揉至有弹性，逐步加软化黄油揉至光滑。",
+        "text_en": "Knead eggs, milk, bread flour, yeast, sugar and salt until elastic, then gradually knead in softened butter until smooth.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "text_zh": "盖好，在约25–28°C发至接近两倍大，再冷藏约1小时以便整形。",
+        "text_en": "Cover and proof at about 25–28°C until nearly doubled, then refrigerate about 1 hour to make shaping easier."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0d2dc685ccf9d8ac7505": {
+    "name": "德式黑麦面包",
+    "original_sha256": "6d714980951b8d8da8d013eb750006b05bb1b86fe20126014b323648bfa1e04c",
+    "staged_sha256": "a75a715b56347f75e93c51488c26c2cecceba7ecf4025ee5d48a3a86dcf90613",
+    "basis": "55 percent rye, sticky dough leveled in tin; judge proof by volume rather than elastic test; verified dough ratio, treatment of leavening, baked interior and no artificial measured timing.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "wheat",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将整形后的面团盖好，继续发至明显膨松。",
+        "text_en": "Cover the shaped dough and let it rise until visibly puffy."
+      },
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-dbf4aa0b2a08ecbe6ae2": {
+    "name": "爱尔兰棕面包",
+    "original_sha256": "d70dccba7c225c1251b7c901e57db2beeb46742fe498960885317261b340a580",
+    "staged_sha256": "11a5546bfda59e53ba8be65dcc2c606b32ac2fec8a6bdaab05c10c8c42733c9b",
+    "basis": "buttermilk and baking soda, immediately shape and bake without yeast proof; verified dough ratio, treatment of leavening, baked interior and no artificial measured timing.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-77a0dd3541f2cbdda6a5": {
+    "name": "瑞士编织面包",
+    "original_sha256": "43ca930787165914b4e6e54ae73d9ce89cc77c79d72d15d2169ca5acccc01183",
+    "staged_sha256": "8c021b61bee61b4eea6bf3c3a2c0a25c597f5122e88ff49bdad3b28e16fcc5d8",
+    "basis": "two ropes braided; egg glaze only after final proof; verified dough ratio, treatment of leavening, baked interior and no artificial measured timing.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "swiss",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "盖好，发至明显膨松，再刷打散的鸡蛋。",
+        "text_en": "Cover and proof until visibly puffy, then brush with beaten egg.",
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "3": {
+        "text_zh": "面团分成两条长绳，编成辫子后放在烤盘上。",
+        "text_en": "Divide the dough into two ropes, braid and place on the baking sheet."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-e5bc063758cba47c34c5": {
+    "name": "乌克兰蒜味面包",
+    "original_sha256": "fcf2ab7326c612abc11735b3225165996dd3dbde8624677642410781ade102c4",
+    "staged_sha256": "772c8db744463e78e79487cf0f4aaa9c79bf357c2dd0f967f1ac9d6322a1e922",
+    "basis": "split oil, add garlic and dill only to hot cooked rolls before serving; verified dough ratio, treatment of leavening, baked interior and no artificial measured timing.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将整形后的面团盖好，继续发至明显膨松。",
+        "text_en": "Cover the shaped dough and let it rise until visibly puffy."
+      },
+      "3": {
+        "text_zh": "分成8个小面团，放入烤模中。",
+        "text_en": "Divide into 8 balls and arrange in the baking dish."
+      },
+      "5": {
+        "text_zh": "烤箱预热至190°C，烤至表面金黄且中心完全熟透，无生面团；大面包可测中心约93–96°C。 一出炉就刷上剩余的油、蒜末和莳萝，趁热吃。",
+        "text_en": "Preheat to 190°C, bake until golden and cooked through with no raw dough; large loaves may reach about 93–96°C in center. As soon as the rolls come out of the oven, brush them with the remaining oil, minced garlic and dill. Serve hot.",
+        "added_refs": [
+          "i6",
+          "i7",
+          "i8"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-8b057c4cc4213a15c239": {
+    "name": "荷兰葡萄干面包卷",
+    "original_sha256": "489e65f1cd81815526c60e5450820da366a4742e8465bf966c4665e8c6f7fa92",
+    "staged_sha256": "664db35d78d1f5d9fcaa010fbde2a0169bfe64d2160395e5e5d1b2d2dc2bb5ac",
+    "basis": "drained raisins added late, portions proof and bake through; verified dough ratio, treatment of leavening, baked interior and no artificial measured timing.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_sheet"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将整形后的面团盖好，继续发至明显膨松。",
+        "text_en": "Cover the shaped dough and let it rise until visibly puffy."
+      },
+      "3": {
+        "text_zh": "分8团捏圆，盖好二发至蓬松。",
+        "text_en": "Round 8 rolls and proof covered until puffy."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-4a263aab57dc973bb753": {
+    "name": "荷兰糖面包",
+    "original_sha256": "95b043fa982ddf150db1ef403d8c1e1f7c61f54b436bf2b902e6d0478024dfb2",
+    "staged_sha256": "7e04cf71f02957f825fd01e14e74ed42d4fbb7615e0a22870433e88a751abce7",
+    "basis": "pearl sugar and cinnamon form swirled filling, cool before slicing; verified dough ratio, treatment of leavening, baked interior and no artificial measured timing.",
+    "equipment": [
+      "oven",
+      "mixing_bowl",
+      "baking_dish"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将整形后的面团盖好，继续发至明显膨松。",
+        "text_en": "Cover the shaped dough and let it rise until visibly puffy."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

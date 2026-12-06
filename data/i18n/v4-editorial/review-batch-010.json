@@ -1,0 +1,138 @@
+{
+  "v4d-beb8d892c56ab5caf763": {
+    "name": "槟城炒粿条",
+    "original_sha256": "79d8b2aee3d8f390518b0f854f547e88a78e4be59d846ea10446ab965d0378c1",
+    "staged_sha256": "cfe48f32c2b6645da38bddc14915aee52cbed5cb018c00de633a2f3afe561d50",
+    "basis": "shrimp: chose a thick unsweetened chili sauce under the existing canonical sauce ID and specified form in both languages; checked cross-contamination, doneness and hot serving.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "crustacean",
+      "fish",
+      "egg",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "虾去肠擦干，豆芽洗净，韭菜切5厘米段，蛋打散。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Devein and dry shrimp, wash sprouts, cut chives 5 cm, beat eggs. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "炒锅中火热油，炒香大蒜和浓稠无甜味辣椒酱。炒虾仁至不透明，用食品温度计确认中心达到63°C。炒蛋至凝固，再加入豆芽和韭菜炒至豆芽完全熟透、整体冒热气。",
+        "text_en": "Heat oil in a wok over medium heat and fry garlic and thick unsweetened chili sauce until fragrant. Cook the shrimp until opaque and 63°C in the center. Scramble the egg until set, then stir-fry the sprouts and chives until the sprouts are thoroughly cooked and steaming hot throughout."
+      }
+    },
+    "notes": [
+      "请选浓稠、无甜味、不带番茄底味的辣椒酱。",
+      "Choose a thick unsweetened chili sauce without a tomato base."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "mapping": {
+      "i7": "chili_sauce"
+    },
+    "ingredient_edits": {
+      "i7": {
+        "name_zh": "浓稠无甜味辣椒酱",
+        "name_en": "Thick unsweetened chili sauce",
+        "state_zh": "非甜辣酱",
+        "state_en": "unsweetened, paste consistency"
+      }
+    }
+  },
+  "v4d-fa33bcc26d86660b1f4d": {
+    "name": "印尼炒面",
+    "original_sha256": "3a68b7c2c998e4ead2fd8c46edf7d8bf82bfa8decbf1d3f532989beb6e37db81",
+    "staged_sha256": "b3acb07bebb6fa72db05e1bf1c6d26a7d0d6676e58bc5057b17e86aab93ced5b",
+    "basis": "chicken: chose a thick unsweetened chili sauce under the existing canonical sauce ID and specified form in both languages; checked cross-contamination, doneness and hot serving.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "wheat",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i8",
+      "i10"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡切薄片，菜切丝，蒜红葱切碎，蛋打散。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Slice chicken, shred vegetables, mince garlic and shallot, beat egg. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "3": {
+        "text_zh": "炒锅中火热油，炒香大蒜与红葱头。加入鸡肉煎炒，用食品温度计确认最厚块中心达到74°C。将肉推向一侧，炒蛋至凝固，再加入卷心菜和胡萝卜翻炒。",
+        "text_en": "Heat oil in a wok over medium heat, then fry garlic and shallot until fragrant. Cook the chicken until a thermometer confirms 74°C in the thickest piece. Move the chicken aside, scramble the egg until set, then stir in the cabbage and carrot."
+      },
+      "4": {
+        "text_zh": "加入煮好的面条、35毫升印尼甜酱油、12毫升生抽、10克浓稠无甜味辣椒酱。拌炒至均匀上色、整体热透，撒葱花。",
+        "text_en": "Add the cooked noodles, 35 mL kecap manis, 12 mL light soy sauce and 10 g thick unsweetened chili sauce. Toss until evenly coated and hot throughout, then finish with scallions."
+      }
+    },
+    "notes": [
+      "请选浓稠、无甜味、不带番茄底味的辣椒酱。",
+      "Choose a thick unsweetened chili sauce without a tomato base."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "mapping": {
+      "i10": "chili_sauce"
+    },
+    "ingredient_edits": {
+      "i10": {
+        "name_zh": "浓稠无甜味辣椒酱",
+        "name_en": "Thick unsweetened chili sauce",
+        "state_zh": "非甜辣酱",
+        "state_en": "unsweetened, paste consistency"
+      }
+    }
+  },
+  "v4d-35a508fd1ec368b0d287": {
+    "name": "法式汝拉黄酒炖鸡",
+    "original_sha256": "9ff2b763e840f134ac4033e643bb0cd9ed91cf2c9567be45e48e1fed88c73cb1",
+    "staged_sha256": "81d7616fbc05b47eb52fad951e18a984f4a45b1ed90e9caf4558ae31e577a48d",
+    "basis": "FDA has documented illness with cultivated morels. A broad morel ID alone cannot express the critical sourcing specification, and the draft’s fixed minimum does not validate safety.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": "Commercial morel specification and preparation are still unresolved. Do not admit using the generic morel mapping."
+  }
+}

@@ -1,0 +1,1117 @@
+{
+  "v4a-92ae718a7051632de2b3": {
+    "name": "印度土豆豌豆",
+    "original_sha256": "a4dbfd36ad93b188f2d069ecd6b75dc6c0b9c2ab58f264b5d25646977ae9787c",
+    "staged_sha256": "16784c5e83d564ec4ad6cde63bf4b1a5940fc885d5f8d944c307c756128ca3e8",
+    "basis": "印度土豆豌豆: verified named seasonings at the frying stage; potatoes soften before frozen peas are added for last 8 minutes.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅中加油，将洋葱炒至金黄，加入孜然粉、姜黄粉、印度综合香料和番茄炒香，再加土豆与水盖煮。",
+        "text_en": "Brown onion in oil, fry cumin, turmeric, Indian spice blend and tomato, add potato and water, cover."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e2c5a6ee026e64712d19": {
+    "name": "印度孜然土豆",
+    "original_sha256": "4e92d2296df3dc7724d2bf5736684afe7ac833cddd75d7639d1abba5c798ffc8",
+    "staged_sha256": "2a03ffd6c4beb62422b196f04a12345d77c250251aaac6c23043ccb96e3f68b0",
+    "basis": "印度孜然土豆: verified named seasonings at the frying stage; cumin tempered, parboiled potato then fully tender with lemon finish.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "saucepan"
+    ],
+    "cuisine": "indian",
+    "allergens": [],
+    "core": [
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "中小火用油炒香孜然籽，放姜黄粉和辣椒粉，再加土豆翻炒。",
+        "text_en": "Temper the cumin seeds in oil over medium-low heat, add the ground turmeric and chili powder, then stir in the potatoes.",
+        "added_refs": [
+          "i5",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "印度孜然土豆",
+      "Indian cumin potatoes with lemon"
+    ],
+    "identity": "Distinct from Chinese flash-fried cumin potatoes with no lemon or turmeric."
+  },
+  "v4a-a26c718896a491a324f7": {
+    "name": "印度菠菜土豆",
+    "original_sha256": "ac5c08ae8fbbf6c4ddf2eecb13db967188f6693dd079aa440b9780cb0c279529",
+    "staged_sha256": "886e707a1d1797e77f516e122eefe7326400beb129cb206c198f531a3c1eb1cb",
+    "basis": "印度菠菜土豆: verified named seasonings at the frying stage; covered potato cook precedes washed spinach.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [],
+    "core": [
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱蒜和姜黄粉和孜然粉，放土豆水盖煮15分钟。",
+        "text_en": "Fry onion, garlic and ground turmeric and ground cumin, add potato and water, cover 15 minutes.",
+        "added_refs": [
+          "i6",
+          "i8",
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7d161efc1d5bfeff5ce9": {
+    "name": "印度秋葵马萨拉",
+    "original_sha256": "b51abd62972286dc27e1e1d5b9bfe53618faae461170d801e3b989fe10b34bbf",
+    "staged_sha256": "dd34ada9bbf4c5909c0532b0c582e609d97fd8944af6d30dfde6c42962237588",
+    "basis": "印度秋葵马萨拉: verified named seasonings at the frying stage; okra dried first and fried in half the oil before returning to tomato sauce.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i3",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "半量油炒秋葵至熟软盛出，余油炒洋葱蒜印度综合香料和姜黄粉番茄收浓。",
+        "text_en": "Fry okra in half the oil until tender and reserve; fry onion, garlic, Indian spice blend and ground turmeric and tomato in rest until thick.",
+        "added_refs": [
+          "i4",
+          "i8"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1f9f0b1f55c4ea59c5c8": {
+    "name": "印度马铃薯茄子",
+    "original_sha256": "0842d588df9ae7bc0b3368f97a753e70efcda399c8aa25edc49b3fa1a151f494",
+    "staged_sha256": "4475d2f791383bef09044e8a1ddf5a917f6ec0cb7ae580f72a8a9ff288c1730c",
+    "basis": "印度马铃薯茄子: verified named seasonings at the frying stage; potato has a head start, eggplant added later and cooked soft.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱姜黄粉、孜然粉和印度综合香料番茄，入土豆水先煮10分钟。",
+        "text_en": "Fry onion, ground turmeric, ground cumin and Indian spice blend and tomato, add potato and water for 10 minutes.",
+        "added_refs": [
+          "i10",
+          "i7",
+          "i8",
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4eb1ba629b4d272c11d8": {
+    "name": "印度马铃薯秋葵",
+    "original_sha256": "32fb0bab1ec94f50c0eaad9606533b10085bac9c47ab7ec893ddf0c3f747aca1",
+    "staged_sha256": "a11c20b1ffd44e5fa8b627494c6608b08a1e3c5218f94f4c681e46469fce51f8",
+    "basis": "印度马铃薯秋葵: verified named seasonings at the frying stage; parboiled potato and dried okra cooked together until tender.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "saucepan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱和姜黄粉、孜然粉和印度综合香料，入土豆秋葵炒，少量水盖短煮。",
+        "text_en": "Fry onion and ground turmeric, ground cumin and Indian spice blend, add potato and okra, cover briefly with a little water.",
+        "added_refs": [
+          "i6",
+          "i7",
+          "i8",
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2fb8ad99b7b84d72f483": {
+    "name": "印度洋葱秋葵",
+    "original_sha256": "1e991504bff0b7004bf498807e295c5328103f153dcc2fc3bf7172f4bb45e13a",
+    "staged_sha256": "ded947da505536b144760438ae603ad55c512d781a9d848a9f4722251389b5d1",
+    "basis": "印度洋葱秋葵: verified named seasonings at the frying stage; cumin tempered and onion browned before dried okra.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [],
+    "core": [
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒孜然粒洋葱至金黄，放姜黄粉和辣椒粉与秋葵翻炒。",
+        "text_en": "Temper cumin in oil, brown onion, add ground turmeric and chili powder and okra.",
+        "added_refs": [
+          "i7",
+          "i8"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-39af37721a07e785d23d": {
+    "name": "印度辣茄子咖喱",
+    "original_sha256": "b6820e04b9aea1c292519619c4bbb3bbdbc3c887638514199ea9cded1b7f8b81",
+    "staged_sha256": "a30fb77914511a1c9559c57769341f8929d0a7dd5b90a56f5273fa810cdca06e",
+    "basis": "印度辣茄子咖喱: verified named seasonings at the frying stage; chili, turmeric and spice mix cooked with tomato, eggplant fully soft.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i4",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱蒜辣椒粉、姜黄粉和印度综合香料番茄，入茄子水盖锅。",
+        "text_en": "Fry onion, garlic, chili powder, ground turmeric and Indian spice blend and tomato, add eggplant and water, cover.",
+        "added_refs": [
+          "i10",
+          "i6",
+          "i8",
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e153828b5d88a465a811": {
+    "name": "印度奶酪豌豆",
+    "original_sha256": "f8f8e2a3758cf38cd5c8599d2334c74a8d452d3980a1dfed8712fad3f05c1bc2",
+    "staged_sha256": "d6768254bb3359759930c7c059660b76e7f74be0b4d630b3b0cb407777b3bb7e",
+    "basis": "印度奶酪豌豆: verified named seasonings at the frying stage; peas simmer until tender, paneer cubes heated through last.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label",
+      "milk"
+    ],
+    "core": [
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒葱印度综合香料和姜黄粉番茄至浓，放豌豆水煮熟。",
+        "text_en": "Fry onion, Indian spice blend and ground turmeric and tomato until thick, simmer peas in water until tender."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-47a9f4214e0d21504973": {
+    "name": "印度奶酪炒碎",
+    "original_sha256": "0e86fcafb99c8b8740a6e2d47037c293214abec0896a89d274baa2752c339d3e",
+    "staged_sha256": "042fdfe69e1d8204972f75568ce8580900cb2938b66bea7a0d19ce1252cbf788",
+    "basis": "印度奶酪炒碎: verified named seasonings at the frying stage; paneer crumbled and fully heated after vegetables.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label",
+      "milk"
+    ],
+    "core": [
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱青椒至软，放姜黄粉和印度综合香料番茄炒出汁。",
+        "text_en": "Fry onion and pepper until tender, add ground turmeric and Indian spice blend and tomato until juicy.",
+        "added_refs": [
+          "i4",
+          "i7",
+          "i8"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b0c81f97516ee014d497": {
+    "name": "印度混合蔬菜咖喱",
+    "original_sha256": "cb30396b27303dd97612ff20616eb9cbc45eea225536ac61f534f0e31b6b3385",
+    "staged_sha256": "4e8edbd286d9b1990e1234f50312b6263e67316cec3fc3b500534533eaf8ffbc",
+    "basis": "印度混合蔬菜咖喱: verified named seasonings at the frying stage; roots go in first, fresh cauliflower and peas cooked tender later.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i4",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱印度综合香料和姜黄粉番茄，入土豆胡萝卜与水煮10分钟。",
+        "text_en": "Fry onion, Indian spice blend and ground turmeric and tomato, cook potato and carrot with water 10 minutes.",
+        "added_refs": [
+          "i11",
+          "i8"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-31ba4286b2b70b8e317e": {
+    "name": "印度蔬菜科尔马",
+    "original_sha256": "12d9221225441c1f4549dd4e9c684f02052bf78a7a24ce14622fe7e7baaa97c1",
+    "staged_sha256": "3e6a0e2cbe69f06c824ee7bccc051f3d57e722cf080d6b391cc7e6af90575b8b",
+    "basis": "Dice roots and cut florets; cashews soaked and blended before simmer; whole vegetables tender.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender",
+      "mixing_bowl"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "cashew",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "土豆和胡萝卜切2厘米丁，花椰菜掰小朵，洋葱切碎。腰果浸软后搅打成泥。",
+        "text_en": "Dice potatoes and carrots into 2 cm cubes, cut the cauliflower into florets and chop the onion. Soak the cashews until softened and blend.",
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      },
+      "2": {
+        "text_zh": "用油炒香洋葱、姜蒜泥与葛拉姆马萨拉。加入土豆、胡萝卜、花椰菜、椰奶、水与腰果泥煮开。",
+        "text_en": "Sauté onion, ginger-garlic paste and garam masala in the oil. Add potatoes, carrots, cauliflower, coconut milk, water and cashew purée and bring to a boil.",
+        "added_refs": [
+          "i1",
+          "i2",
+          "i8",
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-388f996976e0465a71dd": {
+    "name": "印度土豆馅饼",
+    "original_sha256": "b5fb591bea565f3e5b6c694323904a5361b84c992d4e58050b769c980f88867b",
+    "staged_sha256": "6912717bb0c58cc7a6c3b799a293383b81c728900dc99ea5479779b91486363e",
+    "basis": "tender boiled mashed potato filling, portion and roll thin before frying",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "rolling_pin",
+      "mixing_bowl"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "面团分成6份，各包一份土豆馅，轻轻擀成约5毫米厚的圆饼。",
+        "text_en": "Divide the dough into 6 pieces, enclose the potato filling and gently roll each about 5 mm thick."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-11c5b17ff9f06acad5a0": {
+    "name": "印度鹰嘴豆粉薄饼",
+    "original_sha256": "ee5f01644f3f468babad486ab346202b0af5b6a1a669705ce83b52f20f8b94e7",
+    "staged_sha256": "f85c69d5a57d1a0bd284ef65ef525d75a5ba9fc8c55ae73e73726834d81261f1",
+    "basis": "thin pourable batter, both sides browned and no raw chickpea flour",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "cuisine": "indian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-c0d1ed63603b2aac7acf": {
+    "name": "印度粗麦早餐",
+    "original_sha256": "6011cb36dd2ec29c5414a2dd194b3961b771dcd0b71a20166104dc869d5d467d",
+    "staged_sha256": "10b085d53d2c7daa35b2cd590de3fd5bdb578df09eb48176e78e9d748610aa56",
+    "basis": "semolina toasted separately, then hydrated and cooked fully",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "wheat",
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-e341a0873a4b0dc095e9": {
+    "name": "印度洋葱炸饼",
+    "original_sha256": "baf2125a663629b24e1531435ebef84abe2a2b4375fab71eeab1694cd1bd75e5",
+    "staged_sha256": "8f8cb8573055064c1d7edd982c2b1f224feabecbe0f13876975e96802188b4a3",
+    "basis": "salt allocation clarified, small flat fritters cooked through and yogurt dip chilled",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将鹰嘴豆粉、水、孜然粉和辣椒粉加入腌过的洋葱，搅拌成浓稠面糊。",
+        "text_en": "Mix the chickpea flour, water, ground cumin and chili powder into the salted onions to make a thick batter.",
+        "added_refs": [
+          "i1",
+          "i6"
+        ]
+      },
+      "3": {
+        "text_zh": "锅中倒入120毫升菜籽油，中火加热。分次舀小团面糊入锅，压薄，煎至两面金黄且中心熟透。",
+        "text_en": "Heat 120 mL rapeseed oil in a pan over medium heat. In batches, add small spoonfuls, flatten and fry both sides until golden and cooked through."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-2f31c15a945c27dd169e": {
+    "name": "印度蒜香烤饼",
+    "original_sha256": "196ba9c3a8693ae7d3343488dcf9f17a08fb0690d8b8bce94f9185840dac9bf4",
+    "staged_sha256": "0afd828f543e13a345eaf6a9e72089e30517bc319c626a0ee1026052db7f2595",
+    "basis": "one dough proof before rolling then pan cook; garlic butter cooked before brushing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "rolling_pin",
+      "mixing_bowl"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i8",
+      "i9"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将面粉、水、酸奶、酵母、糖、盐和油揉成光滑软面团，盖好。",
+        "text_en": "Knead the flour, water, yogurt, yeast, sugar, salt and oil into a smooth soft dough. Cover."
+      },
+      "3": {
+        "text_zh": "待面团发至约1.5倍大后，分成6份，逐份擀成长圆薄饼。",
+        "text_en": "Proof until about 1.5 times its original volume, then divide into 6 and roll each into a thin oval.",
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-2d31b1327e06358751e7": {
+    "name": "印度黄油烤饼",
+    "original_sha256": "1e438ebd001cbeca7c535d92653a18f223053679b1ee56481f98ccb78455f113",
+    "staged_sha256": "2311f4e9d82d9a0e5ebd5f478d2bec4be4592cfb3e75c196ad1614f24e56f091",
+    "basis": "one dough proof before rolling then pan cook and brush warm butter",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "rolling_pin",
+      "mixing_bowl"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将面粉、水、酸奶、酵母、糖、盐和油揉成光滑软面团，盖好。",
+        "text_en": "Knead the flour, water, yogurt, yeast, sugar, salt and oil into a smooth soft dough. Cover."
+      },
+      "3": {
+        "text_zh": "待面团发至约1.5倍大后，分成6份，逐份擀成长圆薄饼。",
+        "text_en": "Proof until about 1.5 times its original volume, then divide into 6 and roll each into a thin oval.",
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-197fa70d93d79836c074": {
+    "name": "葱花花卷",
+    "original_sha256": "5dc7a3ab86ae9e5b312e277e2ad7d7fcb440f4f7a25c75b713e7ed5c946b6ff5",
+    "staged_sha256": "60a1250452f95483e583376d7bd197ef3889040401e215e46d5b5a6e436e9bc8",
+    "basis": "scallion and salted oil brushed into thin dough, twist, proof shaped dough and steam",
+    "equipment": [
+      "steamer",
+      "rolling_pin",
+      "knife",
+      "chopping_board",
+      "chopsticks",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-09981032e4f889dc16f5": {
+    "name": "椒盐花卷",
+    "original_sha256": "b3d48a607d25871a9b39b728523d0e9d3834f8ea926fd31629993f4558a40bc1",
+    "staged_sha256": "c0cea73fdc1bdb8d7c5370f111d873f4b8bf2f09b0c1bbc864ee26c5bfb68733",
+    "basis": "toast and grind peppercorns, roll with seasoned oil and steam to no raw center",
+    "equipment": [
+      "steamer",
+      "rolling_pin",
+      "frying_pan",
+      "mortar",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c30452df3b362bc78d26": {
+    "name": "麻酱花卷",
+    "original_sha256": "28e03530099bd497a003d5a95037a0263d05bdcdf8b06555f3e9dc7e6a9d1fca",
+    "staged_sha256": "dbef6755819c286d70b332ccdbcae34acdfddb4397487846e9730fa50fdee6d6",
+    "basis": "sesame paste softened with oil and used between dough layers before steaming",
+    "equipment": [
+      "steamer",
+      "rolling_pin",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-beb580cc05dc20c973a5": {
+    "name": "东北玉米面发糕",
+    "original_sha256": "bad0823afe459fa5beb61bb159ff802a59fa8e1498f4b94ec335d19c1e988533",
+    "staged_sha256": "10dd40b4ca551b1f417aba4c3429adaccd2291bf8857ca58637a8107042eed3d",
+    "basis": "80 percent water by flour weight, sift both flours and use proofed batter, center cooked through",
+    "equipment": [
+      "steamer",
+      "steaming_mold",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "盖好，置于约25–30°C，发至体积接近翻倍并出现细小气泡。",
+        "text_en": "Cover and proof at about 25–30°C until nearly doubled with fine bubbles."
+      },
+      "5": {
+        "text_zh": "水烧开后，将耐热模具放入蒸锅盖蒸，至中心插入的竹签拔出时没有湿生糊。关火静置3分钟后再开盖。",
+        "text_en": "Set the heatproof mold in the steamer over boiling water and steam covered until a skewer inserted in the center comes out without wet batter. Turn off the heat and wait 3 minutes before uncovering."
+      },
+      "1": {
+        "text_zh": "将中筋面粉、细玉米粉、酵母、糖和温水搅拌成稠糊。用菜籽油抹耐热蒸模。",
+        "text_en": "Mix all-purpose flour, fine cornmeal, yeast, sugar and warm water into a thick batter. Grease the heatproof mold with rapeseed oil.",
+        "added_refs": [
+          "i1",
+          "i2",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-dcb7c83eff0519a7f2a5": {
+    "name": "红枣发糕",
+    "original_sha256": "4b3830f4cd11c114430b5fc742bcfa3914af986c76daea988aff89d4098f2550",
+    "staged_sha256": "1a651745b89fa049bb636ec339e6614eed9088165d4ef74c830117075e90b9eb",
+    "basis": "pitted dates split between batter and topping, no raw center after steaming",
+    "equipment": [
+      "steamer",
+      "steaming_mold",
+      "mixing_bowl",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "盖好，置于约25–30°C，发至体积接近翻倍并出现细小气泡。",
+        "text_en": "Cover and proof at about 25–30°C until nearly doubled with fine bubbles."
+      },
+      "5": {
+        "text_zh": "水烧开后，将耐热模具放入蒸锅盖蒸，至中心插入的竹签拔出时没有湿生糊。关火静置3分钟后再开盖。",
+        "text_en": "Set the heatproof mold in the steamer over boiling water and steam covered until a skewer inserted in the center comes out without wet batter. Turn off the heat and wait 3 minutes before uncovering."
+      },
+      "1": {
+        "text_zh": "红枣去核切丁。用温水把中筋面粉、米粉、酵母和糖拌成稠糊，拌入一半红枣。用菜籽油抹耐热蒸模。",
+        "text_en": "Pit and dice the jujubes. Mix all-purpose flour, rice flour, yeast and sugar with warm water into a thick batter, then fold in half the jujubes. Grease the heatproof mold with rapeseed oil.",
+        "added_refs": [
+          "i1",
+          "i2",
+          "i5",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-562e676e4c9b3c20ed6e": {
+    "name": "南瓜发糕",
+    "original_sha256": "212d4cafc79a31ac6d4fb5673d6efded8e1adf6f0038233b2c98670048567dbb",
+    "staged_sha256": "f9dc4cfa952bc9952b85ed8842d848857968db17c4713c1a4d60a778c4adc4c9",
+    "basis": "pumpkin steamed and cooled before yeast; thick batter steamed through",
+    "equipment": [
+      "steamer",
+      "steaming_mold",
+      "mixing_bowl",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "盖好，置于约25–30°C，发至体积接近翻倍并出现细小气泡。",
+        "text_en": "Cover and proof at about 25–30°C until nearly doubled with fine bubbles."
+      },
+      "5": {
+        "text_zh": "水烧开后，将耐热模具放入蒸锅盖蒸，至中心插入的竹签拔出时没有湿生糊。关火静置3分钟后再开盖。",
+        "text_en": "Set the heatproof mold in the steamer over boiling water and steam covered until a skewer inserted in the center comes out without wet batter. Turn off the heat and wait 3 minutes before uncovering."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-9a5e1073701c39ba0b41": {
+    "name": "紫薯发糕",
+    "original_sha256": "9d93b7665aefad06a85901294278d122f1cedeae55c618aeabb69356d414793f",
+    "staged_sha256": "b15ea8483ec2e1b4900472a43fbd167332ad73269fa43317ddaa263e66988b47",
+    "basis": "purple sweet potato steamed and mashed, cooled before yeasted batter",
+    "equipment": [
+      "steamer",
+      "steaming_mold",
+      "mixing_bowl",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "盖好，置于约25–30°C，发至体积接近翻倍并出现细小气泡。",
+        "text_en": "Cover and proof at about 25–30°C until nearly doubled with fine bubbles."
+      },
+      "5": {
+        "text_zh": "水烧开后，将耐热模具放入蒸锅盖蒸，至中心插入的竹签拔出时没有湿生糊。关火静置3分钟后再开盖。",
+        "text_en": "Set the heatproof mold in the steamer over boiling water and steam covered until a skewer inserted in the center comes out without wet batter. Turn off the heat and wait 3 minutes before uncovering."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-7f558c8656ecad4eb916": {
+    "name": "玉米窝窝头",
+    "original_sha256": "1b6b673863b2f4ffda10c1d9fbbb326cf8e53e62bf8f79f8d890749404562f21",
+    "staged_sha256": "7f28c9bf84923ea932a6dca8fe912790c3ccdb7eec2a5fd5a3d41eb49b42f255",
+    "basis": "wheat flour gives corn dough cohesion, hollowed buns steamed fully",
+    "equipment": [
+      "steamer",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "盖住面团发至约1.5倍，分8个，拇指在底部压出窝。",
+        "text_en": "Cover and let rise to about 1.5 times volume; divide into 8, press a hollow into each base."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-813a33d4a6d1957b5d57": {
+    "name": "内蒙古莜面窝窝",
+    "original_sha256": "32c7128d4499237bc061bcae7538376b01694f7f27bdc34f5de997adafa77c59",
+    "staged_sha256": "ca1fe7a7ed0b2b58c44a3eab4bb4603d0a769a878e052003f308e127eb05883e",
+    "basis": "scald oat flour, roll thin tubes then steam to no wet dough",
+    "equipment": [
+      "pot",
+      "mixing_bowl",
+      "steamer",
+      "tool_33b6347ca0cc147f"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "oats"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-50f3ccbe76869b38bbd2": {
+    "name": "陕西洋芋擦擦",
+    "original_sha256": "737cff640758259db6e67e589d4165a1e11d89a80957a19bf391b8796ccd48bd",
+    "staged_sha256": "524aae38cb0ed8597db6557548cb5e5f2adcdd9eb639b0e3de4150c75814cb8b",
+    "basis": "grated potatoes lightly coated with flour and fully steamed before aromatics",
+    "equipment": [
+      "steamer",
+      "frying_pan",
+      "grater",
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-ec27f01717b689ca43d2": {
+    "name": "河南烙馍",
+    "original_sha256": "6299b8238dc51205a6ff8b177ec8db3c26f27404fc2f99aef2f589f3cccb2fad",
+    "staged_sha256": "abc5b65d331cabe1e182f9c4e556d097dab99523117eee7726c65da3307a55a3",
+    "basis": "thin unleavened rounds, cook each both sides until no raw flour",
+    "equipment": [
+      "frying_pan",
+      "rolling_pin",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "分成10份，逐个擀成直径约18厘米的薄圆饼。",
+        "text_en": "Divide into 10 pieces and roll each into a thin round about 18 cm across."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-e7f5734b8b16f6e4c87f": {
+    "name": "恩施炕土豆",
+    "original_sha256": "550f82516cb0797038b95e09202f4ac444879abb0a8746191982db1039f213a8",
+    "staged_sha256": "28dee744038a6e366cc0ac0a8089f49e6b2b7231b7151927381c3ad74db40394",
+    "basis": "boil small potatoes to fork tender before flattening and browning",
+    "equipment": [
+      "pot",
+      "frying_pan",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-5f06c735fa09c51d1e0b": {
+    "name": "云南洋芋粑粑",
+    "original_sha256": "093a33493a9c7f3fff2eaceaea892066ba1a80b2d4201b84500d6ae791f59e18",
+    "staged_sha256": "23a2d52214854147512e27c8357ee62a6fb2af758ce79e04128b8c74066406c4",
+    "basis": "fully boil potatoes, thin patties cooked through after adding small amount wheat flour",
+    "equipment": [
+      "pot",
+      "frying_pan",
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "拌入面粉、葱花、盐和辣椒粉，做成6个约1厘米厚的饼。",
+        "text_en": "Mix in the flour, scallion, salt and chili powder and shape 6 patties about 1 cm thick."
+      },
+      "4": {
+        "text_zh": "平底锅热油，中火每面煎4–6分钟，至双面金黄、内部热透。 掰开检查中心熟透、无生面粉。",
+        "text_en": "Heat oil in a pan and fry 4–6 minutes per side over medium heat until golden and hot throughout. Break one open and check that the center is cooked through with no raw flour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-d5b7f810b242f1992755": {
+    "name": "红糖糍粑",
+    "original_sha256": "8cb6b4ab28ddf14f11db1a3bd1f9eb3e73dd9409fba6ea27d92d839ea3d087c6",
+    "staged_sha256": "ec7e04447b421aaec9692a232e1b9b988a2f175fc3ddcd8156772b9aea9810c3",
+    "basis": "split measured water between dough and syrup, no raw flour at center",
+    "equipment": [
+      "saucepan",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "糯米粉与140毫升温水揉匀，分成6份，压成约1厘米厚的小饼。",
+        "text_en": "Knead the glutinous rice flour with 140 mL warm water. Divide into 6 and flatten into cakes about 1 cm thick."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-6323bf0386a48ddd14b8": {
+    "name": "驴打滚",
+    "original_sha256": "2a3fd3cec06d8c06e0bdc50b480793fb9c6f3d543030d1906a0349ade17ed7c7",
+    "staged_sha256": "c8b1f0f739ce2788353ce58a00618b46a68ba2c0da548f07ea39246dba0e205c",
+    "basis": "commercial cooked soybean coating and bean paste fill cooked steamed dough",
+    "equipment": [
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "rolling_pin",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-ad0db31b4f291dcc9e60": {
+    "name": "八宝饭",
+    "original_sha256": "9f9b4e8735e837dc2cfdbdc81b0afa64021e91c70e2f9a77a6b197a6fe0d8009",
+    "staged_sha256": "c1890e1761348845b215bf76275bc5b12002e4b6a0b666e3afe7656ca6b15659",
+    "basis": "rice chilled soak, steam twice to hot throughout; cooked chestnuts and paste, leftover cooling",
+    "equipment": [
+      "steamer",
+      "tool_a16b26f2b0c6c7d6",
+      "refrigerator",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "沸水蒸至整碗热透，倒扣装盘。 剩余糯米饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Steam until piping hot throughout, invert onto plate. Divide any leftover sticky rice into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-cb877691a8ed394935f9": {
+    "name": "泰式芒果糯米饭",
+    "original_sha256": "0a53dd6d40da52b0469b9e5ac6a4705e66645486581dee976e28e37694537396",
+    "staged_sha256": "a5806cc16b8fa6f32bbeaba3c221cd1bf1d79a4121000a28054413135fd5bdae",
+    "basis": "refrigerated soak, steamed rice with hot coconut sauce, ripe washed mango",
+    "equipment": [
+      "steamer",
+      "saucepan",
+      "knife",
+      "chopping_board",
+      "refrigerator"
+    ],
+    "cuisine": "thai",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "热饭拌约180毫升椰奶汁盖好吸收，配芒果及余椰奶立即食用。 剩余糯米饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Mix hot rice with about 180 mL coconut sauce, cover to absorb, serve promptly with mango and remaining sauce. Divide any leftover sticky rice into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

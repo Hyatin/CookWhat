@@ -1,0 +1,924 @@
+{
+  "v4a-d6647e0266bf7cf5c92f": {
+    "name": "法式蘑菇煎蛋卷",
+    "original_sha256": "17cf89beff58b6a2db15640d16667efe1ebbe385b6bebc7197c1da127116b621",
+    "staged_sha256": "1e0c7b0caa6b67f9be2994881d90c6136010852fe0d5c3a369736ff7bc6897e5",
+    "basis": "dry fully cooked mushroom filling, egg folded and cooked to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "平底锅中小火融化余下的黄油，倒蛋液，用铲子轻推至底部定型。铺上炒熟的蘑菇，折叠蛋卷，盖锅煎至蛋液完全凝固。",
+        "text_en": "Melt the remaining butter in a frying pan over medium-low heat. Add the eggs and gently push until the bottom sets. Add the cooked mushrooms, fold and cook covered until the eggs are fully set."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-a8c58aef614349dd"
+  },
+  "v4a-22127ca97fd6d922b7a9": {
+    "name": "法式乳酪煎蛋卷",
+    "original_sha256": "d41257da8ca78318dc3903e2786d8d9ba5bc0c9fc4da6c4b6e35798b1c68a1e3",
+    "staged_sha256": "27e75a9c6b6727cec9539845da78aabead83c4f27f32a773cc1aac019f58ca89",
+    "basis": "coarsely grated Gruyère placed before folding, center fully set at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "平底锅中小火融化黄油，倒蛋液，用铲子轻推至底部定型。铺上擦碎的格鲁耶尔奶酪，折叠蛋卷，盖锅煎至蛋液完全凝固。",
+        "text_en": "Melt the butter in a frying pan over medium-low heat. Add the eggs and gently push until the bottom sets. Add the grated Gruyère, fold and cook covered until the eggs are fully set."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-a8c58aef614349dd"
+  },
+  "v4a-96ee0f812744265f268f": {
+    "name": "意式土豆煎蛋",
+    "original_sha256": "7c824d4790b3033798e573809ebc1b139d8ae599e1b30463d38f4818497c38f5",
+    "staged_sha256": "e4cd36869ae32a92bb95eca6fac177f36ceb6e84d6029b84ea9f4546171d6c31",
+    "basis": "thin potato and onion cooked tender before egg, split oil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bbb8857f91f7836d49b9": {
+    "name": "意式洋葱煎蛋",
+    "original_sha256": "19206f5710f03b48aada9a9711334939302fefbe534ef1f62c31efbbe3537b76",
+    "staged_sha256": "1208f8bb838c7ae2d5d2e7ecca20a39b9d300e5b0490b1b8790c525f9bfc72d6",
+    "basis": "onions fully softened, Parmesan included, split oil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-63a93c228738c17645ef": {
+    "name": "意式芦笋煎蛋",
+    "original_sha256": "6ff11b78028c8c630e190748c2e656195cbf65d15aad511d63b80ca3e6a5e835",
+    "staged_sha256": "c070e2eae3c7399ca07be189ebc1f396929dc39cd3b452f4deb4f795f0923128",
+    "basis": "asparagus cooked tender before egg with Parmesan",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-814281fef1d66a1a016c": {
+    "name": "意式意面煎蛋",
+    "original_sha256": "e9f44873075d4ca28a8d03df3d2ec36cf935b086db72a5c967f30a5bd64b7c45",
+    "staged_sha256": "429c9779aad1d99cacd56f3d3323521360bfdd5c836396bcb5935c9db6304f53",
+    "basis": "freshly cooked pasta folded before egg, center 74°C conservatively",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "wheat",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "用刚煮好的意面，将面条切短，擦碎帕尔马干酪。鸡蛋加盐和黑胡椒打散。",
+        "text_en": "Use freshly cooked pasta and cut it into short lengths. Grate the Parmesan. Beat eggs with salt and black pepper."
+      },
+      "3": {
+        "text_zh": "中小火用橄榄油加热平底锅，倒入蛋面混合物摊平。盖煎至底面定型，借盘翻面，继续煎至中心完全凝固。",
+        "text_en": "Heat the olive oil in a frying pan over medium-low heat. Spread the egg and pasta mixture evenly. Cover until the underside sets, then invert using a plate and cook until the center is fully set."
+      },
+      "4": {
+        "text_zh": "用食品温度计确认中心达到至少74°C、没有流动蛋液，即可盛出。",
+        "text_en": "Use a food thermometer to confirm the center is at least 74°C with no liquid egg remaining, then serve."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-97855e6b8a122aaa380d": {
+    "name": "日式鸡肉亲子丼",
+    "original_sha256": "446ed8f4482978342527e36b8d080cd8d2e7070e619d0ae1404aa166a44e451e",
+    "staged_sha256": "74e2eb48797531f4f8821570149d99f83701f734ec7b128eb0b5735b9663c878",
+    "basis": "chicken 74°C before egg, then egg fully set at 71°C over freshly cooked rice",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "egg",
+      "fish",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "米淘洗沥水，加配方水入锅。鸡去骨切2厘米，洋葱切薄丝，鸡蛋轻打散。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rinse and drain rice, add measured water to pot. Dice boneless thigh 2 cm, thinly slice onion and lightly beat eggs. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "淋蛋液加盖煮到完全凝固、中心71°C。 将主料分在两碗热米饭上，趁热吃。 剩余熟饭尽快用浅容器降温后冷藏。",
+        "text_en": "Pour eggs over chicken, cover until fully set at 71°C. Divide topping over two bowls of hot rice; serve immediately. Cool any leftover cooked rice quickly in a shallow container and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fa822eb18d36aa4cc27a": {
+    "name": "日式牛肉盖饭",
+    "original_sha256": "830bc24c1dc7697d570483e34d5dff0c8dd90ab3715166c08416c0a0a1370753",
+    "staged_sha256": "fc1d2329240380d3b3d673c3e11f8a9bd1bedb688868bef5b4fcc44f28db3dc6",
+    "basis": "beef 71°C in dashi with softened onion and freshly cooked rice",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "fish",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "米淘洗沥水，加配方水入锅。牛肉切薄片，洋葱切丝、姜切丝。 生肉与即食食物分开处理，处理后用肥皂洗手并清洗刀板。",
+        "text_en": "Rinse and drain rice, add measured water to pot. Thinly slice beef and onion, shred ginger. Keep raw meat separate from ready-to-eat foods. Wash hands with soap and clean the board and knife afterward."
+      },
+      "4": {
+        "text_zh": "略收汁，保持少许汤汁。 将主料分在两碗热米饭上，趁热吃。 剩余熟饭尽快用浅容器降温后冷藏。",
+        "text_en": "Reduce lightly, retaining some sauce. Divide topping over two bowls of hot rice; serve immediately. Cool any leftover cooked rice quickly in a shallow container and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8b9630c86084ab8ac354": {
+    "name": "日式肉豆腐",
+    "original_sha256": "567dd04b9e931640bf4241969f5ee261dc2872c070a21326743f78f84e229c2f",
+    "staged_sha256": "73cb52fe83e8b51ebd4836b23c5476e16b5cda2436819321522951854d37d9da",
+    "basis": "tofu simmer in dashi ahead of beef 71°C and tofu hot throughout",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "fish",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "量取出汁，准备煮锅。",
+        "text_en": "Measure the dashi and set out the pot."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-81b39310d48e40c4b2f0": {
+    "name": "日式厚蛋烧",
+    "original_sha256": "0dff07b9677bc64e1977716ce8eae6f6ea52955a4c3dcf28ddd53232b9ec5443",
+    "staged_sha256": "eb669bb47b7066c70ad6982664d821f419a7f67a213f97fb2e8b1e466e35a243",
+    "basis": "thin layers rolled, measured oil and all layers fully set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "egg",
+      "fish",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用一部分菜籽油薄薄刷一遍小平底锅，余油留给后续各层。",
+        "text_en": "Brush a small frying pan with a thin coat of rapeseed oil, reserving the rest for later layers."
+      },
+      "3": {
+        "text_zh": "中小火倒入一层蛋液，底部凝固后卷向锅的一边。薄刷油，再加蛋液，重复卷叠。",
+        "text_en": "Pour in a thin layer of egg over medium-low heat. Once the underside sets, roll it to one side. Lightly brush with oil, add another layer of egg and repeat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-81593cbdbd1140d6aad0": {
+    "name": "番茄鸡蛋盖浇饭",
+    "original_sha256": "1f0201b96fb58a48098027625eee0d8be09d868ee4ca697a241561024fbe177a",
+    "staged_sha256": "58e0b1f1f351e7c2ec148af42c545dc53f8475c1da658d56877322727f15fd50",
+    "basis": "eggs cook fully before returning to soft tomato, hot rice service",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "番茄切块，鸡蛋打匀，饭备热。 若用当天妥善冷藏的熟饭，用食品温度计确认重新加热至至少74°C。",
+        "text_en": "Chunk tomatoes, beat eggs, keep rice hot. If using properly refrigerated same-day cooked rice, reheat it to at least 74°C and verify with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5d203b58b965509c812c": {
+    "name": "青椒肉丝盖饭",
+    "original_sha256": "115702bda55a5a94573e69c1c7ea4903b41e5c561f4117b4ebe2d3cbda9e548b",
+    "staged_sha256": "ca581c7e1e52e08f8ad09430854a857c0f8568dd3d7fde1134e146cad7fd09e7",
+    "basis": "pork 71°C then returned to vegetables, safe cooked rice handling",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "肉切细丝拌半量生抽和淀粉，青椒切丝，蒜切片。 若用当天妥善冷藏的熟饭，用食品温度计确认重新加热至至少74°C。",
+        "text_en": "Shred pork and coat with half soy and starch, shred peppers and slice garlic. If using properly refrigerated same-day cooked rice, reheat it to at least 74°C and verify with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8a866108e2e30a694d73": {
+    "name": "虾皮炒鸡蛋",
+    "original_sha256": "835cfbcf284206fa8065af3ddbcddc409887c6fdf61dd627665675024739dab3",
+    "staged_sha256": "5a92e28b08cec03b7c28c412da25c2f12de6aa2dc7e1cfd80358a863941e8f8e",
+    "basis": "rinse shrimp, fry in measured oil, eggs fully set at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用菜籽油小火炒香虾皮，加蛋液及葱花。",
+        "text_en": "Gently fry the dried shrimp in rapeseed oil, then add beaten eggs and scallions."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-890a8e6f6f76d8ca2bbc": {
+    "name": "酱油荷包蛋",
+    "original_sha256": "b1b06a2f1e8a75674e80223ea60435dcb28f2f297ca71bf0ce8693b8e91414ac",
+    "staged_sha256": "9b39f22b18b416f27c37ca417ff7e0334348f38d84876f96e7617ba4ef6281a5",
+    "basis": "measured oil for browning, cooked yolks and final sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e113e5d11009e1c144ab": {
+    "name": "蛋黄焗南瓜",
+    "original_sha256": "5cbac8332bdaf0fccd7072d435b8c299948b5ac43c52b4e0b19b2635ccfc9931",
+    "staged_sha256": "c8aae63ae8c497d58074d6c22b19c7abd35029cf02e5466cd590b35c0ef86bcd",
+    "basis": "steam pumpkin tender, cooked commercial salted yolks, split oil and coat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "南瓜薄裹淀粉用油分批煎金黄盛出。 留出少量菜籽油给最后一步。",
+        "text_en": "Dust pumpkin with starch and shallow-fry golden in batches. Reserve a little rapeseed oil for the last step."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a10546e1428f9481dd78": {
+    "name": "咸蛋黄焗玉米",
+    "original_sha256": "8c1e21b345007c9e43133571c70159b1f2acc7b35075ccd70f3ceebd5ec9967e",
+    "staged_sha256": "44dc532bd835c20e0c1982a7a1e9be97109d30871451addbdba8141882ab60cf",
+    "basis": "corn drained dry, heated reserved oil and cooked salted yolks",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "玉米薄裹淀粉在油中分批煎脆盛出。 留出少量菜籽油给最后一步。",
+        "text_en": "Dust corn with starch, shallow-fry in batches and reserve. Reserve a little rapeseed oil for the last step."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a7f9425c4299f7c9af72": {
+    "name": "韩式蒸蛋",
+    "original_sha256": "8a699a3a9606ec7e867a863170d77bc5ac4e3de80585a498d26689732e80389b",
+    "staged_sha256": "cacb14346b8d95b6404f89350a3f788ccdc014d59815de4455933e1b12da6df4",
+    "basis": "strain and steam dashi egg mixture fully through to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_a16b26f2b0c6c7d6",
+      "whisk",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "egg",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3977f276aa900f703965": {
+    "name": "韩式鸡蛋卷",
+    "original_sha256": "07b11298cfdb481b8293602ad23163d4e35396406da24d1f973a63f4f98abe4e",
+    "staged_sha256": "453c1f696902801d26e0a85d42a5f74f3c9dcfa9888d08824edf785c545b415b",
+    "basis": "fine dice carrots and scallion, then layered egg set all the way",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "韩式鸡蛋卷",
+      "Korean rolled omelette with carrots"
+    ]
+  },
+  "v4a-d5250b83581b62117485": {
+    "name": "韩式土豆饼",
+    "original_sha256": "f6cdb3757cce3dab67ffbf116e2fcd855b3a22f06dcee4fe27137e11cf481c26",
+    "staged_sha256": "01b074f34d9c65e883038d301ccc03940d307095198177db4b461316cad96268",
+    "basis": "shredded potatoes plus starch, thin 8 mm patties cooked through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater",
+      "mixing_bowl"
+    ],
+    "cuisine": "korean",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "韩式土豆饼",
+      "Korean grated potato pancakes"
+    ]
+  },
+  "v4a-f1c2a42a62a729aecfce": {
+    "name": "韩式西葫芦煎饼",
+    "original_sha256": "936b232d5bb60e6e07a99682d2a44af00328651fa3671c44618fdb3a24f2ab43",
+    "staged_sha256": "ecef6545c55ead97ad561ae3659ab911adf962ee331c5261d85d4651e661ce39",
+    "basis": "salt and dry thin slices, dip batter, both sides at 71°C; reject bitter squash",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "西葫芦切6毫米圆片，撒少许盐吸干水分。 若西葫芦有异常苦味，整根弃去。",
+        "text_en": "Slice zucchini 6 mm, lightly salt and dry. Discard any zucchini that tastes unusually bitter."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "韩式西葫芦煎饼",
+      "Korean battered zucchini rounds"
+    ]
+  },
+  "v4a-0833e20af6777975348f": {
+    "name": "韩式泡菜煎饼",
+    "original_sha256": "73b87953134facca0205f981b2b55f0b593b65ddd44e068bdd51e98b698bab7d",
+    "staged_sha256": "946fde2bd161b4ef59cb867a8eb788ccc617a48a8d1f74f89afb1f545ac3c99f",
+    "basis": "5 mm batter with commercial kimchi, set fully at 71°C, label may include fish or shellfish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "egg",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f3566d5e2be3a60983f3": {
+    "name": "韩式炒鱼饼",
+    "original_sha256": "f003c259f84334dad3f7f6fce3115f2b4ba0612432966b837033b64f0d4680e1",
+    "staged_sha256": "74fa4c8ef844065908f2cf8b7eb51037cba0f7e30b1a8b2ebcbe38d77a574494",
+    "basis": "commercial cooked fish cakes reheated thoroughly with soy, tender onions and carrots",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "fish",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用菜籽油炒洋葱和胡萝卜至软嫩，加入熟鱼饼翻炒至整体滚热。",
+        "text_en": "Use rapeseed oil to fry onion and carrot until tender. Add the cooked fish cakes and stir-fry until piping hot throughout."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-671fa1712b1869d29bbe": {
+    "name": "韩式辣炒鱿鱼",
+    "original_sha256": "31f7439fc941ee7216b2bfa1069f73a24a47068ef63b5e340bf0be10e8213e02",
+    "staged_sha256": "3676ad8674a9a0bbf7a54f6b0712f9e9e557d02e74017e4324d1cd744d7a61c0",
+    "basis": "precise sauce mix and staged vegetable fry, squid opaque 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "mollusc",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鱿鱼圈沥干，洋葱和胡萝卜切丝，蒜切末。拌匀韩式辣酱、日式酱油和糖。",
+        "text_en": "Drain and pat the squid rings dry. Shred onion and carrot and mince the garlic. Mix gochujang, Japanese soy sauce and sugar.",
+        "added_refs": [
+          "i1",
+          "i5",
+          "i6"
+        ]
+      },
+      "2": {
+        "text_zh": "用菜籽油炒香蒜，加入洋葱和胡萝卜炒至软嫩，放鱿鱼圈转中大火翻炒。",
+        "text_en": "Fry garlic briefly in rapeseed oil. Add onion and carrot and cook until tender. Add the squid rings and stir-fry over medium-high heat.",
+        "added_refs": [
+          "i1",
+          "i7"
+        ]
+      },
+      "3": {
+        "text_zh": "倒入拌好的辣酱、酱油和糖，炒至鱿鱼完全不透明，最厚处中心用食品温度计测到至少63°C，即可盛出。",
+        "text_en": "Add the mixed gochujang, soy sauce and sugar. Toss until the squid is opaque throughout and a thermometer shows at least 63°C at the center of the thickest piece. Serve immediately.",
+        "added_refs": [
+          "i5",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c167b1f11baf71d1e2b3": {
+    "name": "韩式鸡蛋酱油饭",
+    "original_sha256": "432564d6d647c5730dd97ecafa7b291e634174408e56c8913369e02d511d20e2",
+    "staged_sha256": "716fcade1d8dd21bb91d8a2268668eb0931b636bbfe67c4d1a4be2ec84abf72e",
+    "basis": "freshly cooked hot rice and egg set to 71°C in measured oil, sesame finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "egg",
+      "sesame",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用菜籽油将鸡蛋煎至两面熟，蛋黄和蛋白完全凝固，用食品温度计确认达到71°C。",
+        "text_en": "Fry the eggs in the rapeseed oil on both sides until white and yolk are set and a food thermometer confirms 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-cc1d03d8043a81709af9": {
+    "name": "法式火腿奶酪吐司",
+    "original_sha256": "708e8655b1b2dffd5d86aa43aca9f78dfa498415c30e10808553e0808cdc998e",
+    "staged_sha256": "c2e88a9ffd3229a129a480a2a8ba3b3705c7b2910658d628aa738e9f775cd611",
+    "basis": "commercial fully cooked ham, split Gruyère, broil until filling hot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "oven",
+      "baking_sheet",
+      "grater"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "milk",
+      "mustard",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-63147a0d30ca4c942d2b": {
+    "name": "法式鸡蛋火腿吐司",
+    "original_sha256": "73a31614ae00dfc850ddc68b7d4607e9946f31f3dd8ed34f0fb2f36c2b07ecb2",
+    "staged_sha256": "d5f662c23524c9392fd961f3a3b52acc69010612a6ddb971acf4b09413445cd3",
+    "basis": "measured butter split across sandwich and egg, fully set egg and hot commercially cooked ham",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "oven",
+      "baking_sheet",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8463876eda864c8a2384": {
+    "name": "法式薄饼",
+    "original_sha256": "ac101d72b8414fa420739f98414402116f2c7fa5afb7fdacf72e12f26291d4ff",
+    "staged_sha256": "a4f4ec349e6d1bb9d435391fa74cd49a6b6a0b6cdbf6df37a8d1a3cf6b56496f",
+    "basis": "milk and eggs slowly whisked, batter rested chilled, butter intentionally split",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "whisk",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "拌匀面粉和盐，加入打散的鸡蛋，再分次拌入牛奶。融化黄油后拌入一大半，留余下黄油刷锅。",
+        "text_en": "Mix flour and salt. Whisk in the beaten eggs and then the milk gradually. Melt the butter, whisk most into the batter and reserve the rest to grease the pan.",
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5752d959aa1203f9e0d8": {
+    "name": "印度马萨拉煎蛋",
+    "original_sha256": "31d37915ed6eecdab8d4492a23cc885a41414f6a8d4fd0d66a5475a6f9bd50b4",
+    "staged_sha256": "72d4368edbcbc495b5e5dfe1456ff29ffd0e16cd534d083c9f8ec89d787d3d25",
+    "basis": "chopped green chili explicit, vegetables cooked dry before egg, center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用菜籽油炒洋葱、番茄和青辣椒至水分蒸发，稍放凉后拌入蛋液和香菜。",
+        "text_en": "Fry onion, tomato and green chili in rapeseed oil until excess moisture evaporates. Cool slightly and mix with beaten eggs and cilantro.",
+        "added_refs": [
+          "i4"
+        ]
+      },
+      "3": {
+        "text_zh": "分2份，用中小火两面煎至熟透，中心完全凝固并达到至少71°C。",
+        "text_en": "Divide into 2 and cook each on both sides over medium-low heat until set through and the center reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

@@ -1,0 +1,2054 @@
+{
+  "v4a-b50e32c100bda4c7934b": {
+    "name": "青酱意面",
+    "original_sha256": "2ddd68eaa696aac3ca542461a2385fcc567c46df39de565009477acc30622a52",
+    "staged_sha256": "a5e4a93b4f125d202ccc0405dd28b7ea41ac43bdf7c4de4d21bfd3ea6aaea639",
+    "basis": "青酱意面: checked water, cooking endpoint, sauce order, ingredient references and allergens; basil cleaned, pine nuts toasted and pesto incorporated off heat.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mortar",
+      "grater",
+      "mixing_bowl"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "pine_nut",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-20f58b88225506461fd8": {
+    "name": "意式菠菜乳清奶酪意面",
+    "original_sha256": "dc63bb9969719a277773f8ac22e2d313f08e5ad87901361fedf6820dab7cf39d",
+    "staged_sha256": "9c09f0446024f04375059d80250ee67920f1b5fca16cfd2f5b22444719cbdf3b",
+    "basis": "意式菠菜乳清奶酪意面: checked water, cooking endpoint, sauce order, ingredient references and allergens; spinach blanched and drained; ricotta sauce gently heated before serving.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0a6443658eaf354d9e94": {
+    "name": "意式四种奶酪意面",
+    "original_sha256": "960fa577cc62741e6ecf8de0aa54e04799a77fe9ca9210157388a0e33f61d545",
+    "staged_sha256": "d37227ca9d640571d836406a00c77508cccfdd964915c42845a662fbba6a03e7",
+    "basis": "意式四种奶酪意面: checked water, cooking endpoint, sauce order, ingredient references and allergens; all cheeses melted in sequence in gently heated cream.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "淡奶油小火加热，先放方提娜和蓝纹奶酪搅融，再放马苏里拉和帕尔马干酪，勿猛烈沸腾。 酱汁缓慢加热至完全热透再拌面。",
+        "text_en": "Gently heat cream, melt Fontina and Gorgonzola first, then mozzarella and Parmesan, avoiding a vigorous boil. Heat the sauce gently until hot throughout before tossing with the pasta."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d31fec3c00b7475198b2": {
+    "name": "西西里开心果意面",
+    "original_sha256": "90b6a20b385c2c810bf1a9188d3ea16354396f1bfce69534afdd608a563afa0a",
+    "staged_sha256": "f34dbd555e4d0e940ae946bb13707dc32c627dac5651228361bc3068822efcc8",
+    "basis": "西西里开心果意面: checked water, cooking endpoint, sauce order, ingredient references and allergens; ground pistachio with garlic and cheese, heated with cream and topped with reserved nuts.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mortar"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "pistachio",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-225371d1fcf480156237": {
+    "name": "西西里杏仁番茄青酱意面",
+    "original_sha256": "37c4d2dce67b82788596dd5f25a3eb4e66c97d1a20044a526fc6e2bb0990d5dc",
+    "staged_sha256": "cdd6518341d564817643dee5f06009beb2327fef5ca2c51c9dc86ef5de05f527",
+    "basis": "西西里杏仁番茄青酱意面: checked water, cooking endpoint, sauce order, ingredient references and allergens; tomato and basil washed, ground almond sauce and hot pasta served immediately.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mortar",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "almond",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "拌入热面和少量面水，即刻食用。 拌好立即食用。",
+        "text_en": "Toss with hot pasta and a little cooking water and serve. Serve immediately after tossing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b3f01c73cec0959ccfe0": {
+    "name": "托斯卡纳蒜酱粗面",
+    "original_sha256": "6992e3ffc81c88b1108a1764b8351434a7191ab5e62ca7c666c8cdde5308d374",
+    "staged_sha256": "5daee83eea1d058d8eba221f94e1459bd4a1c7039f9b6eb50935d56fd48d1f63",
+    "basis": "托斯卡纳蒜酱粗面: checked water, cooking endpoint, sauce order, ingredient references and allergens; garlic and chili briefly fried before simmering tomato, toss with cooked pici.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "蒜切薄片，将罐装番茄压碎。",
+        "text_en": "Thinly slice the garlic and crush the canned tomatoes."
+      },
+      "2": {
+        "text_zh": "用橄榄油小火炒香蒜与干辣椒，避免煎焦。加番茄煨至浓稠。",
+        "text_en": "Gently fry the garlic and dried chili in olive oil without browning. Add the tomatoes and simmer until thick."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-42a23d406a851a718611": {
+    "name": "托斯卡纳面包屑粗面",
+    "original_sha256": "0dc41825013fdae0877ef3fc86f350b512182f61aa6c5ad16aaa6b15f5eaee38",
+    "staged_sha256": "509f444b5f580225d65df4bb89b8e1825a16dd5c0143877ebf8aa66d209346a8",
+    "basis": "托斯卡纳面包屑粗面: checked water, cooking endpoint, sauce order, ingredient references and allergens; crumbs toasted in half the oil before frying garlic and chili in the rest.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4e8b70218a14be3b7ec0": {
+    "name": "利古里亚核桃酱意面",
+    "original_sha256": "4e7ab0004aa7b80ce4fd0f0b0de2b6ed053ef27f686272b85c0587e7a13f9fb2",
+    "staged_sha256": "b4f0005f0eba017c6dbb5f1d681c635bd6736b1d2592fc6f9320fcd19445d1fe",
+    "basis": "利古里亚核桃酱意面: checked water, cooking endpoint, sauce order, ingredient references and allergens; milk-soaked bread with walnuts blended, toss with hot pasta and serve.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "walnut",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "热面拌酱及适量面水，立即吃。 拌好立即食用。",
+        "text_en": "Toss hot pasta with sauce and a little cooking water; serve. Serve immediately after tossing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-cafe2118cdae1e05c83c": {
+    "name": "意式卷心菜意面",
+    "original_sha256": "83e6986bc56ff8b30a1f19c97fe1ec45abb545f6f00b57ae6ddbfaa562a0768e",
+    "staged_sha256": "39b84a235ec7d3f32560f8e45193105b4970d7987eba7395359582d0506180ae",
+    "basis": "意式卷心菜意面: checked water, cooking endpoint, sauce order, ingredient references and allergens; cabbage sweats before finishing with reserved pasta liquid.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用橄榄油炒香蒜和辣椒，加入卷心菜炒软后加盖，若锅太干可补少量清水，炒至菜梗嫩。",
+        "text_en": "Fry garlic and chili in olive oil. Add cabbage and stir until softened, then cover until the stems are tender, adding a little water if the pan gets dry."
+      },
+      "4": {
+        "text_zh": "将煮好的意面拌入卷心菜，加少量留用的煮面水和擦碎的帕尔马干酪拌匀。",
+        "text_en": "Toss the cooked pasta with cabbage, a little reserved pasta water and grated Parmesan."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-24ca4d35a8e9eb8ec336": {
+    "name": "意式青酱团子",
+    "original_sha256": "fc0d9b676611f0a8c16dd46103518216ab1c5a739dbbe48ef0c5ab360b07b365",
+    "staged_sha256": "dac8e0d932764d52bc2477482572efa852038dc9d7049826777661a1b6e220cf",
+    "basis": "意式青酱团子: checked water, cooking endpoint, sauce order, ingredient references and allergens; packaged potato gnocchi cooked as directed then tossed off heat with the pesto.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mortar",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "pine_nut",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e58b0de43bb146e4b5c5": {
+    "name": "意式奶酪核桃团子",
+    "original_sha256": "9fe206c8a0187c5ca15c0bcb63ea9c9e91a9f22b97c381bd2cfcd2a4faf9fdd9",
+    "staged_sha256": "168a0f7f26fd12714b730b9b8bead5a7d866ba5676c3b4ad69f89e1bb5693a21",
+    "basis": "意式奶酪核桃团子: checked water, cooking endpoint, sauce order, ingredient references and allergens; walnuts toasted, cheese melts in warm cream, gnocchi cooked to package doneness.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "saucepan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "walnut",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-10b5fa30e4ddecdbd954": {
+    "name": "特拉帕尼青酱意面",
+    "original_sha256": "093adfd3943ee98eeccd70186e8dd632579718baafaf1ebf1807c90d4edfd9d6",
+    "staged_sha256": "d8b57641f3c38e14248690e44b681d2431d996ba2b09277d4f7e5cb2955f9140",
+    "basis": "特拉帕尼青酱意面: checked water, cooking endpoint, sauce order, ingredient references and allergens; toasted almonds and fresh tomato, short twisted pasta and off-heat toss.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mortar",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "almond",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-88f4d4494cfda6031250": {
+    "name": "意大利奶油蘑菇意面",
+    "original_sha256": "d137f7c1d3f049cabaad33e4500bf4a80e8b481a90e63d6941839740b23d3ba4",
+    "staged_sha256": "39797b035b5016877645725ac60ce5b37a45d673219aead53aaec83143e9119f",
+    "basis": "意大利奶油蘑菇意面: checked water, cooking endpoint, sauce order, ingredient references and allergens; cook cultivated mushrooms through before reducing cream and tossing with pasta.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5f4a48bda5722a846617": {
+    "name": "意式松露宽面",
+    "original_sha256": "36d60036c529f4dfe8dac97786e3612f9b830030d1bb5aafe3fa3411d85da290",
+    "staged_sha256": "6ba64a1611ca6cd890924c4c0013b467f5a41809e275615c7b8d2b89ed3d7bfb",
+    "basis": "意式松露宽面: checked water, cooking endpoint, sauce order, ingredient references and allergens; reputable culinary truffle, half in butter off heat, half shaved at serving.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "将宽面与松露黄油、奶酪及少量煮面水拌匀至乳化，刨上余下松露即上桌。",
+        "text_en": "Toss the ribbon pasta with the truffle butter, cheese and a little cooking water to emulsify. Shave the remaining truffle on top and serve.",
+        "added_refs": [
+          "i5",
+          "i6"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-20bffde6d637c5724aea": {
+    "name": "翁布里亚松露手搓面",
+    "original_sha256": "0c393c38d3e97054bece8ee86b3ee4f2c6bacdd41ca1b3dc19b425733c1c1bb5",
+    "staged_sha256": "dcbad57bfebf268363cb4794977c935143386984b8259b02ccd796386bea959d",
+    "basis": "翁布里亚松露手搓面: checked water, cooking endpoint, sauce order, ingredient references and allergens; pici dressed in garlic-infused olive oil and cultivated culinary truffle, distinct from butter egg noodles.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-e157fee35428b3b0ee79": {
+    "name": "皮埃蒙特松露细面",
+    "original_sha256": "e0bc8fb8efc28c43b09a1e0ade240ba63bd21adbebea183da49c780ea5ecec2b",
+    "staged_sha256": "6c979d7e67b3ae95865152d0e2f241f76e5145b82c93785a6cc0fa8a7eabe4df",
+    "basis": "皮埃蒙特松露细面: checked water, cooking endpoint, sauce order, ingredient references and allergens; narrow egg-rich pasta and shaved edible black truffle, distinct from ribbon pasta.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c1d22627bc73d60d5924": {
+    "name": "意大利黄油鼠尾草团子",
+    "original_sha256": "fb03f6a1105196a2f75ca65afaae6a5fa065966115882d5c89a1cafbb765631b",
+    "staged_sha256": "ff369b42cb759be165b46c00bed3665d677c3823ae33d98c51e5c99466b66793",
+    "basis": "意式土豆团子: replace unrelated meat-filling directions; package cooking controls exact duration, when dough tender and center piping hot.",
+    "equipment": [
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把意式土豆团子放入沸水，按包装说明煮至面皮完全熟且中心滚热，捞出沥干。",
+        "text_en": "Cook the gnocchi in boiling water according to the package until the dough is fully cooked and the center is piping hot. Drain.",
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-af01e15b921d4b79e7d5": {
+    "name": "意大利馄饨黄油鼠尾草",
+    "original_sha256": "e3b416fbd15e8637687548450d4ec081aa25164dfd516c2987e0409a1e77fc05",
+    "staged_sha256": "4cd2c55cae8f531c58ea4930847a11752d07c2b79f5c66cf92416f730089455e",
+    "basis": "菠菜奶酪馅意式饺子: replace unrelated meat-filling directions; package cooking controls exact duration, when dough tender and center piping hot.",
+    "equipment": [
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把菠菜奶酪馅意式饺子放入沸水，按包装说明煮至面皮完全熟且中心滚热，捞出沥干。",
+        "text_en": "Cook the spinach and cheese ravioli in boiling water according to the package until the dough is fully cooked and the center is piping hot. Drain.",
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-98d2afcccb70b89849fb": {
+    "name": "绿豆汤",
+    "original_sha256": "f72d2bd71fbb9e81061667dd9431db255205d6ddedb9d8057c8c165f5bc52c3a",
+    "staged_sha256": "f494725a8217660f2013ee0f287145ce5f3bb86ef35a86920cef47ce09eb0aa1",
+    "basis": "mung beans simmer to split and soft before sugar, rapid cooling if served chilled",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-45832c3d8a21ea27ac1b": {
+    "name": "荷兰芦笋汤",
+    "original_sha256": "e2ff70d6b6f3d0552eceb21f05bc2ff7c680353e8a67f84f4e6d1b8fb77bff8f",
+    "staged_sha256": "6e2c554da2f0f4a7d1350e6f831ade323a236bcf3af12dd271f35bab1507be8a",
+    "basis": "white asparagus peeled, flour briefly cooks before stock, blend after fully tender and reheat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "关火。芦笋软后留几段作装饰，余汤打细加奶油，回锅热透。",
+        "text_en": "Turn off the heat before blending. Reserve a few tender asparagus pieces, carefully blend with an immersion blender remaining soup with cream and reheat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-96c7f59dc84bd9e66a98": {
+    "name": "意式托斯卡纳番茄面包汤",
+    "original_sha256": "6fd7ccf296b12034165b83dcc0e339f16c940a820cc4cbef7c84a6374e20fb68",
+    "staged_sha256": "bc9807f2a4c8fa81f688b324ca6a5569a89ad7a9af772b9da54b437eb67c8703",
+    "basis": "bread softens in cooked tomato broth, basil and reserved oil at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用部分橄榄油小火炒香大蒜，加番茄和高汤煨约15分钟。余下的油留到最后。",
+        "text_en": "Gently fry the garlic in part of the olive oil. Simmer the tomatoes and stock for about 15 minutes. Reserve the remaining oil for serving.",
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ddd1c9cd9b642afc48a7": {
+    "name": "英式胡萝卜香菜汤",
+    "original_sha256": "f497951459eeae7ade18e64444cd3eb5f3f3dc5b28b0a11d1e9ecb9e6a3fd53a",
+    "staged_sha256": "0818362385bc5e1d11468928102aacab091b905a7d6c436f17112e4f04da68f6",
+    "basis": "ground coriander in sauté, vegetables completely tender before blending, fresh coriander in finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "关火。保持小火微沸；定时检查液面，不让锅干。煮至菜叉软，用手持搅拌机搅打成汤，拌香菜切碎，热透。",
+        "text_en": "Turn off the heat before blending. Maintain a gentle simmer; check liquid level and do not boil dry. Cook until roots fork-tender, carefully blend with an immersion blender soup, stir in chopped cilantro and heat."
+      },
+      "2": {
+        "text_zh": "用菜籽油炒香洋葱和芫荽籽粉，加入胡萝卜、土豆与高汤。",
+        "text_en": "Sauté onion and ground coriander in the rapeseed oil, then add carrots, potatoes and stock.",
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ef74410bc75f30fc6498": {
+    "name": "美式番茄汤",
+    "original_sha256": "0382a2c50027975a0b56d157dd50b908f23da606389d161c010476dca0694375",
+    "staged_sha256": "621869f7482cb52cd71a86cd850d0a995ea9421010b9463eafd16b0dd00f21ac",
+    "basis": "tomato and stock simmer before blending, cream heated through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "关火。保持小火微沸；定时检查液面，不让锅干。打至顺滑，加奶油热透，按汤咸度调节。",
+        "text_en": "Turn off the heat before blending. Maintain a gentle simmer; check liquid level and do not boil dry. Carefully blend with an immersion blender smooth, add cream and heat through, adjust to stock saltiness."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "美式番茄汤",
+      "American creamy tomato soup"
+    ],
+    "identity": "Compared French tomato soup; cream, stock and oven exposure differ. Specific title records the cream version."
+  },
+  "v4b-79a95ea915ddb9a3bb8c": {
+    "name": "澳式南瓜汤",
+    "original_sha256": "52008d7a5940e3935c359346ea7d0a1603239c96212f24c14694c5fbd2e47ce6",
+    "staged_sha256": "8745ff59d19cc771bc19a5f4525523a7cf593988a0faeaab8f2c71d8cfb1dcf7",
+    "basis": "pumpkin and potato cook before purée, cream gently reheated",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "关火。保持小火微沸；定时检查液面，不让锅干。用手持搅拌机搅打顺滑，加入奶油小火热透，太稠加热水。",
+        "text_en": "Turn off the heat before blending. Maintain a gentle simmer; check liquid level and do not boil dry. Carefully blend with an immersion blender smooth, stir in cream and heat gently, thin with hot water if needed."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-02ac9063169fa18e7403": {
+    "name": "意式斯佩耳特小麦汤",
+    "original_sha256": "d9cd8b0cb7a8a7bb238eb24aa9efc6052bd8ab3fb7d71c939a12f3742b6bb163",
+    "staged_sha256": "8bdaffe4099bb0d07a5a364208908567c557e519a3e099e7281cd865e4e99194",
+    "basis": "spelt cooked to no hard core, drained canned beans heated through later",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "celery",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-2038c96a268acdaf18d7": {
+    "name": "印度菠菜鹰嘴豆",
+    "original_sha256": "35be812e3f6b027691b1349516e902d1619966c41925f626b6ff3188c0c66ee5",
+    "staged_sha256": "5a78752bb4770ffb4867c2c8e404063b6ed9dcc31dd334345f8446bf477e3e75",
+    "basis": "fully cooked canned beans heated in tomato sauce, washed greens cooked until stems and leaves tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-460eda77dfdd0209c756": {
+    "name": "印度南瓜椰奶咖喱",
+    "original_sha256": "d594e5589b2dfc3d6e3488f83294b7ba46903fd6529a159adf4b80f2dc43594c",
+    "staged_sha256": "0843c4c843e3b004152af7dffed220b503f56976accc3458553d2a2445c18173",
+    "basis": "mustard and aromatics tempered before full pumpkin simmer; no raw pumpkin center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-4db6bd90a7963aa654d5": {
+    "name": "西班牙鹰嘴豆炖菠菜",
+    "original_sha256": "ab91f39c4dd1eb477794c4085b5717e01549b04207f6691fb6af270d09845230",
+    "staged_sha256": "1de2917b6fd80d08fce67c2595ebfa27c766599afd125f657b99ad875517792c",
+    "basis": "cooked beans and washed spinach heated through; sautéed bread thickens sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mortar"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "wheat",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-13dee7a3037133d6b42d": {
+    "name": "普罗旺斯罗勒豆汤",
+    "original_sha256": "d88e577719b072119298e2c53931a80ebd0c34ddbe75edced1b4d3dd7f28b956",
+    "staged_sha256": "fbeedca5151d411b3c1bd697efaa7152b1cb81d57216ad332f69c79a7ac45c87",
+    "basis": "vegetables and cooked beans heated thoroughly; pesto label and bitter zucchini addressed",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "stock_label",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i9",
+      "i10"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "土豆胡萝卜切1厘米丁，西葫芦番茄切丁；洋葱蒜切末，豆冲洗沥干。 若西葫芦有异常苦味，整根弃去。",
+        "text_en": "Dice potatoes and carrots 1 cm, cube courgette and tomato; mince onion and garlic and rinse beans. Discard any zucchini that tastes unusually bitter."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-57fd3cabeb6f34e12033": {
+    "name": "德式卷心菜土豆汤",
+    "original_sha256": "80d80e0f4d6afe86b3e82614032caf7390decf9dcd0fbecc4ace0b6033edbfd1",
+    "staged_sha256": "bec607356e6a6ab90850d001c43bac2604e60674807a1821f0b065bd40b4b23d",
+    "basis": "proper potato doneness before thickening, fresh parsley finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-462c59400686f86807f4": {
+    "name": "日式味噌汤",
+    "original_sha256": "cb63e51372108b31027dd761159038a08d7d813a2a63a6763f61ec744550dc49",
+    "staged_sha256": "2767ba71e8f53807107b891669d017f97d78e2863c9bf3f776852377b9e187a3",
+    "basis": "wake seaweed before cooking, stock, tofu and seaweed fully heated, miso dissolved without hard boil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "转小火煮至豆腐和裙带菜完全热透。",
+        "text_en": "Reduce the heat and simmer until the tofu and wakame are hot throughout."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5df88ccd068e9f5f511b": {
+    "name": "普罗旺斯炖蔬菜",
+    "original_sha256": "3855c41a402fe1a91f0a971cc54d12d06686f49533d2ad4b829ee82d6b0b366f",
+    "staged_sha256": "7be24ed1eb5e81ac43460b60ffbc5dc4f9bf27f9210b348acc51026ca56e1ced",
+    "basis": "vegetables browned separately before simmer, eggplant fully tender; bitter zucchini discarded",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "茄子西葫芦甜椒切2厘米块，番茄切丁，洋葱蒜切末。 若西葫芦有异常苦味，整根弃去。",
+        "text_en": "Cut eggplant, zucchini and pepper into 2 cm pieces, dice tomato, chop onion and garlic. Discard any zucchini that tastes unusually bitter."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-700c59a61f7582d44820": {
+    "name": "意式西西里酸甜茄子",
+    "original_sha256": "f53bbb44d0bcae29b47eac32717ff325875e0689b07dc6ad8068ac82af841dda",
+    "staged_sha256": "f83cc8680b9402765687d0e97838b8d31e4286e1cad3c25d3fe2832c83928e6e",
+    "basis": "eggplant fried separately then simmered until tender in sweet vinegar caper sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "celery",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用部分橄榄油分批煎茄子，盛出。用余油炒洋葱、芹菜，加入番茄、橄榄和酸豆煮浓。",
+        "text_en": "Fry the eggplant in batches in part of the olive oil and set aside. Sauté onion and celery in the remaining oil, then cook tomato, olives and capers until thick.",
+        "added_refs": [
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f2ea7ed39964c09519f0": {
+    "name": "意式甜椒炖菜",
+    "original_sha256": "ecfddf38643e488873486aec04919edcac51383ab7f94e31f4eb369c1e2f4656",
+    "staged_sha256": "ba50706c20d1d971ffac950203b23537f1c2da7662dd380281288738c55929a1",
+    "basis": "onion softened before pepper and tomato, pepper cooked thoroughly and sauce reduced",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-969636825849a419a8b9": {
+    "name": "德式苹果红甘蓝",
+    "original_sha256": "99e0bda3dd4d0164d0878e277198a608c2484521e505d4b61ccf53484601dc49",
+    "staged_sha256": "6d67020b9bed4bc87132017dee9d33154d5d8accf9be33a609a46b8de64754c7",
+    "basis": "apple-forward variant with simmered cabbage, apple and bay removed before serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-edbc0f9afc99e53c5954": {
+    "name": "日式味噌汤（豆腐海带）",
+    "original_sha256": "a517211eca002843f55ef76fe45deacddfb4cfc75070ff374872281b9c09b2bd",
+    "staged_sha256": "e039857760376d9eb05c177f30a98b3e4cdb9452de1c7a94c8ed6d5221bf7aaa",
+    "basis": "Same dashi, wakame, tofu and miso procedure; texture/ratio difference only.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": "日式味噌汤",
+    "hold": null
+  },
+  "v4a-6afc12db37441de0cf77": {
+    "name": "日式香菇炊饭",
+    "original_sha256": "978ce6a46c8b6cd75d228081126b091c6a930b205ca05f28daa8b98d8039d4b4",
+    "staged_sha256": "d0837c4ffa3439db60cd53ae2b63b48285b7e05d4f9f23c588a329de8e0dd961",
+    "basis": "日式香菇炊饭: sushi rice with 270 mL dashi; sliced shiitake cooks covered on top; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "米无硬芯且香菇熟透，焖10分钟翻松。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Rice tender and mushrooms cooked, rest 10 minutes and fluff. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b487d5b21426508e68a8": {
+    "name": "日式栗子饭",
+    "original_sha256": "9bdf0125ebccaa50dc49b14242d3a12e55848762a8aeb290347d2ff0c27672fc",
+    "staged_sha256": "6c0851d9e6b7bc6f88b5ec692cbbd85bfbb1222e61c38ce9e88550861bd4bb5f",
+    "basis": "日式栗子饭: use unsweetened already cooked chestnuts, steam with covered rice; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "米软熟栗子热透，焖10分钟轻翻。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Rice tender and chestnuts hot, rest 10 minutes and fluff gently. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-58e9e50a114c46b9835f": {
+    "name": "日式豆子饭",
+    "original_sha256": "f4e8886d76649c24c461e3a5b1da148c873f14a4267dca4e0b212d21a0b3099f",
+    "staged_sha256": "883a655827b3d729a29495128d9e3b63945ca4e5d435ef4a418cd5b2a57eac01",
+    "basis": "日式豆子饭: peas finish in the last 8 minutes; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将米、出汁和盐煮沸，转小火加盖煮。最后8分钟加入豌豆，继续加盖煮至熟。",
+        "text_en": "Bring the rice, dashi and salt to a boil, then cover and reduce to low. Add peas for the last 8 minutes and continue cooking covered until tender."
+      },
+      "3": {
+        "text_zh": "豆米全部熟软，焖10分钟拌匀。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Peas and rice tender, rest 10 minutes and fluff. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5850e0130b4c0c7d1272": {
+    "name": "印度豌豆香料饭",
+    "original_sha256": "587db30bcd58f9020fd8a5e9c5f202ada9146a31b5bb1c82ac7dbdc0d13e230f",
+    "staged_sha256": "4b950f8446209304bd495a5098c32e08ff05aaf3aa7f77ca90f2d5c92ca20f0f",
+    "basis": "印度豌豆香料饭: temper cumin and onion, add peas after the rice has begun to cook; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "indian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用菜籽油炒香孜然和洋葱，再加米与水。",
+        "text_en": "Fry the cumin and onion in the rapeseed oil until fragrant, then add the rice and water."
+      },
+      "3": {
+        "text_zh": "加盐、煮沸，加盖小火煮。剩约8分钟时加豌豆，继续煮至米粒及豌豆软熟。关火静置8分钟，拨松。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Add salt, bring to a boil, then cover and cook over low heat. Add the peas for about the last 8 minutes and cook until the rice and peas are tender. Turn off the heat, rest 8 minutes and fluff. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-30c3cd25d608ab231b5d": {
+    "name": "印度孜然饭",
+    "original_sha256": "96cf65fc2f9fb6f22270a7afb710fc1636353ce45352a52a773e8f9bee4b44f1",
+    "staged_sha256": "1b142bb3a5dc49ec80eedf9c36cf34b6e2b6e0679da75c207b5a831751883f78",
+    "basis": "印度孜然饭: temper cumin and bay and remove bay at the end; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot"
+    ],
+    "cuisine": "indian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加盐、煮沸，加盖小火煮至米粒软熟。关火静置8分钟，拨松。 取出月桂叶。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Add salt and bring to a boil. Cover and cook on low until the rice is tender. Turn off the heat, rest 8 minutes and fluff. Remove the bay leaf. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c3b175ff419f89a38ffc": {
+    "name": "印度番茄饭",
+    "original_sha256": "4abbf9ba042e3b915c83b726901699ad1c8ad102c8a753b98ac8feb825421221",
+    "staged_sha256": "c5118662a1d3d5e1b150507475be8ef4e9b67525a2af0e524afadf7b6affe36d",
+    "basis": "印度番茄饭: reduced tomato supplies extra moisture before covered cook; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加盐、煮沸，加盖小火煮至米粒软熟。关火静置8分钟，拨松。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Add salt and bring to a boil. Cover and cook on low until the rice is tender. Turn off the heat, rest 8 minutes and fluff. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-acd29de5bcc360ca0039": {
+    "name": "印度椰子饭",
+    "original_sha256": "4c84c17d35810461809c71c8ff4c776d225da48014445b9d8d1c6fe453ad8af9",
+    "staged_sha256": "3f396c6244a9d58a6662c7b10b5d00042375181dd19b8538cdb376434eafe72d",
+    "basis": "印度椰子饭: temper mustard and curry leaf before unsweetened coconut and rice; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加盐、煮沸，加盖小火煮至米粒软熟。关火静置8分钟，拨松。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Add salt and bring to a boil. Cover and cook on low until the rice is tender. Turn off the heat, rest 8 minutes and fluff. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-362f5270f4b03a438d10": {
+    "name": "葡萄牙番茄饭",
+    "original_sha256": "838ff7a6dc11ffb58c1ea9fcbad8c10f74933370d3768d326930b9f3f7b4c891",
+    "staged_sha256": "194e15dd0c648591d79913a9bdbf4d2bdbdc3bf14bb2041d61ed919574c91485",
+    "basis": "葡萄牙番茄饭: moist rice with roughly 450 mL water for 180 g rice; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "portuguese",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加水盐小火煮至米无硬芯且留少量汤汁，中途补热水防干。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Simmer with water and salt until grains tender with a little broth, add hot water if drying out. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-438372ed951e51a8992a": {
+    "name": "葡萄牙白豆饭",
+    "original_sha256": "eaac92c9f5813e17d120622890970c37cf0129dc493dfe7d3f0466dbf2ce89c0",
+    "staged_sha256": "a4511951781fad69ae23b87f30109c1c9fbd3160896fc029a5d6f7a0fe6c5e63",
+    "basis": "葡萄牙白豆饭: cooked canned beans added at end and heated through; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "portuguese",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加水盐煮至米近熟，最后5分钟加白豆热透，米无硬芯。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Simmer rice with water and salt, add beans for final 5 minutes until hot and rice tender. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5519bdf246ba1af43a2d": {
+    "name": "土耳其米饭",
+    "original_sha256": "47a7f01f17fb41715a5195b679697a026be9645510512add8faf74b241746a3c",
+    "staged_sha256": "abeb859efd10892d653bf2f9e12f301aff288b579d544f8612216679f907c60a",
+    "basis": "土耳其米饭: short pasta toasted first and absorbs water with the rice; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加水盐沸后盖小火煮至吸水，离火焖8分钟，米面均无硬芯。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Boil with water and salt, cover and simmer until absorbed, rest 8 minutes; rice and pasta tender. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-09325db076402ad44464": {
+    "name": "古巴黑豆饭",
+    "original_sha256": "a3e3f7fdc0e252054bef201db5319cacf79c378aeecbfb25962952e90b607abf",
+    "staged_sha256": "f77d7ca10d40cd99927661f03cbf831f2d58072e659b1baa0e4de95cf768331f",
+    "basis": "古巴黑豆饭: already cooked black beans simmer with rice and aromatics; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加水熟豆盐盖锅小火煮，米无硬芯豆滚热，焖5分钟。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Cover and simmer with water, beans and salt until grains tender and beans hot, rest 5 minutes. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5efbd7ed002807b4d67c": {
+    "name": "加纳米饭豆",
+    "original_sha256": "de4a2b70cdc1d6902419999111ac474b68bc44d882f397926933d2ec2074a690",
+    "staged_sha256": "da764373c6f287f9219e6f2d5ab06c5a0c8ce88a96c2dd720e8187a3bd9f8f19",
+    "basis": "加纳米饭豆: already cooked black-eyed peas cooked with seasoned rice; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "关火焖5分钟，松饭，作为家庭简化版主食。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Rest off heat 5 minutes, fluff as simplified home staple. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly."
+      },
+      "2": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-bcc0c866e4c3106d338c": {
+    "name": "日式红豆糯米饭",
+    "original_sha256": "0a221c0d65f5ac8a68a820be349b0ad21598f4b40bbe0ad6bb7786446d7afdfa",
+    "staged_sha256": "aaad8f23146f4fa3f12c0392c0f656d5ff4cf01523b1c9fd5cae2fd7f6e76abd",
+    "basis": "日式红豆糯米饭: red beans cooked separately before steaming in some reserved bean liquid; confirmed rice doneness, hot service, cool leftovers promptly.",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "糯米和豆入锅，取约260毫升豆汁盖锅煮至米豆完全软熟，焖5分钟撒盐芝麻。 趁热食用。剩饭分装在浅容器中，尽快降温并冷藏。",
+        "text_en": "Cook rice and beans covered with about 260 mL bean liquid until both fully tender, rest 5 minutes, scatter salt and sesame. Serve hot. Divide any leftovers into shallow containers, cool quickly and refrigerate promptly.",
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-144b81398410e2a96508": {
+    "name": "澳新燕麦饼干",
+    "original_sha256": "63063be6e8bffd083a62024cf24d748f209debf5fd2a7be6fccce793daf2c0d1",
+    "staged_sha256": "90f446be7b5fbbab31ff1893a80b21469bca7defe4e4a9607a30f97a5b9bddf4",
+    "basis": "oats explicit in dry mix, golden syrup melted with butter; 160°C until edges and centers set",
+    "equipment": [
+      "oven",
+      "baking_sheet",
+      "saucepan",
+      "mixing_bowl"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "oats",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "融化黄油和金黄糖浆。用热水拌匀小苏打，倒入黄油糖浆，再拌入干料。",
+        "text_en": "Melt the butter and golden syrup. Mix baking soda with hot water, add it to the butter mixture, then stir into the dry ingredients.",
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c02565bb21dd13d35f38": {
+    "name": "椒盐玉米",
+    "original_sha256": "b4cd41bf9ddd805d143f006c1face1e703fd980bd6d823a652806a26b9de552a",
+    "staged_sha256": "ab4a3a0001370bfe0ca46a0ed1ef2ca12ec95a7a9165914921cf8c571b6f7bdc",
+    "basis": "cook and thoroughly drain kernels before starch coating and shallow frying",
+    "equipment": [
+      "pot",
+      "frying_pan",
+      "mixing_bowl",
+      "mortar"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ebd14781cf5ddd94495b": {
+    "name": "意式奶酪玉米糊",
+    "original_sha256": "a7ad7a729e2a4bb91c078ea1a79f6037b2927a918c306895f16dc6dd9699c132",
+    "staged_sha256": "9da5e379723b929813ffeddcccae901b530fe192649fe368baf2075ce179583b",
+    "basis": "fontina named and prepared; simmer cornmeal until tender before cheese and butter",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board",
+      "grater",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i4"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2743fb6decc03964d17d": {
+    "name": "日式豆腐味噌烧",
+    "original_sha256": "90d177799640a13c35cc522fb202e740cf273628f3599400f0d775973bb247b2",
+    "staged_sha256": "7cf29f4aa2399beb39aef0813bc176a3be6b83ff9d5b47a36699bd915f53b459",
+    "basis": "miso explicit in glaze brushed on already baked tofu; serve hot",
+    "equipment": [
+      "oven",
+      "baking_sheet",
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9a136e574904c6e42159": {
+    "name": "日式冷荞麦面",
+    "original_sha256": "5c878d92fd7a5e7c58aad9d320ad17560c1329987941c6a1ea8868198bd66e07",
+    "staged_sha256": "e287e722cd35c2b829416c39155e90c91a91c6aeb8668a8599ed640be1dc4214",
+    "basis": "soba cooked and rinsed potable water; keep chilled and dip at service",
+    "equipment": [
+      "pot",
+      "refrigerator",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "fish",
+      "soy",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5ac0a0e48f980ead59bf": {
+    "name": "突尼斯鹰嘴豆汤",
+    "original_sha256": "d3cb9fcbde85c94e66acddc4e768383eccb5e96c6e82847d060d1b4c88872e98",
+    "staged_sha256": "38eb817eb463bfe8aaeaf3e1c2d547e5a52c882c71b186229e3b4616230d4a71",
+    "basis": "cooked chickpeas simmer; measured harissa, bread and oil explicitly used at finish",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i8"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i7",
+          "i8"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f216700c61ffffbdbc27": {
+    "name": "意大利豆面汤",
+    "original_sha256": "2b6d34ca060b717f996a34ccd02e3881c758af11eb9e4d79419089cf1136c792",
+    "staged_sha256": "8ce8ebb51e9da66632efe695f6f5224528c4a6cccf313698c1ecaaa0db6b411f",
+    "basis": "diced mirepoix cooked before beans and pasta; pasta boiled to package doneness",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "celery",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "白豆沥水，洋葱、胡萝卜和芹菜切丁，大蒜切末。",
+        "text_en": "Drain the white beans. Dice onion, carrot and celery and mince the garlic.",
+        "added_refs": [
+          "i3",
+          "i4",
+          "i5"
+        ]
+      },
+      "2": {
+        "text_zh": "用橄榄油炒香洋葱、胡萝卜、芹菜和大蒜，加入番茄及高汤煮至菜丁软熟。放白豆，压碎一部分。",
+        "text_en": "Sauté onion, carrot, celery and garlic in olive oil. Add tomato and stock and simmer until vegetables are tender. Add the white beans and mash some.",
+        "added_refs": [
+          "i3",
+          "i4",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0a741784da9bde915d0f": {
+    "name": "托斯卡纳面包汤",
+    "original_sha256": "32d1f54a2366535791f9d1b443572782086d22dac4f5e82298d50231bca9b24f",
+    "staged_sha256": "49d5a4f4d4a2c44c3b09847227cc3eb1d33c52fc568f01c0d92c1bc5a2642e52",
+    "basis": "bread thickener, kale cooked tender, canned beans reheated",
+    "equipment": [
+      "pot",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "celery",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入煮熟的白豆和面包，再煮至全锅滚热、汤汁浓稠；若过稠则补少许热水。",
+        "text_en": "Add the cooked white beans and bread and simmer until piping hot and thick, loosening with hot water if needed.",
+        "added_refs": [
+          "i2",
+          "i3"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i2",
+          "i3"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-31dfb6137d1ed645b637": {
+    "name": "印度奶酪咖喱",
+    "original_sha256": "d8d40285a678d22b2e38fc0cc31f01e184b7bd937ed58ae74e3ae48da4b97336",
+    "staged_sha256": "ee1e5e7fadb8a733081f4b112420fb9bc0ed97aaac6a62c47dd7cd2371b713c5",
+    "basis": "ginger-garlic paste and garam masala explicit; gentle paneer and cream simmer",
+    "equipment": [
+      "pot",
+      "blender",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2d8fbe6bc2163784c314": {
+    "name": "印度花椰菜馅饼",
+    "original_sha256": "5f275041960643f77cf51d8afedc5dff3150e7860266d20836c2fc67ee3f8c96",
+    "staged_sha256": "73ea9aeb8a729b56d458aace90a3a962915effd816c4b05649c880e4ca6a4a19",
+    "basis": "cook grated filling dry first, then roll and cook dough fully on both sides",
+    "equipment": [
+      "frying_pan",
+      "grater",
+      "rolling_pin",
+      "mixing_bowl",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "分六份面团包花菜余盐拌馅，轻擀薄饼。",
+        "text_en": "Divide dough into 6, fill cauliflower seasoned with remaining salt, roll gently thin.",
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-662aced5dc138513c4a6": {
+    "name": "印度奶酪馅饼",
+    "original_sha256": "07637f67144f0d075ffc05e583f88a1171a7338384257c17fe9b33cf54d4cb19",
+    "staged_sha256": "36ed2a925c53e55e7023c70523dfc5f75d338088e8b60cef364afeda946856c1",
+    "basis": "kneaded whole wheat dough and crumbled paneer filling; pan cook both sides to fully cooked dough",
+    "equipment": [
+      "frying_pan",
+      "rolling_pin",
+      "mixing_bowl"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "分六份包馅收口轻擀薄。",
+        "text_en": "Fill 6 dough portions, seal and gently roll thin."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-273d8d794f61fc3cffc1": {
+    "name": "台湾芋圆",
+    "original_sha256": "7e712157286827638de231400c001e800eed39635a5272c35d2f506823954ca6",
+    "staged_sha256": "aea6de93a0a608f519760bff1f9a6c2c895c282924f404dd6f6ca42a20c238e1",
+    "basis": "uses already cooked taro with tapioca dough, centers must be free of raw starch",
+    "equipment": [
+      "pot",
+      "mixing_bowl",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-895042b1ab759f86c1be": {
+    "name": "红豆汤圆",
+    "original_sha256": "d7410abfa2e37d79eea8039e61ac0859c9d38667fff08e0b0874f31aac518247",
+    "staged_sha256": "370988113f82c0c8ed342e1192feb36cb8902bcce1ada3b58578de4c483bce01",
+    "basis": "already cooked red bean paste enclosed; cook beyond floating until wrappers fully cooked",
+    "equipment": [
+      "pot",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "用温水将糯米粉揉成柔软面团。将熟红豆沙分成12份，搓圆。",
+        "text_en": "Knead the glutinous rice flour with warm water until pliable. Divide the cooked red bean paste into 12 portions and roll into balls.",
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "text_zh": "面团分成12份，各包一份豆沙，搓圆至无裂缝。",
+        "text_en": "Divide the dough into 12 pieces. Wrap one portion of bean paste in each and roll smooth without cracks.",
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f47066e521b3467f79ac": {
+    "name": "花生汤圆",
+    "original_sha256": "1751a63de58041448e1a0cd0cb15d3aba735351e0029e385d97de5febf4420a8",
+    "staged_sha256": "9ceb196317e972d98218c937f76297ba94bb13f92e24a83fbe16cce192ca2ebf",
+    "basis": "cooked peanuts explicitly chopped in filling, rice dough cooked through after floating",
+    "equipment": [
+      "pot",
+      "mixing_bowl",
+      "knife",
+      "chopping_board",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "peanut"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "面团分成12份，各包一份花生馅，收口搓圆。",
+        "text_en": "Divide the dough into 12 portions, enclose the peanut filling and seal smoothly."
+      },
+      "1": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-31471c9d68831f5b9c71": {
+    "name": "豆乳布丁",
+    "original_sha256": "0ddb311e3befb9409c21bcb3c45274b1544072943087cc0ed2ef4a35c0ea2c99",
+    "staged_sha256": "a203b6d2cf92b20e7debe8949ca83d13616683ebe16f4c9088b1e4e65b55c71c",
+    "basis": "ready-to-drink soy milk, bloomed gelatin dissolved off heat and mixture promptly chilled",
+    "equipment": [
+      "saucepan",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-46d68e1a2c82cfbd8e7e": {
+    "name": "日式抹茶布丁",
+    "original_sha256": "1e0bc88f5e81d298cae1a89392ffa11cbe88eda1353e323406644025fcf02dea",
+    "staged_sha256": "ce62b61e686601f7144035fbb580aa7f586900ea55e66bc8ae9bcb51bb209c22",
+    "basis": "matcha slurry whisked and bloomed gelatin dissolved; strain then chill promptly",
+    "equipment": [
+      "saucepan",
+      "refrigerator",
+      "whisk",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i3",
+          "i5"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6b57f392bdae90852d1b": {
+    "name": "上海冷面",
+    "original_sha256": "f6dc28990d7425dd44846447aabdf4a90e676b05b46010f0a465d2cd8b025b34",
+    "staged_sha256": "5b933b1ffb7d8f9f11f9881a6abdaf81d15da604a6791069f9f3f1517cefa912",
+    "basis": "sesame oil split between sauce and cold noodles; cooked noodles rapidly chilled and held cold",
+    "equipment": [
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "knife",
+      "chopping_board"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "wheat",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}
