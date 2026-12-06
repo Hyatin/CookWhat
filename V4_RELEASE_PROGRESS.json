@@ -545,8 +545,8 @@
   "editorial_continuation": {
     "resume_from_git_sha": "8cc18763eb346ae3d8d2f27517965c8b1bc58ed0",
     "baseline_sha256": "e115a3c0e540035ff311e62adfa03fdeb12b19003bf1e0718692c841ab363fe5",
-    "stage": "content_candidate_verified_release_bundle_ready",
-    "status": "production_cutover_pending_live_user_storage_and_authenticated_public_checks",
+    "stage": "production_released",
+    "status": "live_and_verified",
     "candidate_checkpoint": {
       "reviewed": 1742,
       "staged": 1742,
@@ -861,7 +861,40 @@
       "current_recipe_db": "/srv/cookwhat/recipes/1.0.1.sqlite",
       "candidate_runtime_sha": "734bcee5dd5e91294c07d93ddf769ad5da573dd8",
       "backup_unit_result": "success; direct user-store and backup SQLite verification pending",
-      "production_switched": false
+      "production_switched": true,
+      "production_acceptance": "data/staging/v4-editorial/deployment/production-release.json",
+      "live": {
+        "service": "cookwhat-v1.service",
+        "candidate_sha256": "8b2ebd67d0aa7157ef73327ad7716a040c999001ef38b8eaaf7563a8a9a556c4",
+        "runtime_commit": "734bcee5dd5e91294c07d93ddf769ad5da573dd8",
+        "database": "/srv/cookwhat/recipes/1.2.0.sqlite",
+        "working_directory": "/opt/cookwhat/releases/1.2.0-734bcee",
+        "status": "live",
+        "pid": 424513,
+        "active_recipes": 2855,
+        "distinct_dishes": 2703,
+        "ingredients": 1181,
+        "public_health": true,
+        "public_detail_id": 2858,
+        "english_and_chinese_detail": true,
+        "public_ingredient_search": true,
+        "public_recommendations": true,
+        "signed_in_favorite_and_kitchen_persisted_after_new_login": true,
+        "fixture_cleaned": true
+      },
+      "production_user_storage": {
+        "schema": 1,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "backup_file": "daily-2026-12-06.sqlite",
+        "check_provided_by": "operator terminal"
+      },
+      "rollback_previous": {
+        "runtime": "/opt/cookwhat/current -> /opt/cookwhat/releases/c69874c",
+        "database": "/srv/cookwhat/recipes/1.0.1.sqlite",
+        "new_drop_in": "/etc/systemd/system/cookwhat-v1.service.d/96-cookwhat-1.2.0.conf"
+      },
+      "first_attempt": "Guarded rollback restored c69874c after the parameterized health probe failed. Verified ordinary public health and an existing recipe before the successful second switch."
     },
     "artifact_resume_entry": {
       "rebuild": "data/staging/v4-editorial/rebuild.py",
