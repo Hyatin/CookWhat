@@ -548,154 +548,186 @@
     "stage": "data/staging/v4-editorial",
     "status": "editorial_review_in_progress",
     "candidate_checkpoint": {
-      "reviewed": 1088,
+      "reviewed": 1207,
       "staged": 1742,
       "baseline_active": 1125,
-      "active": 2188,
-      "dishes": 2123,
+      "active": 2316,
+      "dishes": 2243,
       "ingredients": 1181,
       "decisions": {
-        "admitted": 1063,
-        "quarantined": 672,
+        "admitted": 1191,
+        "quarantined": 544,
         "merged_duplicate": 7
       },
-      "sha256": "1675c9d579a4546207fdc5e6011cf0280e6a7d1d56289cbf368c1125d8517aa5",
+      "sha256": "ea3dc1e184bc4314b9dd89b58cbbe058fe41b572b6314510aec1bfb4b0cf0fac",
       "integrity": "ok",
       "foreign_key_errors": 0,
       "baseline_rows_preserved": true
     },
     "review_checkpoints": {
       "review-batch-001.json": {
-        "count": 121,
+        "reviews": 121,
         "sha256": "7b244acb6b3b2195bc275accd42c00e36209cb09b722f07b08a036504b579270"
       },
       "review-batch-002.json": {
-        "count": 64,
+        "reviews": 64,
         "sha256": "ec86687c176093be5b97d80e45d728a8900a8ffbc03fbc5b8ced6f5c815ad557"
       },
       "review-batch-003.json": {
-        "count": 66,
+        "reviews": 66,
         "sha256": "aee6a891fffd6147d7c5edff0562239ac041774ea0fbb831258089220cff108a"
       },
       "review-batch-004.json": {
-        "count": 35,
+        "reviews": 35,
         "sha256": "d79ba12cedadc0861ecdfe1f028520fcba5448bc5be62b392367a53c751df4b9"
       },
       "review-batch-005.json": {
-        "count": 27,
+        "reviews": 27,
         "sha256": "c21ec44817c9ebae03ff5e663513afd3bffc8c2589646cf129c2b4f4e5277e59"
       },
       "review-batch-006.json": {
-        "count": 24,
+        "reviews": 24,
         "sha256": "934681f282758e5cb339aa864628f7b55832ea3d47cd921c5a81fa58e7bc2177"
       },
       "review-batch-007.json": {
-        "count": 32,
+        "reviews": 32,
         "sha256": "f969ce97e9057b8529c8a860e59f935234cf069e50afffb8917d651c5ead555d"
       },
       "review-batch-008.json": {
-        "count": 32,
+        "reviews": 32,
         "sha256": "530b60e6d15705fae589cb17980bf00de9ebda346f691e7a38159f947e83747c"
       },
       "review-batch-009.json": {
-        "count": 42,
+        "reviews": 42,
         "sha256": "9ba1c87efce5f36c2cb56cdc704f044af9fe7994879c55fc0e290b7bdb517c85"
       },
       "review-batch-010.json": {
-        "count": 3,
+        "reviews": 3,
         "sha256": "5c33e09493269370b22d2c14d7d37d60a33d46944edb83454a8a122e95662635"
       },
       "review-batch-011.json": {
-        "count": 29,
+        "reviews": 29,
         "sha256": "e7db7bbbe1cdfde6cbf53b10c92be6f38dc7e9e0162ffa2766b64ed8e467a9de"
       },
       "review-batch-012.json": {
-        "count": 28,
+        "reviews": 28,
         "sha256": "8ea82575b477495c5b4c94f2402aa743d9fec01880b357d64868804e8b8775be"
       },
       "review-batch-013.json": {
-        "count": 27,
+        "reviews": 27,
         "sha256": "a14d08d3782b3507b52a54e775a743282f83954e5816de312b3f4f7e0c3b2c09"
       },
       "review-batch-014.json": {
-        "count": 28,
+        "reviews": 28,
         "sha256": "59b9f0bcdb02f72cd6c17613d959b709b115fea1601ff6084b75268b2402771e"
       },
       "review-batch-015.json": {
-        "count": 17,
+        "reviews": 17,
         "sha256": "6231672c33ddcbf8cec872f09c3433a971836e5832656a0c99e37d502b5ef125"
       },
       "review-batch-016.json": {
-        "count": 39,
+        "reviews": 39,
         "sha256": "c740d17d970cf3fefaba122eb40f5919733f8536c468545f085e207147b13d06"
       },
       "review-batch-017.json": {
-        "count": 39,
+        "reviews": 39,
         "sha256": "6acea7115d70e5bd29f430ef69597eac910a6e2376c4df1255449a0d06258ee9"
       },
       "review-batch-018.json": {
-        "count": 36,
+        "reviews": 36,
         "sha256": "49a14b9da86b8d62d9a73bcc4323d36ea8604b9896990dbb246ef2ff63f430be"
       },
       "review-batch-019.json": {
-        "count": 37,
+        "reviews": 37,
         "sha256": "30eb415b235ebe2e65040fcadc05b0fc5c785adff14387220d71fbb33b7a33f1"
       },
       "review-batch-020.json": {
-        "count": 31,
+        "reviews": 31,
         "sha256": "27fbdc2b2b15d691cc4c70ac3baa3af2697308c1ac4de35689325225f31d5677"
       },
       "review-batch-021.json": {
-        "count": 35,
+        "reviews": 35,
         "sha256": "dc55fe65e35cd865a05172a1d842a154079fe8b489f8181635a1d25ea45b89dc"
       },
       "review-batch-022.json": {
-        "count": 42,
+        "reviews": 42,
         "sha256": "2d0ff19410b76573ddabddddd6ea6e373ebba018ee370b42b73c3af9b226b5ca"
       },
       "review-batch-023.json": {
-        "count": 38,
+        "reviews": 38,
         "sha256": "f1b9c8df1204dbee13f91849c77efde7d9a132f4d1ed538aa75059c629b9d017"
       },
       "review-batch-024.json": {
-        "count": 41,
+        "reviews": 41,
         "sha256": "613c7993c1d6207ad733e93860073c8a27e37ad056c50d782f3d80c003de2f1e"
       },
       "review-batch-025.json": {
-        "count": 27,
+        "reviews": 27,
         "sha256": "19b9eab35b958f7078455290a88078deeca6f7d869a8a6f16cc0e05d94a08e4c"
       },
       "review-batch-026.json": {
-        "count": 39,
+        "reviews": 39,
         "sha256": "470ba6416e48d4296fed8edab4b01cd787748b4944dcdee3370b061fbe681610"
       },
       "review-batch-027.json": {
-        "count": 31,
+        "reviews": 31,
         "sha256": "0886450f61aad4968fe241b3a9bb7bf1b5cf6a474dbcb3409903192b454d6af6"
       },
       "review-batch-028.json": {
-        "count": 30,
+        "reviews": 30,
         "sha256": "c7be94eab61c258125412561d47a3f0dbcb040053dbe3f3dc7808293849a4a7b"
       },
       "review-batch-029.json": {
-        "count": 15,
+        "reviews": 15,
         "sha256": "da974b867182eabfe5fe450d0eba9140d3dd0ba136965ad02951f2795db66245"
       },
       "review-batch-030.json": {
-        "count": 9,
+        "reviews": 9,
         "sha256": "ff5627fa39b8157bf3261bd4681c0a0aae98453c5d9deedd2063353faa22a4d2"
       },
       "review-batch-031.json": {
-        "count": 12,
+        "reviews": 12,
         "sha256": "80d1c36c3f41b4701c1517340e1a9a59adcbaa2a6f5eeb706413771b2543a453"
       },
       "review-batch-032.json": {
-        "count": 12,
+        "reviews": 12,
         "sha256": "109df6e3de98f687b81bf9fe5292c9c64e59529b134a007876882bf6a95a7c2d"
       },
       "review-batch-033.json": {
-        "count": 20,
+        "reviews": 20,
         "sha256": "805b59701c63f6133af7d5c9a7fa883951a54c4e2e8bc01675b01d8966df6fa4"
+      },
+      "review-batch-034.json": {
+        "reviews": 11,
+        "sha256": "8927b2c40ab303bd2a286dd0526e96ae6537af21e332d5c54ea28d3b3fac1d1a"
+      },
+      "review-batch-035.json": {
+        "reviews": 15,
+        "sha256": "5c13df7bab11f944bb4f6d8dbb9a1e8cca20ecc0dc447958443918af96967cdb"
+      },
+      "review-batch-036.json": {
+        "reviews": 14,
+        "sha256": "495f77468c2ae6b3f7f0fe027f44164a0408ddd8bcee15d5b47a7d753379826e"
+      },
+      "review-batch-037.json": {
+        "reviews": 25,
+        "sha256": "bbb6772356a744a4697774af95f144b4fc4edd05fe23c684e11283f33e2ac820"
+      },
+      "review-batch-038.json": {
+        "reviews": 15,
+        "sha256": "46bd139767f48f3a72463bf79071a8b0e37f451d32e68df2e702224c9c5bb15e"
+      },
+      "review-batch-039.json": {
+        "reviews": 19,
+        "sha256": "e09cf189759ee7cb1ac8aba43a3d6057debbfb94053c377108e28192fec7cfcf"
+      },
+      "review-batch-040.json": {
+        "reviews": 20,
+        "sha256": "c665f9ccfd441275017243b7be969297c7b3a140bb87a92bd2b033def2795118"
+      },
+      "review-batch-041.json": {
+        "reviews": 28,
+        "sha256": "9b9fe59f9201d4ca07f28f7c42ee6aa12a18b0d5b2b35dda1403bda933f2d9fe"
       }
     },
     "resume_command": "python data/staging/v4-editorial/rebuild.py",
@@ -707,12 +739,14 @@
       "morels_hold": "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-morel-mushrooms-may-2023",
       "honey": "https://www.voedingscentrum.nl/encyclopedie/voedselvergiftiging",
       "swordfish": "https://www.fda.gov/food/consumers/advice-about-eating-fish",
-      "garlic_in_oil": "https://www.cdc.gov/botulism/prevention/"
+      "garlic_in_oil": "https://www.cdc.gov/botulism/prevention/",
+      "live_shellfish": "https://www.cdc.gov/vibrio/prevention/index.html",
+      "liver_pregnancy": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
     },
-    "reviewed_so_far": 1108,
+    "reviewed_so_far": 1255,
     "detail_handler_sample": {
-      "recipes": 1063,
-      "requests": 2126,
+      "recipes": 1191,
+      "requests": 2382,
       "errors": []
     },
     "review_repository_path": "data/i18n/v4-editorial"

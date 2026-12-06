@@ -1,0 +1,392 @@
+{
+  "v4b-46e32b4119e4571b4ab8": {
+    "name": "法式白葡萄酒贻贝",
+    "original_sha256": "038ad4c0c47c1b00da689b73bf0ff21932b5c898d528773263a0d4edcaec8882",
+    "staged_sha256": "bf189936ebd30d7f54d784712a0dc9b3ce6fda2c31c41e11d615c3d436c4817a",
+    "basis": "shallot softened in butter and finished with parsley; verified chilled traceable live shellfish, discard broken or unresponsive before and closed after cooking.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "从可追溯的正规商家购买活贝，冷藏至处理。擦洗贝壳，弃去破壳或轻敲后仍不闭合的贝。青口贝去须。 红葱头切细，荷兰芹切碎。",
+        "text_en": "Buy traceable live shellfish from a reputable seller and keep refrigerated until preparation. Scrub the shells and discard any broken shells or shells that stay open after tapping. Debeard mussels. Finely chop the shallot and parsley."
+      },
+      "3": {
+        "text_zh": "液体充分沸腾出蒸汽后，把青口贝铺成一层，盖锅蒸4–9分钟至开壳熟透，必要时分批。丢弃未开壳的青口贝。",
+        "text_en": "Once the liquid is boiling and producing steam, cover and steam the mussels in a single layer for 4–9 minutes until open and cooked through. Work in batches if needed. Discard unopened mussels."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-430ae1f55bbf2253c27b": {
+    "name": "法式奶油贻贝",
+    "original_sha256": "fbfb38e4300055ecc38529a202ee22dff6e8d460f64504043c6ecb956734cbdc",
+    "staged_sha256": "df6dcf36679b59e1270da7cf1955ce420324c27c8b2ddbb5bade265243f99a27",
+    "basis": "cooked broth reduced with cream and poured over fully cooked mussels; verified chilled traceable live shellfish, discard broken or unresponsive before and closed after cooking.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "从可追溯的正规商家购买活贝，冷藏至处理。擦洗贝壳，弃去破壳或轻敲后仍不闭合的贝。青口贝去须。 红葱头和荷兰芹切碎。",
+        "text_en": "Buy traceable live shellfish from a reputable seller and keep refrigerated until preparation. Scrub the shells and discard any broken shells or shells that stay open after tapping. Debeard mussels. Chop the shallot and parsley."
+      },
+      "3": {
+        "text_zh": "液体充分沸腾出蒸汽后，把青口贝铺成一层，盖锅蒸4–9分钟至开壳熟透，必要时分批。丢弃未开壳的青口贝。",
+        "text_en": "Once the liquid is boiling and producing steam, cover and steam the mussels in a single layer for 4–9 minutes until open and cooked through. Work in batches if needed. Discard unopened mussels."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-40463ff9d3c01d01bb70": {
+    "name": "法式蓝纹奶酪贻贝",
+    "original_sha256": "9236effc9453dfac16a7b49f4033650d4b100cdecd32e17dfc1fdd28673610a6",
+    "staged_sha256": "3b93974c44201b3e44ebfb00416eb056f0eed60432740433485581ae4ad7ee01",
+    "basis": "cream and blue cheese melted into the hot broth after steaming the mussels; verified chilled traceable live shellfish, discard broken or unresponsive before and closed after cooking.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "从可追溯的正规商家购买活贝，冷藏至处理。擦洗贝壳，弃去破壳或轻敲后仍不闭合的贝。青口贝去须。 红葱头切细；蓝纹奶酪按标签冷藏至使用。",
+        "text_en": "Buy traceable live shellfish from a reputable seller and keep refrigerated until preparation. Scrub the shells and discard any broken shells or shells that stay open after tapping. Debeard mussels. Finely chop the shallot. Keep the blue cheese refrigerated as directed on the label."
+      },
+      "3": {
+        "text_zh": "液体充分沸腾出蒸汽后，把青口贝铺成一层，盖锅蒸4–9分钟至开壳熟透，必要时分批。丢弃未开壳的青口贝。",
+        "text_en": "Once the liquid is boiling and producing steam, cover and steam the mussels in a single layer for 4–9 minutes until open and cooked through. Work in batches if needed. Discard unopened mussels."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-b4939a522bf2e039be2c": {
+    "name": "意式贻贝胡椒汤",
+    "original_sha256": "598434608781b260de87daf5563f78d995f2484ee038569de16db8530e9bbb0e",
+    "staged_sha256": "17e15a3d9d0ebd30cf434f91f6785370bc496168236eae912310eb26d49d1153",
+    "basis": "coarse pepper coats garlic broth with lemon finish; verified chilled traceable live shellfish, discard broken or unresponsive before and closed after cooking.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wine_label",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "从可追溯的正规商家购买活贝，冷藏至处理。擦洗贝壳，弃去破壳或轻敲后仍不闭合的贝。青口贝去须。 蒜切片，黑胡椒粗碾，柠檬切角。",
+        "text_en": "Buy traceable live shellfish from a reputable seller and keep refrigerated until preparation. Scrub the shells and discard any broken shells or shells that stay open after tapping. Debeard mussels. Slice garlic, coarsely crack the black pepper and cut lemon into wedges."
+      },
+      "3": {
+        "text_zh": "液体充分沸腾出蒸汽后，把青口贝铺成一层，盖锅蒸4–9分钟至开壳熟透，必要时分批。丢弃未开壳的青口贝。",
+        "text_en": "Once the liquid is boiling and producing steam, cover and steam the mussels in a single layer for 4–9 minutes until open and cooked through. Work in batches if needed. Discard unopened mussels."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2738f9d83bff67d6e8f3": {
+    "name": "意式番茄贻贝汤",
+    "original_sha256": "161f3960e3c63fc1382d6c59f24814cdcaca27ad212ce8518450e437ba1872b4",
+    "staged_sha256": "eae06ebd4e2c3814a30d01ecf9837cd045c594bb4b3e3d7cca420e4229fc56e7",
+    "basis": "tomato broth reduced before steaming; stir hot cooked clams into broth for serving; verified chilled traceable live shellfish, discard broken or unresponsive before and closed after cooking.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wine_label",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "从可追溯的正规商家购买活贝，冷藏至处理。擦洗贝壳，弃去破壳或轻敲后仍不闭合的贝。青口贝去须。 蒜、干辣椒和荷兰芹切碎。",
+        "text_en": "Buy traceable live shellfish from a reputable seller and keep refrigerated until preparation. Scrub the shells and discard any broken shells or shells that stay open after tapping. Debeard mussels. Chop garlic, dried chili and parsley."
+      },
+      "3": {
+        "text_zh": "液体充分沸腾出蒸汽后，把青口贝铺成一层，盖锅蒸4–9分钟至开壳熟透，必要时分批。丢弃未开壳的青口贝。",
+        "text_en": "Once the liquid is boiling and producing steam, cover and steam the mussels in a single layer for 4–9 minutes until open and cooked through. Work in batches if needed. Discard unopened mussels."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-94079accd9d7129a58b8": {
+    "name": "西班牙蒸贻贝",
+    "original_sha256": "92decdf34476b7d8cca9943e268241445a40a4cd9c5387ab520fc6c3c7d8e427",
+    "staged_sha256": "a5cbe9d4f616208a53e126c156fd23d971a143e9b2ce57cda81182f348bafa7e",
+    "basis": "steam over lemon, garlic and bay then remove bay before serving; verified chilled traceable live shellfish, discard broken or unresponsive before and closed after cooking.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "从可追溯的正规商家购买活贝，冷藏至处理。擦洗贝壳，弃去破壳或轻敲后仍不闭合的贝。青口贝去须。 柠檬切片，蒜拍碎。",
+        "text_en": "Buy traceable live shellfish from a reputable seller and keep refrigerated until preparation. Scrub the shells and discard any broken shells or shells that stay open after tapping. Debeard mussels. Slice lemon and crush the garlic."
+      },
+      "3": {
+        "text_zh": "液体充分沸腾出蒸汽后，把青口贝铺成一层，盖锅蒸4–9分钟至开壳熟透，必要时分批。丢弃未开壳的青口贝。",
+        "text_en": "Once the liquid is boiling and producing steam, cover and steam the mussels in a single layer for 4–9 minutes until open and cooked through. Work in batches if needed. Discard unopened mussels."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0ef9760b12866ffe90c4": {
+    "name": "荷兰贻贝锅",
+    "original_sha256": "70d17b6b06a3b2b287cd3255e54db1b50a774b9aafacec2b9ede8f7ebc7eafda",
+    "staged_sha256": "d4d17686dc059757e39c5caddf9dcbf843df5225358b85e0917e83379ca37fa8",
+    "basis": "mirepoix softened in butter and wine; serve cooked mussels hot with vegetables; verified chilled traceable live shellfish, discard broken or unresponsive before and closed after cooking.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "celery",
+      "milk",
+      "wine_label",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "从可追溯的正规商家购买活贝，冷藏至处理。擦洗贝壳，弃去破壳或轻敲后仍不闭合的贝。青口贝去须。 清洗并切好韭葱与芹菜，切洋葱和胡萝卜。",
+        "text_en": "Buy traceable live shellfish from a reputable seller and keep refrigerated until preparation. Scrub the shells and discard any broken shells or shells that stay open after tapping. Debeard mussels. Wash and slice the leek and celery and slice the onion and carrot."
+      },
+      "3": {
+        "text_zh": "液体充分沸腾出蒸汽后，把青口贝铺成一层，盖锅蒸4–9分钟至开壳熟透，必要时分批。丢弃未开壳的青口贝。",
+        "text_en": "Once the liquid is boiling and producing steam, cover and steam the mussels in a single layer for 4–9 minutes until open and cooked through. Work in batches if needed. Discard unopened mussels."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-4b55fef8b2234b2c7b97": {
+    "name": "日式蛤蜊味噌汤",
+    "original_sha256": "3f84df1ba8931e61c319084164208fb5c97251c6237593b6125a7cf0876cd009",
+    "staged_sha256": "b568ab5d8cbdbbd35ce81e6f0d65f37b8fafb440c9dfd78c926cee3699bc9075",
+    "basis": "boil whole clams in dashi before adding miso; no uncooked shellfish added after; verified chilled traceable live shellfish, discard broken or unresponsive before and closed after cooking.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "dashi_label",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "从可追溯的正规商家购买活贝，冷藏至处理。擦洗贝壳，弃去破壳或轻敲后仍不闭合的贝。青口贝去须。 按标签处理花蛤，小葱切碎。",
+        "text_en": "Buy traceable live shellfish from a reputable seller and keep refrigerated until preparation. Scrub the shells and discard any broken shells or shells that stay open after tapping. Debeard mussels. Prepare the clams as directed on the package and chop scallion."
+      },
+      "2": {
+        "text_zh": "将日式高汤煮开。把带壳贝加入煮沸的液体，盖锅煮至开壳，开壳后继续沸煮3–5分钟至熟透，丢弃仍未打开的贝。",
+        "text_en": "Bring dashi to a boil. Add shell-on shellfish to the boiling liquid and cook covered until shells open. Continue boiling for 3–5 minutes until fully cooked, then discard any that remain closed."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9ff48e4d484e39a443ee": {
+    "name": "蛤蜊意面",
+    "original_sha256": "89b069ce7d9ae62f7a008f1bac87d68888f706d05ef84ca871cdcb63d1eba538",
+    "staged_sha256": "2ee7932e76d6e1277f6d4e4b2cdfdbcf485a8937677a6c6da828adca739ed1c8",
+    "basis": "Shellfish fully cook separately from pasta; strain cooking liquor to keep grit out. Cook pasta by label and finish in the hot liquor.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wine_label",
+      "mollusc",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "从可追溯的正规商家购买活贝，冷藏至处理。擦洗贝壳，弃去破壳或轻敲后仍不闭合的贝。青口贝去须。蒜切片，欧芹切碎。",
+        "text_en": "Buy traceable live shellfish from a reputable seller and keep refrigerated until preparation. Scrub the shells and discard any broken shells or shells that stay open after tapping. Debeard mussels. Slice the garlic and chop parsley."
+      },
+      "3": {
+        "text_zh": "用橄榄油炒香蒜，倒入白葡萄酒煮开。用沸煮法处理蛤蜊。过滤贝汁去砂。把带壳贝加入煮沸的液体，盖锅煮至开壳，开壳后继续沸煮3–5分钟至熟透，丢弃仍未打开的贝。",
+        "text_en": "Fry the garlic in olive oil. Bring the white wine to a boil and cook the clams as described. Strain the cooking liquid to remove grit. Add shell-on shellfish to the boiling liquid and cook covered until shells open. Continue boiling for 3–5 minutes until fully cooked, then discard any that remain closed."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-998f2477e97d4649e2ad": {
+    "name": "意式贻贝意面",
+    "original_sha256": "0794fd5772f060aa4881236424d2889637970aeda91652b895d95dcf22b2ea23",
+    "staged_sha256": "70b20f705e96e14d7f0d48ad94a866389ea807697a02278f4b35232168c0178e",
+    "basis": "Shellfish fully cook separately from pasta; strain cooking liquor to keep grit out. Cook pasta by label and finish in the hot liquor.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wine_label",
+      "mollusc",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "从可追溯的正规商家购买活贝，冷藏至处理。擦洗贝壳，弃去破壳或轻敲后仍不闭合的贝。青口贝去须。蒜切片，欧芹切碎。",
+        "text_en": "Buy traceable live shellfish from a reputable seller and keep refrigerated until preparation. Scrub the shells and discard any broken shells or shells that stay open after tapping. Debeard mussels. Slice garlic and chop parsley."
+      },
+      "2": {
+        "text_zh": "用橄榄油将蒜炒香，倒入白葡萄酒烧出蒸汽。蒸熟后过滤贝汁。液体充分沸腾出蒸汽后，把青口贝铺成一层，盖锅蒸4–9分钟至开壳熟透，必要时分批。丢弃未开壳的青口贝。",
+        "text_en": "Fry the garlic in olive oil and bring the wine to a boil to produce steam. Strain the liquid after steaming. Once the liquid is boiling and producing steam, cover and steam the mussels in a single layer for 4–9 minutes until open and cooked through. Work in batches if needed. Discard unopened mussels."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c0ba5f4a0d327d0a2675": {
+    "name": "撒丁岛蛤蜊粒粒面",
+    "original_sha256": "cc4f3d333b80f864b7ced334f3b9e5f5b2e5695211c62ce6012275dd04e83c08",
+    "staged_sha256": "35eb782d6a656880a9765656bca4488108dd9e416b06208187bb085355a851e7",
+    "basis": "Shellfish fully cook separately from pasta; strain cooking liquor to keep grit out. Cook pasta by label and finish in the hot liquor.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wine_label",
+      "fish",
+      "stock_label",
+      "mollusc",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "从可追溯的正规商家购买活贝，冷藏至处理。擦洗贝壳，弃去破壳或轻敲后仍不闭合的贝。青口贝去须。按标签处理蛤蜊，樱桃番茄对切，蒜切片。",
+        "text_en": "Buy traceable live shellfish from a reputable seller and keep refrigerated until preparation. Scrub the shells and discard any broken shells or shells that stay open after tapping. Debeard mussels. Prepare clams as directed on the package. Halve the cherry tomatoes and slice garlic."
+      },
+      "2": {
+        "text_zh": "用橄榄油炒香蒜和番茄，倒入白葡萄酒煮出蒸汽，蒸熟蛤蜊，取出贝并滤清贝汁。液体充分沸腾出蒸汽后，把蛤蜊铺成一层，盖锅蒸4–9分钟至开壳熟透，必要时分批。丢弃未开壳的蛤蜊。",
+        "text_en": "Fry garlic and tomatoes in olive oil and boil the white wine to produce steam. After steaming, remove the clams and strain the cooking liquor. Once the liquid is boiling and producing steam, cover and steam the clams in a single layer for 4–9 minutes until open and cooked through. Work in batches if needed. Discard unopened clams."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

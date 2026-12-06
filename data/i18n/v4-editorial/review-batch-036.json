@@ -1,0 +1,453 @@
+{
+  "v4a-478d0d6798ce36bfa24a": {
+    "name": "普利亚西兰花猫耳朵面",
+    "original_sha256": "8dda403d9ce2370bc9d3c01db93e5681319094c26527da95dfc5a9fe5a5b69e3",
+    "staged_sha256": "baa025e8d4ec8b6b04b2593187020883f97749c99d114b4260a287b473ed1113",
+    "basis": "separate broccoli stems and florets, mash a few while tossing with anchovy and chili; broccoli variant of turnip greens",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-d39184de5ca2d200"
+  },
+  "v4a-5a57e3c199faf44477dc": {
+    "name": "西西里花椰菜意面",
+    "original_sha256": "0387b257af7863694b274b1f30c92a725584ac8f4e61a58abe5b9806af778743",
+    "staged_sha256": "bcf1bccd9560f1ad296fafe2116f5b11dd2363296196efbfaa5b708b397155ce",
+    "basis": "cauliflower cooked tender with raisins and pine nuts, anchovies dissolve in measured oil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "pine_nut",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱，鳀鱼炒散，入花椰菜压碎，与松子葡萄干同炒。 用配方中的橄榄油炒香配料。",
+        "text_en": "Fry onion and anchovies, add cauliflower and crush, stir in pine nuts and raisins. Use the measured olive oil to sauté the aromatics."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-63cc4114764992548050": {
+    "name": "意式墨鱼汁面",
+    "original_sha256": "fc996f1c246379e2b06492fd710c040be03d598e01947a73e5712dc8ad09cd1e",
+    "staged_sha256": "8c615448a0285c442ac862e1cf2520b42889ff54ae9d4507063e9e2a65585267",
+    "basis": "commercial packaged ink and cuttlefish, chilled prep and simmer to 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "mollusc",
+      "wine_label",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒蒜墨鱼，倒酒、番茄膏和商用墨鱼汁，小火煨至墨鱼嫩熟且63°C。 用配方中的橄榄油炒香配料。",
+        "text_en": "Fry garlic and cuttlefish, add wine, tomato paste and commercial ink; simmer to tender and 63°C. Use the measured olive oil to sauté the aromatics."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ecbaee88c529545a07bf": {
+    "name": "意式章鱼意面",
+    "original_sha256": "370a63ff08738c2f7797ba4dd42255e3eea9a3b013e957a0fd2398b6395d0d72",
+    "staged_sha256": "dd9c3b8b04a9f21831d108bc30f387323dbafe68cdf44d536222f582af9e39b9",
+    "basis": "commercial fully cooked octopus heated through in reduced tomato; parsley at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "mollusc",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒蒜辣椒，加入番茄煨浓，放熟章鱼热透。 用配方中的橄榄油炒香蒜和辣椒；确认熟章鱼中心热至74°C。",
+        "text_en": "Fry garlic and chili, reduce tomatoes, then heat cooked octopus through. Use the measured olive oil to sauté the garlic and chili. Heat the cooked octopus to 74°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5fcfe7c4b9ef7b0e46d9": {
+    "name": "撒丁岛香肠番茄小贝壳面",
+    "original_sha256": "16256c8f105c54f441747c260e323bb9e34170cb6dc12155502a09b54d0d94c5",
+    "staged_sha256": "7a6e9ae61b54f74647bfffe189d7cc89b41d10765a66121f924320f27b8b52f3",
+    "basis": "crumbled fresh pork sausage cooked to 71°C, tomato reduction and pecorino",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱和香肠至71°C，入番茄小火煮至浓稠。 用配方中的橄榄油炒洋葱和香肠。",
+        "text_en": "Fry onion and sausage to 71°C, add tomatoes and simmer until thick. Fry the onion and sausage in the measured olive oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-51804ae186d45b5b7102": {
+    "name": "威尼托洋葱鳀鱼粗面",
+    "original_sha256": "49354dcd6afd689ae938b2c19e9d912adf65a12f52e90ed78503613608beefcd",
+    "staged_sha256": "2b0db608b51418e078157872325166b3038e391f75625731fd75c55da22a9082",
+    "basis": "start onion early, use cooking water only when the pasta is cooking, dissolve anchovies before tossing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用配方中的橄榄油小火将洋葱炒至很软，加入鳀鱼炒散，必要时取少量煮面水调稀。",
+        "text_en": "Gently fry the onion in the measured olive oil until very soft, then stir in the anchovies until dissolved. Loosen with a little pasta water if needed once the pasta is cooking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f337704e7c3a56f69f8f": {
+    "name": "意式豌豆意面",
+    "original_sha256": "f693ec4370587ce66135d797d33e40ea7644e647b427ed81e091d47d76b30240",
+    "staged_sha256": "67114580cbfe00481d737b1a78fed1ee5002c27597b4ba101f2d6bdc1e8a9df6",
+    "basis": "frozen peas cooked in stock until tender and partly mashed for a coating sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "freezer"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f080b40746e13c7621c6": {
+    "name": "意式贝壳面配乳清奶酪",
+    "original_sha256": "afc620717851ab08739ff86d59b35538a00f6b1cd3d60db4bb03c1f3d5c99176",
+    "staged_sha256": "4dafa3a21177dcc488c78de81bd59a1a9738a18fc277a6ac8e02f908db8c0f41",
+    "basis": "drain ricotta and keep chilled, use hot reserved cooking water after boiling shells",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "mixing_bowl"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将沥干的里科塔奶酪、帕尔马干酪、橄榄油、黑胡椒和柠檬皮屑拌匀。",
+        "text_en": "Mix the drained ricotta, Parmesan, olive oil, black pepper and lemon zest."
+      },
+      "4": {
+        "text_zh": "以少量温热面汤调稀奶酪酱，拌入热贝壳面立即食用。",
+        "text_en": "Loosen the cheese sauce with a little hot pasta water, toss with hot shells and serve right away."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d4f2e5250526386feb78": {
+    "name": "利古里亚青酱土豆四季豆面",
+    "original_sha256": "ed1afb2f287e69ecfbd88289405bdbc886da328f891240e33000088bd6d82192",
+    "staged_sha256": "c72ddab854b7b3c19a5b353a70ca03656c6f96586eac7fcff854904b49ef8ab7",
+    "basis": "potato and beans boiled separately; at least 10 minutes for the green beans; fresh pesto made for immediate use",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "mortar"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "pine_nut",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-3e6a984b7e2a41532e85": {
+    "name": "西西里西兰花意面",
+    "original_sha256": "9cb194f94c532e4dd2fc961dc82b692879332e7ebbafd6b243efdda07a09c796",
+    "staged_sha256": "3d2831656c0424dd5901381e37dc11d98894e54f0a953fbd1c22f1333c3d3cb5",
+    "basis": "broccoli, pine nuts and raisins version, distinct from plain broccoli and chili orecchiette",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "pine_nut",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6247a3634af4ccf1877a": {
+    "name": "西西里剑鱼茄子意面",
+    "original_sha256": "5ef6bd66de031b406fd1c80d500c6453f945801ab0f998088bb06c8e278ccf72",
+    "staged_sha256": "e39e5164e796cdeca62e962d4d135dc3753485d6a881bca8f1bb86101d8acd46",
+    "basis": "check bones then cook swordfish to 63°C; warn vulnerable groups about mercury",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": [
+      "剑鱼汞含量高，孕期、哺乳期和儿童应避免。",
+      "Swordfish is high in mercury. Avoid during pregnancy, while breastfeeding and in meals for children."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-3e4ba3ce2125ba84197e": {
+    "name": "西西里茴香香肠意面",
+    "original_sha256": "c750e6787efa57e362d4643f773c81ba1e51cd0c36752939d62adfc4c3d1d443",
+    "staged_sha256": "1019e023c6d1594de7b027977cf6374cbe91ef4180922ca41b0fce5602fcc5ea",
+    "basis": "fennel-enhanced long sauce and coarse pasta variant of Sardinian recipe; minced sausage safely cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-a9fd65d6982f8f62"
+  },
+  "v4b-689eb5978f298dcd77ff": {
+    "name": "意大利牛肝菌宽面",
+    "original_sha256": "73b4cc282177f5939c6670e6598a233c4334bba1435876d1e7cd582ae042c9c0",
+    "staged_sha256": "cd73623f393bca9d28207029cf75e9293e4065de7717cf60096e00e7ecdfd340",
+    "basis": "commercial dried porcini soaked by label, strain liquid to remove grit, cook both mushrooms through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "正规干牛肝菌温水泡20分钟洗净，泡水细滤；鲜菇切片，蒜切末。 只用正规商家销售且品种明确的干牛肝菌，并按包装说明处理。",
+        "text_en": "Soak reputable dried porcini in warm water 20 minutes, rinse and filter soaking liquid; slice mushrooms, mince garlic. Use only commercially sold dried porcini with the species identified and follow the package preparation instructions."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-023a6b9db468270a3b16": {
+    "name": "老北京麻酱面",
+    "original_sha256": "4ed8180bda41f9fb55ee1e98ce0e026daa657cb156e459eb7e4379aa9c390ced",
+    "staged_sha256": "86a6600fe7e7f2ec6e7006088c2eb8d9c9e4549b997d7ab2db3602bb29e70120",
+    "basis": "measured water split between sesame dressing and boiling noodles; potable water rinse only and serve immediately",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

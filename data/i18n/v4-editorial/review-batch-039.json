@@ -1,0 +1,597 @@
+{
+  "v4a-6e905200ec5696b201f3": {
+    "name": "意式香肠烩饭",
+    "original_sha256": "41bc9f60e0a183afef704f4f02c2c352857a7d1fbb0966f700a5265ef4c1b646",
+    "staged_sha256": "d7c9e1d8fe1898de1b15611ea3148681ecef576de1c81ced2a779d31cd066bdc",
+    "basis": "cook fennel pork sausage separately to 71°C, add to wine-reduced rice with hot stock in ladles",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i9"
+    ],
+    "steps": {
+      "5": {
+        "text_zh": "拌奶酪。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 剩饭迅速分装到浅容器，1小时内冷藏。",
+        "text_en": "Stir in cheese. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Divide leftover rice promptly into shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-864e12e091eef13bc3fd": {
+    "name": "意式虾仁烩饭",
+    "original_sha256": "a164bda7797e485d2512b6b52e598c1b5e0541cf37893e28fb6b82c1b69812b2",
+    "staged_sha256": "36ac864ce1b0873507db2d1de3feef17477dd765ad94484eabad96afe0dacb26",
+    "basis": "split measured oil, cook shrimp separately to 63°C before stirring in, garlic and parsley finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "crustacean",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用大部分配方橄榄油把洋葱炒软，余油留给虾仁。加米翻炒2分钟，至米粒边缘半透明。",
+        "text_en": "Soften the onion in most of the measured oil, reserving the rest for the shrimp. Stir in the rice and toast for 2 minutes until the edges turn translucent."
+      },
+      "1": {
+        "text_zh": "洋葱切细丁，高汤在另一锅中保持微沸。烩饭米不用淘洗。虾仁去肠线、拍干；蒜欧芹切末。 海鲜处理后冷藏至下锅。",
+        "text_en": "Finely dice onion and keep stock at a gentle simmer in another pot. Do not rinse risotto rice. Devein and pat shrimp dry; mince garlic and parsley. Keep seafood chilled after preparation until it goes into the pan."
+      },
+      "5": {
+        "text_zh": "另锅放少许烩饭锅中预留的橄榄油炒蒜虾仁至中心63°C且肉质不透明，拌入烩饭，加欧芹。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 剩饭迅速分装到浅容器，1小时内冷藏。",
+        "text_en": "Use a little olive oil reserved from the measured amount to sauté garlic and shrimp separately until opaque and 63°C inside; stir into rice with parsley. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Divide leftover rice promptly into shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0137532195477986a392": {
+    "name": "意式豌豆火腿烩饭",
+    "original_sha256": "3b6b33f1863619da02c8f0b51823900aeabc72b1d66e65528fc750ea95a09fd3",
+    "staged_sha256": "a7daf063e59fd931552ced08953734e0153b20e1994469c14d76fb5eeac2520e",
+    "basis": "fully cooked ham and peas heated through during ladled stock cook; Parmesan and butter finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "5": {
+        "text_zh": "拌奶酪。 离火拌黄油，按高汤咸度加盐；晃动锅时米饭应缓慢流动。 剩饭迅速分装到浅容器，1小时内冷藏。",
+        "text_en": "Stir in cheese. Off heat, stir in butter and salt to taste depending on stock; risotto should flow gently when the pan is shaken. Divide leftover rice promptly into shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a6de86074c5678797578": {
+    "name": "意式米兰香肠烩饭",
+    "original_sha256": "4c7fd345cf5fedf15b1df094854ff19e21cea5889827fa691315e69c75b58ae6",
+    "staged_sha256": "c8e4dfbcbbed9dd579aadd7b9b9c8ce0d0405dda56064a3ff24d44c218946606",
+    "basis": "use part of measured stock for saffron infusion, heat already cooked pork sausage during last 5 minutes",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i8",
+      "i9"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "炒洋葱至软，入米炒1–2分钟，倒白葡萄酒收至近干。 用适量配方橄榄油炒洋葱。",
+        "text_en": "Soften onion, toast rice 1–2 minutes, reduce wine almost dry. Use some of the measured olive oil for the onion."
+      },
+      "5": {
+        "text_zh": "最后5分钟入香肠藏红花汤，米熟后拌奶酪黄油。 剩饭迅速分装到浅容器，1小时内冷藏。",
+        "text_en": "Add sausage and saffron infusion for last 5 minutes, finish with cheese and butter. Divide leftover rice promptly into shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-ea9ed7ef41ba71cb"
+  },
+  "v4a-c344edf4a9161244cec0": {
+    "name": "意式洋蓟烩饭",
+    "original_sha256": "0935f535e1ae2ae1effaaf9634f708e93ebab57aa055139ef17e656cadd85399",
+    "staged_sha256": "965299b6bfcfc2e013c101c2e8dbab892bb867abe82162b7fab3cbc1c3472079",
+    "basis": "lemon-coated artichoke hearts partly sautéed, finish cooking halfway through risotto",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i8",
+      "i9"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "炒洋葱至软，入米炒1–2分钟，倒白葡萄酒收至近干。 用适量配方橄榄油炒洋葱。",
+        "text_en": "Soften onion, toast rice 1–2 minutes, reduce wine almost dry. Use some of the measured olive oil for the onion."
+      },
+      "5": {
+        "text_zh": "米煮到一半加洋蓟续煮软熟，离火拌奶酪黄油。 剩饭迅速分装到浅容器，1小时内冷藏。",
+        "text_en": "Add artichokes halfway through rice cooking and cook tender; finish with cheese and butter. Divide leftover rice promptly into shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-eefe9fa4d60f68643a21": {
+    "name": "意式墨鱼汁烩饭",
+    "original_sha256": "f10452dc8fce164816ec370a95ff4765f12d237e3caab794446e93e75c2b6625",
+    "staged_sha256": "c885a70c55760a4299ec31da9f9be86c2f8c692a39dceb068930e20a1ac6fe51",
+    "basis": "traceable cleaned cuttlefish, commercial ink, mollusc cooked to 63°C before being added near the end",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "mollusc",
+      "fish",
+      "milk",
+      "wine_label",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "墨鱼清理后切1厘米条。 洋葱切细，高汤小火保温。 海鲜处理后冷藏至下锅。",
+        "text_en": "Clean cuttlefish and cut 1 cm strips. Dice onion and keep stock hot. Keep seafood chilled after preparation until it goes into the pan."
+      },
+      "3": {
+        "text_zh": "炒洋葱至软，入米炒1–2分钟，倒白葡萄酒收至近干。 用适量配方橄榄油炒洋葱。",
+        "text_en": "Soften onion, toast rice 1–2 minutes, reduce wine almost dry. Use some of the measured olive oil for the onion."
+      },
+      "5": {
+        "text_zh": "米熟前5分钟拌墨鱼黑汁，离火拌黄油欧芹。 剩饭迅速分装到浅容器，1小时内冷藏。",
+        "text_en": "Add cuttlefish and ink for final 5 minutes, finish with butter and parsley. Divide leftover rice promptly into shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-107dc8490d0116b610dd": {
+    "name": "瓦罗纳红酒烩饭",
+    "original_sha256": "255800c64af8bfed336fd7e1c66208a50b7ab802e0a8433a9d7591a314220b3d",
+    "staged_sha256": "de5cc80ed6c9e0007e7a0f523eb263ed6eaf4b416f5f1d6f7331f6c0fcd3b4ea",
+    "basis": "red wine reduced with tostatura; warm beef stock and Parmesan distinct from sparkling wine version",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "离火拌余黄油和奶酪，烩饭流动如缓波，不应干硬。 剩饭迅速分装到浅容器，1小时内冷藏。",
+        "text_en": "Off heat stir in remaining butter and cheese; risotto should flow gently, not be stiff. Divide leftover rice promptly into shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-3d65eb85c3a3e52a3213": {
+    "name": "意大利鸡肉烩饭",
+    "original_sha256": "b35be6358e333c9540a78c4363a3f1e0931f9946e50be7cfe2a5eb2945c45ee5",
+    "staged_sha256": "7cb3ad0c1a23f0780c857e03f5d49977e44e60e83da5a7dae468a0eb86f88c7a",
+    "basis": "chicken diced uniformly and cooked to 74°C, add late and heat through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "鸡肉回锅热透，离火拌奶酪，保持米粒略弹且无生硬芯。 剩饭迅速分装到浅容器，1小时内冷藏。",
+        "text_en": "Return chicken and heat through, add cheese off heat; rice slightly firm without raw core. Divide leftover rice promptly into shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-25935e9084f81a34a331": {
+    "name": "意大利柠檬虾烩饭",
+    "original_sha256": "3901cad209afad8e9fd8972e2b20547b97865b8274a90158e329e1b17b373b7c",
+    "staged_sha256": "a923b7cfbcbbae168331778ac530d5e9424953adc0999964fe429a2753738e06",
+    "basis": "shrimp cooks in fish-stock rice to 63°C in final 5 minutes, lemon zest and juice off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "fish",
+      "crustacean",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "虾仁去线擦干，柠檬洗净取皮屑汁，红葱头切末，半量黄油炒葱和米2分钟加酒收干。 海鲜处理后冷藏至下锅。",
+        "text_en": "Devein and dry shrimp, zest and juice lemon, mince shallot; soften in half the butter, toast rice 2 minutes, reduce wine. Keep seafood chilled after preparation until it goes into the pan."
+      },
+      "3": {
+        "text_zh": "最后5分钟拌虾仁煮至63°C且肉不透明，离火拌余黄油、柠檬皮屑汁。 剩饭迅速分装到浅容器，1小时内冷藏。",
+        "text_en": "Add shrimp for final 5 minutes until opaque and 63°C; off heat stir in remaining butter, lemon zest and juice. Divide leftover rice promptly into shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-b1c477f2c1daef9b"
+  },
+  "v4b-2b5cdd13002d36a2d095": {
+    "name": "意大利香槟烩饭",
+    "original_sha256": "f9e87fa9abb270413d0f5388c91ce62d894508599aaa9b3e6c3ea0c6bd04fa1c",
+    "staged_sha256": "a59e8cc2b07e420829f024fd6002fafe5f58eabac3140a3ddd583c383551819a",
+    "basis": "dry sparkling wine reduced, vegetable stock ladled only until creamy, Parmesan and reserved butter off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "离火拌余黄油和奶酪，调整流动稠度。 剩饭迅速分装到浅容器，1小时内冷藏。",
+        "text_en": "Off heat stir in remaining butter and cheese, adjust to flowing consistency. Divide leftover rice promptly into shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fa63f0e8ae254f631401": {
+    "name": "法式奶酪土豆泥",
+    "original_sha256": "80497fba18b309c614b4b357d510b5a150a708bf45c6932d1b188fc6633f4d14",
+    "staged_sha256": "0b51fca83c9a95c9a493853021bf62dfbe823afe2c65f1781f6cc54fd13a3e49",
+    "basis": "floury potatoes drained before mashing, heat garlic and dairy over low heat, add cheese gradually until stretchy",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-36571aa3dc151c915aea": {
+    "name": "意式蘑菇玉米糊",
+    "original_sha256": "304572af714314de3d2ee4c4777d022c4548c339fff33530bb60afd30e125361",
+    "staged_sha256": "2b1eb92124e7b8208a7da0af6fcd77de1ea48bda0f9e0e0cf101c1c74b11e7fd",
+    "basis": "5:1 water to cornmeal, cook per label, fully sauté mushrooms separately and add butter to polenta off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bdbe75cefc9d22e11199": {
+    "name": "意式炸玉米糊",
+    "original_sha256": "a63bbf05cb32691482d4bea605961568708121513ebe90523ac3219b05bdb6a4",
+    "staged_sha256": "61efffa0b661ad9e4a0701b8b58145471e47175773b83bf381aba53b3eda28db",
+    "basis": "spread 1.5 cm, rapid shallow cooling and refrigerate to set, shallow fry in measured oil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "whisk",
+      "baking_dish",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "切条用油中火分批煎至各面焦脆。 用配方中的橄榄油浅煎，每面煎至酥脆。",
+        "text_en": "Cut into sticks and shallow-fry over medium until crisp all over. Shallow-fry in the measured olive oil until crisp on all sides."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0b926f00b7eeaef2bf9b": {
+    "name": "日式炖萝卜",
+    "original_sha256": "9752fcedf7cf2e41814a956a00e53bf0b78c0bec2a2c8b927958839c212d0fe4",
+    "staged_sha256": "10595d800af4fa140702695ab37e920ab36fc6b32085374d922c760cb4b5ab46",
+    "basis": "even 3 cm daikon rounds, dashi simmer until translucent and chopstick tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "dashi_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-02fffde31962bfabc6b3": {
+    "name": "日式南瓜煮物",
+    "original_sha256": "5147b2798e4f1684b6ca3a6070cb896cf7fe695ec942024e0b42cfea4795b476",
+    "staged_sha256": "c580c30e67d13121c9e8c9a37c5a9063b5b56770f28d6492755faafc7bd02ee2",
+    "basis": "cook 4 cm pieces skin-down after removing inedible peel, simmer until fork-tender without breaking",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "dashi_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d8091505a6736de31bb6": {
+    "name": "韩式炖土豆",
+    "original_sha256": "1b99afe7a69b9f3dd623a29c18804aa5e1900142d90e54828178608de77a406a",
+    "staged_sha256": "f25e4527f6675fabdcf414c71d0ca063efe928e753caac8aae16a69331f0c21f",
+    "basis": "2 cm potato cubes simmer until centers tender, reduce uncovered before sesame oil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-140fef2f573469d3d9a3": {
+    "name": "韩式酱炖鹌鹑蛋",
+    "original_sha256": "bb357c27c0f696430093532feb7fc7ed32234fe4ab14aa363bde863f7df13621",
+    "staged_sha256": "2ab476a67c42558bd7f226b36921bd0ef2d9bc39b8b652ace36941d4ea598c0e",
+    "basis": "eggs boiled to fully set before peeling, braise in measured soy-sugar liquor and refrigerate promptly if cold",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-dd1916688f5c101c826b": {
+    "name": "韩式南瓜粥",
+    "original_sha256": "c968465e98d4ffcb319685961b80a99f89dc5bb103d7f848bf7e95d681d1ad10",
+    "staged_sha256": "8a83e0f8ac52d64d6219809a1a275db71e1a10458288c5d4d654f9ac56c77dba",
+    "basis": "split measured water, simmer pumpkin before whisking in cold flour slurry and cook away raw starch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender",
+      "whisk"
+    ],
+    "cuisine": "korean",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "将南瓜泥倒回锅，搅入糯米浆，边搅边煮5–8分钟直到没有生粉味，加入糖和盐。",
+        "text_en": "Return the puréed pumpkin to the pot, whisk in the glutinous rice slurry and cook while stirring for 5–8 minutes until it no longer tastes floury. Add sugar and salt."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-bcf6ea362ae051008062": {
+    "name": "法式韭葱油醋汁",
+    "original_sha256": "a17431fc042e3d6d66b6ff373c2c130e9dafe9c6e0786daabb0dba3cc9329ffc",
+    "staged_sha256": "789622c047d4cba21a6d5867a1ad6e6612c2e2d2e77c58a3e5c11fc456ad8baa",
+    "basis": "wash out grit before boiling cut leeks to tender, whisk mustard-vinegar emulsion to serve warm",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "whisk",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "sulfites_possible",
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

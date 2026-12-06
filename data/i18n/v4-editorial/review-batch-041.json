@@ -1,0 +1,951 @@
+{
+  "v4a-3a14878edd07fe8906ee": {
+    "name": "勃艮第炖牛肉",
+    "original_sha256": "6a696c4f16ad8e0490219a6c96b1692268100c344ba361d31d6548b9e7fd2e98",
+    "staged_sha256": "1419127a5c8813eba34adfc1bca2870d637d6e2d6b5e31e066aabf13d3b1cca9",
+    "basis": "bacon rendered before beef, mushroom separately browned and added late, wine and stock thickened with flour",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "wine_label",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7",
+      "i10"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛肉切4厘米，培根切条，胡萝卜切厚片、洋葱切丁、蘑菇切四瓣。 肉撒盐胡椒。 切生肉与蔬菜使用分开的刀具和砧板。",
+        "text_en": "Cube beef 4 cm, slice bacon, carrots thickly, dice onion and quarter mushrooms. Season meat with salt and pepper. Use separate utensils and cutting boards for raw meat and vegetables."
+      },
+      "4": {
+        "text_zh": "另锅煎蘑菇至微黄，最后20分钟入炖锅；牛肉叉嫩、酱汁挂勺，去香草茎。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Brown mushrooms separately, add in last 20 minutes; beef fork-tender and sauce coats spoon, discard herb stems. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0cdc5f3b5eb98ddbb95e": {
+    "name": "红酒炖鸡",
+    "original_sha256": "79133a9bbce6b66a84b65974ca1895ea45b576a8ccd9a2cd7d1695ec8c841288",
+    "staged_sha256": "9880cf577ce208bcd39af567099f254fcfc60032c079c988aba88cd0d4390744",
+    "basis": "brown chicken after bacon, mushroom added late, cooked chicken legs temperature away from bone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "wine_label",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7",
+      "i9"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿吸干，培根切条，洋葱切丁、胡萝卜切块、蘑菇切四瓣。 肉撒盐胡椒。 切生肉与蔬菜使用分开的刀具和砧板。",
+        "text_en": "Pat chicken dry; slice bacon, dice onion, chunk carrots and quarter mushrooms. Season meat with salt and pepper. Use separate utensils and cutting boards for raw meat and vegetables."
+      },
+      "4": {
+        "text_zh": "最后15分钟放蘑菇，鸡最厚处至少74°C且肉嫩，收汁。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Add mushrooms last 15 minutes; chicken at least 74°C and tender, reduce sauce. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-15012868708c1a17685c": {
+    "name": "法式胡萝卜炖牛肉",
+    "original_sha256": "5b219256f2a85ba87eefe5109313437571a8c947c2d13fecd68bed484a7a3dde",
+    "staged_sha256": "ae91bc3d37b9e3b4dc6bd7912487752905546deed357099732d9d5e834afef53",
+    "basis": "carrot goes into white wine and thyme braise late enough to stay intact",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "最后35分钟加入胡萝卜，至牛肉叉嫩、胡萝卜软熟。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Add carrot in last 35 minutes, cook until beef and carrots tender. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-75b7254c5e70792fe337": {
+    "name": "普罗旺斯炖牛肉",
+    "original_sha256": "2abaab1cede511740bbc0555962ad2be6b65b254800c26afb1d3b15f0b5c59a5",
+    "staged_sha256": "72fef27053c962b441eba92d594cb70855cbc2f151e3d89ba40f35cd59ef0eb2",
+    "basis": "orange zest and herbs in tomato-red wine base, olives late to retain bite",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i9",
+      "i10"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "最后20分钟放橄榄，牛肉叉嫩后收浓，去大片橙皮。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Add olives in last 20 minutes, reduce once beef tender, remove large zest strips. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-594b216c4089904e8750": {
+    "name": "法式红酒炖牛颊",
+    "original_sha256": "34f5953ffe7314a8132e8a7c8ce72198f2c0420169f25c8d9aa7fc6f09fd7aa1",
+    "staged_sha256": "39af7fb65cb3d81e03089c23e34223b7a8ce07cae454aea6b61f64aaf96922cd",
+    "basis": "red wine cheek braise with celery versus bay-based cheek variant",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label",
+      "stock_label",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛颊去外层厚筋膜切大块，蔬菜切丁。 肉撒盐胡椒。 胡萝卜、洋葱和芹菜切丁。",
+        "text_en": "Trim thick membrane from cheeks, cut large pieces, dice vegetables. Season meat with salt and pepper. Dice the carrots, onion and celery."
+      },
+      "4": {
+        "text_zh": "牛颊可用叉轻分开，捞出收浓酱汁。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Once cheeks pull apart with a fork, remove and reduce sauce. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-f7edf5e59447d82c"
+  },
+  "v4a-bc9045ecadd08d85849a": {
+    "name": "法式春蔬炖羊肉",
+    "original_sha256": "d311e74f2b4456c4407e31bb7a217d8696069bc7af32ffc06c52cf8ed3b8f40a",
+    "staged_sha256": "2693796f2058a17d2eafb037e402b35d61d864a18b9493255e9925e2f68f5fc7",
+    "basis": "three root vegetables added before peas so all cook tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "最后30分钟放根菜，最后8分钟放豌豆；羊肉及蔬菜软嫩，豆熟透。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Add roots for last 30 minutes and peas for final 8; lamb and vegetables tender, peas fully cooked. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-352fbbe849aaf182b5e8": {
+    "name": "法式羊肉白豆",
+    "original_sha256": "6bd1e3ad3ff02bcb8c13877cdee7479c34a627b7b4715ac2a63829bb0694eaa2",
+    "staged_sha256": "eab71eaced167710b69f7d97043e33c8a8b582a3dc71fd0de7b2872c0c7a2f81",
+    "basis": "canned white beans added already cooked, heat through in rosemary tomato lamb braise",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i9"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "最后15分钟放白豆，羊肉叉嫩、豆热透，去香草硬枝。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Add beans last 15 minutes; lamb tender and beans hot; remove herb stems. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6fb0f78fb251129a2962": {
+    "name": "法式李子干炖猪肉",
+    "original_sha256": "f96d9fe80645f28196b9ee0e9009d29330a579e2b2ba75b08207a0605f436279",
+    "staged_sha256": "f6bcd47c9dab613481b512a9e233dca5eb604c609188298aec642b856bc5fd46",
+    "basis": "cider-thyme sauce thickens with prunes late in a fork-tender pork braise",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "最后20分钟入西梅，猪肉至少71°C且叉嫩，汁略甜稠。 用食品温度计在最厚的肉块中心避骨测到至少71°C。",
+        "text_en": "Add prunes last 20 minutes; pork at least 71°C and tender, sauce slightly sweet and thick. Use a food thermometer to confirm at least 71°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0f94b9500953776a0df7": {
+    "name": "法式芥末酱炖兔肉",
+    "original_sha256": "d69fa95c77c633e959e7a3b86633627bf7500439374ca2fd48d74551686e653d",
+    "staged_sha256": "52c672dce715fc21f2c827fa1291d8b62e8547bec381dc45a3279d31c79da9db",
+    "basis": "separate Dijon on raw rabbit and clean Dijon for final cream sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "mustard",
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i9"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "兔腿吸干，洋葱切丁；兔腿薄抹半量芥末。 肉撒盐胡椒。 先将余下的芥末放入干净的碗中留作收尾，避免接触生兔肉。",
+        "text_en": "Pat rabbit legs dry, dice onion; brush legs with half mustard. Season meat with salt and pepper. Set aside the finishing mustard in a clean bowl before handling the raw rabbit."
+      },
+      "4": {
+        "text_zh": "兔肉至少71°C且嫩，加入奶油及剩余芥末煮稠。 用食品温度计在最厚的肉块中心避骨测到至少71°C。",
+        "text_en": "Rabbit at least 71°C and tender; simmer in cream and remaining mustard to thicken. Use a food thermometer to confirm at least 71°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-afacae686afed81a2ade": {
+    "name": "法式红酒兔肉",
+    "original_sha256": "3fb9b914ee8c1659fdaef53fd5e6527790eaf48c375475da96a2020ccdfa7ff5",
+    "staged_sha256": "3c34f5b13d1fcf8d25f40feb3e9530013c2e1d9ce5999a37e7fe4c1c06ca7ec0",
+    "basis": "domestic rabbit legs browned before wine braise with bacon, reduce without cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "兔肉至少71°C且肉嫩，收浓红酒汁。 用食品温度计在最厚的肉块中心避骨测到至少71°C。",
+        "text_en": "Rabbit at least 71°C and tender, reduce wine sauce. Use a food thermometer to confirm at least 71°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d8ab2b2cb518599ef706": {
+    "name": "米兰炖小牛膝",
+    "original_sha256": "8c99a527a6137d0f3b1ca83c9e1b5aefa86eccaf058ddedbac72c6fe6fb34316",
+    "staged_sha256": "5b04c429d22e840fc28f8a6068ba1d5e54ecabc03d8bd1250532bde8ba748198",
+    "basis": "flour-dusted cross-cut shank, mirepoix and tomato braise with fresh chopped gremolata",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "celery",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i8",
+      "i12",
+      "i14"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "选2块横切带骨牛膝吸干裹薄粉；三种蔬菜切丁。 肉撒盐胡椒。 用配方中的中筋面粉给肉块裹薄粉。",
+        "text_en": "Pat dry and dust 2 cross-cut veal shanks; dice three vegetables. Season meat with salt and pepper. Dust the shanks lightly with the measured all-purpose flour.",
+        "added_refs": [
+          "i11"
+        ]
+      },
+      "4": {
+        "text_zh": "牛膝叉嫩，拌柠檬皮屑、蒜末、欧芹作 gremolata，撒在上面。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Once shanks fork-tender, mix lemon zest, minced garlic and parsley as gremolata and scatter on top. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7c91d3fa595f48537b8b": {
+    "name": "意式罗马炖牛尾",
+    "original_sha256": "c29583b1a0f2b195bb2928d2c94e4485ba5a6ba614acc99244beed84b3c22bae",
+    "staged_sha256": "a46d4fba0e9797e6ad2a69099fafc0dab0eb2b5763202f56aa1ac2367453d957",
+    "basis": "reserve celery for late addition with pine nut and cocoa, braise until meat releases",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "celery",
+      "wine_label",
+      "stock_label",
+      "pine_nut"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i8",
+      "i12"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "最后25分钟放余芹菜、松子、可可粉，牛尾软易脱骨后收汁。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Add reserved celery, pine nuts and cocoa for last 25 minutes; reduce once oxtail tender. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1f113eaa24ae92c29fa7": {
+    "name": "意式巴罗洛红酒炖牛肉",
+    "original_sha256": "95680df1fbb462cef596ba59b59488f2319ffd83654b9db8204b5eeb3a17864c",
+    "staged_sha256": "7b3208ecb618ac878b293924f43dcac495a7a3c732fbd219ed611a6251a8dd78",
+    "basis": "Barolo as red wine selection, mirepoix strained after braising, remove bay",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "celery",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "厚底锅中火热油。煎牛肉各面，炒蔬菜，倒红酒高汤及月桂煮开。 配方红酒选用巴罗洛。",
+        "text_en": "Heat oil in a heavy pot over medium. Brown beef all sides, fry vegetables, boil with wine, stock and bay. Use Barolo as the measured red wine."
+      },
+      "4": {
+        "text_zh": "牛肉可用叉子拨开后捞出，弃月桂叶，过滤汤汁并收浓成酱，浇回牛肉。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Lift the beef out once it is fork-tender and discard the bay leaf. Strain the cooking liquid and reduce it to a sauce, then pour it back over the beef. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f815a075e2225724a047": {
+    "name": "意式托斯卡纳胡椒炖牛肉",
+    "original_sha256": "e21237a74ff331fd86b7353684580ea4935e67f76694b54a2b3bf0ec7b588423",
+    "staged_sha256": "1eb9fb550701044feb994f68bcba6c735dea46027e4ccb534ee800e3bbd7d746",
+    "basis": "split black pepper between dry seasoning and braise, coarse pepper and garlic character",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛腱切4厘米块，拍碎蒜。用盐及调味用的2克黑胡椒拌肉，另将8克黑胡椒粗碾留作炖煮。",
+        "text_en": "Cut the beef shank into 4 cm pieces and crush the garlic. Season the beef with salt and the 2 g of black pepper. Coarsely crush the other 8 g for braising.",
+        "added_refs": [
+          "i4",
+          "i7"
+        ]
+      },
+      "4": {
+        "text_zh": "牛肉叉嫩后取月桂，收浓带黑胡椒的酒汁。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Once beef tender, discard bay and reduce peppery wine sauce. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-59b69fcdf190df25c741": {
+    "name": "意式牛奶炖猪肉",
+    "original_sha256": "a138a6a6a1c7ead51dfb60aa5f8c620e21db42a2b30a904cf648bf8e8d167f79",
+    "staged_sha256": "9a21eff1ee7d6087fce0ff55c200dae4c772bb3b7ee278b81029a08ed1dd457b",
+    "basis": "whole milk gently simmered with garlic, sage and rosemary, curds expected during reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "猪肉至少71°C且叉嫩，奶汁自然分离成浅褐小凝乳属正常，收浓。 用食品温度计在最厚的肉块中心避骨测到至少71°C。",
+        "text_en": "Pork at least 71°C and tender; naturally separated light-brown milk curds are normal; reduce. Use a food thermometer to confirm at least 71°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-23221aeca5af97dbf712": {
+    "name": "荷兰炖牛肉",
+    "original_sha256": "cc41518a0bda6b43fcae478d76fa7a0941bcf5d78ac22ea487a381bf5bff6991",
+    "staged_sha256": "f11d9a21298e578394ba0a036c2faa1228615a326602909787bdb54361017c8d",
+    "basis": "onion, apple vinegar and bay/clove base with flour thickening, whole spices removed",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "wheat",
+      "stock_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "牛肉叉嫩后去整香料，酱汁浓稠。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "When beef tender, remove whole spices and reduce sauce. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0401737be7fc22780bd7": {
+    "name": "荷兰姜饼炖牛肉",
+    "original_sha256": "2ed36107adb2fe336bdb968146cecaf8b2d3a8188c8e0fd4fc33e1fa5912508f",
+    "staged_sha256": "77a6f2996fd493cd713be280a0dc9f178d34de6499043eade50e90fbfe5c7db5",
+    "basis": "similar hachee with dissolved spiced bread instead of flour, distinct thickener and flavor",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "wheat",
+      "stock_label",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "最后20分钟放姜饼搅至化开增稠，牛肉叉嫩后去整香料。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Stir in gingerbread last 20 minutes to dissolve and thicken, remove spices once meat tender. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-85cfaa822f4e3bf9"
+  },
+  "v4a-8a3894fa613e359e2b6b": {
+    "name": "日式角煮猪肉",
+    "original_sha256": "f1ef7e944f1e2779f4aca5da70c52e3e9ac70563ff3b11c4e532ba9b98d56a4c",
+    "staged_sha256": "826e5c5f3905a1606209023a77de471a6954fe84501f38dbe96a65beca2b19a7",
+    "basis": "blanch pork belly once, simmer with ginger before staged soy and mirin addition, tender pork 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "再煮30–45分钟至猪肉71°C以上且叉嫩，开盖收汁。 用食品温度计在最厚的肉块中心避骨测到至少71°C。",
+        "text_en": "Simmer 30–45 minutes more until pork at least 71°C and tender, reduce uncovered. Use a food thermometer to confirm at least 71°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-50d26325dd1dd1f0c846": {
+    "name": "韩式酱炖牛肉",
+    "original_sha256": "35f578cb0641af58511461c663eea4c1be99f9b2f88bc20c5daf4ab9e42ce1bb",
+    "staged_sha256": "9d1f399d06aad841465d9a9686b33f86e09fb00176610db055f26fdef33ee9d0",
+    "basis": "long beef shank simmer then sugar-soy and late green peppers; shred after thoroughly cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "炖至叉嫩，最后10分钟加青椒，撕肉拌汁。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Cook until fork-tender, add pepper for last 10 minutes, shred meat and dress. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7e6a847284e3a4e3ce0c": {
+    "name": "意式托斯卡纳白豆香肠",
+    "original_sha256": "fa74b60da4ee27b7ba286d4d369a86ebb0845038a725319547db45d5dfc54b97",
+    "staged_sha256": "4e4b3b59d70a0dc6979b09346085d09fbe23116fcbba06418d84863314d2a86a",
+    "basis": "fresh pork sausage browned in oil then fully cooked in tomato, canned beans go in late",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油煎香肠至褐，炒蒜鼠尾草，入番茄盖锅煨。 用配方中的橄榄油给香肠上色并煸香蒜和鼠尾草。",
+        "text_en": "Brown sausages, fry garlic and sage, simmer covered in tomatoes. Use the measured olive oil to brown the sausages and sauté the garlic and sage."
+      },
+      "3": {
+        "text_zh": "最后10分钟放豆，至香肠71°C、豆热透后收汁。 用食品温度计在最厚的肉块中心避骨测到至少71°C。",
+        "text_en": "Add beans for last 10 minutes, sausages 71°C and beans hot, reduce. Use a food thermometer to confirm at least 71°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-3dd7612bb57083ed"
+  },
+  "v4a-cbf2ce24672a0b567c76": {
+    "name": "意式佛罗伦萨牛肚",
+    "original_sha256": "3e5b439badcd856eaf8d2869dba90f3e325399c4d8ce1a62d324d15500896dc7",
+    "staged_sha256": "f705389c6d6fe2c807cdff507a10db0abd1ab136d558c755671d3ea57924b823",
+    "basis": "begin with commercial fully cooked tripe, heat center in tomato after mirepoix softens",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "celery",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "熟牛肚切细条，洋葱胡萝卜芹菜切丁。 选用标注全熟的市售牛肚。",
+        "text_en": "Slice cooked tripe into strips, dice onion, carrot and celery. Use commercially packaged tripe labeled fully cooked."
+      },
+      "3": {
+        "text_zh": "牛肚热透软嫩，撒帕尔马奶酪。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Serve once tripe is hot and tender, top parmesan. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9ab3cba104824d719456": {
+    "name": "法式白汁炖小牛肉",
+    "original_sha256": "fd26322603bd030ef4929db17a62b55fd8eb75fc4c58fa3e301054e7d69a2057",
+    "staged_sha256": "b501832198a04a3b2be9379525e861afc895d682ac24757a3d9d96303a288aa3",
+    "basis": "veal simmer with stock without browning, roux and reserved cooking broth thicken white cream sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "stock_label",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i8"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "取肉菜；黄油面粉炒2分钟逐次加约400毫升炖汁煮稠，入奶油肉菜热透。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Remove meat and vegetables, cook butter and flour 2 minutes, whisk in about 400 mL broth, thicken, add cream and meat to heat. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-80bc26db0707a95ec229": {
+    "name": "法式牛肉胡萝卜炖菜",
+    "original_sha256": "7c5caa6be62dbbcda937cb7b1602357e86d51bd49683bf61dbb06b8654f2f017",
+    "staged_sha256": "11b5fbbc19ff2a47e576d0372e1b86732ed3d23ca858e05297477d6bf95ed78b",
+    "basis": "butter-based white wine and carrot variant with 4 cm cubes and late 25-minute carrots",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加胡萝卜炖25分钟或至软，牛肉叉子可分开，汤汁浓缩后盛出。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Add carrots for 25 minutes or until tender; beef should pull apart with a fork, reduce and serve. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-67bd754bb1e7c401"
+  },
+  "v4b-ea219cb7c115ac488318": {
+    "name": "法式洋葱炖猪肉",
+    "original_sha256": "c8d792c50ae0fe2847d263df35130027982b778ec4b8ec37a7c297269e55f997",
+    "staged_sha256": "c0044509aec661f9fe7c0d35eeccc00a2e7785e10728c015649065a799dad391",
+    "basis": "soften thin onion in butter, braise pork to tenderness with wine, reduce into onion sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "炖至肉叉子易穿透，开盖收至洋葱呈浓汁。 用食品温度计在最厚的肉块中心避骨测到至少71°C。",
+        "text_en": "Cook until pork is fork-tender; uncover and reduce onions to a thick sauce. Use a food thermometer to confirm at least 71°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-28d9a4fa46a1d358605b": {
+    "name": "法式兔肉苹果酒炖菜",
+    "original_sha256": "91953cf2c637c2701575b1c158cf4bf113a8012b3409dd42e300c7ed6c521327",
+    "staged_sha256": "44b6d8535eefe62862d2797e4affdf2a50ccc242636a8f0aa7c49cd104a6b801",
+    "basis": "cider and mustard with brief cream finish after rabbit cooks through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label",
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "兔腿中心至少71°C且软，奶油入锅轻煮3分钟，避免大沸。 用食品温度计在最厚的肉块中心避骨测到至少71°C。",
+        "text_en": "When rabbit reaches at least 71°C and is tender stir in cream and simmer 3 minutes without hard boiling. Use a food thermometer to confirm at least 71°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-ea8bef1056e355ab"
+  },
+  "v4b-a5393104013e3e1ecbcd": {
+    "name": "奥式匈牙利炖牛肉",
+    "original_sha256": "b63f5ab9702cfe6e5f8bab1cb7081ad09f0406e2be6f699a9ae9f0ea8adb12d1",
+    "staged_sha256": "882405fa99c046f2dd18857c770ea0110f6c07347827b00b06f17a011e7baed7",
+    "basis": "remove pan from heat before adding sweet paprika, onion quantity supports gelatinous sauce with caraway",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "stock_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "小火至腱肉胶质软、洋葱化成浓汁，按需要开盖收浓。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Cook gently until shank is gelatinous and onion has melted into sauce; reduce if needed. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-9db3b3041e27f3877f14": {
+    "name": "荷兰红酒炖牛肉",
+    "original_sha256": "89ad478c85846f3d6da0d31922f76478a9864b968e42222f3fcc97383f933100",
+    "staged_sha256": "23fda880e99e7f56ad28561bdc38ed009d1350222b6fa8c58d2c45aa5191c9a5",
+    "basis": "red wine and carrots instead of vinegar/flour, bay and clove removed before reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "炖到牛肉叉子易撕开，取香料，开盖收汁。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Cook until beef pulls apart with a fork, remove spices and reduce uncovered. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-85cfaa822f4e3bf9"
+  },
+  "v4b-8765660008a7cb22e1aa": {
+    "name": "荷兰炖肉丝",
+    "original_sha256": "f066297fad14fcf906384cc0a422c751cc538d6d605fa326b03caa00553b9ae2",
+    "staged_sha256": "65b13a07d893fb519c89c71be96db41c869c97fdcf704f8fdf873f3bd0e64afb",
+    "basis": "larger pieces shredded after extended braising, stir into reduced apple-vinegar jus",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "stock_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "炖至纤维可用叉子撕散，去香料，撕肉拌浓汤汁。 用食品温度计在最厚的肉块中心避骨测到至少74°C。",
+        "text_en": "Cook until fibers pull apart with forks, remove spices, shred meat and mix into reduced juices. Use a food thermometer to confirm at least 74°C at the center of the thickest piece of meat, away from bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-85cfaa822f4e3bf9"
+  }
+}

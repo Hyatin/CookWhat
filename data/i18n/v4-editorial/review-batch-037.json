@@ -1,0 +1,813 @@
+{
+  "v4a-f35cacf67320dbb836f0": {
+    "name": "榨菜肉丝面",
+    "original_sha256": "c8bf38651fddcdc46cb0529af918f2c7f3559b2051b2b53587c2ca89d684969c",
+    "staged_sha256": "79c8e710124eede84c42253afc7ec80cd3af9172a55ccf82cafc2ec0437736c8",
+    "basis": "rinsed commercial preserved mustard tuber, cook pork strips to 71°C then simmer in soy-seasoned stock",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "stock_label",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油中炒姜和肉丝至71°C，放榨菜炒香，倒高汤煮3分钟。 倒入10毫升生抽搅匀。 用配方中的菜籽油炒制。",
+        "text_en": "Fry ginger and pork until 71°C, add pickles and fry, add stock and simmer 3 minutes. Stir in 10 mL light soy sauce. Use the measured rapeseed oil for frying."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7ba386d5cb8aeeea31e3": {
+    "name": "番茄鸡蛋面",
+    "original_sha256": "38156db1456fd55da770fa5bff91b0481f413d8ea9995e7f2750c4160a9c26b8",
+    "staged_sha256": "687224f5fab245c80fadbd8d6c36bb8e7f288c9d341d8f86aaae415733643539",
+    "basis": "scramble egg until set, simmer tomato with broth before returning egg",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "stock_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油中炒蛋至凝固盛出；番茄炒软出汁，倒高汤煮5分钟，放回蛋。 用配方中的菜籽油炒制。",
+        "text_en": "Scramble eggs until set; remove. Cook tomatoes until juicy, add stock and simmer 5 minutes, return eggs. Use the measured rapeseed oil for frying."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-cbf8c0170f233f12b22f": {
+    "name": "青菜鸡蛋面",
+    "original_sha256": "9bd88a97eac56e73a0858cde9f5362848ea257d6794f672486f16e6727204a1b",
+    "staged_sha256": "4e33ddc6d5d2bab2478c0738917a60475c94ce1ec7225db3ffac6d2770e83b5c",
+    "basis": "fully set scrambled egg, pak choi stems tender in ginger broth",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "stock_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油中炒鸡蛋至凝固；倒汤和姜烧开，青菜煮至菜梗熟嫩。 用配方中的菜籽油炒制。",
+        "text_en": "Scramble eggs until set; add stock and ginger, bring to a boil, add bok choy and cook until stems tender. Use the measured rapeseed oil for frying."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3e3022ba2f72c6b0b6da": {
+    "name": "酸菜肉丝面",
+    "original_sha256": "0b612e49796459f750fac5b894695b1ac957c17266352a94ae9c006a5ed53d95",
+    "staged_sha256": "558f59cd964f1fbaf196cbcff9d18f8d107ca37e6c3141df2ba2e9e4eaa78e45",
+    "basis": "commercial preserved sour cabbage and boiled pork strips at 71°C; distinct from firmer mustard tuber",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "stock_label",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油中炒姜肉至71°C，入酸菜炒2分钟，加汤煮5分钟。 用配方中的菜籽油炒制。",
+        "text_en": "Fry ginger and pork to 71°C, fry with pickled cabbage 2 minutes, add stock and simmer 5 minutes. Use the measured rapeseed oil for frying."
+      },
+      "4": {
+        "text_zh": "将酸菜、猪肉和热汤浇在面上，尝过咸淡后酌量加配方里的盐。",
+        "text_en": "Ladle the cabbage, pork and hot broth over the noodles. Taste and add some of the measured salt as needed."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-28774391d9cf58d4663f": {
+    "name": "香菇鸡丝面",
+    "original_sha256": "218f192722c9c9eb621ee97f178a860c810c3c76c06aef23a53af4cce72a2a46",
+    "staged_sha256": "d338457c5581999800e3a2f5a078f4773004043a338c058e9f5246c28ff378fc",
+    "basis": "shiitake cooked in broth until tender after sautéing ginger, chicken strips reach 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "stock_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油中炒姜和鸡至表面变色，放香菇高汤煮至鸡肉74°C。 用配方中的菜籽油炒制。",
+        "text_en": "Fry ginger and chicken until opaque outside, add mushrooms and stock and simmer to 74°C internally. Use the measured rapeseed oil for frying."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4395206dc436b737ea9b": {
+    "name": "酸汤面",
+    "original_sha256": "46ae8eaa88f540f0c813f22effc005e2e5316b8db31f97c31f3c3a2b8c51a602",
+    "staged_sha256": "b92b76cfcd7651bef7bfe22e627493a3e1b2647e773a8f5ed59a3afb83af9edf",
+    "basis": "chili oil and mature vinegar in serving bowls, split scallion and hot stock",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "stock_label",
+      "sulfites_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i8"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b38503e69e21fa253792": {
+    "name": "苏式红汤面",
+    "original_sha256": "73adf3e0bc788105af60f1711ecf42045eeb2309d9f967ff1c8a630eb9c7a55a",
+    "staged_sha256": "6d178acc7b16be9cd0588d1f6831805d11bf18d201473933c2afd392effaa196",
+    "basis": "light and dark soy and a little sugar in bowl, gently fry part of scallion",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "chinese_jiangsu",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "stock_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b995972fadc8e1dbbb42": {
+    "name": "上海阳春面",
+    "original_sha256": "81237afef6684680ee13421f4f494efa4e09eec256e98b5b65b832448a236a53",
+    "staged_sha256": "897dbc1ca8a57ec0052a8d844ea2011413513abca1c2efa8da972df5ce175cff",
+    "basis": "lard melts in scallion broth; soy placed in serving bowls, greens scallion at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "stock_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0f1dee035890f69eb228": {
+    "name": "杭州片儿川",
+    "original_sha256": "30bd79ec6a81c53c6550fb3740b379f91cbd8af935d80092bab41db51690bb3e",
+    "staged_sha256": "2bc032d996b2247eca44cfc57a98d276952a753ded018f6c9cb1b54320325682",
+    "basis": "use commercially precooked bamboo shoots, preserved greens and pork strips cooked to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "stock_label",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油中炒姜、肉至71°C，放笋雪菜炒香，加汤煮5分钟。 用配方中的菜籽油炒制。",
+        "text_en": "Fry ginger and pork to 71°C, add shoots and greens, fry then simmer in stock 5 minutes. Use the measured rapeseed oil for frying."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-52fcafefc8ab9d038ee6": {
+    "name": "鸡丝凉面",
+    "original_sha256": "e5f2017a07e70a572c913717aa14c018f66e7361912841a3024cbc5c5fad97f0",
+    "staged_sha256": "87ae1c3706ff94086935217d5a2b187790fa2800a2e7faaac21d9c60718bf616",
+    "basis": "chicken cooled promptly after poaching to 74°C; potable noodle rinse and cold service",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡胸冷水煮至74°C，快速降温撕丝；黄瓜洗净切丝。 鸡肉分装在浅容器中快速冷却并冷藏，使用洗净的器具撕丝。",
+        "text_en": "Poach chicken to 74°C, cool promptly and shred; wash and shred cucumber. Cool the poached chicken quickly in a shallow container, refrigerate, and shred with clean utensils."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4f582a82e17136a43da3": {
+    "name": "肉末拌面",
+    "original_sha256": "a09173a3f59f7af89ea91e358280f34cbd83677777d9237ac37a41b3ec1eb8a8",
+    "staged_sha256": "8a945fc17a5b257e682f70af62660ed4d9e28c06249340cb17a36c43e54cb48c",
+    "basis": "minced pork cooked to 71°C, sweet wheat paste reduced in measured water",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8e5dbc8f9abbd26d153c": {
+    "name": "牛肉汤面",
+    "original_sha256": "f5525457d29e0d7dbff112432cd6a55c22b075077ddf2217875e52078a2a64d2",
+    "staged_sha256": "2c9182d4efdffe41af737e67dd7620feffece68b64b6d0e13799f5e5875cd010",
+    "basis": "braise shank and add white radish late, stir through scallion at service, noodles cooked separately",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "牛肉叉嫩后加盐，另锅煮面沥水，浇热汤肉撒葱。 用食品温度计确认较厚牛肉块中心至少74°C。",
+        "text_en": "Once beef tender, season; cook noodles separately, drain, ladle broth and meat and add scallion. Check the largest piece of beef reaches at least 74°C in the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-47b63ddebd366129e662": {
+    "name": "排骨面",
+    "original_sha256": "e3bd7f62de8a648432f12d15612afb261bb101bc488e3651824398f4adb48369",
+    "staged_sha256": "59ab0a744b80d27f4378e57ca7a490bd800ab663e892d4c10e379f0432de9dab",
+    "basis": "blanch ribs separately and cook until tender, 71°C before adding pak choi",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8a7ac4460d183b6274b0": {
+    "name": "番茄牛肉面",
+    "original_sha256": "b8473b54f3dc25278ceea87da02f5da6e4b2cbf32c956d4e3c24b6770a7ac492",
+    "staged_sha256": "847feebd372c2828d2bab3b14658d96868507f9dc4d0364e289fecf4981123ac",
+    "basis": "tomatoes split between base and finish; covered shank simmer until tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "最后10分钟放余番茄，牛肉叉嫩；煮面沥水浇汤。 用食品温度计确认较厚牛肉块中心至少74°C。",
+        "text_en": "Add remaining tomato for final 10 minutes, beef fork-tender; cook noodles separately and add soup. Check the largest piece of beef reaches at least 74°C in the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-eeb37dc2f5a2c6efd380": {
+    "name": "日式乌冬汤面",
+    "original_sha256": "18104fb8f99925875e8f561b56413b74ae3deed1fd3a5d471982492a09f80590",
+    "staged_sha256": "6c061b6c068b2f37f1c5bcac2eb717a305cd05ac8885c1faa9e2ceb164b0e76e",
+    "basis": "heat packaged udon as directed in boiled dashi with mirin and soy",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "dashi_label",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d41a345aa5b1fc7fb2f5": {
+    "name": "日式狐乌冬",
+    "original_sha256": "b7e454e0d0af5205f36da040f8b6780c1385c864c7b6582200cdbf9072989d92",
+    "staged_sha256": "9eef8b901b1a047f922e6e99f01fd2775b63d165a2a1b8643253ba2170c5c74a",
+    "basis": "divide dashi for sweet tofu and separate serving broth; warm udon",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "dashi_label",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-6597b6413c135112"
+  },
+  "v4b-fab7a59fcf8c8b60febb": {
+    "name": "武汉热干面",
+    "original_sha256": "8f47ee9f8f9e900cf38d2a86471554527b1ec2f851f8ea2f013fcabdd669d6f3",
+    "staged_sha256": "155d933dafc3631f7a1f03c6ea43d6ffac5eff58363b5182e4b05007507db0d0",
+    "basis": "measured water for dressing, use commercial ready-to-eat pickled beans and hot cooked alkaline noodles",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i9"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "芝麻酱温水渐调稀，拌生抽醋芝麻油，酸豆角按标签处理切细，蒜葱切末。 选用明确标注可直接食用的市售酸豆角。",
+        "text_en": "Loosen sesame paste with warm water, add soy, vinegar and sesame oil; prepare pickled beans per label, chop with garlic and scallion. Use commercially packaged pickled beans labeled ready to eat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-68511ef4d11b88910100": {
+    "name": "沙县拌面",
+    "original_sha256": "6f1aa3747028cce34cd3d5800cc2e5b0ccc8de0e80ee387638aa50f961c0aea9",
+    "staged_sha256": "2a08072c095f40984f86053f099fe8ff8072c2c8c0d2d2c917706b53da8d6543",
+    "basis": "thin peanut butter with measured warm water, cooked hot noodles with garlic and scallion",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "peanut",
+      "sulfites_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c3460aa2d6d42b8d6ec4": {
+    "name": "苏式虾仁面",
+    "original_sha256": "6ce2dee6b2588a01753f6a6620a6d9403b59860ef75f32a39cc6bf51bf3d9425",
+    "staged_sha256": "7cddb664871ffba103147daa5eb92fa045142d4983a1c14f538f034153308f3f",
+    "basis": "keep prepared shrimp chilled and cook to 63°C before adding to hot soy broth",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_jiangsu",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "crustacean",
+      "stock_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "虾去线擦干，姜切丝葱切末，备高汤。 处理好的生虾仁冷藏至下锅。",
+        "text_en": "Devein and dry shrimp, shred ginger, chop scallion, ready stock. Keep the prepared raw shrimp chilled until cooking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-7ad478acc86b8845aa82": {
+    "name": "陕西炒麻食",
+    "original_sha256": "8f0e9b71fefe9fec626aaed4e0b9a9b44a66b399c08dc8f6a73168b7a68554d8",
+    "staged_sha256": "1d03b5c3ce557bb7e1c452342fb0e659d657d92b134904286145ccb26aad4b5c",
+    "basis": "firm dough at 52% hydration; one rest before shaping and boiling; egg fully set before wok finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "mixing_bowl",
+      "wok",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "面粉、水与2克盐揉成偏硬的面团，盖好静置20分钟。",
+        "text_en": "Knead flour, water and 2 g of salt to a firm dough, then cover and rest for 20 minutes."
+      },
+      "2": {
+        "text_zh": "静置时切番茄、小白菜和蒜，打散鸡蛋。面团静置后搓长切小块，用拇指压成卷状。",
+        "text_en": "While the dough rests, chop tomatoes, bok choy and garlic and beat the eggs. Once rested, roll the dough into ropes, cut into small pieces and curl them with your thumb."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-30ba126e35e245998cc9": {
+    "name": "山西猫耳朵",
+    "original_sha256": "5f5d5aec3e834611d061fc6237b02ec49f2f6260804e185c9166b98d8aee14bf",
+    "staged_sha256": "dfb99f95f2c4dc3df37fb8ed8090fe710e3339b3ffd78398e15d4bc0d4a3f132",
+    "basis": "firm dough at 52% hydration, one rest, boil shaped portions before topping with cooked egg and tomato",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "mixing_bowl",
+      "wok",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "面团静置时切番茄、切小葱，打散鸡蛋。",
+        "text_en": "While the dough rests, dice the tomatoes, chop the scallion and beat the eggs."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-ca211e839818ce7e5799": {
+    "name": "意式瓦尔泰利纳荞麦面",
+    "original_sha256": "17c2e38d3114c69b71c92cb209f9bfedf4170186a1acf187e1c26e2b5ed48591",
+    "staged_sha256": "804ab052635349d476e695f7297726e414a91240da041a31994b0736a3a1c74a",
+    "basis": "boil potatoes first, cook cabbage and buckwheat pasta with them, then finish with two cheeses and heated garlic butter",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-8b521938fcb3a6dd50ff": {
+    "name": "瑞士阿尔卑斯通心粉",
+    "original_sha256": "1efcafa4ec44c5c471245a24bb173c7cd4db3cc7755a195c46b31ecb9ff9e281",
+    "staged_sha256": "657fe365c902fa8855665f9fa84036129535474b909c7b880d16c557a82761e3",
+    "basis": "potato and pasta boil together after potato head start; browned onions separate from cream-cheese finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "frying_pan"
+    ],
+    "cuisine": "swiss",
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-6865909e52dcfc974862": {
+    "name": "日式鸭肉荞麦面",
+    "original_sha256": "d8d587c70c98984a1a03a1363101cad31dffa1b251226f0a4ab72487fc30041b",
+    "staged_sha256": "14ac72fa6215c7ebbadc7aa331057963fce23346152e387c98e683c9083df9a6",
+    "basis": "duck skin renders in cold-pan start and meat reaches 74°C before slicing; hot ginger dashi and charred scallion",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "dashi_label",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-3ffed63fbf9dfa19e5aa": {
+    "name": "韩式辣拌面",
+    "original_sha256": "ee018d6b4a17d22c4b576cb7aff6e252d9d5fe062e224c6ea918dd5ea7474b86",
+    "staged_sha256": "26febe229fcdf7e8dd30eb033b09c6aaaf9b687cf7c5db979b786f3def1a7e14",
+    "basis": "fully hard-boiled eggs, potable cold rinse after cooking soba, serve immediately",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "mixing_bowl"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "egg",
+      "sesame",
+      "packaged_label",
+      "sulfites_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "黄瓜洗净切丝，蛋煮至黄白全凝固切半，辣酱醋糖香油调汁，芝麻焙香。 蛋白和蛋黄都应全熟。",
+        "text_en": "Wash and shred cucumber, hard-boil eggs and halve, mix gochujang, vinegar, sugar and sesame oil, toast sesame. Cook eggs until both whites and yolks are fully set."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

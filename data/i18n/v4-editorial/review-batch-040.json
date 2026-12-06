@@ -1,0 +1,608 @@
+{
+  "v4b-e606ccba1ebd402a7028": {
+    "name": "干贝白粥",
+    "original_sha256": "e3d4829c497ee40ff4f2fd8a76822ab9628763ca05b966c5e99204e8806d57fc",
+    "staged_sha256": "efec8611272a66a1db08b66ef27ca80f77f8051682384e03f05b71ec75c762f4",
+    "basis": "soak and shred dried scallop, then use measured water once to simmer with rice and ginger; fully cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "干贝按包装短时浸泡，洗净撕细。姜切丝，大米淘洗沥干。",
+        "text_en": "Briefly soak the dried scallops as directed on the package, rinse and shred them. Shred the ginger. Rinse and drain the rice."
+      },
+      "3": {
+        "text_zh": "煮至干贝熟透米粒开花，盐调味。 余粥尽快分浅容器，1小时内冷藏。",
+        "text_en": "Cook until scallop thoroughly cooked and grains broken down, season with salt. Divide leftover rice porridge into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c92e46d5ec1f79d1680e": {
+    "name": "生滚鱼片粥",
+    "original_sha256": "c798a5afa4488971ab5e8fb6bdad010c52d1b2741a710a64fb0278245289118c",
+    "staged_sha256": "27be351c502fe4ddd921e224e25481dd6ebd34dfe860062ca8e56346cb4901b9",
+    "basis": "boneless 5 mm fish pieces held chilled while rice softens and added just at end to 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将配方水煮沸，加入洗净的大米，盖锅留缝小火熬至米粒软烂，间歇搅拌防粘锅。",
+        "text_en": "Bring the measured water to a boil, add the rinsed rice and simmer with the lid ajar until the grains break down. Stir occasionally to prevent sticking."
+      },
+      "3": {
+        "text_zh": "粥煮好后微沸，下鱼片拨散煮至63°C且肉不透明，盐葱调味。 余粥尽快分浅容器，1小时内冷藏。",
+        "text_en": "Once porridge is ready, simmer fish slices until opaque and 63°C, add salt and scallion. Divide leftover rice porridge into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-61f7bcb3ab6c43e58978": {
+    "name": "生滚牛肉粥",
+    "original_sha256": "19ef706f1733b6270229de6c31bf97a16edc71288dfb6d8ce611500edf088525",
+    "staged_sha256": "970896b5b5332899d2b31b17d8039ad48c43663c641baf006f8e669dec5e2756",
+    "basis": "thin marinated beef kept chilled; batch simmer in fully cooked congee, measured doneness",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将配方水煮沸，加入洗净的大米，盖锅留缝小火熬至米粒软烂，间歇搅拌防粘锅。",
+        "text_en": "Bring the measured water to a boil, add the rinsed rice and simmer with the lid ajar until the grains break down. Stir occasionally to prevent sticking."
+      },
+      "3": {
+        "text_zh": "粥微沸时分批下牛肉拨散煮至完全熟透，撒葱。 较厚的牛肉片中心至少达到71°C。 余粥尽快分浅容器，1小时内冷藏。",
+        "text_en": "Add beef in batches to simmering congee and separate until fully cooked, scatter scallions. Check the thicker beef slices reach at least 71°C. Divide leftover rice porridge into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ef8584e74676ba34c459": {
+    "name": "鸡丝粥",
+    "original_sha256": "800358e59ba165ef48647f7c5238df8b4de153bb71b1e90cb9b8d1b91c226dc9",
+    "staged_sha256": "88d664a43f49a536e8ee7baa83ab8d800f2f95e091c284ed5b94cba346e42780",
+    "basis": "raw breast and ginger added once, chicken pulled at 74°C and returned shredded for service",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "切好姜和葱，鸡胸切大块，淘洗大米。",
+        "text_en": "Slice the ginger and scallions, cut the chicken breast into large pieces and rinse the rice."
+      },
+      "2": {
+        "text_zh": "将鸡胸、姜、大米和配方用水一次加入锅中煮沸，小火煨煮，鸡肉到74°C取出，用干净器具撕丝。大米继续煮至软烂。",
+        "text_en": "Bring the chicken, the ginger, rice and measured water to a boil together. Simmer gently and take out the meat when it reaches 74°C, then shred with clean utensils. Cook the rice until it breaks down."
+      },
+      "3": {
+        "text_zh": "粥煮到米开花，回鸡丝加盐葱热透。 余粥尽快分浅容器，1小时内冷藏。",
+        "text_en": "When grains break down, return shredded chicken, add salt and scallions and heat through. Divide leftover rice porridge into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6c96bd9878421e5c79a8": {
+    "name": "泰式猪肉粥",
+    "original_sha256": "87f8d4bad725a55d14610b56ca43af253bcc6c62580c991b859f6f4accc2caf5",
+    "staged_sha256": "e862a9eaa96729490699d9e2c57486f0196f20f67e346349f86757dfac4c4f73",
+    "basis": "ground pork balls bound with part of fish sauce, chilled and cooked at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将配方水煮沸，加入洗净的大米，盖锅留缝小火熬至米粒软烂，间歇搅拌防粘锅。",
+        "text_en": "Bring the measured water to a boil, add the rinsed rice and simmer with the lid ajar until the grains break down. Stir occasionally to prevent sticking."
+      },
+      "3": {
+        "text_zh": "粥微沸放肉丸煮至71°C，加余鱼露、姜丝、白胡椒、葱。 余粥尽快分浅容器，1小时内冷藏。",
+        "text_en": "Simmer pork balls in congee to 71°C, add remaining fish sauce, ginger, white pepper and scallion. Divide leftover rice porridge into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-77d3864f5ff8bfe61e71": {
+    "name": "越南姜鸡粥",
+    "original_sha256": "90afa6b0aec62a6dcd1b062bf987584d9613e19bb1baeba8269a72d8f1ed63c0",
+    "staged_sha256": "46dc37e02b80b1ed9c56d0d81a7e8ccb714cb85c147120d8e4380ab06227eb78",
+    "basis": "half ginger in simmer, other half at finish; whole chicken breast measured 74°C and shredded on clean board",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "切好姜和葱，鸡胸切大块，淘洗大米。准备香菜，姜分成两份。",
+        "text_en": "Slice the ginger and scallions, cut the chicken breast into large pieces and rinse the rice. Prepare the cilantro and divide the ginger in half."
+      },
+      "2": {
+        "text_zh": "将鸡胸、一半的姜、大米和配方用水一次加入锅中煮沸，小火煨煮，鸡肉到74°C取出，用干净器具撕丝。大米继续煮至软烂。",
+        "text_en": "Bring the chicken, half the ginger, rice and measured water to a boil together. Simmer gently and take out the meat when it reaches 74°C, then shred with clean utensils. Cook the rice until it breaks down."
+      },
+      "3": {
+        "text_zh": "米煮软后回鸡丝，加鱼露、剩余姜丝、葱香菜煮热。 余粥尽快分浅容器，1小时内冷藏。",
+        "text_en": "When rice is soft return shredded chicken, add fish sauce, remaining ginger, scallion and cilantro and heat through. Divide leftover rice porridge into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0e8ad0ea9fca6804f9c8": {
+    "name": "桂圆莲子粥",
+    "original_sha256": "eba23d6cceb6eb0b05276063698db57d0a8f558a7519818c9ae4ce13f24a340a",
+    "staged_sha256": "7944619966fba6912f107f547cb4727f7dbde864b202aa4582365e95eb59c070",
+    "basis": "lotus seeds soaked chilled, remove cores and fruit pits, lotus seeds cooked first and softened fully before sugar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入冰糖搅至溶解。 余粥尽快分浅容器，1小时内冷藏。",
+        "text_en": "Stir in rock sugar until dissolved. Divide leftover rice porridge into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-d55b758d5bdecc99f764": {
+    "name": "乌克兰小米南瓜粥",
+    "original_sha256": "7d837e7f5bf3ba8cfca65b30d26f717daed83d12004df86bbc56a79915d01e8b",
+    "staged_sha256": "9683134e1c91e9dbf5564182b7ebab8f7fdc41c3be1045af9e1c30a7c40a51ce",
+    "basis": "millet rinsed once, boil in water with pumpkin then add milk until thick; complete grain doneness",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "南瓜去皮切2厘米方块，小米淘洗沥干。",
+        "text_en": "Peel the pumpkin and cut it into 2 cm cubes. Rinse and drain the millet."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2f5aa1004ac176333b35": {
+    "name": "意式托斯卡纳白豆",
+    "original_sha256": "4f48118f7279c50ab308d0558b4fc7069d3b39f25dbeec1cfb126cd9e6ffd9b7",
+    "staged_sha256": "13e57ed7b155da1de0e5b2658e6667bbe8a87ea197f1abfac8b0230691289770",
+    "basis": "use cooked canned beans; garlic-sage oil and coarse fresh tomato reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-11eab17a2cb43a81dfbf": {
+    "name": "意式托斯卡纳油煮白豆",
+    "original_sha256": "42c44aead89bb1331ff946bb4cf672861666d493ab32d2128a00daedea695196",
+    "staged_sha256": "a1b222d18dd056ed7a2f44a5c03384fbe6a42feb6e65070966389ba41fca215a",
+    "basis": "use cooked canned beans, no tomato, simmer aromatics and water; remove stems and garlic, serve promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-3dd7612bb57083ed"
+  },
+  "v4b-4d7bfd6f083d4c1377d9": {
+    "name": "法式洋蓟油醋汁",
+    "original_sha256": "7bbb24f5cdafedf36d2c95ae4a94be59c47ff954aaa82f01f0a994c65ccfba1d",
+    "staged_sha256": "891c6d61e57a20dea44a53f68e1ac6fe5bf180e5700f8087ed20b731fdeee303",
+    "basis": "lemon for cut surface and cooking, leaves release easily and remove choke before eating heart",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "whisk",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "mustard",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ffda9c0a6a5946986de4": {
+    "name": "德式土豆团子",
+    "original_sha256": "a35bff6bf0c0dd4ec04b64388d3ee71d2a749e3bdf7bc777055c114be41292bf",
+    "staged_sha256": "ba29b26ca4416d36f46fc8db05fe0a273044cf3e67abe8fb7557a4bffbb5a010",
+    "basis": "drained mashed potato holds egg-starch dough, test one then simmer until center fully cooks; six larger balls",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "余盐入水保持微沸，放团子煮至浮起且中心完全熟透无生粉。 切开测试团子，中心应完全熟透、无生淀粉感，食品温度计读数至少71°C。",
+        "text_en": "Simmer in water with remaining salt until floating and fully cooked without raw starch. Cut a test dumpling open. Check that the center is cooked without raw starch and measures at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a62254164cedc1d2ba9b": {
+    "name": "波兰西里西亚土豆团",
+    "original_sha256": "61b551c36bd044b74999ca113edcef9964324719881d9722cf0b85370334afd3",
+    "staged_sha256": "7edc15cda001ae6b5285ef4d7a130069b4178bbd0080eabe21163e3e8046e1b9",
+    "basis": "smaller 30 g dumplings with characteristic dimple, cook in batches after float and measure center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "polish",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "余盐入水微沸，分批煮至浮起后2–3分钟，检查中心无生粉。 切开测试团子，中心应完全熟透、无生淀粉感，食品温度计读数至少71°C。",
+        "text_en": "Simmer in salted water in batches 2–3 minutes after floating, check no raw starch. Cut a test dumpling open. Check that the center is cooked without raw starch and measures at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ce3a566c9476741c24f6": {
+    "name": "台湾鸡肉饭",
+    "original_sha256": "c01c88798ce0176f430d362349d0d16ad152e6615ad76b64026deffedd1caacc",
+    "staged_sha256": "4670b34be386714b5550113a13ca5dca8423546aa51b4157320aa3ece0a9ce89",
+    "basis": "fully cook bone-in chicken to 74°C, hot rice and fried shallot sauce with reserved measured broth",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "油煎葱酥，加汤生抽糖煮透；鸡丝铺热饭淋葱汁。 使用新煮的热米饭，或将妥善冷藏的米饭重新加热至74°C。",
+        "text_en": "Fry shallots crisp, simmer reserved broth, soy and sugar, top hot rice with chicken and sauce. Use freshly cooked hot rice or reheat properly refrigerated cooked rice to 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a37a43cb098b91199a59": {
+    "name": "虾仁三鲜饺子",
+    "original_sha256": "6b2f274f1743aa2b1f31ecbbb6704fe6c7e6a03560e79e884e1ec482e3183af8",
+    "staged_sha256": "e06f2a03a347080c5bac540f9890ab2bc9101207f0c20740c8884215351da324",
+    "basis": "raw minced pork and chopped shrimp kept chilled until filling, measure 71°C center and wrapper fully tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "sesame",
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f2ce58cdc5e827ed4932": {
+    "name": "素三鲜饺子",
+    "original_sha256": "005dc15993ee2c19fd2f3a85ead482d4752726c7743e7d80be24fe8c07a545bd",
+    "staged_sha256": "9898dd350b6c7171d973b72721e661cb86e3bea8f4111f1bea160d2b2382dc08",
+    "basis": "briefly soak fungus chilled and drain, fully boil fungus and set egg before adding chives and wrapping",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "wheat",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "木耳冷藏短泡洗净煮熟切碎，韭菜擦干切末，蛋打散。 泡发后弃去泡发水；如干木耳曾在室温下长时间浸泡，则弃用。",
+        "text_en": "Briefly soak wood ear refrigerated, rinse, boil through and chop; dry and chop chives, beat eggs. Discard the soaking water. Discard wood ear mushrooms that have soaked for a prolonged period at room temperature."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c32cfee5565000324f8b": {
+    "name": "波兰土豆奶酪饺子",
+    "original_sha256": "fe72659467be4802eb43b838d2f0c4d3ad3b1cceea017fdcb6832355801ae232",
+    "staged_sha256": "74c024ba12b256c9602018da10c00131cba139ae8631b4d3f3587d5b51cb11f3",
+    "basis": "50% hydration dough, cooked mashed potato and drained cheese filling, simmer until fully cooked after float",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "rolling_pin",
+      "frying_pan"
+    ],
+    "cuisine": "polish",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a1f63a3a073c95535d9c": {
+    "name": "乌克兰土豆饺子",
+    "original_sha256": "0ebc6afba42136ffd2292009c34738c09d650b6c0514aabefa4d657d78c9a239",
+    "staged_sha256": "9a5ddc7dcb92493db529bf2adeb98a39d41bafa847880270a3f5b91297ee3c8b",
+    "basis": "53% hydration dough, potato filling with browned onion split between filling and finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "rolling_pin",
+      "frying_pan"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5fe25ed69a2d27101e34": {
+    "name": "波兰酸菜蘑菇饺子",
+    "original_sha256": "4ddc64e1017eb5ba5e4ca12b96456ddd1faf520c95e1a8fb1fec239ae5b1aa29",
+    "staged_sha256": "ccc22d2a69b35f3d8d9918a08c6189c85cddb873bc3866db80d7e5e08f7e99de",
+    "basis": "commercial sauerkraut cooked with mushrooms until dry before cooling and sealing wrappers",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "rolling_pin",
+      "frying_pan"
+    ],
+    "cuisine": "polish",
+    "allergens": [
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-4528a93fef3509d4564a": {
+    "name": "波兰蓝莓饺子",
+    "original_sha256": "3657707c34e8f6da88b86fb016a1817bf1126939d42d0b8564ab93a726104ac9",
+    "staged_sha256": "061f60de18f35fe5e3e044f87fde317d68646c8e13b1171de7d2e61c482a8219",
+    "basis": "washed berries sealed with sugar in 54% hydration dough, dough fully cooked before sour cream garnish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "rolling_pin"
+    ],
+    "cuisine": "polish",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

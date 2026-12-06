@@ -1,0 +1,461 @@
+{
+  "v4a-80b9ddf122a462f9248b": {
+    "name": "普塔内斯卡意面",
+    "original_sha256": "2c912b0a06425fb8e06a1e31c6c404b65d86d9705c9121b371f5a70ee37255bf",
+    "staged_sha256": "3858b82fcc7e4529e9da8ad1ff2e9e79b9850964aa62a4a3e0d0ff6c1f722b7b",
+    "basis": "dissolve anchovies with garlic, then reduce tomato with rinsed capers and olives, do not add more salt",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a37cf161166dc8781b9b": {
+    "name": "罗马猪颊肉意面",
+    "original_sha256": "3f146d2221349e1de303f4d7f9811d0e58f32fb6d01fa245c067e717aa0c3f3a",
+    "staged_sha256": "0aee852924be33dbd5753ec23a9da492efc5482bbde5e8cbfc4bf400a3fab09d",
+    "basis": "render strips of Italian cured guanciale and emulsify with cooking water before adding pecorino",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "冷锅下猪颊肉，中小火慢慢煎至脂肪析出、肉条酥香并按包装充分熟制；保留锅内油脂。 按标签烹调，确认较厚的猪颊肉条中心至少71°C。",
+        "text_en": "Start guanciale in a cold pan; cook over medium-low until fat renders and meat is crisp and fully cooked as directed on package; retain rendered fat. Cook as directed on the label and check the thicker strips reach at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f9bac9fabfd5a117deb6": {
+    "name": "阿马特里恰纳意面",
+    "original_sha256": "743d02ec75b01c308b1ef2fe29367529b664e4fada755831e4b2fe983dbbb29e",
+    "staged_sha256": "c2a9329135a42e53c167cc2a3eeadb4eb513785a3a6ce6d3bbeec1e192321b58",
+    "basis": "bucatini with guanciale and tomato reduction before adding pecorino off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "冷锅煎猪颊肉，中小火析油并按包装完全熟制，放辣椒。 按标签烹调，确认较厚的猪颊肉条中心至少71°C。",
+        "text_en": "Render guanciale over medium-low heat until fully cooked as directed; add chili. Cook as directed on the label and check the thicker strips reach at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2f449f1ed1fbb3ed5bbc": {
+    "name": "意式金枪鱼番茄意面",
+    "original_sha256": "d64ea1017294cf423164885e465556356cb34df44756a7925dd6aeadaffad46f",
+    "staged_sha256": "981738d3372d74c44ce57604d8e6bb338e3cef6c4d9acd0cc2e1f7509b396265",
+    "basis": "add drained canned tuna only at end of tomato reduction and heat through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-af9a1e5966898b1412a6": {
+    "name": "意式鳀鱼面包屑意面",
+    "original_sha256": "eb93233960ebad7dac4b5c9017bfa1fc1285fcf0d28dcf91fd2872e88a550412",
+    "staged_sha256": "88badb76932c247d248c849e35cc77115188203817ba990349ddb1c4a60fc03f",
+    "basis": "allocated oil divided between breadcrumb toasting and anchovy sauce; crumbs stay crisp by adding at plating",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c41530e3ba82d0ed2740": {
+    "name": "意式虾仁西葫芦意面",
+    "original_sha256": "995fad8ab877c18377cb761b2a139f72635a4f19518a11b2ca65e70fabe90548",
+    "staged_sha256": "d3b27d4f81835026f7733481117b72f78a1cb72753ce1f794249fcd352c7a638",
+    "basis": "cook deveined shrimp to 63°C after reducing wine with zucchini, hold chilled until cooking",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "crustacean",
+      "wine_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "虾去肠线吸干，西葫芦切3毫米半圆片，蒜切末。 虾仁冷藏至下锅；明显苦味的西葫芦弃用。",
+        "text_en": "Devein and dry shrimp, slice zucchini into 3 mm half-moons and mince garlic. Keep the shrimp chilled until cooking and discard any distinctly bitter zucchini."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-22d5cfd6e59d7b53a853": {
+    "name": "意式鱿鱼番茄意面",
+    "original_sha256": "0238fa7c80e6a38d7c255312470616c04268c714b6443e81b7463d6a95883ee1",
+    "staged_sha256": "ab0ce8af4bb1547db1b2b33c9cb62afd1c4385661d2d5486ba91bacd017ba262",
+    "basis": "clean squid and cook briefly to 63°C, remove and return once tomato reduced",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "mollusc",
+      "wine_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鱿鱼清理内脏软骨，切1厘米圈；蒜切末番茄压碎。 海鲜处理后冷藏至下锅。",
+        "text_en": "Clean squid, remove cartilage and cut 1 cm rings; mince garlic and crush tomatoes. Refrigerate the prepared seafood until cooking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-24eea4355e5234941693": {
+    "name": "意式三文鱼奶油意面",
+    "original_sha256": "5a7045d6cf1caceca751cb40d43c582ec1b5dd82cb76cca688bf4d6bc9593726",
+    "staged_sha256": "00754bad1cea5965a491e756578b97638203c42b3071833ee38c9d91ed8671df",
+    "basis": "pin-bone salmon before cooking to 63°C, lemon and dill added off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "无刺鱼排切2厘米块，洋葱切末，柠檬榨20毫升汁，莳萝切细。 海鲜处理后冷藏至下锅。",
+        "text_en": "Cut boneless salmon into 2 cm pieces, dice onion, squeeze 20 mL lemon juice and chop dill. Refrigerate the prepared seafood until cooking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9f14437eefec7d536880": {
+    "name": "意式奶油火腿豌豆意面",
+    "original_sha256": "db4c52dec65b79378405d5655e5e5dbf8a2e91d266b67dda332d400b051868ce",
+    "staged_sha256": "c8431dd811119477c6066e5c010f5a04b713992653faad9851246ee33dd86c97",
+    "basis": "fully cooked ham and boiled peas heated through in cream; cheese added off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f857ed3af1d6242c7900": {
+    "name": "意式芜菁叶猫耳朵面",
+    "original_sha256": "c6fc90f9d54af37eec68324765907b28193ab773d8fb95ae1aeaf2ea8e00767f",
+    "staged_sha256": "4eb850a9bd61bde31c97065dadb2a2cd39bdf40ded250526beb6f1f7fbc96770",
+    "basis": "turnip tops separately cooked tender, add anchovy-chili oil to the final toss",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6408ddabffe61cad4d83": {
+    "name": "意式鹰嘴豆意面",
+    "original_sha256": "88be6bf146176ef2f646c6f921d7365fcc6898b997cd7b25437b2fe68160f2ad",
+    "staged_sha256": "128d569c63003d94f8a2666f929e55a17192c22e5972bb9ea85b285c693658b0",
+    "basis": "partly mash fully cooked canned chickpeas, retain measured hot pasta water for soup-like consistency",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5698dd014b77d886d772": {
+    "name": "那不勒斯土豆意面",
+    "original_sha256": "53d381060978ff6ad521e779010abaa006363d014bf190ac520c82ca0eb9949b",
+    "staged_sha256": "d72344a92e7775288dff8b5b3ae367807e247132d76445907a40e1b88dc1e5e6",
+    "basis": "reserve enough cooking water for potato simmer and Provolone added off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "celery",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i9"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将配方中的2升水煮沸，加盐后按包装煮贝壳面至没有粉芯。沥面前留约300毫升面汤。",
+        "text_en": "Bring the measured 2 L of water to a boil, salt it and cook the shells as directed until there is no chalky center. Reserve about 300 mL cooking water before draining."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e8e0d7bd741bad1dcb20": {
+    "name": "意式香肠茴香意面",
+    "original_sha256": "2d6d4f22b25928acd8ea9449fc91d3fcd0379cb3783b971bdb8e2fe42be72d44",
+    "staged_sha256": "984efa68bf148225f278a1f0b593cff7060acfe36defc7debfc24f21f86250d7",
+    "basis": "use fresh pork sausage fully cooked to 71°C, sauté fennel bulb and onion before reducing wine",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-acc38952aeae7d59e015": {
+    "name": "意式香肠蘑菇意面",
+    "original_sha256": "e374043d80d2b0172536626e05fa55ed0be1899cec8ab87cd2c15aca394803a5",
+    "staged_sha256": "426866924d4fb45de8cf6cf6a3a12bc9b5b590beb1c667da153004834cb09c42",
+    "basis": "pork sausage fully cooked to 71°C, sliced mushrooms cooked dry and sauce simmered with cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "packaged_label",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0df35c9fc288aa1e81ab": {
+    "name": "意式金枪鱼意面",
+    "original_sha256": "9fe239437fd2541cafdad9d6ba49c125070a2ab31fb342410b8027ae185f3bf3",
+    "staged_sha256": "b8434138affb38a8cf656df129dae4966198cf26b274d16f9a7e29b9fca61659",
+    "basis": "lemon and caper version without tomato, gently heat canned tuna in garlic oil and a little cooking water",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i7",
+      "i9"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-6a87bd33e42ecad0"
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "v4a-f4c88cdc878894a54566": {
+    "name": "排骨焖饭",
+    "original_sha256": "9e69710fbc07bd6f1505aa59e3a98b399af4312252b5586ca6e2ff3f186500a6",
+    "staged_sha256": "a953d3055874e23c8ec146687ca43a87d75789ea897c4eaeceb42a03165b5dce",
+    "basis": "brown ribs, split measured water 120 mL first and remainder once with rice, check pork at 71°C and rice has no hard core",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入米、余下的配方用水和盐，煮沸后盖紧转最小火。保持锅内有轻微蒸汽，煮至水分吸收且米粒无硬心。",
+        "text_en": "Add rice, remaining measured water and salt. Bring to a boil, cover tightly and turn to the lowest heat. Simmer gently until the liquid is absorbed and the rice has no hard center."
+      },
+      "2": {
+        "text_zh": "用油煎香排骨，加入配方水中的120毫升，盖锅煮约15分钟。",
+        "text_en": "Brown the ribs in oil, add 120 mL of the measured water, cover and cook for about 15 minutes."
+      },
+      "4": {
+        "text_zh": "盖锅焖8分钟后翻松。确认排骨中心至少71°C。 趁热吃，剩饭尽快冷藏。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Rest covered for 8 minutes and fluff. Check ribs reach at least 71°C internally. Serve hot; refrigerate leftovers promptly. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8fcd908317ddaf267ef9": {
+    "name": "香菇鸡肉焖饭",
+    "original_sha256": "c2d63bb4e8ede298d095d9141f2e04f607d0d64b4b6e3e38d156312d70433b90",
+    "staged_sha256": "aede64a8a568352a7543abe9df960c380fd78ed32bf7945d61ea4cde39584700",
+    "basis": "chicken thigh and shiitake brown with ginger, add full measured water once and check poultry 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入米、配方用水和盐，煮沸后盖紧转最小火。保持锅内有轻微蒸汽，煮至水分吸收且米粒无硬心。",
+        "text_en": "Add rice, measured water and salt. Bring to a boil, cover tightly and turn to the lowest heat. Simmer gently until the liquid is absorbed and the rice has no hard center."
+      },
+      "4": {
+        "text_zh": "盖锅焖8分钟后翻松。鸡肉最厚处须达74°C。 趁热吃，剩饭尽快冷藏。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Rest covered for 8 minutes and fluff. Chicken must reach 74°C at its thickest point. Serve hot; refrigerate leftovers promptly. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-11049bb3cc300d4204b7": {
+    "name": "土豆腊肉焖饭",
+    "original_sha256": "b99a21c102ae62a08a0d521cfab885b944af6f8dd8a4180599e72248d5cae7b1",
+    "staged_sha256": "53e13629352528394ade73bb843a7f5add3372d8649d5c19992397e1ea157ecc",
+    "basis": "prepare cured pork per label, fully reheat with fork-tender potato and rice",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入米、配方用水和盐，煮沸后盖紧转最小火。保持锅内有轻微蒸汽，煮至水分吸收且米粒无硬心。",
+        "text_en": "Add rice, measured water and salt. Bring to a boil, cover tightly and turn to the lowest heat. Simmer gently until the liquid is absorbed and the rice has no hard center."
+      },
+      "4": {
+        "text_zh": "盖锅焖8分钟后翻松。土豆可轻易压碎，腊肉热透；盐按腊肉咸度减量。 趁热吃，剩饭尽快冷藏。 确认腌肉中心热至74°C。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Rest covered for 8 minutes and fluff. Potatoes mash easily and pork is heated through; reduce salt according to pork salinity. Serve hot; refrigerate leftovers promptly. Check the cured meat is heated to 74°C at the center. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-60a03f71a4df914003e4": {
+    "name": "豆角焖饭",
+    "original_sha256": "77fe1203335e25657f2208dbe0176d28c29cdc51a4e5217bcea3fa0deafb9d11",
+    "staged_sha256": "221f1cb3983d378b2687d0cc8c17b743da9fd847e883591323d59fc9aa9c6653",
+    "basis": "boil green beans at least 10 minutes before rice, minced pork 71°C; drain bean water",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入米、配方用水和盐，煮沸后盖紧转最小火。保持锅内有轻微蒸汽，煮至水分吸收且米粒无硬心。",
+        "text_en": "Add rice, measured water and salt. Bring to a boil, cover tightly and turn to the lowest heat. Simmer gently until the liquid is absorbed and the rice has no hard center."
+      },
+      "4": {
+        "text_zh": "盖锅焖8分钟后翻松。豆角必须完全熟透无生豆味。 趁热吃，剩饭尽快冷藏。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Rest covered for 8 minutes and fluff. Beans must be fully cooked, with no raw flavor. Serve hot; refrigerate leftovers promptly. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-516e7bda1663788bedef": {
+    "name": "南瓜焖饭",
+    "original_sha256": "a8ec4102a24f03923dd11f02802c6d696df9209fcf6a02f6005008d622d1305d",
+    "staged_sha256": "1f0a4351d2cc5232322bd9fad3d40d6fa3290f384258f1eb2052156b71942941",
+    "basis": "dry sauté diced pumpkin before adding measured water once, white pepper and tender pumpkin finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入米、配方用水和盐，煮沸后盖紧转最小火。保持锅内有轻微蒸汽，煮至水分吸收且米粒无硬心。",
+        "text_en": "Add rice, measured water and salt. Bring to a boil, cover tightly and turn to the lowest heat. Simmer gently until the liquid is absorbed and the rice has no hard center."
+      },
+      "4": {
+        "text_zh": "盖锅焖8分钟后翻松。南瓜软熟，用饭铲轻翻避免压成糊。 趁热吃，剩饭尽快冷藏。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Rest covered for 8 minutes and fluff. Pumpkin should be tender; fluff gently to avoid mashing. Serve hot; refrigerate leftovers promptly. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-464f038a33836df6c2bf": {
+    "name": "上海咸肉菜饭",
+    "original_sha256": "8cf3899e43868e9848128e46fa382a8704575494f29a38784a927206a8787e29",
+    "staged_sha256": "517c0d1d91aed08bb52bdd92f560883ccb1573db1a077b05311344683b1b2899",
+    "basis": "precook cured pork per package, add pak choi stems early and leaves near finish until tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入米、配方用水和盐，煮沸后盖紧转最小火。保持锅内有轻微蒸汽，煮至水分吸收且米粒无硬心。",
+        "text_en": "Add rice, measured water and salt. Bring to a boil, cover tightly and turn to the lowest heat. Simmer gently until the liquid is absorbed and the rice has no hard center."
+      },
+      "4": {
+        "text_zh": "盖锅焖8分钟后翻松。最后加入菜叶，盖锅再焖3–5分钟至菜叶熟软。 趁热吃，剩饭尽快冷藏。 确认腊肉中心热至74°C。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Rest covered for 8 minutes and fluff. Fold in leaves and cover 3–5 minutes more until tender. Serve hot; refrigerate leftovers promptly. Check the cured pork is heated to 74°C at the center. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3d2fcd8f6915473d4e2a": {
+    "name": "云南火腿焖饭",
+    "original_sha256": "32d6c69f9f55bc0306b2738b5eb6c12cc32e436b94b306d4856515cb3bed4657",
+    "staged_sha256": "28e9dadd9c5a1bafb55ddf17ada6c8d747b7384b7322d245ded9a0fe9b55e19b",
+    "basis": "Xuanwei ham cooked per label, sauté with 1 cm potatoes and peas, fully reheated after rice absorbs water",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入米、配方用水和盐，煮沸后盖紧转最小火。保持锅内有轻微蒸汽，煮至水分吸收且米粒无硬心。",
+        "text_en": "Add rice, measured water and salt. Bring to a boil, cover tightly and turn to the lowest heat. Simmer gently until the liquid is absorbed and the rice has no hard center."
+      },
+      "4": {
+        "text_zh": "盖锅焖8分钟后翻松。豌豆和土豆熟软，火腿热透。 趁热吃，剩饭尽快冷藏。 确认腌肉中心热至74°C。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Rest covered for 8 minutes and fluff. Peas and potatoes tender, ham heated through. Serve hot; refrigerate leftovers promptly. Check the cured meat is heated to 74°C at the center. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2a862144bc2de2895cba": {
+    "name": "红烧肉焖饭",
+    "original_sha256": "c0e78d5486660adc8aad5cd37feaa34889d9056641c02a617660824876b44d1c",
+    "staged_sha256": "fed30e83d80494df6365650ccf15cab810b6b4f0b6462d136139bbbef120d75c",
+    "basis": "start with 150 mL in small-belly-piece soy braise, add rest once and cook rice, pork at 71°C and fork-tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入米、余下的配方用水和盐，煮沸后盖紧转最小火。保持锅内有轻微蒸汽，煮至水分吸收且米粒无硬心。",
+        "text_en": "Add rice, remaining measured water and salt. Bring to a boil, cover tightly and turn to the lowest heat. Simmer gently until the liquid is absorbed and the rice has no hard center."
+      },
+      "4": {
+        "text_zh": "盖锅焖8分钟后翻松。确认肉中心至少71°C，口感软嫩。 趁热吃，剩饭尽快冷藏。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Rest covered for 8 minutes and fluff. Pork must reach at least 71°C internally and be tender. Serve hot; refrigerate leftovers promptly. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d58ed0ee58ea6b33405b": {
+    "name": "日式鸡肉炊饭",
+    "original_sha256": "c055207778df51a530a8b032217baeaf8ab582e2510a47240abdfa010fd55681",
+    "staged_sha256": "d45308577a69e2b7de471b5a6672244dc8763537cc8f08a8466072d7e5108064",
+    "basis": "boneless thigh over seasoned short-grain rice, poultry center reaches 74°C and rice covered rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "dashi_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "鸡肉74°C且米无硬芯，焖10分钟翻匀。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Chicken 74°C and rice tender; rest 10 minutes and fluff. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5e60a5056a4d6aa098ce": {
+    "name": "印度柠檬饭",
+    "original_sha256": "1e3cb4f4a770b7f363999315f5d281d2fc3c2329fa48208e4be5c3f30e5139d3",
+    "staged_sha256": "8a547698480e58c34621bd5ffade1263da28f8b12e725742fc3246c689f8e9ae",
+    "basis": "basmati separately cooks then toasted peanuts and bloomed mustard seed and turmeric stirred in, lemon off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "peanut",
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "油炒芥末籽防溅，放姜黄花生饭，关火拌柠檬汁余盐。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Fry mustard seeds carefully in oil, add turmeric, peanuts and rice, remove from heat and mix lemon and remaining salt. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0ae6919d3dda6e2e1987": {
+    "name": "墨西哥番茄米饭",
+    "original_sha256": "d6bb929705e6f61789930586abc818f7253e7a63e7d2334d24cb8a9c52fc09e5",
+    "staged_sha256": "5b89e9c4842ab6a8f0d3b80cc1a8f5267828796c371ceaf32248b141c506a57b",
+    "basis": "toast dry-drained grains, reduce blended tomato aromatics before adding measured hot stock",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "cuisine": "mexican",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加鸡汤盖小火煮至吸收，无硬芯，焖5分钟拨松。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Cover and simmer with stock until absorbed and tender, rest 5 minutes and fluff. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5b5ed5861f48a549eaa8": {
+    "name": "上海菜饭",
+    "original_sha256": "33d9ba9095a19d5a7aad3082cd6b4d307eca9a180034004ef6802641d23105d1",
+    "staged_sha256": "ce1894315583e926381c2cd2d5101ef160e6e3eb84314493cd9fc84c7dde30bd",
+    "basis": "similar rice with small bok choy and cured pork, alternate all-in vegetable cook under Shanghai dish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加水盖锅小火煮至米无硬芯，腊肉和菜彻底热熟，焖5分钟。 确认腌肉中心热至74°C。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Cook covered with water until rice tender and meat and vegetables thoroughly cooked, rest 5 minutes. Check the cured meat is heated to 74°C at the center. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-eed7317a01375a6b"
+  },
+  "v4c-95bc807c849c4d2cc7a7": {
+    "name": "云南铜锅洋芋饭",
+    "original_sha256": "fe8ba2e1af6f350b513c9b2cdd97961bed6d63e839e2e354bac8c67b4094460c",
+    "staged_sha256": "2f090ee54eb2d0b6cb80072382460f4c5de47df2089df609c97fad31be41c89f",
+    "basis": "brown potato in heavy-bottomed cooking pot before absorption cooking, do not burn bottom",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "5": {
+        "text_zh": "撒葱立即食用。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Scatter scallion and serve immediately. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-521257a82362384d468b": {
+    "name": "希腊菠菜米饭",
+    "original_sha256": "cd45f6798667ad4c96727f881ac09230fc847878a58c0c0fafdca712cef41f1d",
+    "staged_sha256": "d6924ea3c26e66cc94d5e1a63e9c4caa004b8807749a424ad75ba74aa52689e9",
+    "basis": "wilt spinach, cook with rice and measured water first, lemon and fresh dill off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "离火拌柠檬汁和莳萝，热食。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Off heat stir in lemon juice and dill, serve hot. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-34b2a25848b3a297e4e7": {
+    "name": "英式烟熏鱼蛋饭",
+    "original_sha256": "cb3c61cf0823b1bc7d94ae9bfe45d88f73979a06f520816d5905cb676813d8bd",
+    "staged_sha256": "00eb590dd57b920dcf26b56acd7e99dce1ae6dc4b9470a8cb910b424106bf63b",
+    "basis": "smoked haddock poached and checked for bones, egg fully set, hot folded rice with curry powder and lemon",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "egg",
+      "milk",
+      "fish",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "拌鱼、欧芹柠檬汁至整锅热透，铺蛋食用。 剩饭尽快分装到浅容器，1小时内冷藏。",
+        "text_en": "Fold fish, parsley and lemon into rice, heat through, top with eggs. Divide leftover rice into shallow containers promptly and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}
