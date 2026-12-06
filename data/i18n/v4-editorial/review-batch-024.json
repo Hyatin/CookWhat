@@ -1,0 +1,1230 @@
+{
+  "v4a-fddf11aad583c830a255": {
+    "name": "凉拌豆芽",
+    "original_sha256": "4362a75df45fc1d3d8ff9b147ba8d7116881ea092150a5923e2450933eef331b",
+    "staged_sha256": "f278a36192a26f1c018ad2944371b3d38245fe75d7f09a34efa2da6eaaee53d9",
+    "basis": "sprouts must be steaming hot throughout before salad, chill promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "足量沸水煮至芽和根全熟且无生豆味，沥水。 豆芽应蒸汽腾腾且内外完全熟透。",
+        "text_en": "Boil until sprouts and roots fully cooked with no raw flavor, drain. The sprouts must be steaming hot and fully cooked throughout."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8d04e2879472efa561f0": {
+    "name": "凉拌牛肉",
+    "original_sha256": "b9706709dfb3890d9d13d87fa2fe436824a3aee9078799bef384fa24dd3c5782",
+    "staged_sha256": "f3e7a026f520c4c760264121a7233a6e1d8f7ea488e61d1c54221ce23a0608b6",
+    "basis": "commercial ready-to-eat cooked beef only, cilantro and garlic in balanced measured dressing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": [
+      "孕期或免疫功能低下者应避免食用冷食即食肉类。",
+      "People who are pregnant or immunocompromised should avoid chilled ready-to-eat meats."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e1476ec801d0bc7978b8": {
+    "name": "凉拌猪耳",
+    "original_sha256": "6cf4e71b44afbe2a4376d24cde64b283645d1461345616d6e00dae5233c64523",
+    "staged_sha256": "a7865aa89f1c4789248d132fc5cdce816c43f8e59faddc021e4459a9a6045b89",
+    "basis": "commercial ready-to-eat cooked pork ear sliced cold, washed cucumber distinguishes from red-oil ear",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": [
+      "孕期或免疫功能低下者应避免食用冷食即食肉类。",
+      "People who are pregnant or immunocompromised should avoid chilled ready-to-eat meats."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9db0731d0bcbb6342093": {
+    "name": "凉拌鸡胗",
+    "original_sha256": "4c47f01c3a9a60930b1e806d771f40d900456e5c077294a9895d2232660d7039",
+    "staged_sha256": "511f971391165996c9bd6d5207536583a84e1926e22cd1c8239b5a746e18efbb",
+    "basis": "commercial cooked garlicky gizzard, explicit scallion, work cold",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": [
+      "孕期或免疫功能低下者应避免食用冷食即食肉类。",
+      "People who are pregnant or immunocompromised should avoid chilled ready-to-eat meats."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-697f0d826c247a57477e": {
+    "name": "红油耳片",
+    "original_sha256": "691eb297c1b3c0e6c7d9133026a198c2e3ed8e5a022c89af2ab857e918b14c2b",
+    "staged_sha256": "06223babed40179781e1094c460197b4674b70fafcf4ee8bcba8caade5610a68",
+    "basis": "commercial cooked ear, chili oil and Sichuan oil with sugar; no cucumber",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": [
+      "孕期或免疫功能低下者应避免食用冷食即食肉类。",
+      "People who are pregnant or immunocompromised should avoid chilled ready-to-eat meats."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-59911f7f3f3302f22796": {
+    "name": "红油肚丝",
+    "original_sha256": "9c8cad834080532cf47bc1c7068ce7b25a06e339798e0a0e61f356152e077c3f",
+    "staged_sha256": "399aaab8601b2ac30840d8f42b32f9f5c7dd6a27ca4a25b8d25ee3f542709a38",
+    "basis": "commercial cooked ready-to-eat tripe only, keep cold and chili dressing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": [
+      "孕期或免疫功能低下者应避免食用冷食即食肉类。",
+      "People who are pregnant or immunocompromised should avoid chilled ready-to-eat meats."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6d891c852334b4c08661": {
+    "name": "怪味鸡丝",
+    "original_sha256": "b19c9a5a58ddfb0c774f3272a88402a99f0e29a3b5207c425aa1ecce1e3a9154",
+    "staged_sha256": "5d28d18ab7e990520754533be3bf199a2cfe1309c750ec78a962fbc5ba3e2784",
+    "basis": "commercial cooked chicken breast cold, sesame and sweet vinegar balance",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": [
+      "孕期或免疫功能低下者应避免食用冷食即食肉类。",
+      "People who are pregnant or immunocompromised should avoid chilled ready-to-eat meats."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-480bd0c4db775d3c92bd": {
+    "name": "麻辣鸡丝",
+    "original_sha256": "cfca265493cbdf7c217e3606a62994257b889a96c2485d1e1b87375184c54814",
+    "staged_sha256": "4f8df658d15f7897bbff1cd5e0e26f937fd34633aa0519b81558dd9d6dacce53",
+    "basis": "commercial cooked chicken breast, chili and peppercorn oil, no sesame paste",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": [
+      "孕期或免疫功能低下者应避免食用冷食即食肉类。",
+      "People who are pregnant or immunocompromised should avoid chilled ready-to-eat meats."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7ea6267b47329c9acdac": {
+    "name": "卡普雷塞沙拉",
+    "original_sha256": "f225c9bf24b8b537cc602d05e3d4a1231eb7897c6c39c4e05141385fb3200e20",
+    "staged_sha256": "21c2792a6e4fc9bd455da0a53cce5fd9b1dc7a13f015e568a559a90b860f0378",
+    "basis": "washed tomato and basil, pasteurized mozzarella, cold immediate service",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "洗净番茄，切约6毫米厚片。巴氏杀菌水牛马苏里拉沥干，切成相近厚度。",
+        "text_en": "Wash the tomatoes and slice about 6 mm thick. Drain pasteurized buffalo mozzarella and slice to a similar thickness."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-92f8cfb9ebd28fa530ab": {
+    "name": "意式火腿蜜瓜",
+    "original_sha256": "15f9be304b0d9305da72a0acb5863d7b7a3d7281c8741b649689d21ceef80b2e",
+    "staged_sha256": "7e893462010399a4f64576e918cfbb86a45545f8e1d27fbc0bebad037c9065ed",
+    "basis": "wash rind before cutting and keep commercially ready-to-eat dry-cured ham chilled",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": [
+      "孕期或免疫功能低下者应避免食用冷食即食肉类。",
+      "People who are pregnant or immunocompromised should avoid chilled ready-to-eat meats."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2e51f9d5aa48a207ad33": {
+    "name": "意式欧芹绿酱",
+    "original_sha256": "0e39df1b09169a99560c457d70057825fb9f0055cf63fecb34ef6b53ffd80389",
+    "staged_sha256": "bc8802ba6e7035d82f96f442d9fed63a70338429772aac416e733f04b4339d74",
+    "basis": "anchovy, capers and parsley with soaked bread, storage explicit",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": [
+      "含生蒜和油。拌好立即冷藏，避免常温存放，最多4天后丢弃。",
+      "Contains raw garlic in oil. Refrigerate immediately, keep out of room-temperature storage and discard after no more than 4 days."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5d030c603669eb4aab82": {
+    "name": "肉松饭团",
+    "original_sha256": "f6f0dc97623a5ada31d84f4324f8b1dcd20b657b890cfcbb47e4b8401108dde9",
+    "staged_sha256": "3a918a716c555208d077e872df66deb4ed7a639492dbf799e7d926ce8e5bdd5d",
+    "basis": "freshly cooked rice, clean food wrap and cucumber, never hold at room temp",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-27ab6daa8360ca3819aa": {
+    "name": "日式三文鱼饭团",
+    "original_sha256": "92d7de980ab88fcb4b620ae71f31a88641aae413c020a79d0ec3a225871c6e6e",
+    "staged_sha256": "2745c7d62dcd348714c56b10df12f81d28ba452c086632af166ee81e50c030eb",
+    "basis": "salmon 63°C and deboned, use freshly cooked rice, nori wrap",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "饭分4份，中央放鱼碎压紧成三角。 只用新煮的米饭，用清洁的食品膜辅助整形，做完立即食用。",
+        "text_en": "Divide rice in four, fill with salmon and press triangles. Use freshly cooked rice only, shape it with clean food-safe wrap and serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-71f0e68f123182717893": {
+    "name": "日式金枪鱼蛋黄酱饭团",
+    "original_sha256": "a106f84b9e951ad39da508b967209961a6d8119e718be8baa7a0650dad46a1e0",
+    "staged_sha256": "9540f73211e2d6aaba43f947b4d3a8b95b1ea75c16f685e475fc20a42c5589ca",
+    "basis": "canned tuna and commercial mayo with fresh rice, no room-temperature hold",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "fish",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "饭分四份中央放馅压三角。 只用新煮的米饭，用清洁的食品膜辅助整形，做完立即食用。",
+        "text_en": "Divide rice in four, fill and press triangles. Use freshly cooked rice only, shape it with clean food-safe wrap and serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a71dcbfa60c42c6ca2f7": {
+    "name": "日式梅干饭团",
+    "original_sha256": "af4af750f3d39cd94e8b5f494c7e4a04e07df206324b022379c274752bf8ee64",
+    "staged_sha256": "aa980aa4fec25864c094f31372e1ba3bccace7ae1676ca7babbd3bc8e45dbd00",
+    "basis": "pitted commercial umeboshi, fresh rice, clean food wrap and prompt service",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "饭分4份包梅干压三角。 只用新煮的米饭，用清洁的食品膜辅助整形，做完立即食用。",
+        "text_en": "Divide rice in four, fill with ume and press triangles. Use freshly cooked rice only, shape it with clean food-safe wrap and serve immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-df0d089ed95a2a3a1b5f": {
+    "name": "日式土豆沙拉",
+    "original_sha256": "30ba1cea10254c991e048e244cbdb7e0bcfe277f90352e91372bbd75be31099a",
+    "staged_sha256": "9626429bde6d0627dd1dda1195925191c956e03fcd91815954fe1a743d4a20da",
+    "basis": "fully cooked roots and hard eggs before commercial mayo, cold holding",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "egg",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-73af6570de416ad5d58c": {
+    "name": "日式芝麻酱四季豆",
+    "original_sha256": "669b0cd3719ec054e6f36a50fc9fee0bcba88ab3651d695f30ff1e901105d708",
+    "staged_sha256": "06b6fc68fc5a692193cececece4fbdfe2cc309710bc90cf491c5f13246936bdd",
+    "basis": "fully boil beans for at least 10 minutes from reboil, ground toasted sesame dressing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mortar",
+      "mixing_bowl"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "四季豆入沸水，水重新烧开后至少煮10分钟，至完全熟透再沥干。",
+        "text_en": "Add beans to boiling water. Once the water returns to a full boil, boil for at least 10 minutes until fully cooked, then drain."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d86be82ecc4133ffbd8f": {
+    "name": "日式鸡蛋三明治",
+    "original_sha256": "c3e80fe2dbedbd89bed00cf2ce797bcb706356b183060adbd9d6aba9b87a7ec0",
+    "staged_sha256": "b83e1fd080eeea9f58fdb24d920977c71bb7023fc171fdcaaa434c1f6ac64ae6",
+    "basis": "full set yolks before chopping, commercial mayo and keep chilled",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "egg",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-dbd4382ffa25be97c2df": {
+    "name": "里昂沙拉",
+    "original_sha256": "3273c93e399888664736812f3b9dea801bf420b0601bd51fa1bfb9a4c27f0243",
+    "staged_sha256": "f92147e3dae4065b2d6c861cf38cad9f2f319bcd013006072174b4969aa58c57",
+    "basis": "fully cook bacon and poach eggs fully set at 71°C, toast croutons",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "wheat",
+      "mustard",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ae077f0fb9e8bfcb3bef": {
+    "name": "普罗旺斯橄榄酱",
+    "original_sha256": "1d32e2174aa459d3b24b65c6ae8b84413ff76d8a154a0edc2b0b3231d9cff19c",
+    "staged_sha256": "f535f445de58a548d7efb44e50c68ca4d932feabc726160a784bef803cbea177",
+    "basis": "oil packed anchovies, olives and capers, raw garlic oil spread must stay chilled",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "food_processor",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": [
+      "含生蒜和油。拌好立即冷藏，避免常温存放，最多4天后丢弃。",
+      "Contains raw garlic in oil. Refrigerate immediately, keep out of room-temperature storage and discard after no more than 4 days."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1d23be77d95bb301b690": {
+    "name": "鳀鱼酱",
+    "original_sha256": "4e99d052b83b4e36eea23c5e2aa62bf34ede220dbd6bd7ede0c30e73b0905b15",
+    "staged_sha256": "00470670521de0b396abfcec0715ca292ad1c00fb4562435dc38893eeec8983e",
+    "basis": "commercial anchored fillets with garlic and oil, keep chilled and use promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mortar",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "fish",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": [
+      "含生蒜和油。拌好立即冷藏，避免常温存放，最多4天后丢弃。",
+      "Contains raw garlic in oil. Refrigerate immediately, keep out of room-temperature storage and discard after no more than 4 days."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f45fb9fe6b70e3a3934f": {
+    "name": "法式填馅鸡蛋",
+    "original_sha256": "f4eb3ab26923ad5e9288935d78c309569af966a79214554f403176ecd1e7ee41",
+    "staged_sha256": "7025ed4e47d3d8b80f52f4107e1f637a445d2938a67cd9d348579084cd5d66ef",
+    "basis": "hard-boiled egg and commercial mayo, rapidly chill",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "mustard",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2b7046927f8670a8b914": {
+    "name": "意式米饭沙拉",
+    "original_sha256": "84f486637f0b2b1cc3d60aeb8019aabe575ceee64ad6a892f7d9bdf92b35e75e",
+    "staged_sha256": "caf94f4042db9bae16cd40cffdea29da3ce051240d2285f57119f0f3e1aa8613",
+    "basis": "freshly cooked rice rapidly chilled within 1 hour, vegetables explicitly washed and diced",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "洗米，金枪鱼沥水。洗净番茄和黄瓜并切丁，橄榄对半切。",
+        "text_en": "Rinse the rice and drain the tuna. Wash and dice tomatoes and cucumber and halve the olives.",
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      },
+      "2": {
+        "text_zh": "米煮至无硬芯沥水，薄摊迅速冷却并冷藏。 米饭摊薄，在煮好后1小时内尽快冷却并冷藏。",
+        "text_en": "Cook rice until tender, drain, spread thin and chill promptly. Spread the rice thinly, cool quickly and refrigerate within 1 hour of cooking."
+      },
+      "3": {
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a10d532106e911f28c1c": {
+    "name": "蓑衣黄瓜",
+    "original_sha256": "9c76ff90ae745466fdb36c1c11ed95bc49b9188aa6ebaf46196ddfff2de23e3b",
+    "staged_sha256": "887720984da1d37f4288366237545b462be9917e31b3a8c5d25860983d80805b",
+    "basis": "slice guides prevent cutting through, drain after salting, heat oil carefully",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "chopsticks",
+      "saucepan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-57e9ced7b01e96ab3d2b": {
+    "name": "意式章鱼土豆沙拉",
+    "original_sha256": "a8f4fa941752fb4e85e5e2dafd43547e41362073eb1cef105867e72f3faf0e59",
+    "staged_sha256": "74037016ae140dfbc535ddcab3d8a8fc2191a413ff6253976eaacd0cb1b00f25",
+    "basis": "commercial octopus, follow handling and reheat directions, fully cooked potato and prompt cooling",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-77a3ae0011042b551da3": {
+    "name": "泰式苦瓜清汤",
+    "original_sha256": "7c4cc40a7d648ce2715b46720e91859299de56d6a4235e82fef4cece59cbc680",
+    "staged_sha256": "596d5d3f580b75be76a4ce957964955b911fb24be286ca8cc065becbcf1b8f32",
+    "basis": "3 cm melon rings, pork with fish sauce and white pepper; center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "保持小火微沸；定时检查液面，不让锅干。煮至苦瓜软熟馅中心71°C，余鱼露调味。 用食品温度计确认最大酿段的馅心达到至少71°C。",
+        "text_en": "Maintain a gentle simmer; check liquid level and do not boil dry. Cook until melon tender and filling 71°C, season with remaining fish sauce. Verify the center of the largest stuffed piece reaches at least 71°C with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "3 cm melon rings, pork with fish sauce and white pepper; center 71°C",
+    "titles": [
+      "泰式苦瓜清汤",
+      "Thai pork-stuffed bitter melon soup"
+    ]
+  },
+  "v4b-b69fb436539ab6d3064d": {
+    "name": "越南苦瓜酿肉汤",
+    "original_sha256": "6974e8c129fa89a3e9d4e1aede210c0ab16c8d791b84929f5ba35341989bab4e",
+    "staged_sha256": "0fb470ea6fa62406d6ac9015998db07bd45e8257f6b485ddde5fa14ed93938b5",
+    "basis": "wood ear handled chilled and fully cooked, filling variant with scallion",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "保持小火微沸；定时检查液面，不让锅干。苦瓜软馅心71°C且木耳熟透，余鱼露调味。 用食品温度计确认最大酿段的馅心达到至少71°C。",
+        "text_en": "Maintain a gentle simmer; check liquid level and do not boil dry. Cook until melon tender, filling 71°C and mushrooms cooked, finish remaining fish sauce. Verify the center of the largest stuffed piece reaches at least 71°C with a food thermometer."
+      },
+      "1": {
+        "text_zh": "用冷水短时冷藏泡发木耳，弃泡发水后冲洗，立即煮熟并切碎。苦瓜切段去籽，猪肉末拌木耳、葱花和一半鱼露，填入苦瓜段。",
+        "text_en": "Briefly soak wood ear in cold water in the refrigerator. Discard its soaking water, rinse, boil promptly and chop. Cut and core the bitter melon. Mix the ground pork with wood ear, scallion and half the fish sauce and stuff the sections.",
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "wood ear handled chilled and fully cooked, filling variant with scallion",
+    "existing_dish": "dish-bab69bfb193f8ebb"
+  },
+  "v4b-02a9fb0673de67f7bda1": {
+    "name": "英式鸡蛋蛋黄酱三明治",
+    "original_sha256": "5173f541a362106fe64576d7616b948a68fa09c4324e1395fd305a391f90d547",
+    "staged_sha256": "0cf351139e792943b2b225f3522e1f5882165230ae9c866d89f3a3a48557b83f",
+    "basis": "three hard-cooked eggs, scallion and pepper distinguish Japanese version",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "egg",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-3330a8b0a6fdb88e"
+  },
+  "v4c-545e9d343d84c8e2f7c7": {
+    "name": "醪糟鸡蛋",
+    "original_sha256": "c6bc9c003f43643b6d65cd4b3c2381b109570e0dd2f124f9345d8b4a2363fd62",
+    "staged_sha256": "4881333e8bdd6a81012e58393b17e2a642863bd10a24e740975fe81921b609fb",
+    "basis": "commercial sweet fermented rice, simmer and egg ribbons fully set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "whisk"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": [
+      "醪糟可能含残余酒精。",
+      "Fermented sweet rice may contain residual alcohol."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "identity": "commercial sweet fermented rice, simmer and egg ribbons fully set"
+  },
+  "v4c-5f6f4f91e36320d8de48": {
+    "name": "菠菜粉丝拌花生",
+    "original_sha256": "79ff6148de66621ce2aec3e6aba6d766cfc57abc1c10771ccd566409f12f80b5",
+    "staged_sha256": "dc9a1afa73f93d340e1dab41e6d86654eff8ccfa773aa77e12e8ac496399d796",
+    "basis": "fully cook noodles and spinach, all chilled components promptly served",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "peanut",
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-f470c2432d79d88cbdc0": {
+    "name": "法式普罗旺斯羊排",
+    "original_sha256": "9a0e3fa5a9ccbae861950931710904ec31ec40b8983ddf433262b84ef6bc4b6b",
+    "staged_sha256": "fd8faa8da7cc417aa1f5a5cd9ca5f9d279f36538409d462ce2c69fe97d3ebd71",
+    "basis": "pan-seared chops with herb blend and lemon, same family as oven garlic rosemary chops",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "pan-seared chops with herb blend and lemon, same family as oven garlic rosemary chops",
+    "existing_dish": "dish-940ad26a33fe4e14"
+  },
+  "v4c-551820950a1ca5eba1ad": {
+    "name": "法式面包布丁",
+    "original_sha256": "c5ac43c91fab577003ee8e61519ae5fbde497e90bef4717a6798ac6be452cf8f",
+    "staged_sha256": "6fc211b5353a5e70bda19a0cf9583381b44a3acf460dbc00e6b0823f60dc9613",
+    "basis": "brioche-raisin bread pudding soaked then fully baked at 71°C and chilled promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "whisk",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "175°C烤至表面金黄、中心凝固至少71°C，稍凉。 用食品温度计测中心，剩余成品迅速冷却并冷藏。",
+        "text_en": "Bake at 175°C until golden and center set at 71°C or higher, cool slightly. Use a food thermometer to measure the center. Cool any leftovers quickly and refrigerate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "brioche-raisin bread pudding soaked then fully baked at 71°C and chilled promptly"
+  },
+  "v4c-4543c26362005d961e08": {
+    "name": "西班牙萨尔莫雷霍冷汤",
+    "original_sha256": "b67bc80c098fb0aee6ef8dc60f3c3029fea2c3feef6ecdf0e57c2d9226837f43",
+    "staged_sha256": "70e8919ccf6ced7106b77aed400107c7d51c1467ef169b482fc2decf68a857b3",
+    "basis": "raw tomato and bread emulsion, hard egg, commercial cured ham kept cold",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender",
+      "refrigerator"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "egg",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": [
+      "孕期或免疫功能低下者应避免食用冷食即食肉类。",
+      "People who are pregnant or immunocompromised should avoid chilled ready-to-eat meats."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-a9823e246da78f372af4": {
+    "name": "荷兰煎面包片",
+    "original_sha256": "440c8f41fa9c968586ba894d799f7d8cdd02ede11106c02adb7ebdbb971471cd",
+    "staged_sha256": "d2a93420bad70bf70cc1b0d74d4f83178d6ba3d603ffc7e342ab3d0a40c0173d",
+    "basis": "10 g sugar into dip and remaining 15 g with cinnamon, center fully cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "面包两面短浸蛋奶液不泡烂，黄油中小火分批煎至两面金黄且中心蛋液全熟。 用食品温度计确认面包片最厚处的蛋奶液至少达到71°C。",
+        "text_en": "Briefly dip bread on both sides without soaking apart, fry in butter over medium-low in batches until golden and center custard fully cooked. Use a food thermometer to confirm the custard in the thickest part reaches at least 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "identity": "10 g sugar into dip and remaining 15 g with cinnamon, center fully cooked"
+  },
+  "v4c-4e2e288d2a8be4d08884": {
+    "name": "比利时虾仁番茄",
+    "original_sha256": "e96a396f7a4e859ee2ea950f5bd4f4d60d7562d1aabc16b0a989572ddf5f2026",
+    "staged_sha256": "eb59374ac118cf3043403e9cbf85759a8ef5c50bf9071c2da145192d44511219",
+    "basis": "commercial cooked cold shrimp, tomato washed, commercial mayo and prompt refrigeration",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "crustacean",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-96c9fafb7494e49e3dd6": {
+    "name": "日式海藻黄瓜醋拌",
+    "original_sha256": "71ddf06b3aefb08b86bd6bffa0f81ec866fa412be15be0615bf09b3faf4d9c94",
+    "staged_sha256": "5c7678502b388a4ede3bf1253f39983a23f7e16febed607ed3bdf21f1fb42215",
+    "basis": "dress package-prepared wakame and salted cucumber with vinegar then toasted sesame",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "frying_pan",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-f0e3c7117a36aaf3e8d9": {
+    "name": "泰式青木瓜沙拉",
+    "original_sha256": "18937de4f5268f9766e58f4ca709dcbad003d25135e316ae3b8b0f8c358edc7f",
+    "staged_sha256": "7cb53c2941519a01a6105cb34c6cabbcd53aba333f91ab9b3d255c4f7ff2477f",
+    "basis": "separately fully boil beans before mixing with washed papaya and roasted peanuts",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mortar",
+      "mixing_bowl"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish",
+      "peanut"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-224b82d602449949ea6c": {
+    "name": "越南鱼露蘸汁",
+    "original_sha256": "b58ada922e37d91a905aac4e2f27d87eb2696e0fa1149b51649499e932c968fa",
+    "staged_sha256": "162ca0db8425337f816fffd42530bd9ac9f510e0dd81f855561962a587b684c8",
+    "basis": "measured cooled sugar syrup blended with fish sauce and aromatics, short cold storage",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-b2a1adbc40527ba943d3": {
+    "name": "美式土豆鸡蛋沙拉",
+    "original_sha256": "04b1aa6673c6b2ed52643da5538f219f14e7809e4354374030de867752d78d9c",
+    "staged_sha256": "42e17037d41740070dbd0ecfdb899a34e487df702b54ee0c377b472cd261d712",
+    "basis": "drained tender potato, fully hard-boiled eggs, commercial mayo and chill",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "celery",
+      "mustard",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-ac79ca289a879aed5341": {
+    "name": "阿根廷香草酱",
+    "original_sha256": "4b20a1ef111a751313ae4e461c49679b70c309c7ed32dd9c5f4dab4d3bba138f",
+    "staged_sha256": "45aad226aaa3d6855bf5d966629182695b6fa4fe70caaabe6a098ff1c5b51498",
+    "basis": "washed herbs, vinegar and oil, chill immediately; raw garlic in oil cannot be stored at ambient",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": [
+      "含生蒜和油。拌好立即冷藏，避免常温存放，最多4天后丢弃。",
+      "Contains raw garlic in oil. Refrigerate immediately, keep out of room-temperature storage and discard after no more than 4 days."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-60a346ae3f34b065dbe2": {
+    "name": "法式杏仁奶油",
+    "original_sha256": "d41a8e5d1a2d5a6a16d992fa19218a11255853a73cd50c6b97f254992f3f411c",
+    "staged_sha256": "34efcfce00404f0b0b3bfd6a040eeccbdeb40c4e9522de7411f4c25be6b346f3",
+    "basis": "Raw egg component only; source does not specify complete pastry assembly or a standalone cooked serving.",
+    "equipment": [
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": "Raw almond filling is not a standalone finished recipe. Use only in a specified fully baked application."
+  }
+}

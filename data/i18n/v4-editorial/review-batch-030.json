@@ -1,0 +1,378 @@
+{
+  "v4b-468a94fbb0e1db416335": {
+    "name": "鸡肉蒂卡玛萨拉",
+    "original_sha256": "858a09e0c80ee6436694bb8328184fbf138f0511dffe15b482c5977d4669a36b",
+    "staged_sha256": "64bd6316ddc53c2be0da1727c8b41de1ffa34e42d785a46950780ebac7494e96",
+    "basis": "split spice and ginger-garlic paste between chilled marinade and tomato sauce; finish with cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1",
+          "i3",
+          "i4"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-7a55a5531a78974aea99": {
+    "name": "印度马萨拉鸡肉",
+    "original_sha256": "6c1d2d950d4e5bf8c0eec021071fa86964b1e73cfd0ae8c7343a33c075e8edc1",
+    "staged_sha256": "7891234b86b3e89762b78e2238d6f8b53ddabc170791ecd0771e1844a3c9d68b",
+    "basis": "onion fried in measured oil; named turmeric, ground cumin, coriander and chili before tomato; finish with garam masala",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i7",
+      "i9"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱至金黄，放姜蒜、姜黄孜然芫荽辣椒，加入番茄炒到油析出。 用配方中的菜籽油炒香洋葱。",
+        "text_en": "Fry onion golden, add ginger-garlic, turmeric, cumin, coriander and chili; cook tomato until oil separates. Use the measured rapeseed oil to sauté the onion.",
+        "added_refs": [
+          "i4",
+          "i7",
+          "i8",
+          "i10"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-531a99ae8c1cec51f6a0": {
+    "name": "印度菠菜鸡肉",
+    "original_sha256": "39e563b1d0ab1038a2f5d1dc08dc339d867b2585bd7b3cae7b962e0cd655683a",
+    "staged_sha256": "92fca17f016488bb7bf76c07075f34e3442d993a2a9ee830650e0676471037ef",
+    "basis": "washed and blanched spinach blended before simmering, distinct green sauce; measured oil fries aromatics",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "blender"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱姜蒜孜然，放番茄熬稠，再炒鸡块。 用配方中的菜籽油炒香洋葱。",
+        "text_en": "Sauté onion, ginger-garlic and cumin, reduce tomato, toss chicken. Use the measured rapeseed oil to sauté the onion.",
+        "added_refs": [
+          "i5",
+          "i8"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f01fc22c19d788f34f92": {
+    "name": "印度科尔马鸡肉",
+    "original_sha256": "081e5b9816a1b056095650613fc3f039b9a92b7e52b9c0df456237a96f2eb3bd",
+    "staged_sha256": "3041945455885a33d2e6af3bd6c751dfbc0a2112303095a2675533b63cd6cbfb",
+    "basis": "split garam masala between chilled yogurt marinade and finish, cashew puree added with measured water",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "blender",
+      "refrigerator"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "cashew",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i3",
+          "i4",
+          "i6"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i4",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-d934cc48880fa17283f0": {
+    "name": "印度卡代鸡肉",
+    "original_sha256": "982f34d7621cc3925865e4762deab0361c58c6568c1071da44d176b0e9b1609e",
+    "staged_sha256": "c849b92b27a0685174e6f2a273ffa3ada5856f142a67c9700beedb9f438d10fc",
+    "basis": "late pepper and onion chunks remain crisp; ground coriander and cumin fried in measured oil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒半洋葱姜蒜、芫荽孜然辣椒，放番茄和鸡煸炒。 用配方中的菜籽油炒香洋葱。",
+        "text_en": "Fry half onion, ginger-garlic, coriander, cumin and chili, add tomato and chicken. Use the measured rapeseed oil to sauté the onion.",
+        "added_refs": [
+          "i5",
+          "i6",
+          "i9",
+          "i10"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-7c4f0d2f0f8a86b18bf7": {
+    "name": "印度椰奶鸡",
+    "original_sha256": "20d8166e2f48a5849e6b8ed7efde0e35b85b798ec0faa6a7567c734e01d3ed44",
+    "staged_sha256": "cd6fa0449b3654cbda88502f9ee26107295b05522aec41767c22adf061489915",
+    "basis": "named spice base cooked in measured oil before coconut milk is simmered gently",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱姜蒜至香，放姜黄芫荽孜然辣椒及鸡块拌匀。 用配方中的菜籽油炒香洋葱。",
+        "text_en": "Sauté onion and ginger-garlic, stir turmeric, coriander, cumin and chili into chicken. Use the measured rapeseed oil to sauté the onion.",
+        "added_refs": [
+          "i4",
+          "i6",
+          "i8",
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0f689f22d3599135a372": {
+    "name": "印度羊肉科尔马",
+    "original_sha256": "7e6d0994c047dcb05440945e1bba683de2f4021fe884e225f89f4052a75d1df8",
+    "staged_sha256": "331d0a52e8c435521057bcdefdb574dc1315e4b90d7f9f087720ea2b3949783d",
+    "basis": "lamb fork-tender before adding cashew and salt, chilled yogurt marinade and measured thermometer check",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7",
+      "blender",
+      "refrigerator"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "cashew",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "羊肉叉软后加入腰果泥盐余香料，煮至浓稠热透。 用食品温度计确认最厚羊肉块中心至少74°C。",
+        "text_en": "Once lamb fork-tender, add cashew puree, salt and remaining spice, simmer thick and hot. Check the largest piece of lamb reaches at least 74°C in the center.",
+        "added_refs": [
+          "i1",
+          "i4",
+          "i6"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1",
+          "i3",
+          "i4",
+          "i6"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-55a9d89117f507a8d0f1": {
+    "name": "印度羊肉马萨拉",
+    "original_sha256": "460d0fdff48d2c53291cac867ad3f40448b2bade6e61cc9c3fa5c5ce9a4ae45c",
+    "staged_sha256": "1e07a910bad5a8cc97863568081ee900dab3ddf7ab8f7bb6c836dc05452ba205",
+    "basis": "browned whole lamb pieces, tomato-water braise until tender; named coriander and ginger-garlic paste",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱姜蒜孜然芫荽姜黄，加入羊肉炒上色、番茄水。 用配方中的菜籽油炒香洋葱。",
+        "text_en": "Sauté onion, ginger-garlic, cumin, coriander and turmeric, brown lamb, add tomato and water. Use the measured rapeseed oil to sauté the onion.",
+        "added_refs": [
+          "i1",
+          "i4",
+          "i6",
+          "i9"
+        ]
+      },
+      "3": {
+        "text_zh": "小火盖焖至羊肉叉软，盐和葛拉姆马萨拉调味收浓汁。 用食品温度计确认最厚羊肉块中心至少74°C。",
+        "text_en": "Cover and simmer until lamb fork-tender, season with salt and garam masala, reduce. Check the largest piece of lamb reaches at least 74°C in the center.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5c894e29d60cb2318f96": {
+    "name": "巴基斯坦卡拉希鸡",
+    "original_sha256": "4af87b63bb31f0db46dca7bd09a43ebbc426185fbe2f5e51a1658bdb754a5cab",
+    "staged_sha256": "3096148cba42dfab08defc00dd59f36be041e22a80b9753d88ff4b6f27794702",
+    "basis": "uncovered tomato reduction, sliced chili and cilantro at finish; distinct from simmered spice curries",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i4"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3",
+          "i5"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

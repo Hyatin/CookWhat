@@ -1,0 +1,938 @@
+{
+  "v4a-ead506f5a62f17998c69": {
+    "name": "意式扁豆意面",
+    "original_sha256": "88c3883219d49dae681feb02339cebb4e8f7149a883d0053ab89d214a25b0b5c",
+    "staged_sha256": "3bbb28f7dfae7bdd239a574f9fb9480e50a4b15ec16d1e0ee18b60b30974cb17",
+    "basis": "canned drained lentils and boiled conchiglie with mirepoix; retain thick broth",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b7933ecf674913be5056": {
+    "name": "法式绿扁豆汤",
+    "original_sha256": "9af8bb0b973221b282d2721ba12ec1dbdeae3e1b0ea7b09557bfd382186b0365",
+    "staged_sha256": "f64dbe9acd3dc57b351899e90f63905d2cec103856c4b198d16723d69697d8aa",
+    "basis": "already cooked lentils heated with diced vegetables and thyme, some mashed to thicken",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "celery",
+      "stock_label"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-58721902e424ff86b7e9": {
+    "name": "泰式黄咖喱鸡",
+    "original_sha256": "c7e6eb2a92fd1e6be367ee412003d31eb35784d1830b5dd1413ac8e09193f762",
+    "staged_sha256": "2393f1278bbd433f27761de06512380995bc6ee456beb7c27e92ee441fc52e8c",
+    "basis": "yellow paste first in thick coconut milk, potatoes fork-tender and chicken 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "土豆叉嫩、鸡74°C，鱼露调味。 用食品温度计确认最厚处。",
+        "text_en": "Potato fork-tender, chicken 74°C; season with fish sauce. Verify the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-908150eb3bbb52eb1867": {
+    "name": "泰式菠萝咖喱虾",
+    "original_sha256": "9abaecc29ee041860622b3bc6f50ecc8d4f4bc25fbc9e4f4688bcd7b533d0f91",
+    "staged_sha256": "9b52283495adab8cd3b02b01e3dcc45d1f29483d572523e4e1e9b4101785a1db",
+    "basis": "pineapple and pepper simmer in red sauce first, shrimp at 63°C opaque",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "crustacean",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放虾煮3–5分钟至不透明63°C，鱼露调味。 用食品温度计确认最厚处。",
+        "text_en": "Poach shrimp 3–5 minutes until opaque at 63°C, add fish sauce. Verify the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b2007fb54736a8536173": {
+    "name": "咖喱鸡胸肉",
+    "original_sha256": "efbb3f1f6b909fc6b4d1f4aae23c9ef004c6a067962f2173f1c142aca92c01f6",
+    "staged_sha256": "54c3586170f60af51c9ca9598423615da0af443afac6901f8e050e6c931c79a4",
+    "basis": "measured oil and roux, 2 cm chicken reaches 74°C and vegetables tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "spice_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "关火化入咖喱块，低火煮至酱稠、土豆软且鸡74°C。 用食品温度计确认最厚处。",
+        "text_en": "Dissolve curry roux off heat, simmer until thick, potatoes tender and chicken 74°C. Verify the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-152e39b1cd574d8bbd1f": {
+    "name": "日式咖喱乌冬",
+    "original_sha256": "0eb4e4a2bde98e9fbe7e7a55f45ffb1a91ad6b9a7707802fcf4db0a3fb4dd66d",
+    "staged_sha256": "e3e12118f52101fe184852cdb8cc07930da1b2aac01ea8b8b79387de1d22ea34",
+    "basis": "pork simmers to 71°C, add roux off heat and broth at service",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "wheat",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-56c273a04e3a5a7100cd": {
+    "name": "印度红扁豆咖喱",
+    "original_sha256": "798c5f6e1b64e1bd00a9bf23bd418d8d11152d8e8e2aa2f6ff72f38f82f7d5e3",
+    "staged_sha256": "18673f365b1bde9e29b9830ab3560df94350663e7153428fd965e89e65f98627",
+    "basis": "boil red lentils until completely soft, temper cumin and turmeric in reduced tomato",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-178c875cc971c4a2bc05": {
+    "name": "法式烟熏培根扁豆",
+    "original_sha256": "3ac9ae21e969a9f809e15fab1c5b29dbce970bad472145d38b2e0aa49292d6cd",
+    "staged_sha256": "05327756e7c8b0d106bf9714015b32705a79724f54519aec966a1d5d03050f7f",
+    "basis": "render bacon and cook through, explicit Puy lentils and bay, cook until tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i1",
+          "i3",
+          "i4"
+        ],
+        "text_zh": "煎培根至出油并全熟，炒胡萝卜和洋葱至软香，放普伊扁豆、鸡高汤和月桂叶。",
+        "text_en": "Cook bacon until rendered and fully cooked, soften carrots and onion in the fat, then add Puy lentils, chicken stock and bay leaf."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-45e8457f4fa3d4e9bfaf": {
+    "name": "意式炖扁豆猪肉肠",
+    "original_sha256": "739eeb2aed7650ce1fc1dfe4b3e0dfbd2d87b35c2eccbf0b86c09448f4b38863",
+    "staged_sha256": "dd013d68017e15e9cc1160fc3294071bbb7b28fc5510ab8f4cdc2958a457ebfd",
+    "basis": "cook cotechino by package, check raw sausage 71°C, tender lentils",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "科泰基诺香肠按包装煮熟。另用橄榄油炒洋葱和胡萝卜，放绿扁豆和高汤煮至豆粒全软。",
+        "text_en": "Cook the cotechino thoroughly according to the package. Separately sauté onion and carrot in olive oil, then simmer green lentils in the stock until fully tender.",
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i6"
+        ]
+      },
+      "3": {
+        "text_zh": "香肠切厚片铺热扁豆，生制猪肠中心至少71°C。 用食品温度计确认最厚处。",
+        "text_en": "Slice sausage over hot lentils, raw pork sausage must reach 71°C. Verify the center of the thickest portion with a food thermometer.",
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-416b89305dbe875b60be": {
+    "name": "法式贻贝咖喱",
+    "original_sha256": "e3b4128ea21ec66995de15bcaf1d4593d5588019ad766a49f115ade29d4933db",
+    "staged_sha256": "67819a23e3d5ea2a8f49a80f59f4a60124e0528d15e85820d6c9a43c042de5a4",
+    "basis": "live shellfish discard broken/nonclosing/opening failures, fully cook then cream reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "mollusc",
+      "wine_label",
+      "milk",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ae09278865b107a2b25e": {
+    "name": "德式扁豆汤",
+    "original_sha256": "72ba54452ca94dd1252379a9bda4f7d6968b059fd6c7acba3546ed74b41a32c1",
+    "staged_sha256": "3acc93c5e58eae6caf609ee37716e0fc2dd8816208d714f0426c85f00f21bbf9",
+    "basis": "explicit measured rapeseed oil and green lentils, cook thoroughly before apple vinegar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "celery",
+      "stock_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用菜籽油炒香洋葱、芹菜和胡萝卜，加入干绿扁豆、土豆及蔬菜高汤，煮开。",
+        "text_en": "Sauté onion, celery and carrot in rapeseed oil. Add the green lentils, potatoes and vegetable stock and bring to a boil.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6d40b6f16f0c22f06f26": {
+    "name": "希腊扁豆汤",
+    "original_sha256": "7cffb1e8d6abb2b0539bd90ab380adaaa8efdcf4769300d289185c430fd77810",
+    "staged_sha256": "cff695b9138359be4738b5c4b3711f9fce50f009314fae4d4c62685069718baa",
+    "basis": "green lentils fully boiled in tomato and bay before vinegar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用橄榄油炒洋葱、胡萝卜和蒜，加番茄、绿扁豆、水和月桂叶煮开。",
+        "text_en": "Sauté onion, carrot and garlic in olive oil. Bring tomato, green lentils, water and bay leaf to a boil.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-1ad4072ab7e5bce9ac50": {
+    "name": "土耳其扁豆汤",
+    "original_sha256": "e6160886a4b8a32770be66559d0a2d81ba1280997d7c34952c0e1608d679d68e",
+    "staged_sha256": "4e917d55619eb9ae025d3210ed5667502b0755293843a3bcadb566e86f200c7e",
+    "basis": "red lentils and roots tender, switch off to immersion blend without splashes",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "煨至扁豆和土豆完全软熟。关火，用手持搅拌机小心搅匀，避免热汤飞溅，再用盐和柠檬汁调味。",
+        "text_en": "Simmer until lentils and potatoes are completely tender. Turn off the heat and carefully purée with an immersion blender to avoid hot splashes. Season with salt and lemon juice."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-42e09c41fbcb27845a64": {
+    "name": "摩洛哥扁豆鹰嘴豆汤",
+    "original_sha256": "04f61f80e59568b004fbbc467b3cc907712977701fe35965bcd99502e7d0e8ca",
+    "staged_sha256": "e88422a1a6752ef9fcbc135b882e84b29628a80f4b983d41a74162a52f733834",
+    "basis": "red lentils cooked fully and precooked chickpeas added late, cilantro finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-58f46e75653e819adbd1": {
+    "name": "印度果阿虾咖喱",
+    "original_sha256": "fc1f79d024b56c8968a7bd03a26aa01873c065a94d9215799a111512f1470a92",
+    "staged_sha256": "49f786d13adafb95dd1007288030dfbf1f3146ab14e47ef8897f5f355b096f16",
+    "basis": "named ginger-garlic and spices, coconut tamarind broth, shrimp opaque at 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i9"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "菜籽油炒香洋葱、姜蒜泥、姜黄粉、芫荽籽粉和辣椒粉。加番茄收浓，再加椰奶和罗望子酱煮开。",
+        "text_en": "Sauté onion, ginger-garlic paste, turmeric, ground coriander and chili powder in rapeseed oil. Cook down the tomatoes, then add coconut milk and tamarind paste and bring to a boil.",
+        "added_refs": [
+          "i5",
+          "i6",
+          "i7",
+          "i8",
+          "i9"
+        ]
+      },
+      "3": {
+        "text_zh": "汁微沸加虾煮至63°C不透明，盐调味。 用食品温度计确认最厚处。",
+        "text_en": "Simmer shrimp in sauce until opaque and 63°C, season with salt. Verify the center of the thickest portion with a food thermometer.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0dd7c6018bdcda39bf2f": {
+    "name": "印度椰奶鱼咖喱",
+    "original_sha256": "224b381bf13bd610803bb1ecbc10674665a51b1ae77cff3262eb290cab68b9a3",
+    "staged_sha256": "107c3f0779db097908eceb7eb3ead8e804be2ec275724f28900f9efa6fcb0d01",
+    "basis": "temper mustard seeds, named spices, gentle fish poach and bone check",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "fish",
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "菜籽油小心爆香芥末籽，放洋葱、姜蒜泥、姜黄粉和辣椒粉炒香，再加番茄、椰奶和罗望子酱煮开。",
+        "text_en": "Carefully temper mustard seeds in the rapeseed oil. Fry onion, ginger-garlic paste, turmeric and chili powder until fragrant. Add tomato, coconut milk and tamarind paste and bring to a boil.",
+        "added_refs": [
+          "i10",
+          "i5",
+          "i6",
+          "i8"
+        ]
+      },
+      "3": {
+        "text_zh": "鳕鱼入酱汁小火煮至完全不透明、最厚处中心至少63°C，用食品温度计确认。轻摇锅避免鱼块碎散，最后用盐调味。",
+        "text_en": "Gently simmer the cod until opaque throughout and the thickest part reaches at least 63°C with a food thermometer. Shake the pan gently to avoid breaking the fish and season with salt.",
+        "added_refs": [
+          "i11"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-26c24d013d0c58c18255": {
+    "name": "印度碎羊肉咖喱",
+    "original_sha256": "b868e000f49010db89dc605076f9fe24566ccdd9a058cbc8b2a885d238c08832",
+    "staged_sha256": "98e78d865e20b1a50d13a3afbd581e7425e9340d55527a185a5e011cbdd78e05",
+    "basis": "ground lamb browned, coriander and aromatics explicit, cook fully to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用油炒香洋葱、姜蒜泥、孜然粉和芫荽籽粉。炒散羊肉末至变色，再加番茄炒香。",
+        "text_en": "Fry onion, ginger-garlic paste, ground cumin and ground coriander in oil. Break up the minced lamb and brown it, then cook with the tomatoes.",
+        "added_refs": [
+          "i5",
+          "i7"
+        ]
+      },
+      "3": {
+        "text_zh": "加入豌豆煮熟，肉末至少71°C，盐和葛拉姆马萨拉调味。 用食品温度计确认最厚处。",
+        "text_en": "Cook peas through, ensure lamb mince at least 71°C, add salt and garam masala. Verify the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-24ddfdc9d8167246ff41": {
+    "name": "泰式红咖喱",
+    "original_sha256": "53859aaa5911daee92a0729f2120c9c440d56a141821919056a6ac0136db780c",
+    "staged_sha256": "f2d66ead3fbf6380ca9d72e364232fc1714e44e9603d0cbfa2dcf8f578388c37",
+    "basis": "red paste heated in coconut milk, chicken 74°C, final pepper, sugar and basil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "鸡74°C、茄子软后加甜椒煮熟，鱼露糖罗勒调味。 用食品温度计确认最厚处。",
+        "text_en": "When chicken reaches 74°C and eggplant tender, cook pepper through, add fish sauce, sugar and basil. Verify the center of the thickest portion with a food thermometer."
+      },
+      "2": {
+        "text_zh": "锅中浓椰奶少量炒泰式红咖喱酱，放鸡拌炒，加入余椰奶和茄子。",
+        "text_en": "Fry red curry paste in a little thick coconut milk, toss chicken, add remaining coconut milk and eggplant.",
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "泰式红咖喱",
+      "Thai red chicken curry with eggplant"
+    ]
+  },
+  "v4b-aaced3b15c655fdb589b": {
+    "name": "泰式绿咖喱茄子鸡",
+    "original_sha256": "c4784df573f987942ecd5480bb7292290ed06033afdf76f9cf6c5f8b4133272a",
+    "staged_sha256": "4ccbba4c26533fcd2f67aa60540dc3543216649ec2d701e95e19cdcf219eb4ae",
+    "basis": "include lime leaves before simmer and remove tough parts, chicken 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "小火煮至鸡74°C、茄子软透，鱼露糖调味撒罗勒去叶梗。 用食品温度计确认最厚处。",
+        "text_en": "Simmer until chicken 74°C and eggplant tender, season with fish sauce and sugar, add basil, remove tough leaves. Verify the center of the thickest portion with a food thermometer."
+      },
+      "2": {
+        "text_zh": "少量浓椰奶炒泰式绿咖喱酱，鸡入锅炒，再加余椰奶茄子青柠叶。",
+        "text_en": "Fry green curry paste in a little thick coconut milk, toss chicken, add remaining milk, eggplant and lime leaves.",
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-8d55652a02a174b0"
+  },
+  "v4b-477ee522c936423b9cab": {
+    "name": "泰式帕能牛肉咖喱",
+    "original_sha256": "c85ef82d2443c211ebb4d83fbb5ad16cc5b10418603c1f49b4dd0b41701c4aa0",
+    "staged_sha256": "7bdd20b826534b94cd328a62efcb9a7fd456117947575e89972a34758e6722ce",
+    "basis": "Panang paste cooked, shaved makrut leaves, thin beef cooked to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "fish",
+      "peanut",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "帕能咖喱酱在少量浓椰奶中炒香，加剩余椰奶煮稠。",
+        "text_en": "Fry the Panang curry paste in a little thick coconut milk until fragrant, add the rest of the coconut milk and simmer to thicken.",
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "3": {
+        "text_zh": "加入牛肉片和甜椒煨煮，用食品温度计确认肉最厚处至少71°C。用鱼露、白糖和切细的青柠叶调味。",
+        "text_en": "Simmer sliced beef and bell pepper. Use a food thermometer to ensure the thickest meat reaches at least 71°C. Season with fish sauce, sugar and shredded makrut lime leaves.",
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-4a5f302e9079679870f9": {
+    "name": "泰式马萨曼咖喱",
+    "original_sha256": "7900c8c60d0daecdfb5a90ba4a443e6f35507b7f51fd5d726f461f9dd8acdd89",
+    "staged_sha256": "e1ff759486a3380433ed5e568045abac65b33ac4a158c4e4cdf091a44a7e3b93",
+    "basis": "roasted peanuts with tamarind and fish sauce, potatoes tender and chicken 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "peanut",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "用食品温度计确认鸡肉最厚处达到74°C，土豆完全软熟后，加入罗望子酱、鱼露、白糖及烤过的花生。",
+        "text_en": "Check the thickest chicken reaches 74°C with a food thermometer. When the potato is fully tender, stir in tamarind paste, fish sauce, sugar and toasted peanuts.",
+        "added_refs": [
+          "i7"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2b627570fb8a1ec58e23": {
+    "name": "斯里兰卡椰奶鸡咖喱",
+    "original_sha256": "d90c28160cb798fb8607049eab5155282a0603a016de7042c44973f1b3f564e3",
+    "staged_sha256": "f5df75a3031ba2d301592d973fbe6868c9a9f3a392d3c7be93d010f64b6395ac",
+    "basis": "explicit ginger-garlic, cinnamon cooked and removed late, coconut chicken 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用菜籽油炒香洋葱、姜蒜泥、肉桂、咖喱粉和辣椒粉，加鸡肉和番茄炒香。",
+        "text_en": "Fry onion, ginger-garlic paste, cinnamon, curry powder and chili powder in rapeseed oil. Add chicken and tomatoes and stir until fragrant.",
+        "added_refs": [
+          "i5"
+        ]
+      },
+      "3": {
+        "text_zh": "加椰奶盐小火煮至鸡74°C及酱汁浓稠，取出肉桂。 用食品温度计确认最厚处。",
+        "text_en": "Simmer with coconut milk and salt to chicken 74°C and thick sauce, remove cinnamon. Verify the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0b2d82aad74ee159d482": {
+    "name": "巴基斯坦羊肉咖喱",
+    "original_sha256": "ac3d8973d57513545d4059ce03b96ddda6c45cbeb04473a7099c77a4f5b97cbc",
+    "staged_sha256": "275ea6b225337949b4af809adddcf7a9dc3b13baa868bf6b33477edef04b67cc",
+    "basis": "specified spices and yogurt covered braise, tender lamb reaches at least 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱至深金黄，加入姜蒜泥、葛拉姆马萨拉、芫荽籽粉、辣椒粉及羊肉炒香，再加番茄、打匀的酸奶与水。",
+        "text_en": "Fry the onions in oil until deep golden. Add ginger-garlic paste, garam masala, ground coriander, chili powder and lamb and brown the meat. Add tomatoes, whisked yogurt and water.",
+        "added_refs": [
+          "i1",
+          "i5",
+          "i6",
+          "i7",
+          "i8"
+        ]
+      },
+      "3": {
+        "text_zh": "盖锅煨至羊肉叉子能轻松扎透，用食品温度计确认最厚处中心至少74°C。加盐后开盖收汁。",
+        "text_en": "Cover and simmer until lamb is fork-tender. Use a food thermometer to confirm the center of the thickest piece reaches at least 74°C. Season and reduce uncovered."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ac91df348a423466c01a": {
+    "name": "日式咖喱饭",
+    "original_sha256": "112ae4f856db385ec18ff749f31d63539a7d90029e7e999b5b0dc7ae1fd7231c",
+    "staged_sha256": "1847ef2e360e0bd754df5a67e6aaff79a4bdb8ea30a05a659d792ecb8e1fa368",
+    "basis": "hot fully cooked rice, roux off heat and chicken 74°C before finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱鸡上色，加入根菜水煮至菜近软鸡74°C。 用食品温度计确认最厚处。",
+        "text_en": "Sauté onion and brown chicken, add roots and water until almost tender and chicken 74°C. Verify the center of the thickest portion with a food thermometer."
+      },
+      "3": {
+        "text_zh": "关火化咖喱块再小火煮至菜软汁稠，浇热饭。 使用新煮热饭，或将妥善冷藏的熟饭加热至至少74°C再盛饭。",
+        "text_en": "Dissolve curry roux off heat, simmer until roots tender and sauce thick, serve over hot rice. Use freshly cooked hot rice or reheat properly refrigerated cooked rice to at least 74°C before serving."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-b0c038990c333dbbd9ee": {
+    "name": "法式鸭腿扁豆",
+    "original_sha256": "4f2dc224afce83dbd7b7278f2757f3e01ce5f70357d8896ace5f7e744ec545f1",
+    "staged_sha256": "f6672b2c05da4c9d2f4f5a7013b44d9699071ba89152f80df8c1379071c11194",
+    "basis": "render duck before braising, add Puy lentils late, 74°C and fall-off-bone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "celery",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入扁豆继续炖至豆全熟、鸭肉易离骨且中心74°C，必要时补热水。 用食品温度计确认最厚处。",
+        "text_en": "Add lentils and simmer until tender, duck pulls from bone and center 74°C; add hot water if needed. Verify the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-8aeb7f2ea3c6c10b940c": {
+    "name": "西班牙扁豆炖香肠",
+    "original_sha256": "ae115017219a4c6d97595e922b89c5d1690653458905cb9caf883594f4665b17",
+    "staged_sha256": "7c3854fbc09843fc7155290e1d9c902597971514984e5ee70741887874afbd13",
+    "basis": "fully boil lentils then potato, fresh chorizo 71°C and remove bay",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加扁豆水月桂煮开后小火炖，最后20分钟加土豆，至豆完全软熟、香肠中心71°C、土豆软透。 用食品温度计确认最厚处。",
+        "text_en": "Boil lentils, water and bay, then simmer, add potatoes for last 20 minutes until beans tender, sausage 71°C and potatoes tender. Verify the center of the thickest portion with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-6776b0ddc752710222c7": {
+    "name": "南非咖喱肉末焗蛋",
+    "original_sha256": "e00a260c12a71b88d64b30efaf89df4ea12bfc5dde55dfb834d805a9e2c521fd",
+    "staged_sha256": "27d5c61a97cfc08492a6bb51429c0bf5a77799ff2018163ac6ace7bbcca8f99f",
+    "basis": "separate milk for bread and topping, fry mince at 71°C then bake assembled meat casserole at 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "frying_pan",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk",
+      "spice_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i11"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "焗盘放烤箱中层，烤至表面蛋奶液完全凝固。用食品温度计测中心至至少74°C，取出月桂叶。",
+        "text_en": "Bake on the middle rack until the custard topping sets completely. Check the center reaches at least 74°C with a food thermometer. Remove the bay leaves."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

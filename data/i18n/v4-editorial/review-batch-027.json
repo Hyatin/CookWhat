@@ -1,0 +1,1291 @@
+{
+  "v4a-2b957878ee42df0cd1dd": {
+    "name": "日式麻婆豆腐饭",
+    "original_sha256": "55cd4e2b06490f80b481c8f7b1d42fdf5fbca90e22289a829c08d3e7b93ee32c",
+    "staged_sha256": "c32db1e305667a062281308eae72b154954d56ec585ff7bc15750a438e285ad7",
+    "basis": "red miso explicit, mince 71°C, starch separately cooled, hot prepared rice",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-80d91d86b050b6fa249d": {
+    "name": "荷叶糯米排骨",
+    "original_sha256": "d6848b5ac9a27629ad6c8f17c5a4251e157872e3c01db121f688833e16b0c709",
+    "staged_sha256": "33c5901c34cdcb229f3ad70b154181b67c63a3bb5061390382f6b6afa2f2da29",
+    "basis": "refrigerated soak and measured sauces, steam packets through with ribs 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "糯米冷藏浸泡4小时，沥水。食品级荷叶按包装泡软，排骨切段，和姜、生抽、料酒、蚝油拌匀。",
+        "text_en": "Soak the glutinous rice in the refrigerator for 4 hours and drain. Soften culinary lotus leaves as directed. Cut the ribs and toss with ginger, light soy sauce, cooking wine and oyster sauce.",
+        "added_refs": [
+          "i4",
+          "i6",
+          "i7"
+        ]
+      },
+      "3": {
+        "text_zh": "盖蒸60–80分钟，排骨71°C以上且糯米无硬芯；荷叶不吃。 测排骨最厚处避骨，剩余糯米尽快分浅容器降温后冷藏。",
+        "text_en": "Steam covered 60–80 minutes until ribs at least 71°C and rice tender; discard leaves. Check the thickest part of the ribs away from bone. Cool any leftover rice quickly in shallow containers and refrigerate."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e441331a6b96b5973db8": {
+    "name": "法式烤盅鸡蛋",
+    "original_sha256": "b69a055fd47defbf5eedca82042f29c8f5982ff0f21ae987c00a2a99249b1537",
+    "staged_sha256": "80a689c8d0858d18bba8310ea8a52803af6381bca9cae53951c27ed5ed843489",
+    "basis": "use two oven-safe ramekins, water bath to center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_a16b26f2b0c6c7d6",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5ad653343c2ce6091a38": {
+    "name": "法式奶酪烤盅蛋",
+    "original_sha256": "cdf3316c70d722880be44561b7e565085d57d81fb07e5ae04fa577f3fa5cfb78",
+    "staged_sha256": "9015aea7e7d1244a321011a228f6e9459b70e564d05d901bf44373a4ba05ab74",
+    "basis": "Gruyère and cream baked in two oven-safe ramekins with water bath, 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_a16b26f2b0c6c7d6",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-a811dbcca2d1f445"
+  },
+  "v4a-924c8c67499ee06f4192": {
+    "name": "法式萨瓦奶酪火锅",
+    "original_sha256": "7fa69b4d4bef3dc135325527a15362568ab4f9ab527d1f543731d8d288dfea43",
+    "staged_sha256": "23e3cf581553aeca6eb159b3d723b0f32e2dd1e1c55845d81c3379085d04b0c0",
+    "basis": "three real cheeses, dissolve starch in reserved wine and use cut bread, slow emulsification",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "grater",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wheat",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "擦碎格鲁耶尔、博福尔和孔泰奶酪，法棍切3厘米丁。切半的蒜擦过锅内壁。",
+        "text_en": "Grate Gruyère, Beaufort and Comté. Cut the baguette into 3 cm cubes. Rub the pot with halved garlic.",
+        "added_refs": [
+          "i2",
+          "i3",
+          "i7"
+        ]
+      },
+      "2": {
+        "text_zh": "留30毫升白葡萄酒调淀粉浆。其余酒加热至轻微冒泡，把三种奶酪分次搅入融化。",
+        "text_en": "Reserve 30 mL white wine for the cornstarch slurry. Warm the rest until gently bubbling, then gradually stir in all three cheeses to melt.",
+        "added_refs": [
+          "i2",
+          "i3"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d980a97bc67de904988a": {
+    "name": "法式鸭肉土豆泥派",
+    "original_sha256": "8a84d588ed635988e810a6041576d12d69ee2cc5982144ee518089fbae83d96a",
+    "staged_sha256": "0d89ccf634bbc6067cd1bddf6a129a7c420f069afa15707e54f1ec85de6155cb",
+    "basis": "fully cooked confit per package, explicit cooked onion and duck, center 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i2",
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-676c8b0ff5591ca07313": {
+    "name": "意式香肠土豆烤盘",
+    "original_sha256": "18272f151467259f018dc42ef58e872b3788117d1077b5d220f350c3cea1193c",
+    "staged_sha256": "db9448e3a5d6d317fa5036d54332cf705734d9766393fc414d1c7566149c2b54",
+    "basis": "rosemary explicit with potatoes; raw sausage added after potatoes start and cooked to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-305ef8953f27e49c43d9": {
+    "name": "意式森林风味意面",
+    "original_sha256": "fabff86d5f9e8d14f8a1bef484c856389123009e7139e673a53c0fa68e11cb2f",
+    "staged_sha256": "884de38e155b3c5d265e41f59b11478d353439205c218129b1edbbcb1f1b3783",
+    "basis": "traceable edible porcini, named and fully cooked before cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "只用可追溯的商品双孢蘑菇和已确认可食用的鲜牛肝菌，清洗或刷净后切片；蒜和欧芹切碎，擦碎奶酪。",
+        "text_en": "Use traceable commercial button mushrooms and positively identified edible fresh porcini. Clean and slice them, mince garlic and parsley and grate cheese.",
+        "added_refs": [
+          "i4"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-b3353412b9006ed2a0e2": {
+    "name": "意式西葫芦花意面",
+    "original_sha256": "5deaddeb98afc5aa4d8476ebf5d075ab590662fa8cc338b6eeefd35748449521",
+    "staged_sha256": "29d573512ed55b83ba180132032ca87b6a65f7343d0eedbf72005997581255f9",
+    "basis": "culinary blossoms rinsed and cooked through with zucchini; discard bitter squash",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "花去蒂和蕊冲净撕条，西葫芦切细半圆，蒜切片，奶酪磨细。 只用食品级西葫芦花。西葫芦若有异常苦味，整根弃去。",
+        "text_en": "Trim and rinse flowers, remove stamens and tear; slice zucchini into half moons, slice garlic, grate cheese. Use culinary zucchini blossoms only. Discard any zucchini that tastes unusually bitter.",
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6577be555588820470f9": {
+    "name": "普利亚芜菁叶猫耳朵面",
+    "original_sha256": "c66281c0ac3a7eafc5e97196d0fd923ec32e426249fe38dd4e19254d1d30913e",
+    "staged_sha256": "6074273932ac86695af1227fa356f9cc56cca3ba93a7c3321c80d1e86d80eb92",
+    "basis": "cultivated turnip greens cook tender and toss with anchovy garlic oil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "4": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-50db57ba56b711884755": {
+    "name": "卡拉布里亚辣香肠意面",
+    "original_sha256": "12d0702c0ff1986f465d0c592472b25d2138928c98fa84802ca64360a869372a",
+    "staged_sha256": "850b6926d7d3778038a58abacf1a20382282feb8e265c8168ca258aea4a5e4d3",
+    "basis": "raw sausage crumbled and fully cooked before tomato, cheese finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-29b2f0e8c198f08aad3a": {
+    "name": "艾米利亚火腿奶油面",
+    "original_sha256": "fc04ac35854a87443f96a5c924fff1b16e7d3c52ac90b5745be3b59faab6d4d3",
+    "staged_sha256": "9843af2650749152263994c0177ab25b00f9c6db9009147883b8ca2142fc4c7a",
+    "basis": "fully cooked ham explicitly sliced and reheated, cream sauce gently reduced",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c0c08754ad2c8a5c879f": {
+    "name": "意式奶油火腿小饺子",
+    "original_sha256": "3365c63aedee9fc444e70d4d2ff347358038a25d6e0ab3cbbd3b95987792b4f4",
+    "staged_sha256": "659934c028aa2dda4655b25c584d176b364d961352e38aefc9f4f537fab81130",
+    "basis": "packaged filling doneness, one pasta cooking step, hot ham and cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "另锅烧开约2升水，加盐，按包装煮意式小饺子至面皮熟透。用食品温度计确认含肉馅中心至少71°C，禽肉馅至少74°C，再沥水。",
+        "text_en": "Bring about 2 L water to a boil in a separate pot and add salt. Cook the tortellini as directed until the pasta is cooked through. Check meat filling reaches at least 71°C or poultry filling at least 74°C, then drain."
+      },
+      "4": {
+        "text_zh": "将沥水的小饺子拌入热奶油火腿酱，撒帕尔马干酪。",
+        "text_en": "Toss drained tortellini in the hot ham and cream sauce and add Parmesan."
+      },
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-fa78d96facaf5d9704a5": {
+    "name": "那不勒斯洋葱炖牛肉意面",
+    "original_sha256": "9a3f1ba6a21e73c635f3805924bb114758b253de0aa5888a3edec4d63de8191d",
+    "staged_sha256": "562076b30054e5c4ae098481fc10c1520a61b848109a68a17caf685d295691d4",
+    "basis": "650 g onion cooks down with beef, no duck or rabbit instruction; long simmer",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "wine_label",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "盖锅小火煨至肉可用叉子拨散。用食品温度计测最厚肉块至少达到74°C，探针避开骨头。取出骨头和香草硬梗，撕碎牛肉拌回酱中，按需开盖收汁。",
+        "text_en": "Cover and simmer until the meat pulls apart with a fork. Use a food thermometer held clear of bone to confirm the thickest piece reaches at least 74°C. Remove any bones and tough herb stems. Shred the beef and return it to the sauce. Reduce uncovered if needed."
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a4cf16b853821d350a7e": {
+    "name": "那不勒斯肉酱意面",
+    "original_sha256": "52d0d592d16fce051ec37ec19c8550a625a9436477957ae242abcfff191cf21a",
+    "staged_sha256": "01fb7370754ad17e5ae8ca56c69af5cf01301c1bdbdb69d29c2497f8111719dd",
+    "basis": "beef and pork ribs slow simmer in tomato, remove bones and shred",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "盖锅小火煨至牛肋条和猪排骨用叉即散，测最厚处中心至少74°C，探针避开骨头。去骨后撕碎肉拌回酱汁，按需开盖收汁。",
+        "text_en": "Cover and simmer until beef and pork pull apart with a fork and the thickest part reaches at least 74°C, measuring clear of bone. Remove bones, shred the meat and return it to the sauce. Reduce uncovered if needed."
+      },
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-4de0005d17a66612074d": {
+    "name": "意式鸭肉酱宽面",
+    "original_sha256": "13da720440a97ed3665c3bc3356d2c2ed27a3621e27e96a4363d09f60dfbd257",
+    "staged_sha256": "38a92efe2c4285ce8c62371b63200263abf233fdb5ebb59b542658d43c660303",
+    "basis": "duck and explicit mirepoix with red wine and thyme, cook to 74°C and shred",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "wine_label",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "盖锅小火煨至肉可用叉子拨散。用食品温度计测最厚肉块至少达到74°C，探针避开骨头。取出骨头和香草硬梗，撕碎鸭肉拌回酱中，按需开盖收汁。",
+        "text_en": "Cover and simmer until the meat pulls apart with a fork. Use a food thermometer held clear of bone to confirm the thickest piece reaches at least 74°C. Remove any bones and tough herb stems. Shred the duck and return it to the sauce. Reduce uncovered if needed."
+      },
+      "1": {
+        "text_zh": "用橄榄油煎鸭腿出油，倒掉多余油脂，炒软洋葱、胡萝卜和芹菜丁。加红酒、番茄泥、百里香和盐。",
+        "text_en": "Render duck legs in olive oil and drain the excess fat. Soften diced onion, carrot and celery, then add red wine, tomato purée, thyme and salt.",
+        "added_refs": [
+          "i3",
+          "i4",
+          "i5",
+          "i8"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-954c283e38dcef9e7aaf": {
+    "name": "意式兔肉酱意面",
+    "original_sha256": "1e09a418fe65911eda07a54c20a5bf53e3df8bb76e95a94ad33e7e54d7bb69ce",
+    "staged_sha256": "dea72d2298d4b7ea593692287acc8eb8fc0ee340fb4fd6d3e5c318377a2b05b7",
+    "basis": "farmed rabbit with rosemary, 71°C before shredding, no poultry template",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "wine_label",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "盖锅小火煨至肉可用叉子拨散。用食品温度计测最厚肉块至少达到71°C，探针避开骨头。取出骨头和香草硬梗，撕碎兔肉拌回酱中，按需开盖收汁。",
+        "text_en": "Cover and simmer until the meat pulls apart with a fork. Use a food thermometer held clear of bone to confirm the thickest piece reaches at least 71°C. Remove any bones and tough herb stems. Shred the rabbit and return it to the sauce. Reduce uncovered if needed."
+      },
+      "1": {
+        "text_zh": "油煎兔腿，炒洋葱、胡萝卜、芹菜丁，加白葡萄酒、番茄、迷迭香及盐。",
+        "text_en": "Brown rabbit in oil, soften diced onion, carrot and celery, add white wine, tomatoes, rosemary and salt.",
+        "added_refs": [
+          "i3",
+          "i4",
+          "i5"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c47f5338e60aeddeca73": {
+    "name": "威尼托鸭肉酱粗面",
+    "original_sha256": "341c3547e9091a32a7a0e36f4a116cc9baa9cb73808d48208743c1df964c202d",
+    "staged_sha256": "c5dfda01ac9e3a50da1705dfacc5296b9c52cfa1f86ae395aa2d12a2740497f0",
+    "basis": "butter mirepoix and sage in white wine broth, same general technique but different sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "stock_label",
+      "wine_label",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i9"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "盖锅小火煨至肉可用叉子拨散。用食品温度计测最厚肉块至少达到74°C，探针避开骨头。取出骨头和香草硬梗，撕碎鸭肉拌回酱中，按需开盖收汁。",
+        "text_en": "Cover and simmer until the meat pulls apart with a fork. Use a food thermometer held clear of bone to confirm the thickest piece reaches at least 74°C. Remove any bones and tough herb stems. Shred the duck and return it to the sauce. Reduce uncovered if needed."
+      },
+      "1": {
+        "text_zh": "鸭腿煎出油，去多余脂肪，黄油炒洋葱、胡萝卜、芹菜丁，加酒、高汤、鼠尾草盐。",
+        "text_en": "Render duck legs and drain excess fat, soften diced onion, carrot and celery in butter, add wine, stock, sage and salt.",
+        "added_refs": [
+          "i3",
+          "i4",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-bb5b95002321632d5406": {
+    "name": "意大利四奶酪烩饭",
+    "original_sha256": "9a74d17051e54933e6e601360fdd2bd6c146f2bf3d0ea02ab56b482bc6645c61",
+    "staged_sha256": "1870d0cf5fca1d769ec97552467c4dc0d222852bd7c4a1f5708c661d7478b91c",
+    "basis": "named all four cheeses; rice cooked until no hard core, finish off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7",
+      "i8",
+      "i9"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "高汤另锅保持微沸，逐勺加入，每次搅拌至米粒几乎吸收再添下一勺。煮到米粒软熟但仍稍有嚼劲、不留生硬芯。",
+        "text_en": "Keep the stock at a gentle simmer. Add it one ladle at a time, stirring until mostly absorbed before each addition. Cook until grains are tender with a slight bite and no hard raw core."
+      },
+      "3": {
+        "text_zh": "离火拌余黄油及四种奶酪至融化，酱太厚加少量热高汤。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Stir in remaining butter and all four cheeses off heat until melted, loosen with hot stock if too thick. Serve immediately. Cool any leftover rice quickly in a shallow container and refrigerate promptly.",
+        "added_refs": [
+          "i7",
+          "i8",
+          "i9"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i7",
+          "i8",
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-dde7c6467b8cd815ff1d": {
+    "name": "意大利火腿豌豆烩饭",
+    "original_sha256": "c115b23fd5068c3d78b1fef13dbfb418a15416fd254fc91b0ec0b278cbc5f954",
+    "staged_sha256": "c18f2dee577bdb9a01712a19e797700390d2f45237cc07c6a2c5306b96143bc9",
+    "basis": "diced cooked ham and frozen peas cooked the last 8 minutes",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "高汤另锅保持微沸，逐勺加入，每次搅拌至米粒几乎吸收再添下一勺。煮到米粒软熟但仍稍有嚼劲、不留生硬芯。",
+        "text_en": "Keep the stock at a gentle simmer. Add it one ladle at a time, stirring until mostly absorbed before each addition. Cook until grains are tender with a slight bite and no hard raw core."
+      },
+      "3": {
+        "text_zh": "最后8分钟加入豌豆火腿，煮至豌豆完全熟且火腿热透，离火加余黄油和奶酪。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Add peas and ham for final 8 minutes until peas thoroughly cooked and ham piping hot, stir in remaining butter and cheese off heat. Serve immediately. Cool any leftover rice quickly in a shallow container and refrigerate promptly.",
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2bc94baedaefa6ce2ebd": {
+    "name": "伦巴第肉汁烩饭",
+    "original_sha256": "11a897477901ecff94cf37657d2730ed7479ac2e78ccaef3ab854d07edea7cff",
+    "staged_sha256": "e786e8f878be5278229b7dfd43f00fc15a241976add38bbc328cb1c6d86e5f79",
+    "basis": "concentrated beef jus mixed into stock and heated, rice no hard core",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "高汤另锅保持微沸，逐勺加入，每次搅拌至米粒几乎吸收再添下一勺。煮到米粒软熟但仍稍有嚼劲、不留生硬芯。",
+        "text_en": "Keep the stock at a gentle simmer. Add it one ladle at a time, stirring until mostly absorbed before each addition. Cook until grains are tender with a slight bite and no hard raw core.",
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "3": {
+        "text_zh": "离火拌余黄油和奶酪，尝咸淡；浓缩汁已含盐。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Off heat stir in remaining butter and cheese, taste for salt as jus contains salt. Serve immediately. Cool any leftover rice quickly in a shallow container and refrigerate promptly."
+      },
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ff286730f519fc5a361e": {
+    "name": "皮埃蒙特豆肉烩饭",
+    "original_sha256": "2df66aae7e15e55c40116481936e78e86d8e54361969926d68eeac4411bd92df",
+    "staged_sha256": "d04e1b9396a8da524b05c08e37e59db9bc6cb7112bea8850e90fc4335465ea3d",
+    "basis": "raw sausage 71°C, beans canned and fully heated, wine reduced",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "stock_label",
+      "wine_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "高汤另锅保持微沸，逐勺加入，每次搅拌至米粒几乎吸收再添下一勺。煮到米粒软熟但仍稍有嚼劲、不留生硬芯。",
+        "text_en": "Keep the stock at a gentle simmer. Add it one ladle at a time, stirring until mostly absorbed before each addition. Cook until grains are tender with a slight bite and no hard raw core."
+      },
+      "3": {
+        "text_zh": "最后8分钟加入白豆煮热透，离火拌奶酪。 立即食用。剩饭分入浅容器，尽快降温后冷藏。",
+        "text_en": "Add beans for final 8 minutes until hot throughout, stir in cheese off heat. Serve immediately. Cool any leftover rice quickly in a shallow container and refrigerate promptly."
+      },
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c11fd21ed712e41d196a": {
+    "name": "印度罗望子饭",
+    "original_sha256": "1a4045a789a1bbef584196698dfb3dbacb3faf8f974ec39d32c026a13911334b",
+    "staged_sha256": "e4f82952d3dd68fd19b52503cba2d24a4b1f310205c7dafcf1cdbd6ca50468ac",
+    "basis": "tamarind paste reduced with toasted spices, fresh hot cooked rice",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "peanut",
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c43be4eabd4e57da1a9d": {
+    "name": "印度酸奶饭",
+    "original_sha256": "fdd73aa8b6c72c5e0a9fec515ce7461685f6db0808457c6d06418770adf147c8",
+    "staged_sha256": "6fd36cc5f2cc5645aa6e17771d356378d9c680c02890a2b30e54aec008c17f3c",
+    "basis": "rice rapidly cooled before yogurt, serve chilled; green chili explicitly temper",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "milk",
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "米水盖锅煮至很软无硬芯，摊开迅速降温，冷藏待拌。 在1小时内尽快冷却并冷藏。",
+        "text_en": "Cook rice covered until very tender, spread to cool promptly and refrigerate. Cool quickly and refrigerate within 1 hour."
+      },
+      "1": {
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-01671416e3c91224c030": {
+    "name": "墨西哥绿香菜米饭",
+    "original_sha256": "9df91a1f5d086249b3fc02e38a91d2e8e5b6b91b0152c91ed955cd3354807324",
+    "staged_sha256": "c6ffc4acd5619ea95b0c751c90b9f13c290abf1b53ef1db149c82d8a2bf01ee1",
+    "basis": "green chili and cilantro blended with 100 mL stock, reserve remaining stock",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "cuisine": "mexican",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c97f032cac0eace34de3": {
+    "name": "瑶柱蛋白炒饭",
+    "original_sha256": "5fd259d2615be03cd967332e4ead20fc67d97386d43a579669d03589cb4693aa",
+    "staged_sha256": "97a629b781d811a318b225be7c2173e04b104ef120f3d6babd7bb7dc36777e6b",
+    "basis": "egg whites explicitly set and shrimp-free; scallops steamed first, cooked rice 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "steamer",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "mollusc",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "干贝短时泡软洗净蒸熟撕丝，米饭打散，葱切末。 用刚煮好的热饭，或当天妥善冷藏的饭。冷饭须充分加热至至少74°C。",
+        "text_en": "Briefly soak dried scallops, rinse, steam through and shred; loosen rice and chop scallion. Use freshly cooked hot rice or properly refrigerated same-day rice. Reheat the chilled rice to at least 74°C."
+      },
+      "2": {
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-35f4852c89d0aedccaa1": {
+    "name": "福建炒饭",
+    "original_sha256": "759b97d7607c43ef4fe62d105a669da4769b39c4523dcca89e883fffb77b606d",
+    "staged_sha256": "8cea13ccf0daae424d1519a98d3f77fff010b7c336f8aa89dbfe3774ec94ad18",
+    "basis": "cook chicken 74°C and shrimp 63°C before hot glossy sauce; heat rice through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "crustacean",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡虾菇胡萝卜切丁，蛋打匀，淀粉与水蚝油搅匀。 用刚煮好的热饭，或当天妥善冷藏的饭。冷饭须充分加热至至少74°C。",
+        "text_en": "Dice chicken, shrimp, mushrooms and carrot; beat eggs, mix starch, water and oyster sauce. Use freshly cooked hot rice or properly refrigerated same-day rice. Reheat the chilled rice to at least 74°C.",
+        "added_refs": [
+          "i3",
+          "i5"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ec9f545ebbfaef2bd1ed": {
+    "name": "台式肉燥饭",
+    "original_sha256": "bc1d5f1ca2576a1afe9b96634fb48431755ee6346943a48aa1fd42885c01f42c",
+    "staged_sha256": "b9c93bb2adc1f6f7021a0a2dc67692334c7ac60ea7e2b4773eb4640c3bce957d",
+    "basis": "brown shallot and mince, soy explicit, cook pork 71°C and rice hot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "红葱头切片蒜切末，肉末拨散。 用刚煮好的热饭，或当天妥善冷藏的饭。冷饭须充分加热至至少74°C。",
+        "text_en": "Slice shallots, mince garlic, loosen pork mince. Use freshly cooked hot rice or properly refrigerated same-day rice. Reheat the chilled rice to at least 74°C."
+      },
+      "2": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-952be2a34174fefc4361": {
+    "name": "韩式豆芽饭",
+    "original_sha256": "8863f505e25e50b24f547196e3c5a88e384c2cc50f6c1fcda929f90b4c42a12d",
+    "staged_sha256": "57e0236c08b64e992c44a80c673e577ffca7cd4070d86dce6c0255f07e3077f0",
+    "basis": "soybean sprouts must steam through, no raw center, serve immediately",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "米和水上铺豆芽盖锅煮至米无硬芯、豆芽完全熟透，勿半生。 确保黄豆芽整体冒热气并完全熟透；若米饭先熟，可把豆芽另锅煮熟再拌回。",
+        "text_en": "Cover rice and water with sprouts and cook until rice tender and sprouts fully cooked, not raw. Ensure the soybean sprouts are steaming hot and completely cooked throughout. If the rice is done first, finish boiling the sprouts separately before folding back in.",
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5ae878b5a79bfb62a4ec": {
+    "name": "日式梅干茶泡饭",
+    "original_sha256": "51e474995fcb6c3ebf0b9889bea71e0513ecdcd2dfbe7400d268d1da00e08bb4",
+    "staged_sha256": "ad54ab6ad4b631054d981ea2534b01a67870c45dd48c7f58451979e560ad3631",
+    "basis": "ume and nori explicit, hot tea, freshly cooked rice or safely reheated 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "sesame",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i2",
+          "i5"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i2",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6da0f964db669e77db83": {
+    "name": "日式鲑鱼茶泡饭",
+    "original_sha256": "ca709985e1cb53a4053c4c3fe74eef481da5c8c71dc451eabf56f666c69b682c",
+    "staged_sha256": "9ad1c76091f7ab3bb6b02904f1256803ffd7548769ef2e8c252352117b385e4d",
+    "basis": "salmon 63°C and deboned, reheated rice to 74°C if chilled, tea and nori",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鱼去刺擦干撒盐，紫菜剪丝。 用刚煮好的热饭，或当天妥善冷藏的饭。冷饭须充分加热至至少74°C。",
+        "text_en": "Debone and dry salmon, salt, shred nori. Use freshly cooked hot rice or properly refrigerated same-day rice. Reheat the chilled rice to at least 74°C.",
+        "added_refs": [
+          "i2",
+          "i5"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i2",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

@@ -1,0 +1,686 @@
+{
+  "v4b-ddcf9a33e576026c4a7b": {
+    "name": "冰岛羊肉汤",
+    "original_sha256": "e4bd3ed3830c632dc9054825b2a7fbdc8b503673ca24ed61df2cdf2d8b5417c9",
+    "staged_sha256": "9ffa3dc752a611f87009d277e3ee0937f96bf5556e9fd7325c77d666fb64f2cb",
+    "basis": "Timed additions for 冰岛羊肉汤: check each root or grain for tenderness and meat using a thermometer; make the measured liquor and named aromatics explicit.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅中将羊肉、洋葱和配方用水煮沸，撇去浮沫，盖锅留缝小火炖。",
+        "text_en": "Bring the lamb and onion and measured water to a boil in a soup pot. Skim the foam and simmer gently with the lid ajar.",
+        "added_refs": [
+          "i1",
+          "i5",
+          "i6"
+        ]
+      },
+      "3": {
+        "text_zh": "根茎菜最后25分钟加入，肉软、蔬菜叉可穿透，加盐。 用食品温度计确认最厚羊肉块中心至少74°C。",
+        "text_en": "Add root vegetables final 25 minutes until fork-tender and lamb soft, salt. Check that the center of the thickest piece of lamb reaches at least 74°C.",
+        "added_refs": [
+          "i2",
+          "i3",
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ba0b24482feabb186a69": {
+    "name": "爱尔兰炖羊肉",
+    "original_sha256": "0eca3a4696ead3c00fc924c4e86139560f68c46e3f2c568f576bf4d06293de75",
+    "staged_sha256": "1d5b94b87abaa07fc1df2ecf792ab5586c248788c01fb2a92950e69cd03a11b6",
+    "basis": "Timed additions for 爱尔兰炖羊肉: check each root or grain for tenderness and meat using a thermometer; make the measured liquor and named aromatics explicit.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅中将羊肉和配方用水煮沸，撇去浮沫，盖锅留缝小火炖。",
+        "text_en": "Bring the lamb and measured water to a boil in a soup pot. Skim the foam and simmer gently with the lid ajar.",
+        "added_refs": [
+          "i1",
+          "i5"
+        ]
+      },
+      "3": {
+        "text_zh": "洋葱随肉煮，土豆胡萝卜最后30分钟加入，肉菜都叉软，盐百里香调味。 用食品温度计确认最厚羊肉块中心至少74°C。",
+        "text_en": "Cook onion with lamb, add potatoes and carrots final 30 minutes until all fork-tender, season with salt and thyme. Check that the center of the thickest piece of lamb reaches at least 74°C.",
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c64a2dd24c16d7181b4c": {
+    "name": "英式威尔士羊肉汤",
+    "original_sha256": "4d0a8706d8a8e67cb5c711b2cb3abb4765611916f22b86f39b00080d9edd6a94",
+    "staged_sha256": "8be0146a30604a30d872e9dd30577dfe6edd4a0bad19a51d8e0830a1290c08a1",
+    "basis": "Timed additions for 英式威尔士羊肉汤: check each root or grain for tenderness and meat using a thermometer; make the measured liquor and named aromatics explicit.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "british",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅中将羊肉和配方用水煮沸，撇去浮沫，盖锅留缝小火炖。",
+        "text_en": "Bring the lamb and measured water to a boil in a soup pot. Skim the foam and simmer gently with the lid ajar.",
+        "added_refs": [
+          "i1",
+          "i6"
+        ]
+      },
+      "3": {
+        "text_zh": "土豆胡萝卜芜菁最后25分钟加，韭葱最后10分钟加，煮软加盐。 用食品温度计确认最厚羊肉块中心至少74°C。",
+        "text_en": "Add potatoes, carrot and swede final 25 minutes and leeks final 10 minutes, cook tender and salt. Check that the center of the thickest piece of lamb reaches at least 74°C.",
+        "added_refs": [
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-205a13781f1545a3abe5": {
+    "name": "英式苏格兰大麦汤",
+    "original_sha256": "f91d91f41e333d9159b2d793ae7e5b2276f94307365d105d28778988445e6de1",
+    "staged_sha256": "a0f5439e04a04e17caa2735e4743eebf6c590afe6e8b6b429ffbfa1711cdb911",
+    "basis": "Timed additions for 英式苏格兰大麦汤: check each root or grain for tenderness and meat using a thermometer; make the measured liquor and named aromatics explicit.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "barley"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅中将羊肉和配方用水煮沸，撇去浮沫，盖锅留缝小火炖。",
+        "text_en": "Bring the lamb and measured water to a boil in a soup pot. Skim the foam and simmer gently with the lid ajar.",
+        "added_refs": [
+          "i1",
+          "i6"
+        ]
+      },
+      "3": {
+        "text_zh": "大麦和羊肉同煮至无硬芯，根菜最后25分钟，韭葱最后10分钟，盐调味。 用食品温度计确认最厚羊肉块中心至少74°C。",
+        "text_en": "Cook barley with lamb until tender with no hard center, add roots final 25 minutes and leeks final 10 minutes, salt. Check that the center of the thickest piece of lamb reaches at least 74°C.",
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-1e2e822bb71edf6954a3": {
+    "name": "英式韭葱鸡汤",
+    "original_sha256": "9673f1db1876e3c21fbf093a80d0f7c2d9d930384c3fb8fc5ab0379b800839ff",
+    "staged_sha256": "309acb65a96cd0aacd7512a2ddd737ff98d4b025d382c8aee92019ceca0550c2",
+    "basis": "Timed additions for 英式韭葱鸡汤: check each root or grain for tenderness and meat using a thermometer; make the measured liquor and named aromatics explicit.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "barley"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "锅中将鸡腿和配方用水煮沸，撇去浮沫，盖锅留缝小火炖。",
+        "text_en": "Bring the chicken legs and measured water to a boil in a soup pot. Skim the foam and simmer gently with the lid ajar.",
+        "added_refs": [
+          "i1",
+          "i4"
+        ]
+      },
+      "3": {
+        "text_zh": "将珍珠大麦加入鸡汤煮至无硬心，鸡腿最厚处避骨测到74°C后取出拆肉。最后15分钟加入韭葱和百里香煮软，将鸡肉放回煮热并加盐。",
+        "text_en": "Simmer the pearl barley in the chicken broth until it has no hard center. When the thickest part of the chicken reaches 74°C away from the bone, lift it out and shred it. Add leeks and thyme for the last 15 minutes until soft. Return the chicken, heat through and season with salt.",
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-9a8f50003ca3c51baca9": {
+    "name": "西班牙罗梅斯科酱",
+    "original_sha256": "f57c7dc78975ed00a80fec11217a77d353c0f1e81c0bb2a5d5633b3af12f165e",
+    "staged_sha256": "d297830ec9ba7d171b7718348c7b8ac3476f584c10b6e4b27d8dbd07290b26c0",
+    "basis": "roasted pepper and tomato base; separate tray areas for early removal of nuts and bread; refrigerate blended sauce promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "blender",
+      "refrigerator"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "almond",
+      "hazelnut",
+      "wheat",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "将烤好的甜椒、番茄、杏仁、榛子和面包与大蒜、橄榄油、雪莉醋和盐搅成略带颗粒的酱。现做现用或尽快冷藏。",
+        "text_en": "Blend the roasted peppers, tomatoes, almonds, hazelnuts and bread with garlic, olive oil, sherry vinegar and salt to a slightly coarse sauce. Serve immediately or refrigerate promptly.",
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7",
+          "i8",
+          "i9"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-8b65a841cddf1403e56a": {
+    "name": "德式胡萝卜炖菜",
+    "original_sha256": "cf9dd3a1618774a95ec350c7c08a18d08586ca8e843e712eff0476fb1f675ffe",
+    "staged_sha256": "1d853f969d65fa0dc6d8379345b36113d9e14c11cd30130f4ee0c452ef732df0",
+    "basis": "measured butter and stock, cooked smoked ham and fork-tender diced roots; mash potato manually",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6f5b29c95ae445a3b556": {
+    "name": "德式豌豆炖汤",
+    "original_sha256": "7ded1847d86e973a8f2bf2df7814ec1d575bcedcab294f055faa96cff98626f1",
+    "staged_sha256": "2d9cd3f61a0f92c2cc6f0ef181cf844875a5cd90609442ed536958970c0e0e6e",
+    "basis": "split peas fully soften after label preparation and boiling, all diced roots tender, cooked ham hot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6924f19ef7546a0ca0af": {
+    "name": "葡萄牙青菜汤",
+    "original_sha256": "5bdea4d0e7dd49a351d1ea49fde1597d509bc4244a36540a30caa8b7a9ec2b59",
+    "staged_sha256": "e21454f37e29aa7314f6f570a039325cbc689c6beecc7ed5deda27c61393db3a",
+    "basis": "blend potato only before cooking shredded kale and fully cooked sausage; use immersion blender in pot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i2",
+          "i6"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i2",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-04eb79f0580ac04a2fdb": {
+    "name": "英式豌豆火腿汤",
+    "original_sha256": "e28699ff86274b6142fd88bc15fa20d29b17d174021b10c4c7d371b280000d83",
+    "staged_sha256": "9c31596c53ecd04d438d2acf49a4530fb64f389ca3346557a1375374ea6773f1",
+    "basis": "split peas boiled then softened, packaged fully cooked ham added after carrots are tender; remove bay",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2b612bd4078c96836858": {
+    "name": "芬兰三文鱼汤",
+    "original_sha256": "c06b15934b862954c232e8400ce50aaaa59ea8fefce08962dee6a5e08104272c",
+    "staged_sha256": "fb399003e615c54d77ec8376ab28ae25754977298436ea4c6d22a74c1b896222",
+    "basis": "keep deboned salmon cold, name root additions and verify salmon center 63°C before dill",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "fish",
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "黄油炒韭葱，根菜和汤煮至近软。 根茎用料是土豆和胡萝卜。",
+        "text_en": "Soften leek in butter, simmer roots in stock until almost tender. Use the potatoes and carrots as the root vegetables.",
+        "added_refs": [
+          "i2",
+          "i4"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2",
+          "i4"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1",
+          "i2",
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-fabdbc54c4dcf5a68e36": {
+    "name": "挪威奶油鱼汤",
+    "original_sha256": "477766917aa60eb60cfe7c862d1059e0053a9711e463736fd7db40178854ae6b",
+    "staged_sha256": "8bb4127d56ea0eb742cf36a16e5b16e76926dba2b27e3e5ca3d91b93189ba0db",
+    "basis": "thicken stock with flour and butter then gently poach both fish to 63°C, no blender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "fish",
+      "milk",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "黄油炒韭葱，粉炒1分钟，逐加汤和根菜煮至近软。 根茎用料是土豆和胡萝卜。",
+        "text_en": "Sauté leek in butter, stir flour a minute, add stock gradually and roots until almost tender. Use the potatoes and carrots as the root vegetables.",
+        "added_refs": [
+          "i3",
+          "i4"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i2",
+          "i3",
+          "i4"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-15d3a2cb6e1a105627f2": {
+    "name": "美式玉米浓汤",
+    "original_sha256": "2603e89eaff9c249956d94fc9dfac705440acd04c954cd37cc702d741e35cb7d",
+    "staged_sha256": "947ea9e20772dddd16315443f64631c1e71a0732e9e54ef6e4e4004f5db4fd65",
+    "basis": "brown bacon, use clear staged corn and potato additions; crush some by hand",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "milk",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6b5ed453e77e9c89b04d": {
+    "name": "韩式饺子汤",
+    "original_sha256": "2cf69e6ce287e74bbb50958dfa2764b0facb17b569123b32471003b5974dc711",
+    "staged_sha256": "305afd8cf5e14b8cec837b2d079cfe041496a96abd0de7fde738bde73ad64c9d",
+    "basis": "one cook-from-frozen instruction in the stock, filling measured 74°C and egg cooked until set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "freezer",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "饺子保持冷冻至下锅；查看包装煮制说明。小葱和蒜切碎，鸡蛋打散。",
+        "text_en": "Keep the dumplings frozen until cooking and check the package instructions. Chop the scallion and garlic and beat the egg.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "text_zh": "将牛高汤、蒜和生抽煮开，按包装时间直接下入冷冻肉饺子，小火煮至馅心达到74°C。",
+        "text_en": "Bring beef stock, garlic and light soy sauce to a boil. Add the frozen meat dumplings directly, following the package timing, and simmer until the center of the filling reaches 74°C.",
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-3a2bf4772cbbf5b54014": {
+    "name": "日式猪肉味噌汤",
+    "original_sha256": "c41471e140016a6428902e9ffb2f7b2512b532fa7502d9ddf6cf5d306025357f",
+    "staged_sha256": "1c87927e75f287dbc5d6e5a4d32da355b419486914eb03136d58b86f651ba55f",
+    "basis": "fully slice and cook pork; identify each root and the measured dashi; add miso off a hard boil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "sesame",
+      "dashi_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用芝麻油煸炒薄切五花肉至中心至少71°C，加白萝卜、胡萝卜、土豆、魔芋和日式高汤煨至根茎软熟。",
+        "text_en": "Sauté the thinly sliced pork belly in sesame oil to at least 71°C, add the daikon, carrot, potato, konjac and dashi, and simmer until the roots are tender.",
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i7"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i2",
+          "i3",
+          "i4"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

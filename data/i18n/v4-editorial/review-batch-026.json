@@ -1,0 +1,1218 @@
+{
+  "v4a-cd61c65001ae5e6ad08e": {
+    "name": "棒棒鸡",
+    "original_sha256": "57766e573464a20227474974076f1ae9006621eaf42b73b5c972e8d77d8929cb",
+    "staged_sha256": "60ac35c208f3fe3aeac8c042fb9dc58834aae14b07c7d40d1a9852e993737ebe",
+    "basis": "hot chicken at 74°C, cooked broth thins sesame, use cucumber in finished plate",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "rolling_pin",
+      "mortar",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "用煮熟的鸡汤调开芝麻酱，拌入生抽、陈醋、糖、辣椒油和花椒。黄瓜洗净切条，铺上鸡丝并淋汁，立即吃或及时冷藏。",
+        "text_en": "Thin the sesame paste with cooked chicken broth and stir in soy sauce, black vinegar, sugar, chili oil and Sichuan pepper. Arrange the chicken over washed cucumber strips and dress. Serve immediately or refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6ba5ab649732792af08f": {
+    "name": "担担面",
+    "original_sha256": "6c5697e8dc33674331a061e99b5c89bd48af8f3f22d9864536e3d8d632b169fb",
+    "staged_sha256": "ed246fcee58346fb06b5b75470ff78c6f453293d37b20a05e0cdf75dafe582a5",
+    "basis": "pork 71°C, reserve hot cooking water after noodles cook, preserve all toppings",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mortar",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "wheat",
+      "sesame",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将芝麻酱、辣椒油、生抽、醋、糖、蒜和花椒分入碗中。",
+        "text_en": "Divide sesame paste, chili oil, soy sauce, vinegar, sugar, garlic and peppercorns between bowls."
+      },
+      "3": {
+        "text_zh": "用配方水煮面至无硬芯。每碗加入约40毫升热煮面水调开酱汁。面条沥水装碗，加熟肉末、芽菜和葱花。",
+        "text_en": "Cook noodles in the measured water until tender with no hard core. Loosen the seasoning in each bowl with about 40 mL hot noodle water. Drain noodles into the bowls and add cooked pork, preserved greens and scallions."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-270f636b603dc600bdbc": {
+    "name": "宜宾燃面",
+    "original_sha256": "a76607437ff7ce18c09ec6aa2853b36c66b78dc51923c28df171b7c218658f2f",
+    "staged_sha256": "dbe0d7bfad64019b0b03440ec66111dcb2d3a472dbf1003a7e6d26f215e4e92a",
+    "basis": "ready-to-eat commercial pickles, dry-toasted peanuts and freshly boiled tossed noodles",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mortar",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "wheat",
+      "peanut",
+      "sesame",
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-893e2d132cb0566c7a0b": {
+    "name": "重庆小面",
+    "original_sha256": "f971ba3fa0441b27674f03bf701c311e0f357f62435dcfdaa1107270723664bb",
+    "staged_sha256": "e0e3d5df59c1354b7da49d4881465b6922089b00af9cab45ef49294d90695bce",
+    "basis": "boil bok choy through and use noodle water with measured aromatics",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mortar",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "wheat",
+      "sesame",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3669c84632f27d09b9b4": {
+    "name": "酸辣粉",
+    "original_sha256": "6ddac8ea2d13f703d84eeaeda2e8fea31c7e1bb0797f0cadb5c0d3a26a067024",
+    "staged_sha256": "ca3e21a5819724146120eae69149a92dc3afdce95e8ddbd37c48da25532c16a5",
+    "basis": "sweet potato noodles clear, hot separate chicken stock, peanuts on top",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "frying_pan",
+      "mortar",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "peanut",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8542f41343473dc5d944": {
+    "name": "蒜泥白肉",
+    "original_sha256": "16d913806b3a4051cb2df34529f64b63c16933b01cfc4085feeb48fbb0d12eb0",
+    "staged_sha256": "2cfd120ad1e015c16d899571542768e62364476c6647843b9ef07692401dd931",
+    "basis": "whole-cut pork 63°C with 3-minute rest, cucumber ribbons and garlic broth dressing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mortar",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "将蒜泥与生抽、辣椒油、糖、陈醋及约20毫升熟肉汤混匀。猪肉码在洗净的黄瓜片上，淋汁后立即吃，剩余尽快冷藏。",
+        "text_en": "Mix the garlic paste with soy sauce, chili oil, sugar, black vinegar and about 20 mL cooked pork broth. Arrange the pork over washed cucumber ribbons, dress and serve immediately. Refrigerate leftovers promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-595f429d28278e559f07": {
+    "name": "红油抄手",
+    "original_sha256": "25b7b9f028aa6cad642dfa7b819443ec99216883249e56ea345727cc12d36cbb",
+    "staged_sha256": "bcd95b3d5b5731fba3fd613167065215b8da8a7462018d2435db69dca84976be",
+    "basis": "split soy and water, shaped chilled pork wontons cooked at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "wheat",
+      "sesame",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-01c2ea4edeccbc60c0ad": {
+    "name": "四喜丸子",
+    "original_sha256": "00e64dca52506d3e0ad8757fa61394f7e2338d4c13ec239afa3425709cf47530",
+    "staged_sha256": "b79cb3f31f07e78bb9189f16aad0d74f9f9939d7a743cc3bb4bd8413f9d9106d",
+    "basis": "part fry then covered simmer to 71°C, split water starch and soy",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_shandong",
+    "allergens": [
+      "egg",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3323a99ac37f5398f02d": {
+    "name": "狮子头",
+    "original_sha256": "e8c5304e4dbf41fe1956dbfbb0fc256f8ede2c156615ce661a07ac2d97590325",
+    "staged_sha256": "821a4beccc962712d945e21971dd9d4256c961123d32f7dc36aa7bc880be95fe",
+    "basis": "large pork and water chestnut balls gently simmer in cabbage stock to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_jiangsu",
+    "allergens": [
+      "egg",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i10"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9a36e8adbaa68a679aab": {
+    "name": "雪菜肉丝面",
+    "original_sha256": "b05fc3dff99fffa8e2df459840c42cc85effd4d8862f990bd1d7420dbf57a649",
+    "staged_sha256": "13bd286beb4b394c8d3c5011af53e9aa9fbcb09ea9aa3ad644603bf37084e874",
+    "basis": "pork separate thermometer temperature and rest, add hot mustard broth over noodles",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-20e909075fbdd8b2ca32": {
+    "name": "南昌拌粉",
+    "original_sha256": "1829629900d7216acaedcec036a6f5db7fb2ab64bab147baa254d238f1e5abf3",
+    "staged_sha256": "b03301fdbfec4cf200a06f1b59644ee9bae2eef7f4ce667d2376332a747d3568",
+    "basis": "toast peanuts and use prepared preserved radish, hot rice noodles served promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mortar",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "peanut",
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8dc6b1853e4c2a5afc9b": {
+    "name": "小鸡炖蘑菇",
+    "original_sha256": "a3bfb2f328c1a3b8d6d4c54c85826064d41dece40fa5adbf300ad52021451eac",
+    "staged_sha256": "6f00f8f0d8d24ddeded8fa1cfb097f2cd1d8a56caf1fe60284e9741a81250eab",
+    "basis": "refrigerated mushroom soak, chicken 74°C, late soaked sweet potato noodles",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "干香菇用冷水冷藏泡发、沥干冲净；粉条另泡。鸡肉切块吸干，姜葱切片段。生禽用具用后洗净。",
+        "text_en": "Rehydrate the dried shiitake in cold water in the refrigerator, drain and rinse. Soak noodles separately. Cut the chicken and pat dry, slice ginger and cut scallions. Wash equipment used for raw poultry afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-95c2695062f2544a6b24": {
+    "name": "猪肉炖粉条",
+    "original_sha256": "579b0ff65f2f6a1de7b46ef962631355c3ebb9a41928f99a230f06f2cacead37",
+    "staged_sha256": "082f7d2813afec86a1630dc4556ef6a11e2d83ab700a7eea9e0312108330b13a",
+    "basis": "pork cubes slowly braised, cabbage late, noodle cooked to no hard core",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加约650毫升水煮沸，盖锅小火炖至肉软；下白菜煮5分钟。 用食品温度计确认最大肉块中心至少74°C。",
+        "text_en": "Add about 650 mL water, boil, cover and simmer until pork is tender. Add cabbage and cook 5 minutes. Use a food thermometer to confirm the largest piece reaches at least 74°C in the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6752712b6f01ce62cc45": {
+    "name": "北京炸酱面",
+    "original_sha256": "9de1e2d83192cf705850fa8163c8cbb40caaf6438275e6e395e07282c5f0dfdc",
+    "staged_sha256": "31a815480334aacf45e4868111e1c7a3492a43b754ef1566de5a8482872e38ba",
+    "basis": "commercial soy bean and sweet wheat pastes, pork 71°C, washed toppings",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "soy",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1c1c941b3d380047748c": {
+    "name": "油泼面",
+    "original_sha256": "7c34393b57795246dcbee8474c4866674cc3602ecb6774bf0e27e2b84425a286",
+    "staged_sha256": "f3e3a23b7ba176bf4f07c1cf2e8ae16e6b99bb9425975daa70caa87eda26ae37",
+    "basis": "heat oil to 160°C measured, use deep heatproof bowl and cautious additions",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan",
+      "tool_a16b26f2b0c6c7d6",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-76ba790b1f66f3c992be": {
+    "name": "新疆大盘鸡",
+    "original_sha256": "41872a19a0a8236db296f51decc7fdd5732bcc8f080fdcf366a45519b85e3c10",
+    "staged_sha256": "fd9951a9a557f7e25844f14a3aad376e4d3d245b0a6130a4540c0924dfaa107b",
+    "basis": "brown chicken, 74°C in simmer, late vegetables and full potato doneness",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f626151329f19ca381e8": {
+    "name": "新疆手抓饭",
+    "original_sha256": "73d64c99d4e61232404bf599b47a6c6f9d5c1f6d71662bc914c9e1c173214c74",
+    "staged_sha256": "4c9b4fe62b3289c918da10fd08748b43c60bae9f6f9c5a869051e0b7ae363a9b",
+    "basis": "whole lamb shoulder and carrot pilaf, different rice and absorption ratio with no raisins",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "煮沸至液面降下，盖锅最小火焖20分钟，关火静置5分钟，确认米软、羊肉熟透再翻拌。 用食品温度计确认羊肉中心至少74°C。剩饭分浅容器尽快降温后冷藏。",
+        "text_en": "Boil until water recedes, cover and cook on lowest heat for 20 minutes. Rest off heat 5 minutes; confirm tender rice and fully cooked lamb before mixing. Check the lamb center reaches at least 74°C with a food thermometer. Cool leftover rice quickly in shallow containers and refrigerate promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-c5d686f2db0edb99"
+  },
+  "v4a-2ea24880d68b5540ead8": {
+    "name": "酸辣汤",
+    "original_sha256": "e0b97608a0984ded1fdde8fae35d273ac5c0df2558f0d627d4294f7e4e2b9fae",
+    "staged_sha256": "954cd327a0f2470e92205ccc919813ee7c7ab46dc90c3a55d259ae113bc4a98b",
+    "basis": "fully cook bamboo shoots and wood ear, pork, egg and starch, vinegar last",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "soy",
+      "sesame",
+      "stock_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "木耳短时冷水泡发洗净，沸水煮3分钟后切丝；豆腐、商业熟竹笋、猪肉切细条，鸡蛋打匀。 木耳用冷水短时冷藏泡发，沥水冲洗后立即煮至熟透。",
+        "text_en": "Briefly soak wood ear in cold water, rinse, boil 3 minutes and shred. Cut tofu, commercially cooked bamboo shoots and pork into thin strips. Beat egg. Soak wood ear briefly in cold water in the refrigerator. Drain, rinse and boil promptly to cook through."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-aade8608efea112322f1": {
+    "name": "番茄金针菇汤",
+    "original_sha256": "080fee083db6ba8e07341a27ddaa09e3c2977336d0f4283224a254fe98efd2c5",
+    "staged_sha256": "9ca9e9d2b4102e0f52d9f788bd66c349aa268a0b13fb276b492a40cdac4d05ab",
+    "basis": "full cook enoki before egg strips and hot serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "番茄切块，金针菇去根洗净，鸡蛋打散。 生金针菇与即食食物分开放。处理后洗手并清洗用具。",
+        "text_en": "Chop tomatoes, trim and wash enoki, beat egg. Keep raw enoki separate from ready-to-eat food. Wash hands and equipment afterward."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f1ae0bf96089c12f8056": {
+    "name": "鱼头豆腐汤",
+    "original_sha256": "0b10e05d2b39a690ec6a001870ed3d8808e2ee261d5f758c22b67372fe2a744d",
+    "staged_sha256": "ebc4b4806dae570183a6ee5bb6bb0ad1ceca902d63471840e11171fe5e643292",
+    "basis": "gills out and safe hot water addition, fish reaches 63°C and bone warning",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "soy"
+    ],
+    "core": [
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1ef425cf1855660b9096": {
+    "name": "萝卜丝虾皮汤",
+    "original_sha256": "ffd22a66c7c7c38c78528552ec48ecb873945755b895c79d2be7ea5a922e8b6f",
+    "staged_sha256": "03ea617c32fd2f7852acdee3b13fca10244184dff2777c5ab3727af319144a79",
+    "basis": "rinse dried shrimp, sauté briefly and boil radish through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "crustacean"
+    ],
+    "core": [
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2469cf3d40a8b420e92e": {
+    "name": "银耳莲子羹",
+    "original_sha256": "0c6a71d3e73bac247ea288da87ae60f9bbd000607cbdf6c8ff18f19353c03011",
+    "staged_sha256": "2a5adc6864f7f385d4b2f86fce07cacae6dc066be243502ea809697db610334a",
+    "basis": "refrigerated rehydration, lotus seeds and fungus simmer until fully tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "银耳冷水泡软去硬蒂掰小朵；莲子冲洗并按包装浸泡。 银耳冷藏泡发，倒掉泡发水后冲洗，尽快煮熟。",
+        "text_en": "Soak dried tremella in cold water, remove tough base and tear; rinse lotus seeds and soak per package. Rehydrate the fungus in the refrigerator. Discard the soaking water, rinse and cook promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d077a07785506ceb584c": {
+    "name": "红枣银耳羹",
+    "original_sha256": "f27c5b62e9f1f50615913571dcbaf5c3f63d52436e89717f3901451c7e733886",
+    "staged_sha256": "eed9c94da12ee38bde58fad6715f7edbf7f1cb64154b93abf145d9c08db294ad",
+    "basis": "refrigerated rehydration, pitted dates and fungus fully tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "银耳冷水泡软去蒂，红枣去核。 银耳冷藏泡发，倒掉泡发水后冲洗，尽快煮熟。",
+        "text_en": "Soak tremella in cold water, trim; pit dates. Rehydrate the fungus in the refrigerator. Discard the soaking water, rinse and cook promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-366726e86ef07361b6ce": {
+    "name": "毛氏红烧肉",
+    "original_sha256": "5889ccf481165638e429f35b5d8f1608687506502046dd8fe2bb588bfd364280",
+    "staged_sha256": "270ff1ddf7204b5879c40168c64fbdd085380e49760b88b39c98aef8c0be4074",
+    "basis": "dry pork for caramel, water added carefully, simmer until pork fully tender at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_hunan",
+    "allergens": [
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3deae931dc3647ae0727": {
+    "name": "鲫鱼豆腐汤",
+    "original_sha256": "34583c90625597efba278246d6fe0e6e2ac432a981e184c7091d664c83710693",
+    "staged_sha256": "451d9d03c47461ac62dc5dcb4a0efe08f29aaf349a1d49fe4c75746fae771e93",
+    "basis": "cleaned fish and tofu, add hot water safely, cooked fish and fine bone check",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "soy"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0ca9afc98e966979be3f": {
+    "name": "酸菜鱼",
+    "original_sha256": "fb2c596f6f2771ea02b94f36fd588f223365778c7592d9b89fb7ca218b6b64af",
+    "staged_sha256": "f20ce8deb8f32b106ce758f137c6234d2a55b1aab7056cdfe10b76ea6bd67902",
+    "basis": "commercial mustard greens, cooked broth and sensitive fish poach 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "fish",
+      "stock_label",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-31a196c3c6b47f4b52f7": {
+    "name": "卤鸡蛋",
+    "original_sha256": "f3cde33c46ad722681d10c5860e5c019f74eae65a23bd8dcedbe8a1e1f4145cb",
+    "staged_sha256": "315478a492ad32f5e352f7eba8162573bfd124f6b051233acb207d9837849746",
+    "basis": "fully hard boil eggs, specify cinnamon and bay in soy brine, cool promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将配方水、生抽、老抽、糖、八角、桂皮、月桂叶煮开，放入已剥壳的熟鸡蛋，小火煨15分钟。",
+        "text_en": "Bring the measured water, light soy, dark soy, sugar, star anise, cinnamon bark and bay leaf to a boil. Add the peeled hard-boiled eggs and simmer for 15 minutes.",
+        "added_refs": [
+          "i5",
+          "i6",
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3f27d005a0874a25af3a": {
+    "name": "卤牛肉",
+    "original_sha256": "f5a0f25c16eb95b5423bce4a2c82de4e2964100171f759cb329cdd090c75ae7b",
+    "staged_sha256": "af86228c105170b5674c3a0417727bde6a5675c68fac5ab0be454fd6bb500368",
+    "basis": "shank in spiced soy stock, thermometer to 71°C, hot serve or rapidly cool",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将配方水、生抽、老抽、冰糖、八角、桂皮、花椒及姜煮开，放入牛腱，盖锅小火煨。",
+        "text_en": "Bring the measured water, light soy, dark soy, rock sugar, star anise, cinnamon bark, Sichuan peppercorns and ginger to a boil. Add beef shank, cover and simmer.",
+        "added_refs": [
+          "i1",
+          "i5",
+          "i6",
+          "i7",
+          "i8"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6394004f19dce1d21ef1": {
+    "name": "肉末茄子煲",
+    "original_sha256": "680d474148e4f946f3e683b39233908deab30a225cdca518cbd8c910b2d8e67b",
+    "staged_sha256": "bfd1cc386b30a266d90a02db00098e2227f065ea7be08e89b69042a30fe9dbb1",
+    "basis": "split oil and pork mince 71°C before covered tender eggplant",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a7f4c05cc67b41593666": {
+    "name": "四喜烤麸",
+    "original_sha256": "5739865bf1b0583593d80885acdd5fb35e082dcf189275858627230ab12e82e0",
+    "staged_sha256": "5b2354378acb3fef1361418d778cf95bd03de7e2f26e27d0fbe8d9d8a1897dc7",
+    "basis": "chilled mushroom soak and full cooking, separate boiled peanuts and gluten",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_jiangsu",
+    "allergens": [
+      "peanut",
+      "wheat",
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "木耳香菇短时泡软洗净切块，花生泡后单独煮熟；烤麸切3厘米块焯水挤干。 木耳、香菇和花生分开冷藏泡发，倒掉泡发水后冲洗并尽快煮熟。",
+        "text_en": "Briefly soak and rinse mushrooms and wood ear, cut; soak peanuts and boil separately until tender; cube gluten 3 cm, blanch and squeeze dry. Rehydrate wood ear, shiitake and peanuts separately in the refrigerator. Discard the soaking water, rinse and cook promptly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f51c5baa7a95861a97e9": {
+    "name": "荠菜豆腐羹",
+    "original_sha256": "ea5507cc508e5fd520f71203d182d814ec2a1a24ce8713b7d77ebdc9fbca27ee",
+    "staged_sha256": "ae82c8987950ae5f69d75bb2e4298c567bb71845b2b070f8c9039761c93b36d0",
+    "basis": "commercial cultivated edible shepherd’s purse, washed and fully cooked, slurry",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "sesame",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "使用可靠来源荠菜，洗净焯熟切碎，豆腐切1厘米丁。 只用商业栽培、可追溯的荠菜。",
+        "text_en": "Use reliably identified shepherd's purse, wash, blanch and chop; dice tofu into 1 cm cubes. Use only traceable commercially grown shepherd’s purse."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-b333f410380ac054053c": {
+    "name": "豌豆尖煎蛋汤",
+    "original_sha256": "27881a648718146e64c3e14df4d2bdf0f86fa84e7b597c17b4859822df69775d",
+    "staged_sha256": "cfe98ae0531bbef97ef8db06899ad3e6a0943708589ec2735c780134dfdac2b3",
+    "basis": "fully set eggs and cooked pea shoots, boiling water added carefully",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-fb4d9d261fd6b7681ae8": {
+    "name": "椒麻鸡片",
+    "original_sha256": "e6ad95dfd7f74660739b95775064404878134fbffe296264bfeb0b9867d8c7b5",
+    "staged_sha256": "91f0ae3403fa9ef6948c4d82420227c38e973445325197e2175a59e2db91fc68",
+    "basis": "poached chicken at 74°C, hot broth emulsifies chopped peppers",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mortar",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-fe4754f88b0aba11b4a4": {
+    "name": "重庆酸萝卜老鸭汤",
+    "original_sha256": "1d3098c4c00c60992c982c6a1931336111d356334f6cd0eadbe19652c10788d3",
+    "staged_sha256": "8c757b4b22daa581e3c5d6b52e2fa3a1ed1434a2c0759ebee16db152ed54e047",
+    "basis": "duck blanch and then simmer, commercial radish and final 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-feb6d3014087e63989cd": {
+    "name": "葱烧蹄筋",
+    "original_sha256": "4ec0e7cde9844d472f215655503f7b1611257eda91e23c4cc26230c713c1baf7",
+    "staged_sha256": "39b30863dd12f61f7db3f3999f6e2aafaf1028561c48d1e0f3a5753e0bfdf216",
+    "basis": "commercial cooked tendons and browned scallions, hot stock braise and reheat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_shandong",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "小火焖至蹄筋热透软嫩，葱回锅煮2分钟，收浓汁。 用食品温度计确认蹄筋中心重新加热至至少74°C。",
+        "text_en": "Simmer until tendons heated through and tender, return scallions for 2 minutes, reduce sauce. Use a food thermometer to confirm the center of the reheated tendon reaches at least 74°C."
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i3",
+          "i4"
+        ],
+        "text_zh": "用菜籽油煎香葱段，盛出。加入熟牛蹄筋、生抽、老抽、鸡高汤和糖。",
+        "text_en": "Brown the scallions in rapeseed oil and set aside. Add cooked beef tendons, light soy, dark soy, chicken stock and sugar."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-614652aa351f6f21e6a5": {
+    "name": "雪菜黄鱼汤",
+    "original_sha256": "06280ee7d025deab1e9e4e9ef97ed0b34ec0014b459227c08d2a4740d18f5324",
+    "staged_sha256": "24878da8a1c686e0c1e026a031f65689f3bcd1ba058c4bafa9ae7b66aa2f1e06",
+    "basis": "cleaned whole croaker and salty pickled mustard broth, 63°C and bone check",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "小火煮到鱼最厚处63°C、汤鲜，撒葱，按雪菜咸度调味。 食用前检查并去除鱼刺。",
+        "text_en": "Simmer until thickest fish reaches 63°C and broth flavorful, scatter scallion and taste for salt. Check for and remove fish bones before eating.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-1f477cba25b4a5dc93b0": {
+    "name": "上汤豆苗",
+    "original_sha256": "e949874bba3cd71e9568c0f81f1d7c728ec684d1086c70616f0b1c4ca48de440",
+    "staged_sha256": "aa5ba3809eec74df63597dda598452f0436e8853d6ee199ee576889c80ef2ad6",
+    "basis": "commercial ready-to-eat egg and fully cooked ham, simmer shoots completely",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "egg",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "豆苗洗净去老梗，皮蛋火腿切丁，蒜切片。 皮蛋和火腿选用商业即食熟制品，处理后不长时间常温存放。",
+        "text_en": "Wash pea shoots and trim tough stems, dice century egg and ham, slice garlic. Use commercially prepared ready-to-eat century egg and fully cooked ham, and avoid holding out of refrigeration.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f80443af534cd59654ba": {
+    "name": "上汤苋菜",
+    "original_sha256": "a461cbeee30f23533b3dcef41875a3f396f92820485ca06a173d8467ae043ef7",
+    "staged_sha256": "d4748e4c7f916ef4dce3a24bff44e126c550412042e0439485511765d5bf3a25",
+    "basis": "commercial ready-to-eat egg and fully cooked ham, thick stems cooked ahead of leaves",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "egg",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "苋菜去老茎洗净，皮蛋和火腿切丁，蒜切片。 皮蛋和火腿选用商业即食熟制品。",
+        "text_en": "Trim tough amaranth stems and wash, dice century egg and ham, slice garlic. Use commercially ready-to-eat century egg and fully cooked ham."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a4ce907b316004e7627c": {
+    "name": "上汤西洋菜",
+    "original_sha256": "97c94a5879e6e3253e5b5c43b6f9e32d5736a5873ccfd3a4485bc9637825b075",
+    "staged_sha256": "b4e089d7b589fbb0cdebcf0ce6445938d66966df3f1c5fe952718d57d79eceed",
+    "basis": "commercial cultivated watercress fully cooked, chicken stock, commercial egg and ham",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "egg",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "正规栽培水田芥洗净去老梗，蒜切片，火腿皮蛋切丁。 水田芥必须是可追溯的商业栽培食品。皮蛋和火腿选用商业即食熟制品。",
+        "text_en": "Wash cultivated watercress and trim tough stems; slice garlic, dice ham and century egg. Use traceable commercially grown watercress and commercially prepared ready-to-eat century egg and fully cooked ham."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

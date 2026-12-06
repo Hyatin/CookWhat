@@ -1,0 +1,1243 @@
+{
+  "v4a-45b848cbc3204f6ead56": {
+    "name": "意式金枪鱼酱小牛肉",
+    "original_sha256": "8c91a9aa9205d2c80271c1c776cf407f2bc5ad869a020c4f8a65b12732980cea",
+    "staged_sha256": "bd306aa5ccd52c7b68263d3ed407ac2bc5b15e5403aecabb4ce5023b2b6f1984",
+    "basis": "whole veal 63°C and 3-minute rest, rapid cool, commercial mayo and tuna sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "blender",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "fish",
+      "stock_label",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-44c64cc1950f09dcf4f9": {
+    "name": "意式罗马牛肚",
+    "original_sha256": "801d54fb82646b3cfd48f3135eefe444674f504dc5285c7ef3f685090cff83ad",
+    "staged_sha256": "a8f63aca145342aa47c95832b1420225134c67542db90b4836466b1207ed9f01",
+    "basis": "fully cooked tripe reheated to 74°C, tomato and named mirepoix, pecorino and mint",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i3",
+          "i4",
+          "i5"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3",
+          "i4",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b701bfa152d0c0f90019": {
+    "name": "意式威尼斯小牛肝",
+    "original_sha256": "e69a75169be3679b3d535cff7e1b6cd05fb4e4be08e107f9914fb15063f0a959",
+    "staged_sha256": "64362ffe007b29237b2d0ec11121acccd5b547dfe7896424b01ab68b1ab7dcdd",
+    "basis": "thin liver slices 71°C, sautéed onion with wine and parsley",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": [
+      "肝脏维生素A含量高，孕期应避免食用。",
+      "Liver is high in vitamin A. Avoid eating it during pregnancy."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5bd99fdb5ec3911e69ff": {
+    "name": "法式小牛肝洋葱",
+    "original_sha256": "1425c12665822e58475191a60cc2768f01b994a54645cfd14a9ad39b2edcd371",
+    "staged_sha256": "5ad024cac386c1d6474d7be4b41869f2234b9c272192c04e4dc7facd5073e415",
+    "basis": "floured liver pan-seared at 71°C, butter split with onions, red wine vinegar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wheat",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": [
+      "肝脏维生素A含量高，孕期应避免食用。",
+      "Liver is high in vitamin A. Avoid eating it during pregnancy."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-96ef31c0c50a65f46411": {
+    "name": "意式鸡汤",
+    "original_sha256": "b28f0e0ff5aca49ba3fa20fead0f88f3be575c432803982ae2a0731fae3e2c2a",
+    "staged_sha256": "8403dfdc14225ad1c6f60269d780f32772b55daf9b5e4945f19b2e8001e58b52",
+    "basis": "separate raw preparation, mirepoix, whole chicken legs cook 74°C, stock strain and chill",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "celery"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将鸡腿、洋葱、胡萝卜、芹菜和配方水煮沸，撇去浮沫后盖锅小火煮至肉软。",
+        "text_en": "Bring chicken legs, onion, carrots, celery and measured water to a boil. Skim the foam, cover and gently simmer until the meat is tender.",
+        "added_refs": [
+          "i2",
+          "i3",
+          "i4"
+        ]
+      },
+      "3": {
+        "text_zh": "鸡肉至少74°C且软嫩，过滤汤，加盐；肉去骨可另食。 测最厚肉块中心至少74°C；留用高汤尽快分浅容器降温后冷藏。",
+        "text_en": "Chicken at least 74°C and tender, strain and season stock; debone meat if serving. Check the center of the thickest meat reaches at least 74°C. Cool any leftover broth quickly in shallow containers and refrigerate promptly."
+      },
+      "1": {
+        "added_refs": [
+          "i2",
+          "i3",
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0fe9cdbfffd98e4f4de0": {
+    "name": "意式牛肉清汤",
+    "original_sha256": "e66c97efbe68f00e69191cec5489bf2e6afc41e98fc75add40060ba665cae3ad",
+    "staged_sha256": "7a0e60aa3c3af6e14d189b0bf76c13fd900154c7ad23aa7dc98bca2c51a86923",
+    "basis": "explicit shank and mirepoix gentle two hour simmer, remove fat and cool quickly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "celery"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将牛腱、洋葱、胡萝卜、芹菜和配方水煮沸，撇去浮沫后盖锅小火煮至肉软。",
+        "text_en": "Bring beef shank, onion, carrots, celery and measured water to a boil. Skim the foam, cover and gently simmer until the meat is tender.",
+        "added_refs": [
+          "i2",
+          "i3",
+          "i4"
+        ]
+      },
+      "3": {
+        "text_zh": "肉叉嫩后过滤细汤撇浮油，盐调味；剩余汤快速冷藏。 测最厚肉块中心至少74°C；留用高汤尽快分浅容器降温后冷藏。",
+        "text_en": "When beef tender, strain fine, skim fat and season; cool leftovers rapidly. Check the center of the thickest meat reaches at least 74°C. Cool any leftover broth quickly in shallow containers and refrigerate promptly."
+      },
+      "1": {
+        "added_refs": [
+          "i2",
+          "i3",
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-8d9dfade69a69edf558c": {
+    "name": "豉油皇炒面",
+    "original_sha256": "b45d6f6c9409e305d65c110ee66041f7578cde1324adf57994e2b189a8e3dee4",
+    "staged_sha256": "ba12ab43fa43efa939b4bc8016db6152d815cf5a18888b22f6e0297fdae20e00",
+    "basis": "light and dark soy specified, sprouts fully cooked steaming hot before noodles",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "wok",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1",
+          "i4",
+          "i5"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1",
+          "i4",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5ec78144b0bb9e931929": {
+    "name": "法式炖牛颊",
+    "original_sha256": "4bb0beb73d4c84fbc43d463bd1c035212718c50968fe26ea8e23b2408d0985a3",
+    "staged_sha256": "02798fa89b04b19169c2f94c31271d7bce0e55e6f22e672847ea8af8363c1d1a",
+    "basis": "trim and brown cheeks, wine braise with bay and thyme removed at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "牛颊肉修去厚膜，切大块吸干。洋葱、胡萝卜切块。锅中用橄榄油煎香牛肉，再炒蔬菜，倒红酒刮锅底。加入牛高汤、月桂叶、百里香和盐。",
+        "text_en": "Trim thick membranes from the beef cheeks and pat dry. Chunk onion and carrot. Brown the beef in olive oil, then sauté the vegetables. Deglaze with red wine and add beef stock, bay leaves, thyme and salt.",
+        "added_refs": [
+          "i4",
+          "i7",
+          "i8"
+        ]
+      },
+      "3": {
+        "text_zh": "炖至牛颊胶质软、叉子易撕开，去香草，收汁后盛出。 用食品温度计确认中心至少74°C。",
+        "text_en": "Braise until cheek is gelatinous and fork-tender, remove herbs and reduce before serving. Check the center reaches at least 74°C with a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-628d15f54dde31e1b7fb": {
+    "name": "干锅包菜",
+    "original_sha256": "a732b96fd618aa5377f61fe1e7b3f5bce16f6c411746d7c72cc4b20645313907",
+    "staged_sha256": "9ed7fba399fcf87b803fed9b86a53daf603b83f47b229b560e550e446253e7dd",
+    "basis": "pork 71°C and bean paste, cabbage stems tender-crisp",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_hunan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油中煸五花至熟且出油，炒豆瓣、干椒、蒜。 用食品温度计确认五花肉中心至少71°C。",
+        "text_en": "Render pork in oil until fully cooked, fry bean paste, chili and garlic. Use a food thermometer to ensure the pork belly reaches at least 71°C.",
+        "added_refs": [
+          "i2",
+          "i5"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-4e83d5ff6c56122a3c51": {
+    "name": "小炒香干",
+    "original_sha256": "349716b61e2997192eeb58f4f5a0faa27e003b8e033c9271f8a788b30cea9416",
+    "staged_sha256": "0906ad6b0f80f0398861f4771647f3190d38bbf6f45e2eade7b0eeab7dc71236",
+    "basis": "pressed tofu strips, distinctive sweet-hot peppers and fermented beans, all hot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_hunan",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i2",
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c2508ae4089d01155a20": {
+    "name": "湘西腊肉炒笋",
+    "original_sha256": "b2bc26988894ab75146fde094779c054ead9ea567a00e77c00030f2d35f8105a",
+    "staged_sha256": "b797c3da5049d4a785e9b089b909281c3cb0668ed855967636961abd5bfc132d",
+    "basis": "use commercially precooked bamboo, cure product label then meat cooked through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_hunan",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "腊肉按包装处理后切薄片。使用商业预煮竹笋，按包装处理后沥水切片。切蒜、青蒜苗及干辣椒。",
+        "text_en": "Prepare the cured pork according to the package and slice thinly. Use commercially precooked shoots, prepare by the label, drain and slice. Cut the garlic, garlic shoots and dried chilies.",
+        "added_refs": [
+          "i5"
+        ]
+      },
+      "2": {
+        "text_zh": "油中煎腊肉至完全熟透，炒蒜辣椒出香。 用食品温度计确认腊肉最厚处中心至少74°C。",
+        "text_en": "Fry cured pork in oil until cooked through, fry garlic and chili until fragrant. Use a food thermometer to confirm the center of the thickest cured pork reaches at least 74°C."
+      },
+      "3": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-3c2ee29b79152352eb2c": {
+    "name": "腊味合蒸",
+    "original_sha256": "42e548f0cf3b357f2a795f53122559d6ee2ac24fe590a16f957c45ea70f1dfc7",
+    "staged_sha256": "7c7344c9c5dc40366f34b03e21b92ea1be264c31f568fa7f263164280df52367",
+    "basis": "cured meats handled per package, all cook through, 74°C across tray",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i2",
+          "i3"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i2",
+          "i3"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i2",
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a45e8ef67a91c4913dd7": {
+    "name": "酥炸小黄鱼",
+    "original_sha256": "ad66b9386350d431a17075592f27f4766497959a342bf2b8b36d889ba7d39010",
+    "staged_sha256": "932ca27c45622682a2401c5c79bfe694ec6e6028c38584d86b2b1283d187a540",
+    "basis": "dry chilled marination, wheat starch coating, 170°C and fish 63°C, bone removal",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "wheat",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1",
+          "i6"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-3189841527a2046e5ba4": {
+    "name": "金华火腿蒸豆腐",
+    "original_sha256": "5f8aa465ae8e448a1931cba700957304f76a9b2ad79d9e1be1ce1b2bcde70bfb",
+    "staged_sha256": "12f2309d34713c9de8224023f72be16c1d0bf6d5c4d351b3bfe2882f00fedfd7",
+    "basis": "ham product label determines prep, fully hot after steaming with tofu",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-587b458bca3247862226": {
+    "name": "荠菜炒年糕",
+    "original_sha256": "0d1eff36691f81db90ef1bf85b4660e916bc0275d50e854658497ca111f447ae",
+    "staged_sha256": "67e0b18db75cd300e8c09c96bc39b992d335540eb5086b6750429abaddd0ab6c",
+    "basis": "commercial cultivated greens only, thin pork cooked to 71°C and hot soft rice cake",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "wok",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "热油炒肉丝至熟，加入年糕和水盖锅焖软。 用食品温度计确认猪肉最厚处中心至少71°C。",
+        "text_en": "Stir-fry pork in oil until cooked through, add rice cakes and water, cover to soften. Check that the thickest pork reaches at least 71°C with a food thermometer.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "1": {
+        "text_zh": "可靠来源荠菜洗净焯熟切碎，年糕切5毫米片，里脊切丝拌淀粉和半量生抽。 只用可追溯的商业栽培荠菜。",
+        "text_en": "Wash reputable shepherd’s purse, blanch and chop; slice rice cakes 5 mm; julienne pork and coat with starch and half soy. Use only traceable commercially grown shepherd’s purse.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0f96eb91aaa20026c730": {
+    "name": "雪菜肉丝炒年糕",
+    "original_sha256": "55517b550cbfe6a9fead376934ab156ee4454b7eb00cc960b09f21b69465d7ce",
+    "staged_sha256": "72de8b4e479d5449af85eb0ebb1fef187e43b48dd91eb961661b9e3c604620c0",
+    "basis": "commercial preserved mustard, pork fully heated, rice cakes softened without raw center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "热油炒肉丝至完全熟透，加入雪菜炒香。 用食品温度计确认猪肉最厚处中心至少71°C。",
+        "text_en": "Stir-fry pork in oil until cooked through, add preserved greens. Check that the thickest pork reaches at least 71°C with a food thermometer."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-93372a122b0012fc0454": {
+    "name": "椒盐鲜鱿",
+    "original_sha256": "a624b26fb2d45041af2a32b26caaac0a33ac50309e7accce164db75514c5839e",
+    "staged_sha256": "9b1dc4560aa3ff8c6b0b51bb25a67436ed5d07255ad756507959836c1ce5d66f",
+    "basis": "dry rings 1 cm, egg flour starch coat cooked, squid opaque 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "mixing_bowl",
+      "mortar",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "mollusc",
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-60d7ecc83d75f60280ff": {
+    "name": "咸蛋黄炒蟹",
+    "original_sha256": "2cabdcfb309814c03ec3e604f144e7b458d8f2f0aea75f228443613dbd9cb8bc",
+    "staged_sha256": "d63452492d321ebd6927be73d481ad0bb96014b9440eab63837f722764c2a430",
+    "basis": "fresh clean crab fully cooked opaque at 63°C, only fully cooked yolks for coating",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "crustacean",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-b6d610c57407f7405547": {
+    "name": "金沙南瓜",
+    "original_sha256": "05ea9fe05e6296f3a8085b2c9ac6fc6152357868d66ce8595e2772db3cbebb7e",
+    "staged_sha256": "25a735d16b4aea505df28ab76be64e3afc6ad3ff5e862f4ec7ebf827e2d766d2",
+    "basis": "soften pumpkin by steam and shallow fry, explicit cooked yolk split oil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-402c23c98eefd8706cf7": {
+    "name": "金沙虾球",
+    "original_sha256": "92f412d170c555b5a0b643a3bf00e8da03a9bfffa7a02c22c9539a49ab65e5ff",
+    "staged_sha256": "5773b7eb34cd252b19b25e804b6c3e13803ffa71f9f14c1ef6996236054bbbc6",
+    "basis": "shrimp 63°C and opaque, cooked salted egg yolk with remaining oil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "crustacean",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6a8d933d812520ffa161": {
+    "name": "新疆烤羊腿",
+    "original_sha256": "4e549b468e57e568f09d6546b0e9bd170b62236ffa5590ce48e1157dd378d72f",
+    "staged_sha256": "785649a679c67394cf4ba59d4af19d2e2829e9f0db2b2d529737ab80be6c6f30",
+    "basis": "cumin and chili, onion rub chilled, 63°C whole cut and 3-minute rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-1157e4356daca0cc6307": {
+    "name": "德式啤酒烤猪肩",
+    "original_sha256": "142718fbdac39fce3509f2b2f31732f26efc0fa09aa8f4c01d7920f96ee938ed",
+    "staged_sha256": "0de3a20d94717f40b319e05b8d1e296d83e336390140db24024adc6ccf55e498",
+    "basis": "lager and onion braise in oven, separate raised heat for crisp skin, center thermometer",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "barley",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "烤盘放烤箱中层，以160°C烤制至肉软。最后约15分钟升至220°C使表皮变脆，注意观察，最厚处中心用食品温度计测至至少74°C。",
+        "text_en": "Roast on the middle rack at 160°C until tender. For about the last 15 minutes raise the oven to 220°C to crisp the skin, watching closely. Verify the thickest part reaches at least 74°C with a food thermometer.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "text_zh": "出炉后静置10分钟再切。",
+        "text_en": "Rest for 10 minutes before carving."
+      },
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-cd03b41dc8a6485e980c": {
+    "name": "意式香草烤猪肉",
+    "original_sha256": "76fc27a9fc2dbaa505c52ab9f3c54a15f4750fe23440fa04dfa68aa233500a7a",
+    "staged_sha256": "8306a7fc0a2567d2eedbf25d91f2d1d5b773e4bc180cddf72ee6bd77ef6d7cd2",
+    "basis": "rolled tied shoulder with rosemary, sage and fennel, center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5d9301a18555c5f9e568": {
+    "name": "法式七小时慢烤羊腿",
+    "original_sha256": "87575e0833b0d70a8d903ba48aa5d780c5aa5e32dc09e6981dfa1e8bc806ce0b",
+    "staged_sha256": "516c5beef4b599cfc53402726271db1da9626e06e9885e9de962f2bc147f2173",
+    "basis": "covered low oven braise, hourly liquid check, tender and measured safe endpoint",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "羊腿擦干，用盐、橄榄油抹匀并煎香。洋葱、胡萝卜与大蒜放入可入烤箱的厚盖锅，加入白酒、鸡高汤和百里香。烤箱预热至120°C。",
+        "text_en": "Pat lamb dry, coat with salt and olive oil and brown. Put onion, carrot and garlic in a heavy oven-safe lidded pot with white wine, chicken stock and thyme. Preheat the oven to 120°C.",
+        "added_refs": [
+          "i7"
+        ]
+      },
+      "2": {
+        "text_zh": "将羊腿放入厚锅盖好，置于烤箱中层，在120°C烤至肉能用勺拨开。每小时检查液面，不足则少量补沸水。用食品温度计确认最厚处至少74°C。",
+        "text_en": "Cover the lamb in the heavy pot and roast on the middle rack at 120°C until spoon-tender. Check the liquid level every hour and add a little boiling water if needed. Use a food thermometer to verify the thickest part reaches at least 74°C."
+      },
+      "3": {
+        "text_zh": "撇去浮油并去掉百里香，随盘汁趁热盛出。",
+        "text_en": "Skim the fat, remove the thyme and serve hot with the pan juices."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-aab4bd363792911ce965": {
+    "name": "意式柠檬鸡",
+    "original_sha256": "764d664b9ae93015f2f7e94c96f8640463479a6b5e759122ce9afa02ad280f9d",
+    "staged_sha256": "bfff09de313918dca68d8bf69dfb474ae94515a67b73a7ef50b006582cbc9496",
+    "basis": "thin breast seared followed by lemon-stock sauce, finish parsely and 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i7"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i7"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f352817c023d6edefef8": {
+    "name": "德式奶油鸡肉",
+    "original_sha256": "a9c6bcad5e07d308838a1354a0f6098168feb575979586da3b6d5d0d28e662d0",
+    "staged_sha256": "0a43597493bfdbad18f5a62f741657eabfedfacb124dd52863c360411b46fa71",
+    "basis": "measured butter and mushrooms, strips fully cooked to 74°C, cream distinct",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-156eeaafa165c2db92c7": {
+    "name": "法式奶油火鸡",
+    "original_sha256": "364e6b1dc9038c4d72d09e7be4520c16607e8696263fabdb2890d101e1eda439",
+    "staged_sha256": "272437a20ce4fcf81f4bb263cdc495da24802c29e85a5db40d399022b562b0dd",
+    "basis": "turkey strips simmer with Dijon cream and mushrooms at 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "mustard",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-90f32089d116cd616626": {
+    "name": "海鲜粥",
+    "original_sha256": "64c9cf51a26aaf6e8adf6b622819227d72c42456bbecdfb5f195ff94ee7d77cd",
+    "staged_sha256": "cfa1162ea41e130f040180964cee6e0c52dacad7425074946cda634dc8fc0fad",
+    "basis": "three seafoods cut and held cold, individually check 63°C then serve hot and cool leftovers",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "crustacean",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "姜丝随米煮至粥稠，分批下海鲜煮至全不透明且各自63°C，盐葱调味。 趁热吃。剩粥分入浅容器，尽快降温后冷藏。",
+        "text_en": "Cook ginger with rice until thick, add seafood in batches until all opaque and each reaches 63°C, season with salt and scallion. Serve hot. Cool any leftover congee quickly in shallow containers and refrigerate promptly.",
+        "added_refs": [
+          "i4"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-b4156837db766cb00080": {
+    "name": "台湾虱目鱼粥",
+    "original_sha256": "bfd4371385827efdc9079949893daff6f4e833cfa24faf877998350cb0b706d6",
+    "staged_sha256": "92d49012a040d43fd2aee8e7af8c8b71ab3f15f769e3a7289084a3f7733e2c31",
+    "basis": "check fine milkfish bones, opaque and 63°C, quickly cool leftovers",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "粥中加入姜鱼片煮到鱼63°C且肉不透明，加芹菜煮熟，盐胡椒调味。 趁热吃。剩粥分入浅容器，尽快降温后冷藏。",
+        "text_en": "Add ginger and fish to congee and cook until fish opaque and 63°C, cook celery through, season salt and pepper. Serve hot. Cool any leftover congee quickly in shallow containers and refrigerate promptly.",
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f534618add301f69d1be": {
+    "name": "雪梨瘦肉汤",
+    "original_sha256": "ff5c306419053c9616e81d9e0b97166293da023829cd238f5bd4871de5242d92",
+    "staged_sha256": "df5c93a81f0eb8a1b5229e9a3c0d58a73c0553e8a33aee0e6af9471954b8e39f",
+    "basis": "blanched pork tenderloin and fresh ginger before pears added the final 15 minutes",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "猪里脊用配方水煮开，撇去浮沫，加姜片，小火煨肉；若汤量不足可补热水。",
+        "text_en": "Bring the pork tenderloin and measured water to a boil. Skim, add ginger and gently simmer, topping up with hot water if needed.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "text_zh": "梨最后15分钟加入煮软，肉完全熟透，盐调味。 用食品温度计确认最厚处中心至少74°C。",
+        "text_en": "Add pears for final 15 minutes until tender, cook pork through and salt. Use a food thermometer to check the center of the thickest piece reaches at least 74°C."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

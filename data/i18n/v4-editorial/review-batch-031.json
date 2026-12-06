@@ -1,0 +1,521 @@
+{
+  "v4b-d407f76ea6cc8b1bcc2b": {
+    "name": "鲅鱼水饺",
+    "original_sha256": "b9f55295720630ec5b2c592d7e5b487745a7b1631325e12316ead27f573c01b3",
+    "staged_sha256": "52b9b15b9ed15efe2b5fb2e5e280a5840587caf425ce0857d7b9c3f4e4bcdd4b",
+    "basis": "check for bones twice, bind minced fish with measured water, wrappers cooked and filling 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "fish",
+      "wheat",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鱼柳去皮查刺剁茸，韭菜洗净擦干切末。 仔细复查细刺，鱼肉切碎后冷藏待用。",
+        "text_en": "Skin and debone mackerel, mince flesh; wash, dry and chop chives. Check again for fine bones and refrigerate the minced fish until needed.",
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-74282bc57a4c15d4067a": {
+    "name": "东北酸菜饺子",
+    "original_sha256": "71f9ae2e9919756f26969a2da12e128c49bb6193be04ed515f285e9fc171db51",
+    "staged_sha256": "40c1e97105279782300712beab0eacf3759405f12d4344a37d3320622aa99a64",
+    "basis": "commercial pickled cabbage squeezed well, clearly identify sesame oil in filling, pork mince 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "猪肉末和小葱、姜、生抽、芝麻油搅至发黏，拌入酸菜，用饺子皮包严。",
+        "text_en": "Mix the minced pork with scallion, ginger, light soy sauce and sesame oil until sticky. Add the pickled cabbage and seal in dumpling wrappers.",
+        "added_refs": [
+          "i1",
+          "i7"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-7274215a9150ee5944f2": {
+    "name": "日式煎饺",
+    "original_sha256": "faec60088bf9b5963154a81f93e4347b98b0ca4003c5ef12c9150291340ce14c",
+    "staged_sha256": "cc67f69393bbd0b57094fd08c3fccf33207c5dd09a00e038ff1ef3083b486b90",
+    "basis": "cabbage squeezed before filling, explicitly name wrapper, brown then add water and steam pork to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i3"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f36c3023a9319e32e3f2": {
+    "name": "馄饨煎饺",
+    "original_sha256": "9d6d487d691607c0f2e8500584157c3133861c19c92cf1065362dd199a77fecf",
+    "staged_sha256": "2100fad9469732796446b39c38f953e314f28f8572cfc964bc29a974a591307e",
+    "basis": "wonton wrapper square with scallion filling, smaller 15 g portions and 71°C; distinct from gyoza",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-22a615fbe03299c3e72a": {
+    "name": "尼泊尔鸡肉饺子",
+    "original_sha256": "679fdb33712621ccad5f72f61e6b6081adabb6597ee73324d4c5445478ed4e77",
+    "staged_sha256": "2b049addda1fbd71571fe05579fd58b494794eb268188aa96685eaf8cf78ac0f",
+    "basis": "keep minced chicken chilled, close wrappers around specified aromatics and steam to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i2",
+          "i4"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-eece6d7d527d89577df3": {
+    "name": "内蒙古羊肉烧麦",
+    "original_sha256": "c7b4bc8a09348f832554282175d626ebbcbeacb17a3150cf1b4bdd4f1069a80b",
+    "staged_sha256": "c0546152f2477be15d10aa10f42bbae44ca97ef3698e0246c2d7d20e65610629",
+    "basis": "water bound into minced lamb, large scallion named in both languages, open wrapper and 71°C at center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "大葱和生姜切细，将水分次搅进羊肉末至发黏。",
+        "text_en": "Finely chop the large scallion and ginger. Beat the water into the minced lamb in batches until sticky.",
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "2": {
+        "text_zh": "羊肉末加入生抽、盐、大葱和姜拌匀，每张饺子皮包20克馅料，顶部留口。",
+        "text_en": "Mix the minced lamb with light soy sauce, salt, scallion and ginger. Wrap 20 g of filling in each dumpling wrapper and leave the top open.",
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-316a6766bb2abff33a7c": {
+    "name": "意式菠菜乳清奶酪饺子",
+    "original_sha256": "3fa085335f87883de87ec995d162cf9e3c8287accc00223836f989adffd358d4",
+    "staged_sha256": "a6056089d4e7d3a8d0e467ba837a17eabc4ce9a811debac60d077f684c009136",
+    "basis": "squeeze blanched spinach, name each cheese and roll two sheets; simmer until wrapper fully cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "rolling_pin",
+      "mixing_bowl"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "菠菜、里科塔奶酪、帕尔马干酪与一部分盐拌匀。擀两张薄面片，分堆放馅，盖上另一张，排气压实切成方块。",
+        "text_en": "Mix the spinach, ricotta, Parmesan and part of the salt. Roll two thin sheets, place small mounds of filling on one, cover with the other, press out air and cut squares.",
+        "added_refs": [
+          "i4",
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-255a4960a4fe66e662d5": {
+    "name": "意式南瓜饺子",
+    "original_sha256": "c100414ca975a4a733c59b3a34223b36b130bc58338100c4bc859be2a771714a",
+    "staged_sha256": "98829493e253ec5d91a4515accd04345b2c61a27e7ae3975f5a4d87d7c79d691",
+    "basis": "evaporate moisture from cooked pumpkin, seal thin dough, butter infused with sage",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "rolling_pin",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f7e2de26dbe6ccb3c8a0": {
+    "name": "希腊菠菜派",
+    "original_sha256": "090b5653fb9d32978b09bd18ae669f8f8cc1603046023cd8929a1e489a3f5c3e",
+    "staged_sha256": "2d1c49bb5ac097db1516b3023e8911566656e31fd12d5929e82dfcdcba74b76e",
+    "basis": "drain blanched spinach thoroughly, cool oil-sautéed herbs, pastry vented, egg filling 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "190°C烤35–45分钟至皮金黄且馅中心蛋凝固，放10分钟切。 用食品温度计确认含蛋内馅中心达到71°C。",
+        "text_en": "Bake 190°C 35–45 minutes until golden and egg filling set, rest 10 minutes. Check the egg filling reaches 71°C at the center.",
+        "added_refs": [
+          "i1",
+          "i3"
+        ]
+      },
+      "1": {
+        "text_zh": "菠菜焯熟挤干切细，葱莳萝切碎油炒软，放凉。 用配方中的橄榄油炒小葱与莳萝。",
+        "text_en": "Blanch spinach, squeeze and chop, sauté chopped scallion and dill, cool. Use the measured olive oil to sauté the scallion and dill."
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-39f4b58f970669b99a49": {
+    "name": "希腊奶酪派",
+    "original_sha256": "9812c7998c202399746bcb2ff1fc3427158398b18f31ce07e686e82c2e14bdd1",
+    "staged_sha256": "c418ba4edded7f0b91bf93424e6ba7f4ba004834fe91603b3194c175f0a1bca2",
+    "basis": "use both named cheeses, split beaten egg for filling and glaze, verify egg filling 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "200°C烤25–30分钟至酥皮全熟金黄、馅中心凝固热透。 用食品温度计确认含蛋内馅中心达到71°C。",
+        "text_en": "Bake at 200°C 25–30 minutes until pastry cooked golden and filling set hot. Check the egg filling reaches 71°C at the center.",
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-e7cef34f29e082eb8606": {
+    "name": "英式香肠卷",
+    "original_sha256": "40a6253b4ee08590d29d4614020835ba3e83bb2b1709de7d690c58ac80448919",
+    "staged_sha256": "b71493c36976abc9ffd5d9eef997ead10152f44828e302adc6647c9b209224c5",
+    "basis": "minced pork filling with binder, remaining egg glaze, pastry bakes to golden and pork 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "egg",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "酥皮切长条，放长条肉馅，卷合封边切8段刷余蛋。 用剩下的蛋液刷酥皮外侧。",
+        "text_en": "Cut pastry strips, form sausage logs, roll and seal, cut eight and glaze. Brush the pastry with the remaining beaten egg.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f463f0f09780557430f7": {
+    "name": "西班牙加泰罗尼亚奶油布丁",
+    "original_sha256": "b010f7b6080495293a06b997e52041849a82c86049010603cf1808a6c050c3ea",
+    "staged_sha256": "fc1cbc8216f622b750bd0fac39f3ee4cd6f2caca29e7142baf7fb5dfe99acd5d",
+    "basis": "Milk is infused and strained, egg custard is measured to 71°C, chilling and immediate service are explicit. Existing canonical toolkit has no culinary torch ID.",
+    "equipment": [
+      "pot",
+      "whisk",
+      "tool_72158a07af69eaa9",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i5"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": "Caramel crust requires a culinary torch. Approve a canonical torch ID or test a validated broiler-and-dish method."
+  }
+}

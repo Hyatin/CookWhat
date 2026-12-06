@@ -1,0 +1,513 @@
+{
+  "v4b-79e9886df8773a3cea28": {
+    "name": "芜湖虾籽面",
+    "original_sha256": "d0d2ec16770ee044a96b4059b4999d9629366c300cc9700a184c20124af1b01b",
+    "staged_sha256": "99263961d2cb595b535e1cf2c6181ba41f40cba43dfa9cae6332493245931bad",
+    "basis": "dried shrimp roe is inspected, fried gently and boiled in broth before joining cooked noodles",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "crustacean",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-bcd6defc988b37ab9aa4": {
+    "name": "南昌炒粉",
+    "original_sha256": "4b95ad86d69cbdef81673f8b152c83c06fbb381eaf68d367de0141be5595e840",
+    "staged_sha256": "7054743492c1f0aa11c12260e4b11421471e303b4de040cbfef6705e6600b7a8",
+    "basis": "label-softened rice noodles finish in dark and light soy, thin pork is cooked through before final tossing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒肉丝至全熟，放蒜辣椒粉与菜梗叶炒软。 用食品温度计确认较厚猪肉片中心至少71°C。",
+        "text_en": "Fry pork strips until cooked through, add garlic, chili and greens, cook tender. Check the thicker pieces of pork reach at least 71°C."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1",
+          "i5",
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-8d33448ae96d21c9a20b": {
+    "name": "云南红三剁",
+    "original_sha256": "8d0d33dfbd1a6489e5784f5718182edf836a201dc27fd8714fb1dfeeaa8672ed",
+    "staged_sha256": "5dad63fee6d98c16613db80bacde1e741a39ed47979da9b2ff7d6c523cac998d",
+    "basis": "explicit red chili and aromatics, fresh tomato reduced, pork mince 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i3"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f4fd9a23a485d52b58f8": {
+    "name": "贵州酸汤牛肉",
+    "original_sha256": "abd4f0488bfe8ed245d07e35aba5785539c5a8c5706fe6be870bd88e0bb98fed",
+    "staged_sha256": "3fc470125f530a5eb51679fcf3caa7dddf9f7860895079dab361ca51271d301f",
+    "basis": "explicit commercial Guizhou sour broth boiled before tofu and batch-cooking beef; no raw dip-and-serve",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "分批下牛肉拨散煮至全熟，撒葱，汤持续微沸。 用食品温度计确认较厚牛肉片中心至少71°C。",
+        "text_en": "Cook beef in batches until fully done, scatter scallion, maintain simmer. Check the thicker slices of beef reach at least 71°C."
+      },
+      "2": {
+        "added_refs": [
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-08b272447f022b00b6ac": {
+    "name": "日式猪肉白菜火锅",
+    "original_sha256": "c91a65c63cbe07792d224abd3d23331dd5ef6f295c78d6f54bebfcd40c1d0013",
+    "staged_sha256": "b427bf2df86ef5905eff2de50f44b57c6d275f5fd97ccca497eac9c571b3746a",
+    "basis": "upright layered pork and napa simmer in dashi, verify several pork pieces",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "dashi_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加盖小火煮至所有肉完全熟透、白菜软，汤热食。 用食品温度计确认较厚猪肉片中心至少71°C。",
+        "text_en": "Cover and simmer until all pork thoroughly cooked and cabbage tender, serve hot. Check the thicker pieces of pork reach at least 71°C."
+      },
+      "2": {
+        "added_refs": [
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-7a696e55baefbaf42da7": {
+    "name": "韩式炒年糕",
+    "original_sha256": "07af3061407765573479c7d9f3500fc02dad752c4ad5474b204f1a5ed48665ce",
+    "staged_sha256": "338f7fb38d1e7c5aed5d63906191b37b4b841d959900bbb9950fad96f1badf69",
+    "basis": "named sliced fish cakes cooked with label-softened rice cakes; introduce the gochujang in measured water",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-59018df7ce11d37ee27f": {
+    "name": "韩式杂菜",
+    "original_sha256": "81e8d6d0ffe00cc7eea3654fe5bbac9e6d4f52c7ac25c2cba7ca59d4656ec26d",
+    "staged_sha256": "a9b18a2c06507de23ca87083b76807a96473bade11137d15bbcf4848a0cb5e64",
+    "basis": "glass noodles prepared per label then tossed with named cooked greens, mushrooms and separately cooked beef",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油中炒牛肉至全熟盛出，炒胡萝卜洋葱菇至熟透。 用食品温度计确认较厚牛肉片中心至少71°C。",
+        "text_en": "Fry beef through and remove; cook carrot, onion and mushrooms thoroughly. Check the thicker slices of beef reach at least 71°C."
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-51178549fc2f7a14d850": {
+    "name": "泰式罗勒鸡肉",
+    "original_sha256": "f7253c59f2d4def0d4baea79667ce28d0069562c2894ec254bb7dc596c432541",
+    "staged_sha256": "ab69a9f41283ea9526f40cc96ef43b644388cceced209de5e845b73e41727203",
+    "basis": "minced chicken 74°C before wilting basil with the fish sauce and soy",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "热油炒蒜辣椒鸡末至散粒且鸡74°C。 用配方中的菜籽油炒制。",
+        "text_en": "Fry garlic, chili and chicken until separated and chicken 74°C. Use the measured rapeseed oil for frying.",
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5170c15b70b966f61701": {
+    "name": "美式金枪鱼奶酪三明治",
+    "original_sha256": "a2e1fd33c89ab7b432d9d46b13db53b4a18faab06e167bfbce0bcfe3a7b17ae5",
+    "staged_sha256": "8eaab7fbbc894177857cbe3f9835b9e680c2c4a752314020d5546d26c5c919ea",
+    "basis": "canned tuna drained and blended with commercial mayonnaise, enclosed with cheese in toast and served hot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "fish",
+      "egg",
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "金枪鱼沥水，洋葱切末拌蛋黄酱金枪鱼，奶酪切片。 使用市售蛋黄酱。",
+        "text_en": "Drain tuna, mix with minced onion and mayonnaise, slice cheese. Use commercially prepared mayonnaise.",
+        "added_refs": [
+          "i2"
+        ]
+      },
+      "2": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-b0f0d6d0de1ce64dfad3": {
+    "name": "美式培根生菜番茄三明治",
+    "original_sha256": "1b44614eee8c8a832b1c82daade4e7d5af53ed2bfeca391395287664103d54f4",
+    "staged_sha256": "07a61c1477f15fc97199dd827dfef835efe1fa18aec0d456684cdd53e988c780",
+    "basis": "cook bacon until crisp, toast bread and keep raw meat surfaces apart from clean produce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "生菜番茄洗净沥干，番茄切片，培根备好。 生培根与清洁蔬菜使用分开的刀具和砧板。",
+        "text_en": "Wash and dry lettuce and tomato, slice tomato, ready bacon. Use separate utensils and boards for raw bacon and washed vegetables."
+      },
+      "2": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-7143b0b13c9f8d689c27": {
+    "name": "经典牛肉汉堡",
+    "original_sha256": "87dab840e40d205edf5b427c0435e2036515fd9bee2bfb725ba9a8830fd1f839",
+    "staged_sha256": "92779acf7d6782d4429b8cf0bb578975962afc228a77a5916794529649997e4f",
+    "basis": "seasoned ground beef reaches 71°C, toast buns separately and assemble with lettuce, tomato and onion",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油中中火两面煎至中心71°C，面包剖开烤切面。 用配方中的菜籽油煎牛肉饼，烘烤面包切面前先取出熟肉饼。",
+        "text_en": "Pan-fry over medium on both sides to center 71°C, toast cut sides of buns. Use the measured rapeseed oil for the patties. Remove the cooked patties before toasting the cut faces of the buns.",
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1",
+          "i2"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6e00d6094127e3ec43b7": {
+    "name": "美式芝士汉堡",
+    "original_sha256": "a5b23780781fdef6141e73fb7960646950513079bb1bf32a9d4d2a6c34b9262a",
+    "staged_sha256": "91ecc9bd40fe7aaff8421589e133053a60178906188acb382d79058187b3c3f1",
+    "basis": "ground beef reaches 71°C before adding sliced cheese, serve with pickles and onion; paired variant of classic burger",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "wheat",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "热油中煎饼双面至中心71°C，盖奶酪片融化，烤面包切面。 用配方中的菜籽油煎牛肉饼，烘烤面包切面前先取出熟肉饼。",
+        "text_en": "Fry both sides to center 71°C, melt cheese over patties, toast buns. Use the measured rapeseed oil for the patties. Remove the cooked patties before toasting the cut faces of the buns.",
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3"
+        ]
+      },
+      "1": {
+        "added_refs": [
+          "i1"
+        ]
+      },
+      "3": {
+        "added_refs": [
+          "i1",
+          "i2",
+          "i3"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-70ab4225458c9553"
+  }
+}

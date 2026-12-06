@@ -1,0 +1,816 @@
+{
+  "v4a-e776cb8f1f0eeb8d43ae": {
+    "name": "玛格丽特披萨",
+    "original_sha256": "79acf66bb0e738f49a42d438722f880da0af7a6d1f76911a1b35c7819484cdbf",
+    "staged_sha256": "6b31df9d24df3295fa3063fe765c18e4c89d6b75a4d881491ff6f6628900dbba",
+    "basis": "fresh basil added after baking; single 240°C bake and 28 cm crust with a 1 cm rim. Check tray rating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把面团拉成约28厘米的圆饼，留1厘米边，抹压碎的番茄、撒沥干的马苏里拉，淋上配方中的橄榄油。",
+        "text_en": "Stretch the dough to a roughly 28 cm circle with a 1 cm rim, spread crushed tomatoes and scatter drained mozzarella, and drizzle with the measured olive oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6271e442c062a2c1be05": {
+    "name": "那不勒斯玛丽娜拉披萨",
+    "original_sha256": "cd5136759b3a06c46220e43ffac26fe74a9cc374dcc37c8abc71a3fe729a689c",
+    "staged_sha256": "39ae76b3671cde61d0ee4210b670c7fa200570dc2b3c0546a6cf05ebefe03b2b",
+    "basis": "tomato and garlic topping without cheese; single 240°C bake and 28 cm crust with a 1 cm rim. Check tray rating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把面团拉成约28厘米的圆饼，留1厘米边，抹压碎的番茄、撒蒜片和干牛至，淋上配方中的橄榄油。",
+        "text_en": "Stretch the dough to a roughly 28 cm circle with a 1 cm rim, spread crushed tomatoes and scatter thinly sliced garlic and oregano, and drizzle with the measured olive oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4206d0c035f053b78ccb": {
+    "name": "意式四种奶酪披萨",
+    "original_sha256": "da1bc4d263ee51a5107388b8ffbb8008e19a6f181f64ff28bcf57e2ccee1fca2",
+    "staged_sha256": "84cd3b188ae11a74736603726c2d0d3eea5f864c908ef27dda29761da3e44d9a",
+    "basis": "four named cheeses with melted top; single 240°C bake and 28 cm crust with a 1 cm rim. Check tray rating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把面团拉成约28厘米的圆饼，留1厘米边，铺上马苏里拉、戈贡佐拉蓝纹奶酪、方提娜和帕尔马干酪，淋上配方中的橄榄油。",
+        "text_en": "Stretch the dough to a roughly 28 cm circle with a 1 cm rim, scatter mozzarella, Gorgonzola, Fontina and Parmesan, and drizzle with the measured olive oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-eb77c6bb36bd76ca6a3d": {
+    "name": "意式火腿蘑菇披萨",
+    "original_sha256": "fcf06fe6f31ed867e51829ebed00589467d24cec7602a3c002f72e20dbd5a8d8",
+    "staged_sha256": "436da0db1d2319b975bd63512e1f7562aad08c4dc83a71887440c05420675ce1",
+    "basis": "precooked mushrooms and ham heated through; single 240°C bake and 28 cm crust with a 1 cm rim. Check tray rating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "packaged_label",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把面团拉成约28厘米的圆饼，留1厘米边，抹番茄、铺马苏里拉、炒干的蘑菇和熟火腿片，淋上配方中的橄榄油。",
+        "text_en": "Stretch the dough to a roughly 28 cm circle with a 1 cm rim, spread tomatoes and top with mozzarella, the dry-fried mushrooms and sliced cooked ham, and drizzle with the measured olive oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-21c447614892dafc828b": {
+    "name": "意式辣香肠披萨",
+    "original_sha256": "dc5de51f279f934d82a999147e90572e237d93e22fd7213de8233c657ace9eb7",
+    "staged_sha256": "02af6376610d5a27cfd5a52f39773e4d89ab5a5c12929f7223fb0fdd3d5f3762",
+    "basis": "commercial ready-to-eat salami baked until piping hot; single 240°C bake and 28 cm crust with a 1 cm rim. Check tray rating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "packaged_label",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把面团拉成约28厘米的圆饼，留1厘米边，抹番茄、铺马苏里拉和即食萨拉米，撒干辣椒，淋上配方中的橄榄油。",
+        "text_en": "Stretch the dough to a roughly 28 cm circle with a 1 cm rim, spread tomatoes, add mozzarella and ready-to-eat salami, then scatter dried chili, and drizzle with the measured olive oil."
+      },
+      "4": {
+        "text_zh": "香肠热透，边缘酥脆。 确认萨拉米热透。",
+        "text_en": "Salami heated through, crust crisp. Make sure the salami is piping hot."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-66dde5f36e31d0756f51": {
+    "name": "意式蔬菜披萨",
+    "original_sha256": "24489d8cfcd2bf6d8501f909bd9d879e8d37e23b493d996c41f33b8c18702db8",
+    "staged_sha256": "778663d3ca75480248b3234a4dbd8b4584d970258efe0d5583e708ea9cfe50fa",
+    "basis": "three vegetables cooked down to avoid a wet base; single 240°C bake and 28 cm crust with a 1 cm rim. Check tray rating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把面团拉成约28厘米的圆饼，留1厘米边，抹压碎的番茄、铺马苏里拉和炒过的茄子、西葫芦与甜椒，淋上配方中的橄榄油。",
+        "text_en": "Stretch the dough to a roughly 28 cm circle with a 1 cm rim, spread crushed tomatoes and top with mozzarella and pan-fried eggplant, zucchini and sweet pepper, and drizzle with the measured olive oil."
+      },
+      "1": {
+        "text_zh": "现成面团按包装回温。烤箱连烤盘预热至240°C（不超过设备额定温度）。三种蔬菜切薄片，平锅煎软至无硬芯并收去水分。 西葫芦如有明显苦味应弃用；压碎番茄备用。",
+        "text_en": "Bring dough to temperature per package. Preheat oven and tray to 240°C within equipment rating. Thinly slice three vegetables, pan-fry until tender and dry. Discard any distinctly bitter zucchini. Crush the tomatoes and set aside."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-064ea2870e51fe1021b3": {
+    "name": "意式金枪鱼洋葱披萨",
+    "original_sha256": "29ae12344baf144f2c7736883dbc92490b3b2e98d1023f681fe4588351addb2e",
+    "staged_sha256": "a1f3c8a6a891156b14b729e89d4d3de41a3b9063b3d53cf4be31aae81bb00cf0",
+    "basis": "canned tuna and onion cooked with base; single 240°C bake and 28 cm crust with a 1 cm rim. Check tray rating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "fish",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把面团拉成约28厘米的圆饼，留1厘米边，抹番茄、铺马苏里拉、沥干的金枪鱼和红洋葱，淋上配方中的橄榄油。",
+        "text_en": "Stretch the dough to a roughly 28 cm circle with a 1 cm rim, spread tomatoes and top with mozzarella, drained tuna and red onion, and drizzle with the measured olive oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5df82ba0af89a1d2e372": {
+    "name": "意式土豆迷迭香披萨",
+    "original_sha256": "5ab1ad58e46054888f525f14dde5ce973b90466f8e7f191de613579eeaffe776",
+    "staged_sha256": "4a40d11a04a7575014f6c9e97f412004bfef4eafec56c0ca6473bc85cdeb343c",
+    "basis": "2 mm potato slices parboiled and baked to fork tender; single 240°C bake and 28 cm crust with a 1 cm rim. Check tray rating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "pot",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把面团拉成约28厘米的圆饼，留1厘米边，铺薄薄一层焯过并擦干的土豆片，撒迷迭香和盐，淋上配方中的橄榄油。",
+        "text_en": "Stretch the dough to a roughly 28 cm circle with a 1 cm rim, arrange a thin layer of parboiled, dried potato slices, then sprinkle rosemary and salt, and drizzle with the measured olive oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-53e4b5a4240a22d1cf2f": {
+    "name": "意式意大利火腿芝麻菜披萨",
+    "original_sha256": "2cd74b411f8f83f803acebe1c98ed12351a7d2dddee8188e06cc3b299af0fdbc",
+    "staged_sha256": "a15c6b55661957e7d478af1c0e28eeb981e9ce9000117570d662cc1383b5babc",
+    "basis": "ready-to-eat prosciutto and washed arugula added after baking, serve promptly; single 240°C bake and 28 cm crust with a 1 cm rim. Check tray rating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "packaged_label",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把面团拉成约28厘米的圆饼，留1厘米边，只抹压碎的番茄并铺马苏里拉，淋上配方中的橄榄油。",
+        "text_en": "Stretch the dough to a roughly 28 cm circle with a 1 cm rim, spread only crushed tomatoes and mozzarella, and drizzle with the measured olive oil."
+      },
+      "4": {
+        "text_zh": "出炉摆火腿和芝麻菜。 铺好后立即食用。",
+        "text_en": "Top baked pizza with prosciutto and rocket. Serve promptly after topping."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7d1d8177959c84036313": {
+    "name": "意式布拉塔披萨",
+    "original_sha256": "e4932c6752edaa11362fbe3e43c85ac4143abdd355a364fa4393cb6c6968c9c4",
+    "staged_sha256": "51525b7a1f42f251386525e4f4403a7ea3d876603d55aae03769dc50a026d660",
+    "basis": "drained pasteurized burrata added to baked base and served promptly; single 240°C bake and 28 cm crust with a 1 cm rim. Check tray rating.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把面团拉成约28厘米的圆饼，留1厘米边，只抹压碎的番茄，淋上配方中的橄榄油。",
+        "text_en": "Stretch the dough to a roughly 28 cm circle with a 1 cm rim, spread only crushed tomatoes, and drizzle with the measured olive oil."
+      },
+      "4": {
+        "text_zh": "出炉撕开布拉塔放在中央，撒罗勒。 铺好后立即食用。",
+        "text_en": "Tear burrata over center after baking, scatter basil. Serve promptly after topping."
+      },
+      "1": {
+        "text_zh": "现成面团按包装回温。烤箱连烤盘预热至240°C（不超过设备额定温度）。番茄压碎，布拉塔沥水，罗勒洗净。 选用巴氏杀菌乳制成的布拉塔奶酪，冷藏至使用。",
+        "text_en": "Bring dough to temperature per package. Preheat oven and tray to 240°C within equipment rating. Crush tomatoes, drain burrata and wash basil. Use burrata made with pasteurized milk and keep it refrigerated until needed."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8e9a8f6ef35764fa08ff": {
+    "name": "洛林咸派",
+    "original_sha256": "8b234c891e88bab3ac0771423448ed2ce9206debb298f9cdd385ea0e57c8f7d9",
+    "staged_sha256": "b0e6c822bf5e541bf2203c68916f86f9896f8d4e4eaeab82c8c9975305afc1bc",
+    "basis": "pan-fry the bacon until fully cooked, drain and cool briefly; measured 71°C custard, staged pastry blind bake and specific fillings prepared before assembly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "packaged_label",
+      "wheat",
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "在酥皮上盖烘焙纸并放耐热烘焙石，盲烤12分钟。移走纸和烘焙石，再烤3分钟。准备馅料：培根完全煎熟，沥油后稍凉。",
+        "text_en": "Line the pastry with parchment and oven-safe baking weights. Blind bake for 12 minutes, remove the paper and weights, then bake for 3 minutes more. For the filling, pan-fry the bacon until fully cooked, drain and cool briefly.",
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "3": {
+        "text_zh": "打匀鸡蛋、淡奶油、全脂牛奶和黑胡椒。将馅料均匀铺入派底，再倒入蛋奶液。",
+        "text_en": "Whisk the eggs, cream, whole milk and black pepper. Spread the filling evenly in the shell and pour over the custard."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2fce959870df8b1a9a2a": {
+    "name": "法式韭葱咸派",
+    "original_sha256": "e8460001ee078f4dd3bf349647702a7b950f43a5c446fcde55a10d7742f92c53",
+    "staged_sha256": "6a7b1eb4fa5724922ee9c6ddf83a07ba1dd56d214e10500779d3fd969170b5cb",
+    "basis": "soften the sliced leeks in butter until excess water evaporates and cool briefly; measured 71°C custard, staged pastry blind bake and specific fillings prepared before assembly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "在酥皮上盖烘焙纸并放耐热烘焙石，盲烤12分钟。移走纸和烘焙石，再烤3分钟。准备馅料：用黄油炒软韭葱至水分蒸发后稍凉。",
+        "text_en": "Line the pastry with parchment and oven-safe baking weights. Blind bake for 12 minutes, remove the paper and weights, then bake for 3 minutes more. For the filling, soften the sliced leeks in butter until excess water evaporates and cool briefly.",
+        "added_refs": [
+          "i6",
+          "i7"
+        ]
+      },
+      "3": {
+        "text_zh": "打匀鸡蛋、淡奶油、全脂牛奶和黑胡椒。将馅料均匀铺入派底，再倒入蛋奶液。",
+        "text_en": "Whisk the eggs, cream, whole milk and black pepper. Spread the filling evenly in the shell and pour over the custard."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-827e9f2cc2e22a3c26d9": {
+    "name": "法式洋葱咸派",
+    "original_sha256": "886afe4494e10b99b0212d0864eb602d8dcb6c0aa872482ebb90d8ff3167c986",
+    "staged_sha256": "d9580ebe6763c9afbd02c8fc5b3a08d3da0a8f1e63d69b05a579ee9e122a24e3",
+    "basis": "cook the onions slowly in butter until soft and lightly golden, then cool briefly; measured 71°C custard, staged pastry blind bake and specific fillings prepared before assembly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "在酥皮上盖烘焙纸并放耐热烘焙石，盲烤12分钟。移走纸和烘焙石，再烤3分钟。准备馅料：用黄油慢炒洋葱至软且微金黄，稍凉。",
+        "text_en": "Line the pastry with parchment and oven-safe baking weights. Blind bake for 12 minutes, remove the paper and weights, then bake for 3 minutes more. For the filling, cook the onions slowly in butter until soft and lightly golden, then cool briefly.",
+        "added_refs": [
+          "i6",
+          "i7"
+        ]
+      },
+      "3": {
+        "text_zh": "打匀鸡蛋、淡奶油、全脂牛奶和黑胡椒。将馅料均匀铺入派底，再倒入蛋奶液。",
+        "text_en": "Whisk the eggs, cream, whole milk and black pepper. Spread the filling evenly in the shell and pour over the custard."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-98f3b4cbc54689420871": {
+    "name": "法式菠菜山羊奶酪派",
+    "original_sha256": "9fa3b1fc201d573401eeead878ee784080cd1e636f0bf824e0b0c894b1eb9ba4",
+    "staged_sha256": "09e2dd6a23ffbd71949715574efd16dac72db3ae6d7f7b09d7a534a173e79e51",
+    "basis": "blanch the spinach, squeeze dry, chop and cool briefly. Set it in the shell with goat cheese made from pasteurized milk; measured 71°C custard, staged pastry blind bake and specific fillings prepared before assembly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "在酥皮上盖烘焙纸并放耐热烘焙石，盲烤12分钟。移走纸和烘焙石，再烤3分钟。准备馅料：菠菜焯熟、挤干、切碎稍凉，与用巴氏杀菌乳制成的山羊奶酪一起铺在底壳。",
+        "text_en": "Line the pastry with parchment and oven-safe baking weights. Blind bake for 12 minutes, remove the paper and weights, then bake for 3 minutes more. For the filling, blanch the spinach, squeeze dry, chop and cool briefly. Set it in the shell with goat cheese made from pasteurized milk.",
+        "added_refs": [
+          "i6",
+          "i7"
+        ]
+      },
+      "3": {
+        "text_zh": "打匀鸡蛋、淡奶油、全脂牛奶和黑胡椒。将馅料均匀铺入派底，再倒入蛋奶液。",
+        "text_en": "Whisk the eggs, cream, whole milk and black pepper. Spread the filling evenly in the shell and pour over the custard."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8e477e75f329f3877980": {
+    "name": "法式三文鱼韭葱派",
+    "original_sha256": "2377e9cd9803b860162fa6683df35b3548a8ef1d9e815a84edc0b380ae1da960",
+    "staged_sha256": "5c3f7821e40ff9a8f94571afcb79f8caa7068a2502b1a823e1a6877bbf256b33",
+    "basis": "soften the leek in butter and add the deboned salmon. Cook the fish to 63°C at the center, then cool briefly off the heat; measured 71°C custard, staged pastry blind bake and specific fillings prepared before assembly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7",
+      "frying_pan",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "fish",
+      "wheat",
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "在酥皮上盖烘焙纸并放耐热烘焙石，盲烤12分钟。移走纸和烘焙石，再烤3分钟。准备馅料：用黄油炒软韭葱，加入去刺三文鱼炒至中心63°C，离火稍凉。",
+        "text_en": "Line the pastry with parchment and oven-safe baking weights. Blind bake for 12 minutes, remove the paper and weights, then bake for 3 minutes more. For the filling, soften the leek in butter and add the deboned salmon. Cook the fish to 63°C at the center, then cool briefly off the heat.",
+        "added_refs": [
+          "i6",
+          "i7",
+          "i8"
+        ]
+      },
+      "3": {
+        "text_zh": "打匀鸡蛋、淡奶油、全脂牛奶和黑胡椒。将馅料均匀铺入派底，再倒入蛋奶液。",
+        "text_en": "Whisk the eggs, cream, whole milk and black pepper. Spread the filling evenly in the shell and pour over the custard."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-dc747790c40a8e0676ac": {
+    "name": "法式蘑菇咸派",
+    "original_sha256": "e914ca2a0af4e5101275ff38731d093c9bc6934b040ace26599accc6d21ce88b",
+    "staged_sha256": "d76349ddfefe4dc06a9dba7b504785bc762948bd3bc5d4102f581bfcd21563af",
+    "basis": "cook the sliced mushrooms through in butter until dry and golden at the edges, then cool briefly; measured 71°C custard, staged pastry blind bake and specific fillings prepared before assembly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "在酥皮上盖烘焙纸并放耐热烘焙石，盲烤12分钟。移走纸和烘焙石，再烤3分钟。准备馅料：用黄油煎透蘑菇片至水分蒸发、边缘金黄，稍凉。",
+        "text_en": "Line the pastry with parchment and oven-safe baking weights. Blind bake for 12 minutes, remove the paper and weights, then bake for 3 minutes more. For the filling, cook the sliced mushrooms through in butter until dry and golden at the edges, then cool briefly.",
+        "added_refs": [
+          "i6",
+          "i7"
+        ]
+      },
+      "3": {
+        "text_zh": "打匀鸡蛋、淡奶油、全脂牛奶和黑胡椒。将馅料均匀铺入派底，再倒入蛋奶液。",
+        "text_en": "Whisk the eggs, cream, whole milk and black pepper. Spread the filling evenly in the shell and pour over the custard."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0ca3a14aed2228c831f0": {
+    "name": "法式蔬菜咸派",
+    "original_sha256": "7247ea57baed4fa3414eec433b200b0f02a16161ed89e48cd3c2e20bc7f248a2",
+    "staged_sha256": "079291913f56b1ca43fdc8f257ac974abd3cc4e5b31729922074a5c704d77e36",
+    "basis": "discard distinctly bitter zucchini. Sauté the zucchini, pepper and onion in olive oil until tender and dry, then cool briefly; measured 71°C custard, staged pastry blind bake and specific fillings prepared before assembly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "在酥皮上盖烘焙纸并放耐热烘焙石，盲烤12分钟。移走纸和烘焙石，再烤3分钟。准备馅料：若西葫芦明显发苦则弃用；用橄榄油炒西葫芦、甜椒和洋葱至软且无水，稍凉。",
+        "text_en": "Line the pastry with parchment and oven-safe baking weights. Blind bake for 12 minutes, remove the paper and weights, then bake for 3 minutes more. For the filling, discard distinctly bitter zucchini. Sauté the zucchini, pepper and onion in olive oil until tender and dry, then cool briefly.",
+        "added_refs": [
+          "i6",
+          "i7",
+          "i8",
+          "i9"
+        ]
+      },
+      "3": {
+        "text_zh": "打匀鸡蛋、淡奶油、全脂牛奶和黑胡椒。将馅料均匀铺入派底，再倒入蛋奶液。",
+        "text_en": "Whisk the eggs, cream, whole milk and black pepper. Spread the filling evenly in the shell and pour over the custard."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1d3c7aa3786d7c712a7d": {
+    "name": "意式菠菜咸派",
+    "original_sha256": "b165095da0293a9bee719fb3d0cc916ec9cd533f1e32dadf338a3c80f25f2457",
+    "staged_sha256": "ae0d12065d4ac8277056d68ccc8718bd27f5b167d104703bc27ab7bc4036f23c",
+    "basis": "blanch the spinach, squeeze dry, chop and cool briefly, then mix with drained ricotta; measured 71°C custard, staged pastry blind bake and specific fillings prepared before assembly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "在酥皮上盖烘焙纸并放耐热烘焙石，盲烤12分钟。移走纸和烘焙石，再烤3分钟。准备馅料：菠菜焯熟、挤干、切碎稍凉，与沥干的里科塔奶酪拌匀。",
+        "text_en": "Line the pastry with parchment and oven-safe baking weights. Blind bake for 12 minutes, remove the paper and weights, then bake for 3 minutes more. For the filling, blanch the spinach, squeeze dry, chop and cool briefly, then mix with drained ricotta.",
+        "added_refs": [
+          "i6",
+          "i7"
+        ]
+      },
+      "3": {
+        "text_zh": "打匀鸡蛋、淡奶油、全脂牛奶和黑胡椒。将馅料均匀铺入派底，再倒入蛋奶液。",
+        "text_en": "Whisk the eggs, cream, whole milk and black pepper. Spread the filling evenly in the shell and pour over the custard."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-a13b8235eb5d0762ee12": {
+    "name": "意式西葫芦咸派",
+    "original_sha256": "79fa7f99b6a5dc7be4adfdc17464ebd4289d69e8e44e5fbc377de2d9a913a7e3",
+    "staged_sha256": "f9e5fde77293d71dd72e23c97bc066e518b717a7d7457d71ea0c6eb58ecd4e87",
+    "basis": "discard distinctly bitter zucchini. Sauté it in olive oil until tender and dry, cool briefly and mix with Parmesan; measured 71°C custard, staged pastry blind bake and specific fillings prepared before assembly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "在酥皮上盖烘焙纸并放耐热烘焙石，盲烤12分钟。移走纸和烘焙石，再烤3分钟。准备馅料：若西葫芦明显发苦则弃用；用橄榄油炒软炒干，稍凉后拌入帕尔马干酪。",
+        "text_en": "Line the pastry with parchment and oven-safe baking weights. Blind bake for 12 minutes, remove the paper and weights, then bake for 3 minutes more. For the filling, discard distinctly bitter zucchini. Sauté it in olive oil until tender and dry, cool briefly and mix with Parmesan.",
+        "added_refs": [
+          "i6",
+          "i7",
+          "i8"
+        ]
+      },
+      "3": {
+        "text_zh": "打匀鸡蛋、淡奶油、全脂牛奶和黑胡椒。将馅料均匀铺入派底，再倒入蛋奶液。",
+        "text_en": "Whisk the eggs, cream, whole milk and black pepper. Spread the filling evenly in the shell and pour over the custard."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c79798fd2f6226c3c61f": {
+    "name": "意式奶酪火腿咸派",
+    "original_sha256": "7ad760a01a9df59f7fe9fa42a8862eda6fb5fb82140729e1197ee2dd56399138",
+    "staged_sha256": "48943a1b9d5585324dbe0464e9e0679024d4752efd2943e249a4639c8b532666",
+    "basis": "dice the fully cooked ham and mix with Provolone; measured 71°C custard, staged pastry blind bake and specific fillings prepared before assembly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "packaged_label",
+      "wheat",
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "在酥皮上盖烘焙纸并放耐热烘焙石，盲烤12分钟。移走纸和烘焙石，再烤3分钟。准备馅料：把全熟火腿片切丁，与普罗沃洛内奶酪拌匀。",
+        "text_en": "Line the pastry with parchment and oven-safe baking weights. Blind bake for 12 minutes, remove the paper and weights, then bake for 3 minutes more. For the filling, dice the fully cooked ham and mix with Provolone.",
+        "added_refs": [
+          "i6",
+          "i7"
+        ]
+      },
+      "3": {
+        "text_zh": "打匀鸡蛋、淡奶油、全脂牛奶和黑胡椒。将馅料均匀铺入派底，再倒入蛋奶液。",
+        "text_en": "Whisk the eggs, cream, whole milk and black pepper. Spread the filling evenly in the shell and pour over the custard."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

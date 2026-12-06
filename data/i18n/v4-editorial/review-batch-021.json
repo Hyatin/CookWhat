@@ -705,7 +705,8 @@
     "notes": null,
     "duplicate": null,
     "hold": null,
-    "identity": "Cantonese chu hou sauce differs from basic red-braised brisket; daikon added later"
+    "identity": "Use existing Cantonese daikon brisket dish, preserving legacy ID. This is a separate Chu Hou paste formulation from the imported fermented bean curd and oyster sauce version.",
+    "existing_dish": "广式萝卜牛腩"
   },
   "v4a-c6cf57dcbb0d93df56e8": {
     "name": "柱侯牛腩",
@@ -741,8 +742,8 @@
     "notes": null,
     "duplicate": null,
     "hold": null,
-    "identity": "same chu hou base, no daikon and star anise, offer as variant",
-    "existing_dish": "dish-1c730c0913fafda4"
+    "identity": "Use existing Cantonese daikon brisket dish, preserving legacy ID. This is a separate Chu Hou paste formulation from the imported fermented bean curd and oyster sauce version.",
+    "existing_dish": "广式萝卜牛腩"
   },
   "v4a-8105fe1e4696a6b4f911": {
     "name": "法式红酒炖牛尾",
@@ -1105,7 +1106,8 @@
     "notes": null,
     "duplicate": null,
     "hold": null,
-    "identity": "marinate separately refrigerated, chicken 74°C, cream off vigorous heat"
+    "identity": "Legacy butter chicken uses cashews and several individual spices; this home variant uses no added cashews and a measured spice blend, and retains the legacy dish ID.",
+    "existing_dish": "黄油鸡"
   },
   "v4a-a4492c8fa7f3b3f38392": {
     "name": "法式焗菊苣火腿",
