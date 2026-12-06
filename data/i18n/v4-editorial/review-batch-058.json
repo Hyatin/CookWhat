@@ -1,0 +1,724 @@
+{
+  "v4d-891a4931225435ba6db3": {
+    "name": "临沂炒鸡",
+    "original_sha256": "2a365bf1861d0f69b657aa0bd74843b7d1f217051a86bbfb35bda363e874f9b4",
+    "staged_sha256": "3e700db887f31db3524f2e5113633fb1b9a13799a3f1f1058ebcebae6c36c0a2",
+    "basis": "dark and light soy and sweet wheat paste, use bone-in pieces with fragments removed, pepper and scallion at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_shandong",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入青辣椒、大葱，大火收汁至鸡肉中心≥74°C、青椒熟而不烂，略干香。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Green chili, Scallion. Reduce over high heat until chicken is at least 74°C, peppers tender but not mushy, and sauce coats chicken. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-03c760904856a36cbcb1": {
+    "name": "黄焖子鸡",
+    "original_sha256": "cfd1457bef4075aa85a5e08d72ddada8be586e3f49866b53d73b6e7cf6740e5f",
+    "staged_sha256": "654746abc6f8bc45ccd82c2ea8c5694a1a1473d189091910c271c75ec078d39c",
+    "basis": "browned poultry braised with ginger and wine, late shiitake and green chili cooked tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_hunan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i9",
+      "i10"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入青辣椒、香菇，焖至菇软、鸡肉中心≥74°C，开盖收汁。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Green chili, Shiitake mushrooms. Cook until mushrooms are tender and chicken reaches 74°C, then reduce uncovered. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-080d9a42b80afc58d5f4": {
+    "name": "徽州红烧肉",
+    "original_sha256": "7307c77c97fd7e43fc5a65e732f3b0db30f9d62f8cb4ef4c08fd0aed135d2770",
+    "staged_sha256": "83b43f4d0e0684aa507dcb3b9ffeec9973c97796259d6817a3dbaa1132bfe789",
+    "basis": "4 cm pork belly with star anise and measured sweet rice wine reduction to glossy",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "小火收汁至猪肉可用叉子扎透、仍保持整块，色泽油亮。起锅时撒小葱。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Reduce gently until the pork is glossy and fork-tender but still holds together. Scatter scallions at serving. Check the thickest part reaches at least 71°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-6520845d53d148f30a6d": {
+    "name": "绍兴梅干菜烧肉",
+    "original_sha256": "265ba2171bd6f62750d99da76f8216005c4d145d6cd3f6107e7a449b7ae983c9",
+    "staged_sha256": "25b67877eac8672d269a738ea6c4b8692754ceeea318445109b17732a3a970ae",
+    "basis": "rinse commercial preserved greens thoroughly, cook in braise until tender and belly fork-tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "梅干菜用温水浸泡洗去沙盐，挤干切碎；肉切3厘米块，姜蒜切片。 使用正规商家销售且包装完好的腌菜。",
+        "text_en": "Soak preserved greens in warm water, rinse off sand and excess salt, squeeze and chop; cut pork into 3 cm cubes and slice aromatics. Use intact packages of commercially prepared pickled greens."
+      },
+      "4": {
+        "text_zh": "加入小葱，开盖收汁至梅干菜吸油柔软、肉可轻松刺透且熟透，撒葱。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Add Scallion. Reduce uncovered until greens are soft and pork fork-tender and safely cooked; add scallion. Check the thickest part reaches at least 71°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-7bdf281d84b4d2711784": {
+    "name": "甘肃黄焖羊肉",
+    "original_sha256": "022b0f30a718383dde02fa86ba8d47b2a80c822490a4cf546081eb5ad56483f3",
+    "staged_sha256": "f8328492e5890791d3b7fd8018ee30420c8d23be2e6ff012d3dc14e173d4b5dd",
+    "basis": "ginger and pepper braise, potato and carrot late for at least 15 minutes until tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i9",
+      "i10"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入土豆、胡萝卜，盖锅续煮15分钟或至土豆胡萝卜可刺透，羊肉软烂且安全熟透。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Potatoes, Carrot. Cover and cook another 15 minutes or until vegetables are fork-tender and lamb is tender and safely cooked. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-f8cf40642556f63a291f": {
+    "name": "徐州把子肉",
+    "original_sha256": "8ac0ca32c263b32af25a6bff28254ea619593cf03bd7a0cc0f08cef92627afc3",
+    "staged_sha256": "cf358364442521b10ec7c366627c55bc3b2b9c11f9ef3ef98f6736df644f5d30",
+    "basis": "1.5 cm long pork slices and hard-cooked eggs heated through in soy braise late",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_jiangsu",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i9"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入熟鸡蛋，鸡蛋浸入卤汁微沸10分钟；肉软而保持长条，全部热透后盛出。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Add Hard-boiled eggs. Simmer eggs in the braising liquid for 10 minutes; serve when pork is tender but intact and all is hot. Check the thickest part reaches at least 71°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-0fa81e00d0d568c6b5e9": {
+    "name": "重庆烧鸡公",
+    "original_sha256": "e7e162371e3838922b5af855777a703cb8c8b800d46f9fc5ddbcafe4634ce284",
+    "staged_sha256": "1a65787116fe0c57c5d674b92316ba8fb77dfc53f14c833fd570af5933d57e8f",
+    "basis": "chicken leg home adaptation, distinct Pixian sauce and Sichuan pepper, potatoes tender and chicken 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i9"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入土豆、青辣椒，加盖煮至土豆软、鸡中心≥74°C；最后收汁保持少量红汤。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Potatoes, Green chili. Cover and cook until potatoes are tender and chicken reaches 74°C; reduce leaving some red broth. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "重庆烧鸡公（鸡腿版）",
+      "Chongqing spicy braised chicken legs"
+    ]
+  },
+  "v4d-7b8853d60982ab590ca2": {
+    "name": "贵州糟辣鱼",
+    "original_sha256": "e0a3a0e2c96d870753a4b33b6ab4c8a866091283179cc03f2fe524cd9d94c3e4",
+    "staged_sha256": "156d2747981c3002fa3846038672da44e627408ac35bf16cad14d1834810cd86",
+    "basis": "commercial fermented chili sauce before braising thick carp cuts; check bones at serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "轻轻翻鱼块至鱼肉熟透可剥片。盛出时尽量剔除小刺，加入小葱和香菜。 用食品温度计确认较厚部位中心至少63°C，带骨食材测温避骨。",
+        "text_en": "Turn the fish gently until fully cooked and flaky. Remove fine bones where possible when portioning and finish with scallion and cilantro. Check the thickest part reaches at least 63°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-3b8904f4c0d62b5d5c2c": {
+    "name": "罗马甜椒烩鸡",
+    "original_sha256": "7563d1ce06ae633b053e28ff800895f59f8346bb1204aa67ccb813e07f913cb1",
+    "staged_sha256": "08a4cc3e0a9873db0c1f0125b5cee39e7b0fdb7be745e499f08c2aff3a46d7f7",
+    "basis": "bone-in chicken and separately named red and yellow peppers variant of boneless chicken and peppers",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入红甜椒、黄甜椒，再焖至甜椒柔软、鸡肉中心≥74°C、汁浓，趁热盛出。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Red bell pepper, Yellow bell pepper. Simmer until peppers soften, chicken reaches 74°C and sauce thickens; serve hot. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-07cf5fa6bcc288b8"
+  },
+  "v4d-44cab781002fa18e146d": {
+    "name": "法式蘑菇小牛肉卷",
+    "original_sha256": "88733ca3561c355081d288cd98712d0e024d5560e17e8e9cd566c2733f6990ee",
+    "staged_sha256": "7749b1ed4d2e1064a322e06f4657354d72e75e4bffbc10ba01aaaf5cb46b2af8",
+    "basis": "use plainly rolled raw unstuffed veal as labeled, check center, remove kitchen twine, mushroom cream finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i8",
+      "i9"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "肉卷检查捆线，擦干；红葱蒜切末，菇切片。 使用只有小牛肉、没有其他馅材的生肉卷。",
+        "text_en": "Check and pat dry veal rolls; mince shallot and garlic, slice mushrooms. Use raw veal rolls containing only veal, without filling."
+      },
+      "4": {
+        "text_zh": "加入蘑菇、淡奶油，炖至肉卷中心≥71°C、蘑菇熟软，拌奶油收汁；去线后切片。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Mushrooms, Whipping cream. Cook until rolls reach 71°C and mushrooms soften; reduce with cream, remove strings and slice. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-ffb105a94a5eba1dea5a": {
+    "name": "法式白香肠配苹果",
+    "original_sha256": "e42cef3183fed24f87012d538f3940218789d5f35f63767e5a7d3be73c7ae541",
+    "staged_sha256": "e3e5107f914cc1d339854a549d596b40b0d51ff11043012fad5549a9036c42d1",
+    "basis": "confirm actual label for French boudin blanc, choose fresh sausage for this method, coat with juice and softened apple",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "选购标明需要加热烹煮的生法式白香肠，并查阅包装指引。红葱头切片，苹果去核并切成1.5厘米角块。",
+        "text_en": "Choose raw French white sausages labeled cook-before-eating and check the package directions. Slice the shallots, core the apples and cut them into 1.5 cm wedges."
+      },
+      "4": {
+        "text_zh": "加入苹果、黄油，小火收汁至苹果软而完整，香肠按包装完全热透，生制品含禽肉须≥74°C；加黄油。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Apple, Butter. Reduce gently until apples are tender but intact and sausages fully cooked as directed; raw poultry sausage must reach 74°C; stir in butter. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-7c6d3d135988a3845b2a": {
+    "name": "德式土豆猪肉炖锅",
+    "original_sha256": "2cb77ff6c1ba4c99e142123b57d981b66ce9aa00c277713323f994c24a2ea0ce",
+    "staged_sha256": "e34aa799183822753dad1df5cb85d7aeaff4b57a4e4c4a2b357880acf66cae47",
+    "basis": "diced shoulder simmered in stock with sweet paprika, root vegetables added late until fork-tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入土豆、胡萝卜，续煮至土豆胡萝卜软、肉安全熟透且可刺透，汤汁略稠。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Add Potatoes, Carrots. Continue cooking until vegetables are tender and pork safely cooked and fork-tender, with slightly thick broth. Check the thickest part reaches at least 71°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-8f2dc97821278c28a182": {
+    "name": "匈牙利炖猪肉",
+    "original_sha256": "bd5917469c8cfe48f5af980ea3ac63eff601523fcfd86f00b52e75198ca1b884",
+    "staged_sha256": "3b084164a0fdd72aaba4fc8df5bbcca5727350642892b43faed87d82698ebfff",
+    "basis": "plenty of paprika with tomato, green pepper cooked late, pork tender before reducing sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i4",
+      "i6",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入青甜椒，开盖收至浓红酱、椒软且猪肉安全熟透。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Add Green bell pepper. Reduce uncovered until sauce is thick and red, peppers tender and pork safely cooked. Check the thickest part reaches at least 71°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-be8aeb609925a0d474a9": {
+    "name": "西班牙土豆香肠炖菜",
+    "original_sha256": "d31509879b1e255dc4041c5987b5a76421532e23da1352c8f3d387a0246df757",
+    "staged_sha256": "0974074c74341f3e73b157aff5b709b85db03f8cf942ac871aa17bfe85f20c9a",
+    "basis": "use cooking chorizo, check label for higher required temperature, rough potato edges soften and thicken broth",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入土豆、食盐，土豆加入后继续煮约15分钟至软烂，若香肠生制确认中心≥71°C；调盐。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Add Potatoes, Salt. Cook potatoes about 15 minutes until soft; if sausage is raw ensure at least 71°C; adjust salt. Check the thickest part reaches at least 71°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-bac718b266dcf2247f51": {
+    "name": "西班牙杏仁鸡",
+    "original_sha256": "4fadfe8518dd61099e2d90d413fd654005f153617613cd4883d81417de35969f",
+    "staged_sha256": "b6a64b1f7057fcf2a89e871bbbfdf583e581b959166efc19c5065a27b2e58170",
+    "basis": "dry-toast almonds and grind for thickener, simmer through and sprinkle parsley at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "almond",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入杏仁、欧芹，加杏仁粉搅拌，小火煮至酱浓、鸡中心≥74°C；撒欧芹。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Almonds, Parsley. Stir in ground almonds and simmer until thick and chicken reaches 74°C; garnish with parsley. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-403200ab210729a4c734": {
+    "name": "托斯卡纳香肠豆炖菜",
+    "original_sha256": "841d2272a2d2dae384421a7c7d160f0ffbc63fb1a7614c7d83125f518cf2850a",
+    "staged_sha256": "18c72ca01f373bb9bcfa40a1bc3ed6f8074129991c264d718fe7b7bf9ec4b6ac",
+    "basis": "plain fresh pork sausage variant with measured water instead of fennel links, sage and canned cooked beans",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入熟白豆罐头，小火焖至豆全热透、香肠中心≥71°C，酱汁裹豆。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Add Canned cooked white beans, drained. Simmer until beans are hot and sausage reaches 71°C, with sauce coating beans. Check the thickest part reaches at least 71°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-3dd7612bb57083ed"
+  },
+  "v4d-4caea764ae70798abfc9": {
+    "name": "波斯石榴核桃炖鸡",
+    "original_sha256": "b26a1fc98899375092ba6caf6905e6ec083c021b85232fc70681d6b9b8d5261d",
+    "staged_sha256": "bbb9434553e65b91752fcf0eedc2b9b2a5e72ce25e4f5c33f1b9aee59f3612c7",
+    "basis": "ground walnuts cook in pomegranate molasses broth with chicken, raw arils only at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "walnut"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入石榴籽，小火收成浓棕色核桃酱，鸡中心≥74°C，石榴籽在出锅时撒上。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Pomegranate arils. Reduce gently to a rich brown walnut sauce, ensure chicken reaches 74°C, and scatter pomegranate arils at serving. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-6c22d3783d9a73b50cae": {
+    "name": "摩洛哥杏干羊肉塔吉锅",
+    "original_sha256": "6540aa99d361d9d66fc8cc617fcdec96ff5895cb952c023b22cc0c6e0cfa4322",
+    "staged_sha256": "0b11a7bdd58344119b210e9fc06b3aaaaa7eb14b4d71130162256691cc10f502",
+    "basis": "sweet spices and separately toasted almond garnish, apricots softened late without disintegrating",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i9",
+      "i10"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入杏干、杏仁，杏干煮软但不碎，羊肉安全熟透且叉子易刺入，撒烘杏仁。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Dried apricots, Almonds. Cook apricots until soft but intact and lamb fork-tender and safely cooked; scatter toasted almonds. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-d573939f94c6d23e1463": {
+    "name": "摩洛哥柠檬橄榄鸡",
+    "original_sha256": "c0b850227a7e25e37e9c1b1ef8b923feae434aae70dc5e9df51f9dc52b03e574",
+    "staged_sha256": "ef94e3c690d5c4b519f99d9978ca081fe3be5de7aac793fdc3c384e546f445b4",
+    "basis": "commercial preserved lemon and green olives warm through late, fresh cilantro at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i8",
+      "i9"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡腿擦干，洋葱蒜切碎；腌柠檬去籽切条，橄榄沥干，香菜切碎。 选用标注可烹调用的市售腌柠檬。",
+        "text_en": "Pat chicken dry, chop onion and garlic; seed and slice preserved lemon, drain olives and chop coriander. Use commercially packaged preserved lemons intended for cooking."
+      },
+      "4": {
+        "text_zh": "加入腌柠檬、去核绿橄榄、香菜，小火煮至鸡中心≥74°C，橄榄热透，汁略稠，撒香菜。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Preserved lemon, Pitted green olives, Coriander leaves. Simmer until chicken reaches 74°C, olives are hot and sauce slightly thick; add coriander. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-3a71697cb9ac72286935": {
+    "name": "越南焦糖猪肉",
+    "original_sha256": "269f2738dfcf1351d5c2e10a7e1c8e4fbd7b32a774e1552df6ff22547282bce6",
+    "staged_sha256": "d5c86fb7e8ffa4bdeab95af211f385c98756bb4b4318031948a1f2611996c3ea",
+    "basis": "commercial savory caramel sauce variant, hard-boiled eggs added late, coconut water slowly reduced",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "fish",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入熟鸡蛋，蛋加入卤汁煮至上色热透，肉软且安全熟透，保留少许卤汁。 用食品温度计确认较厚部位中心至少71°C，带骨食材测温避骨。",
+        "text_en": "Add Hard-boiled eggs. Simmer eggs until colored and hot; pork should be tender and safely cooked, leaving some braising liquid. Check the thickest part reaches at least 71°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-0f18487e49fd9836"
+  },
+  "v4d-61e89d22880a8fa441ce": {
+    "name": "印度果阿酸辣鸡",
+    "original_sha256": "55ea837b759df570067e5b188f991d2c99ccfef460715e6f2f08da7bfc780fc5",
+    "staged_sha256": "a2c5810f88442b12a2a5d0bd94f45b5f57d057bb9c9111e18faf2ed814c333d7",
+    "basis": "deep vinegar-chili and spice sauce cooked with chicken, tomatoes softened into sauce at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "加入番茄，煮至番茄散入酸辣酱、鸡中心≥74°C；酱汁浓稠。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Tomato. Cook until tomato collapses into the tangy sauce, chicken reaches 74°C and sauce thickens. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-4a11c958511297538655": {
+    "name": "波兰猎人炖菜",
+    "original_sha256": "b895f74f5ad9340c952791debb85a717cca015e3468e8c9854c3e7d91693ed47",
+    "staged_sha256": "b40e3fce75c58a8dbeac068c843bdd88fe606657d1380f1af4815345eac122b6",
+    "basis": "cook sausage and pork through, simmer commercial sauerkraut and fresh cabbage, late prunes and remove bay",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "polish",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "肉切3厘米块、香肠切片；洋葱切碎，干菇泡洗切片，卷心菜切丝，西梅去核。 使用正规商家销售且包装完好的腌菜。",
+        "text_en": "Cut pork into 3 cm chunks and sausage into slices; chop onion, soak and slice mushrooms, shred cabbage and pit prunes. Use intact packages of commercially prepared pickled greens."
+      },
+      "4": {
+        "text_zh": "加入西梅干、黑胡椒粉，煮至酸菜柔软、肉叉软且安全熟透，生香肠中心≥71°C，黑胡椒调味。 装盘前取出月桂叶。 用食品温度计确认较厚部位中心至少74°C，带骨食材测温避骨。",
+        "text_en": "Add Prunes, Black pepper. Cook until cabbage softens, pork is fork-tender and safely cooked and any raw sausage reaches 71°C; season with pepper. Remove the bay leaf before serving. Check the thickest part reaches at least 74°C with a food thermometer. Measure away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

@@ -1,0 +1,902 @@
+{
+  "v4b-fa4e93258f98605c2fb2": {
+    "name": "挪威米布丁",
+    "original_sha256": "677372950306f0d4861edfcc16e390cb9fbe2312e0098c71231c8852cc6fe6ff",
+    "staged_sha256": "aef0a4ea71b164ca2fc6bafa781861bb726fe8d51bd1d8796c5ab70fe9215fcb",
+    "basis": "rice simmered initially in water then cooked fully tender in milk; cinnamon-sugar butter topping",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "分碗撒糖肉桂和黄油，趁热吃。 余下米布丁分浅容器快速降温，1小时内冷藏。",
+        "text_en": "Portion, top with sugar, cinnamon and butter and serve hot. Cool leftover rice pudding quickly in shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-d28be54f35e29ca503e4": {
+    "name": "荷兰苹果酱",
+    "original_sha256": "bdaf828c8b9fd542753a974b0300f8714740600611683d49535060cb3d78e928",
+    "staged_sha256": "5c30c3140b7fd78c5c0e357afa8f651b72838592bfb5637283fee3d06be32e94",
+    "basis": "2 cm peeled apple chunks simmer to soft with measured water, cinnamon and lemon; refrigerated home sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "dutch",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "荷兰苹果酱",
+      "Dutch applesauce"
+    ]
+  },
+  "v4b-82c29cd694c7f7a06639": {
+    "name": "北京小吊梨汤",
+    "original_sha256": "23f584a79b4768a6a65faa50f88fe562c7ac58ba684476ae252c3d2fa873ac97",
+    "staged_sha256": "e95f7ce336989a2ec66b7d702f1caa22c7668bbef6a64ebdecbc6c234f38b3f9",
+    "basis": "brief chilled soak for snow fungus; trim base, discard soak water and simmer in measured drinking water until fully tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "银耳梨加水小火煮至银耳熟软、梨软但完整。 用配方中的干净水煨煮，倒掉泡银耳的水。",
+        "text_en": "Simmer fungus and pears until tender and pears intact. Use the measured clean water for simmering and discard the soaking water.",
+        "added_refs": [
+          "i4"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-8cf7debebe44fba8340f": {
+    "name": "内蒙古手把肉",
+    "original_sha256": "a83093fb8cd869feab5c478adc4fac4610bad05314a072a19e5a0e37084bc1a3",
+    "staged_sha256": "d98063948f3cd83f94150d02b4cfcee63e0299964216d31bf17bcfc9a0484593",
+    "basis": "bone-in lamb portions simmer with scallion and ginger, tender before removal; verify temperature and remove fragments",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加盐，盖锅小火炖至肉可轻松从骨上剥离且完全熟透，按需补热水。 确认食材最厚处中心达到74°C。",
+        "text_en": "Add salt, cover and simmer until meat fully cooked and easily pulls from bone, adding hot water as needed. Check the center of the thickest portion reaches 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-2517ab2b819eb3a3fbd3": {
+    "name": "法式红酒水波蛋",
+    "original_sha256": "0526bf36d9a128918c638e4a70f24525eb2bfd558a76af5eda4aa10da9fdb59c",
+    "staged_sha256": "67ffab659e847fd16c956a29b1a88205d04cc5a17980b9d4c5793a3a1cc602ef",
+    "basis": "adapted to fully set eggs at 71°C, toast and hot red wine pan sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "wheat",
+      "milk",
+      "wine_label",
+      "stock_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i9"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "另锅清水加醋微沸，逐个打蛋下锅，煮至蛋白蛋黄均凝固，沥水。 确认食材最厚处中心达到71°C。",
+        "text_en": "Bring additional water and vinegar to gentle simmer, slip in eggs individually and poach until whites and yolks set; drain. Check the center of the thickest portion reaches 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-f991f932b775aa0d684b": {
+    "name": "德式肉丸白酱",
+    "original_sha256": "bcff5034fcbc4c5959f4cf2b1884d6435b39045d94643a4d980b2abb0f1e3855",
+    "staged_sha256": "83c98b066754bd7cf1135d3df7a3375df69d32c768bfe65017133f4a9e63d88e",
+    "basis": "bread soaked and squeezed, mixed mince ball centers 71°C; reserve broth to thicken caper sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "mixing_bowl",
+      "whisk",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "egg",
+      "wheat",
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i10"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-d695d5ac6f6bbf845e6c": {
+    "name": "德式芥末鸡蛋",
+    "original_sha256": "68823db3ae716c98070eba5be77b94acddc229f7ae27a48d10cbfa5e25916b1b",
+    "staged_sha256": "c4dac0480609a6e5e174cddc2638c9629bf584f2fdd8cabf437023452910531a",
+    "basis": "hard-boil eggs until set; flour roux thickened in milk and stock before adding mustard",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "whisk"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "mustard",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-fc9b71b249d292e9a61b": {
+    "name": "德式苹果米布丁",
+    "original_sha256": "95cc280acf3ac90ca60e98f5512009131a45d7b39721d9f4d9e5b50f0c956db2",
+    "staged_sha256": "f2c3dc6aaa58fa977fb0c3f0deeeef230e8ba0a0b4403c672eccced4a59e4622",
+    "basis": "milk simmer and divided sugar, separately soften apples in butter with cinnamon",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "refrigerator"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i6"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "奶米分碗铺苹果；冷食需迅速冷却冷藏。 余下米布丁分浅容器快速降温，1小时内冷藏。",
+        "text_en": "Serve rice pudding topped with apples; cool promptly and chill if serving cold. Cool leftover rice pudding quickly in shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-d42c65c228c89fd2566f": {
+    "name": "葡萄牙甜米布丁",
+    "original_sha256": "cc2727125f43c19cab66fb8d0cd7a4cc8ce2a51aefcacda92ffae7dde796922c",
+    "staged_sha256": "9631c34ccb4ce9d1d83f71da232cdd99a70a156a4d4ae70534267701fb937164",
+    "basis": "rice absorbs water before milk, temper yolk and verify 71°C with gentle heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "whisk",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "portuguese",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "分碗撒肉桂，热食或快速冷却冷藏。 余下米布丁分浅容器快速降温，1小时内冷藏。",
+        "text_en": "Divide into bowls and sprinkle cinnamon; serve warm or promptly chill. Cool leftover rice pudding quickly in shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-d653bbb3b166a944ea46": {
+    "name": "爱尔兰培根卷心菜",
+    "original_sha256": "5667be5a0030d2567de3de0bf8b9423d22bb52ee627cc111dc210b4151c919b2",
+    "staged_sha256": "3e5097f1710e5386e0334ba60b7fab806dd886cc0c42088c9ffb7b9465c3c0f3",
+    "basis": "commercial fully cooked smoked ham heated according to packaging, cabbage and potatoes cooked until tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "水中煮土豆至近软，放火腿煮至热透。 确认食材最厚处中心达到74°C。",
+        "text_en": "Boil potatoes in water until almost tender, add ham and heat through. Check the center of the thickest portion reaches 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-5ad90143d806d33053e8": {
+    "name": "日式锅烧乌冬",
+    "original_sha256": "39295d6531eabf96dcedae2004e42552b9fe88a5519d4340ff58474665a315a8",
+    "staged_sha256": "5da6eb3c6e1bd9093f2445d9be9f618a228d095b77d07bfd2e260c468863550a",
+    "basis": "sequential 74°C chicken in dashi, label-prepared udon and greens, fully set eggs",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "dashi_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-6597b6413c135112"
+  },
+  "v4c-20bb9da7c95898db2203": {
+    "name": "韩式鲍鱼粥",
+    "original_sha256": "20f94f95e9b99a64cae4e81820ea7bf6fe7b15ae843e1aa86453881d4502bf7e",
+    "staged_sha256": "427f01db1e1b93f6d09e19109455b171a87e5c102b5326df5478332d3fd38b6a",
+    "basis": "traceable abalone cleaned of viscera and mouth, simmer sautéed meat and rice until thick, abalone 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加水煮沸转小火搅煮，至米粒软烂粥稠且鲍鱼全熟，必要时补热水。 确认食材最厚处中心达到63°C。",
+        "text_en": "Add water, boil and simmer, stirring until rice very tender, porridge thick and abalone fully cooked; add hot water if needed. Check the center of the thickest portion reaches 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-56d716a40754e349e285": {
+    "name": "美式苹果肉桂燕麦",
+    "original_sha256": "519acae0e3da489b0f96704ba058d093fef3937ac5c9f6217966d32fcf39e4f6",
+    "staged_sha256": "1afd49ac261fd8c2ab8ff772410fcfe3a4c567643103662f04444f0c60d1abf1",
+    "basis": "dice apples small, cook oats and apples together gently, stir sugar off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "oats",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-101877b2ddc99f58e695": {
+    "name": "德式土豆饼",
+    "original_sha256": "850a3919ff83f5848b31828c8dcf09ea11c6c017a7b6052440b848f4c217e9ac",
+    "staged_sha256": "825bf868bca37b2232c48ca347ce3c3b6fffeb5f87898d1a00cf8764ea63d46f",
+    "basis": "squeezed grated potatoes and onions, 60 g thin pancakes and fully set egg",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "表面金黄且土豆中心软、蛋完全熟，沥油食用。 确认含蛋的中心达到71°C。",
+        "text_en": "Cook until golden, potatoes tender and egg fully set, drain. Check the egg mixture reaches 71°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-e1df65f71ab7999846b2": {
+    "name": "波兰土豆煎饼",
+    "original_sha256": "43bdb28e4d86b9ba336b8ba2e4f9fe22f46fe98e5faf43ad0841f9101099e2aa",
+    "staged_sha256": "f3d709a268870775ae9b78e9eadcb1ff888398dd4691debf45aee3d855d7df2d",
+    "basis": "sour cream garnish and reduced flour distinguishes serving, egg thoroughly set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "polish",
+    "allergens": [
+      "egg",
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "沥油配酸奶油，立即吃。 确认含蛋的中心达到71°C。",
+        "text_en": "Drain and serve immediately with sour cream. Check the egg mixture reaches 71°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-c45578990b41fc02"
+  },
+  "v4b-3dce328f024864622b7d": {
+    "name": "捷克土豆煎饼",
+    "original_sha256": "b5dd8a418e3f7b362d513f523c632c9c31b0bcd6dcd2101a4b908ada9a6e40d5",
+    "staged_sha256": "5ae02db072f6f5887bb7442eec620aad1fca0a1ad274f0ce8fa8bd76f5f29d6d",
+    "basis": "garlic and marjoram flavor, squeeze water and cook egg batter thoroughly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "czech",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "检查中心土豆软熟蛋已凝固，沥油。 确认含蛋的中心达到71°C。",
+        "text_en": "Check center tender and egg set, drain. Check the egg mixture reaches 71°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-c45578990b41fc02"
+  },
+  "v4b-55f50a8e9218b030ff84": {
+    "name": "瑞典土豆煎饼",
+    "original_sha256": "b2cd460e6410f004115d98a2e3e855e217fbb19c3ff5a0977b641aeefced1a11",
+    "staged_sha256": "503ece7f781222c23ff5373ccbb381d60c4bf72664a68509fc84673f18f9354e",
+    "basis": "more fluid flour-and-milk batter with grated potato, thin enough to cook until egg set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "中心土豆软且糊凝固，趁热盛盘。 确认含蛋的中心达到71°C。",
+        "text_en": "Serve hot when potato is tender and batter fully set. Check the egg mixture reaches 71°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-c45578990b41fc02"
+  },
+  "v4b-26afba71651480e51844": {
+    "name": "牛肉洋葱馅饼",
+    "original_sha256": "9f18f15f9229f3cafbbd2fd5ad28ae4367ef31236e1ca0700776e6c7c016e3b2",
+    "staged_sha256": "f2906757600e9976d7dc97ac91b524bbc38836ff311f537e8a022161c79b370f",
+    "basis": "58% hydration dough, even 1.5 cm cakes filled with chilled beef, cover and cook to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "rolling_pin",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-bf2d4fe589fd1b3076c7": {
+    "name": "猪肉白菜馅饼",
+    "original_sha256": "9b45538c3171844cfdae727cdd20961f90c1aa801810aabd93751292892f9c7d",
+    "staged_sha256": "8a20031b76c914e1d7f6fab6d4c127fdf95ec761d1dd9e2ab390355f01cbc95b",
+    "basis": "squeeze cabbage after salting, chilled pork filling 71°C, wrapper cooked through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "rolling_pin",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-43f440d2c0a084ca"
+  },
+  "v4b-db1f729b770bb7c8d2c9": {
+    "name": "鸡蛋韭菜馅饼",
+    "original_sha256": "8f7e26a641c70bdba09168518611007337ca6a57bd5378ed00a3ba9498f228d8",
+    "staged_sha256": "28600c60f515d6f3bb687facdaafefdd732c82418fcb6a998bab885c76363a61",
+    "basis": "set eggs before wrapping and still cook dough fully with chives and filling 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "rolling_pin",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "余油平锅煎至双面金黄无生粉、韭菜全熟。 确认含蛋的中心达到71°C。",
+        "text_en": "Pan-fry in remaining oil until golden both sides, no raw flour and chives cooked. Check the egg mixture reaches 71°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-43f440d2c0a084ca"
+  },
+  "v4b-9931c853fdd7d218670c": {
+    "name": "台湾菜脯蛋",
+    "original_sha256": "63a56dc5f0fc78dbbf2eff9dd704e35fdf765bdd45f01f419f423ed704f1b632",
+    "staged_sha256": "3164e899a4ec6f96b4c8a0a54377ba144cd47ea88e2e875ed0f82dd6e86e42b8",
+    "basis": "rinse salted dried radish, fry before adding beaten eggs and pan-cook to a set center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "余油平锅中火煎成厚蛋饼翻面，两面金黄且中心全凝固。 确认含蛋的中心达到71°C。",
+        "text_en": "Pan-fry thick omelet in remaining oil over medium, flip until golden and fully set. Check the egg mixture reaches 71°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-8a61913cd044dd59ae11": {
+    "name": "日式蛋包饭",
+    "original_sha256": "cffaed3df38ffc0687b71ef2b24f12b8ae8e7ff2b9e5ba3724e39274efc29746",
+    "staged_sha256": "850b9daf7eeb5def6030c3f34671d7e88fad50e3327695c618c70beac049ca14",
+    "basis": "74°C chicken and rice, use freshly cooked or promptly cooled rice, omelet cooks fully",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鸡肉洋葱切小丁，蛋打匀，米饭拨散。 米饭用新煮的或煮好后1小时内冷藏的。",
+        "text_en": "Dice chicken and onion small, beat eggs, loosen rice. Use freshly cooked rice or rice refrigerated within 1 hour of cooking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-20c3bf1e7bd89c8f906a": {
+    "name": "韩式烤牛肉",
+    "original_sha256": "a1c861f99384890a01f859ad0fdcf31b1d74044313107673f9a571a4885469dc",
+    "staged_sha256": "f51909e9847b8434be1716e2e4627ef58efcf6313a128efeb4537127739ed759",
+    "basis": "chilled pear-soy marination, pan cook beef strips in small batches to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "肉全熟、洋葱软脆，开大火收少量汁。 确认食材最厚处中心达到71°C。",
+        "text_en": "Cook beef through and onion tender-crisp, reduce liquid over high heat. Check the center of the thickest portion reaches 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-73d46927a4b52b6ceb04": {
+    "name": "越南番茄豆腐",
+    "original_sha256": "06a7e4dd3fffd9226c3967ec9675c25bb67ae38d29fccc639abe95cbdf298ec0",
+    "staged_sha256": "a27c5e7354c5ac653318189b42be4e5a72e16d51157326e2df2d459d3779b898",
+    "basis": "brown drained tofu, soften garlic and tomatoes in remaining oil, heat through with savory fish sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "soy",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-37f63cb1fa058038d67e": {
+    "name": "东北饭包",
+    "original_sha256": "928bf39082bec34057de56f5cf7c559f2ca2ecd47cc535ef8651655b89d0b67d",
+    "staged_sha256": "da7a972c66ce442242d32d8a896c51c2df3f6d1c819184c25a73c24f312d45b5",
+    "basis": "two uses for measured water, 74°C rice, cook egg fully then wrap in softened cabbage",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-ce39b3c858d520f8c51c": {
+    "name": "台湾蛋饼",
+    "original_sha256": "98d189a23ca3249c7363de51d5e8fe43c7662e99d18ee53ebed025a26cb91719",
+    "staged_sha256": "2db59f6ebee41f0eb39335f7fe6a8388e97bbe6483d1576d0a22d23d2a483b5e",
+    "basis": "thin flour-starch crepes, flip into measured egg mixture and cook egg through before rolling",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "每次倒一半蛋液铺开，盖一张面皮，翻面至蛋完全凝固、饼熟透，卷起。 确认含蛋的中心达到71°C。",
+        "text_en": "Pour half egg mixture into pan each time, cover with a crepe, flip until eggs fully set and crepe cooked, roll. Check the egg mixture reaches 71°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-333b0619af1a755f6e65": {
+    "name": "客家酿茄子",
+    "original_sha256": "0fe8af73f3901aaa38af083ea69ea38a671c821b3c8ba135a2a1483f73423e52",
+    "staged_sha256": "54971a9750f152dbc22bed55c2d8f40a1734e167ec054cef16f4e4d9bec74f5c",
+    "basis": "split starch 8 g and 4 g, water 30 mL 100 mL 30 mL, cooked pork filling 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-484e282406e2f001741d": {
+    "name": "意式茄子肉丸",
+    "original_sha256": "022fdb8320fc02dda3a21d76625e5e3d1523c910dd03db46361e5bcde2f55dfa",
+    "staged_sha256": "3355c961eeb1260fb2daf81ad1fc85a67fb6b5464a1f96c8cde7ed19b63f28a8",
+    "basis": "squeezed steamed eggplant with Parmesan, divide crumbs and pan-fry to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "意式茄子奶酪丸",
+      "Italian eggplant and Parmesan fritters"
+    ]
+  },
+  "v4c-c443cf3e46656ce8b9fc": {
+    "name": "意式土豆火腿奶酪饼",
+    "original_sha256": "91f3558cd65271463449ed1cae90db8128bc065baef3d0a083677159aa5dc5b0",
+    "staged_sha256": "ebe6195856405203f6da6f6eee88afe24ac4ead2b5d6421bee27892fdd727c42",
+    "basis": "steam-dry cooked potato, portion cakes with fully cooked ham and mozzarella, center 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

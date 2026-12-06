@@ -575,14 +575,15 @@
     "name": "武汉面窝",
     "original_sha256": "0cdade1b264806cdc3b8351f2249d63979b9c36888502e9e02c61d935eb7e7a7",
     "staged_sha256": "45a5017faa9df1672f40a3a0d86f3c2eb1eb94d1d0584d7bb2f0953cfb2abe59",
-    "basis": "chilled soak and fully cooked soybeans, traditional shallow ring ladle shapes the batter as submerged frying begins",
+    "basis": "chilled soak and fully cooked soybeans, traditional shallow ring ladle shapes the batter as submerged frying begins Reviewed exact required tool: mianwo_ladle.",
     "equipment": [
       "knife",
       "chopping_board",
       "saucepan",
       "blender",
       "refrigerator",
-      "tool_297b602617bb66e7"
+      "tool_297b602617bb66e7",
+      "mianwo_ladle"
     ],
     "cuisine": "chinese_home",
     "allergens": [
@@ -592,10 +593,18 @@
       "i1",
       "i2"
     ],
-    "steps": {},
+    "steps": {
+      "1": {
+        "text_zh": "米淘洗后用冷水在冰箱中泡8小时，倒掉泡米水并沥干。用配方中的150毫升净水和全熟黄豆打成略有颗粒的米糊，加切碎的葱姜和盐。",
+        "text_en": "Rinse the rice and soak it in cold water in the refrigerator for 8 hours. Discard the soaking water and drain. Blend with fully cooked soybeans and the measured 150 mL of clean water to a slightly gritty batter. Mix in minced scallion, ginger and salt."
+      },
+      "2": {
+        "text_zh": "准备干燥的面窝凹心炸勺，深锅内油面不超过锅深一半。",
+        "text_en": "Prepare a dry indented mianwo ladle. Fill the deep pot no more than halfway with oil."
+      }
+    },
     "notes": null,
-    "duplicate": null,
-    "hold": "Ring-shaped mianwo ladle is needed for frying geometry; no verified canonical match."
+    "duplicate": null
   },
   "v4b-77007023c6aa3a3baeea": {
     "name": "意式炒菊苣",

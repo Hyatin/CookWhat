@@ -548,12 +548,13 @@
     "name": "美式蓝莓玛芬",
     "original_sha256": "4ba6342646fab47cb04f85bf74b657a715ac3aef3cc1b92f10897d802447a199",
     "staged_sha256": "b8c5114550f77c32d4c59c04a3c405e98894107514790ba928e45b78f73b893c",
-    "basis": "90 g four-component wet/dry ratio checked, six lined cups and 190°C; muffin pan identification needed",
+    "basis": "90 g four-component wet/dry ratio checked, six lined cups and 190°C; muffin pan identification needed Reviewed exact required tool: muffin_tin.",
     "equipment": [
       "oven",
       "mixing_bowl",
       "baking_dish",
-      "whisk"
+      "whisk",
+      "muffin_tin"
     ],
     "cuisine": "american",
     "allergens": [
@@ -567,8 +568,7 @@
     ],
     "steps": {},
     "notes": null,
-    "duplicate": null,
-    "hold": "The specified muffin or individual pastry mold form has no confirmed canonical equipment ID; published technique depends on cup geometry."
+    "duplicate": null
   },
   "v4b-c1d8b8f94297936b67d3": {
     "name": "美式花生酱曲奇",
@@ -1008,13 +1008,14 @@
     "name": "法式玛德琳",
     "original_sha256": "c9363336ed5d51650456eef1cace750c436b906983bb62bc4f2e0dbe6906a53d",
     "staged_sha256": "e61769d1abbba0218fe3e9b1282a564b1d91bd42dadd8ddcae918d9f34b302f5",
-    "basis": "proper batter chill and leavener, but explicit shell mold has no matching tool ID",
+    "basis": "proper batter chill and leavener, but explicit shell mold has no matching tool ID Reviewed exact required tool: madeleine_mold.",
     "equipment": [
       "oven",
       "mixing_bowl",
       "baking_dish",
       "whisk",
-      "refrigerator"
+      "refrigerator",
+      "madeleine_mold"
     ],
     "cuisine": "french",
     "allergens": [
@@ -1029,20 +1030,20 @@
     ],
     "steps": {},
     "notes": null,
-    "duplicate": null,
-    "hold": "The specified muffin or individual pastry mold form has no confirmed canonical equipment ID; published technique depends on cup geometry."
+    "duplicate": null
   },
   "v4c-0f642de93e0d724e640b": {
     "name": "法式费南雪",
     "original_sha256": "3473330f98476c412c3f9b338dcb48f7685b0b60aadbc3af0d677615bcd1e03b",
     "staged_sha256": "5e621169b251e24f49dd0b9018906eb5e102be91831be9a9e29eafd5b2f69c05",
-    "basis": "brown butter and almond batter, no wet center, individual rectangular molds need identified tool",
+    "basis": "brown butter and almond batter, no wet center, individual rectangular molds need identified tool Reviewed exact required tool: financier_mold.",
     "equipment": [
       "oven",
       "mixing_bowl",
       "baking_dish",
       "whisk",
-      "saucepan"
+      "saucepan",
+      "financier_mold"
     ],
     "cuisine": "french",
     "allergens": [
@@ -1058,8 +1059,7 @@
     ],
     "steps": {},
     "notes": null,
-    "duplicate": null,
-    "hold": "The specified muffin or individual pastry mold form has no confirmed canonical equipment ID; published technique depends on cup geometry."
+    "duplicate": null
   },
   "v4c-d6b108ef3b1b3d28d3ed": {
     "name": "法式巴斯克蛋糕",

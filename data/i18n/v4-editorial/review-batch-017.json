@@ -744,7 +744,7 @@
     "name": "加拿大黄油挞",
     "original_sha256": "60111a86929c4da37ed179a70ac464fc6a2ba897bc60a444d62e87a553cb2f24",
     "staged_sha256": "b9dde343414902d89884514a430ed1347f0f037959ca0548a074f8110c315e2d",
-    "basis": "individual cups, 71°C syrup-egg filling, remove gently after cooling",
+    "basis": "individual cups, 71°C syrup-egg filling, remove gently after cooling Reviewed exact required tool: tartlet_tin.",
     "equipment": [
       "knife",
       "chopping_board",
@@ -754,7 +754,8 @@
       "saucepan",
       "refrigerator",
       "whisk",
-      "tool_297b602617bb66e7"
+      "tool_297b602617bb66e7",
+      "tartlet_tin"
     ],
     "cuisine": "international",
     "allergens": [
@@ -776,7 +777,6 @@
     },
     "notes": null,
     "duplicate": null,
-    "hold": "Six-well tart pan geometry needs a confirmed canonical tool ID and separate release review.",
     "titles": [
       "加拿大黄油挞",
       "Canadian butter tarts"
@@ -1317,12 +1317,13 @@
     "name": "美式巧克力玛芬",
     "original_sha256": "8998952c30faad543997dfa964b21c33dba87d11c9d6ab2f50aa67128cbeb0c8",
     "staged_sha256": "146fa8d2c73c1dd5e3e3064530dd31ea749b2cec2b051a671a68341c417625a5",
-    "basis": "12 individual muffin wells with chocolate distinct from raw batter on skewer",
+    "basis": "12 individual muffin wells with chocolate distinct from raw batter on skewer Reviewed exact required tool: muffin_tin.",
     "equipment": [
       "oven",
       "mixing_bowl",
       "whisk",
-      "cake_tin"
+      "cake_tin",
+      "muffin_tin"
     ],
     "cuisine": "american",
     "allergens": [
@@ -1338,8 +1339,7 @@
     ],
     "steps": {},
     "notes": null,
-    "duplicate": null,
-    "hold": "The twelve-cup muffin pan required for original bake geometry has no confirmed canonical ID."
+    "duplicate": null
   },
   "v4d-af84c94bcd444c6ab394": {
     "name": "美式胡桃布朗尼",

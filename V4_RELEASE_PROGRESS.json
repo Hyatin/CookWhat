@@ -545,21 +545,21 @@
   "editorial_continuation": {
     "resume_from_git_sha": "8cc18763eb346ae3d8d2f27517965c8b1bc58ed0",
     "baseline_sha256": "e115a3c0e540035ff311e62adfa03fdeb12b19003bf1e0718692c841ab363fe5",
-    "stage": "data/staging/v4-editorial",
-    "status": "editorial_review_in_progress",
+    "stage": "content_candidate_verified_release_bundle_ready",
+    "status": "production_cutover_pending_live_user_storage_and_authenticated_public_checks",
     "candidate_checkpoint": {
-      "reviewed": 1486,
+      "reviewed": 1742,
       "staged": 1742,
       "baseline_active": 1125,
-      "active": 2594,
-      "dishes": 2486,
+      "active": 2855,
+      "dishes": 2703,
       "ingredients": 1181,
       "decisions": {
-        "admitted": 1469,
-        "quarantined": 266,
-        "merged_duplicate": 7
+        "admitted": 1730,
+        "quarantined": 4,
+        "merged_duplicate": 8
       },
-      "sha256": "90fb7acc37fee93595314a6e78c6058c1c798b8b9cc09337a8be76cd04dd264b",
+      "sha256": "8b2ebd67d0aa7157ef73327ad7716a040c999001ef38b8eaaf7563a8a9a556c4",
       "integrity": "ok",
       "foreign_key_errors": 0,
       "baseline_rows_preserved": true
@@ -627,11 +627,11 @@
       },
       "review-batch-016.json": {
         "reviews": 39,
-        "sha256": "c740d17d970cf3fefaba122eb40f5919733f8536c468545f085e207147b13d06"
+        "sha256": "5f10f9f3efd07c64029adf766014c75f61c7db83403afd261fe46002f28e7d63"
       },
       "review-batch-017.json": {
         "reviews": 39,
-        "sha256": "6acea7115d70e5bd29f430ef69597eac910a6e2376c4df1255449a0d06258ee9"
+        "sha256": "ffafefd2d1f7fe186730f8086a60f5b9018f497b01d1856909bbb17ad59789b6"
       },
       "review-batch-018.json": {
         "reviews": 36,
@@ -687,7 +687,7 @@
       },
       "review-batch-031.json": {
         "reviews": 12,
-        "sha256": "80d1c36c3f41b4701c1517340e1a9a59adcbaa2a6f5eeb706413771b2543a453"
+        "sha256": "192df6050e6433391e9afb7e072a72582320f41e84b2d063808786200194bc6e"
       },
       "review-batch-032.json": {
         "reviews": 12,
@@ -735,7 +735,7 @@
       },
       "review-batch-043.json": {
         "reviews": 28,
-        "sha256": "f77329872841bcaac8a28a70d68928a745ece320f922b144078d83bbfb15fce3"
+        "sha256": "028b51f11607c8ac4a592178b2827a2bc71909c357848c2e9c0ad56f75cf83be"
       },
       "review-batch-044.json": {
         "reviews": 22,
@@ -783,7 +783,7 @@
       },
       "review-batch-055.json": {
         "reviews": 18,
-        "sha256": "bc24076744b78d5a16fd3021bd8a0294e6f24678a0a395dc637d261b1689a308"
+        "sha256": "56adcc6f211aa496b3a60a8e32f325cb101124800684d210f1d8e177f1505116"
       },
       "review-batch-056.json": {
         "reviews": 20,
@@ -792,6 +792,26 @@
       "review-batch-057.json": {
         "reviews": 25,
         "sha256": "905619b3d90c7c00f6d8bec129acaea771283aa42ef21c57db08a685f8d5fb1e"
+      },
+      "review-batch-058.json": {
+        "reviews": 22,
+        "sha256": "71501a4d5e6a34a52d2c3279a059175ddf1d1acc9352297cb0e8cf5ddf3e86a1"
+      },
+      "review-batch-059.json": {
+        "reviews": 29,
+        "sha256": "552323efe2339ed6fa742f18200e81dd4c3d046e1c16d5483e8661354cdc45c6"
+      },
+      "review-batch-060.json": {
+        "reviews": 31,
+        "sha256": "39b7535b57bf05d247c5f0b5dce9afcafe61b8466d6c4985e2ce7777b34980d6"
+      },
+      "review-batch-061.json": {
+        "reviews": 25,
+        "sha256": "e4237b2abbf3c00ddf1430271f8aa242f6d0b948f4a097fcd873a4b2480f1627"
+      },
+      "review-batch-062.json": {
+        "reviews": 28,
+        "sha256": "4d09cf9f448bf5abb4d4efa5037c45da5478d286a212704a40057347aa57eb7e"
       }
     },
     "resume_command": "python data/staging/v4-editorial/rebuild.py",
@@ -807,10 +827,10 @@
       "live_shellfish": "https://www.cdc.gov/vibrio/prevention/index.html",
       "liver_pregnancy": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
     },
-    "reviewed_so_far": 1607,
+    "reviewed_so_far": 1742,
     "detail_handler_sample": {
-      "recipes": 1469,
-      "requests": 2938,
+      "recipes": 1730,
+      "requests": 3460,
       "errors": []
     },
     "review_repository_path": "data/i18n/v4-editorial",
@@ -819,7 +839,35 @@
       "public_health": "https://hyatin.com/cook/api/v1/health returned 200",
       "cookwhat_service": "hyatin, /home/hyatin/CookWhat-releases/ee05e1d, loopback 8087",
       "cookwhat_v1_service": "cookwhat, /opt/cookwhat/current -> /opt/cookwhat/releases/c69874c, loopback 8187",
-      "note": "Both services return 200 on their local health endpoint; the trusted Mainweb route and live user-store verification still need confirmation."
+      "note": "Mainweb running .env.local selects port 8187, confirming cookwhat-v1 as the public upstream. Port 8087 is not the selected upstream."
+    },
+    "equipment_manifest": {
+      "path": "data/i18n/v4-editorial/equipment.json",
+      "sha256": "df35893b811736e3674fdb633eff325733548787d1b7be61ce8409afd06734a6"
+    },
+    "deployment": {
+      "package": "data/staging/v4-editorial/deployment/CookWhat-1.2.0-release-candidate.tar.gz",
+      "package_sha256": "1c2978c9e602ac7847d4024a7dc84d283f36f5058e15a15942c6aee2adffdff4",
+      "rollback": "data/staging/v4-editorial/deployment/RELEASE.md",
+      "candidate_runtime_gate": "data/staging/v4-editorial/deployment/http-acceptance.json",
+      "candidate_and_live_browser_acceptance": "data/staging/v4-editorial/deployment/browser-acceptance.json",
+      "production_catalog_and_stable_id_preservation": "data/staging/v4-editorial/deployment/catalog-preservation.json",
+      "remaining_content_blockers": "data/staging/v4-editorial/deployment/content-dispositions.json",
+      "full_ledger": "data/staging/v4-editorial/ledger.jsonl",
+      "bilingual_remaining_drafts": "data/staging/v4-editorial/remaining-drafts.jsonl",
+      "candidate_sqlite": "data/staging/v4-editorial/cookwhat-v4-editorial.sqlite",
+      "mainweb_upstream": "http://127.0.0.1:8187",
+      "current_runtime_sha": "c69874c",
+      "current_recipe_db": "/srv/cookwhat/recipes/1.0.1.sqlite",
+      "candidate_runtime_sha": "734bcee5dd5e91294c07d93ddf769ad5da573dd8",
+      "backup_unit_result": "success; direct user-store and backup SQLite verification pending",
+      "production_switched": false
+    },
+    "artifact_resume_entry": {
+      "rebuild": "data/staging/v4-editorial/rebuild.py",
+      "rebuild_sha256": "060feafd9a5f492545b77dfa011b57534ae5ae52a9645d9caff5657418fea105",
+      "api_check": "data/staging/v4-editorial/accept-api.py",
+      "http_check": "data/staging/v4-editorial/deployment/check-http.py"
     }
   }
 }

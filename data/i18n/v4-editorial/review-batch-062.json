@@ -1,0 +1,980 @@
+{
+  "v4d-6c59a8aaa28a1410dd1d": {
+    "name": "煎酿豆腐",
+    "original_sha256": "a326f8d817f5af2ff01648524b6954cbda4eb786d3bbe59f7d152f3ac36198b8",
+    "staged_sha256": "578b1ca749245e56af4e7f31f43c9886d9dbfdffb841a25a869fc5a161a87c89",
+    "basis": "cut sturdy tofu into 4 cm blocks, cook stuffed center 71°C before oyster-soy glaze; paired Hakka variant",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-3f961aa45aebe341"
+  },
+  "v4d-9e943097557ba92c758a": {
+    "name": "锅塌鸡蛋豆腐",
+    "original_sha256": "ecb28fcfe46cc3ed5ce5cde40580352afeaa326609a80f46b8410613fe12a9f4",
+    "staged_sha256": "7c939f6c509dc2a8dd0011385e1f8e26352e005ada0c693ac2cf07461193d5f2",
+    "basis": "egg coats firm tofu rather than preformed egg tofu, fully set before hot soy broth",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_shandong",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      },
+      "3": {
+        "text_zh": "平底锅放菜籽油25毫升中火加热，豆腐薄裹面粉再蘸蛋液，煎至两面金黄且蛋全凝固。 确认蛋衣完全凝固。",
+        "text_en": "Heat 25 mL Rapeseed oil over medium heat in a pan. Dust tofu with flour, dip in egg, fry both sides golden and egg fully set. Check the egg coating is fully set."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "锅塌裹蛋豆腐",
+      "Pan-braised tofu with egg coating"
+    ]
+  },
+  "v4d-57f111dfb51e91c2a6d4": {
+    "name": "日式味噌猪肉",
+    "original_sha256": "7a56af0bf166db3bc11c414299f38b750e94868805da8c281772ff0890b98985",
+    "staged_sha256": "367d4be2535fa5a8dce85519d8740a6fd99072cfaab5eeca68c771738b1c488b",
+    "basis": "split clean finishing miso before chilling pork marinade, 63°C with 3-minute rest and discard raw marinade",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      },
+      "1": {
+        "text_zh": "猪里脊切5毫米。味噌、味醂、姜末和糖混合，先取一部分放在干净的碗作酱汁，余下腌猪肉冷藏15分钟。小葱切碎。",
+        "text_en": "Slice pork 5 mm thick. Mix miso, mirin, minced ginger and sugar. Reserve some in a clean bowl for the sauce, then refrigerate the pork in the rest for 15 minutes. Chop the scallion."
+      },
+      "4": {
+        "text_zh": "将干净碗中的味噌酱汁与配方水煮沸收浓，丢弃接触生猪肉的腌汁。熟肉淋酱撒葱。",
+        "text_en": "Bring the reserved clean miso mixture and measured water to a boil and reduce. Discard marinade that touched raw pork. Spoon sauce onto cooked meat and scatter scallions."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-372170723203b89f536a": {
+    "name": "日式西京烧鳕鱼",
+    "original_sha256": "b7c5a0e6ac9e520e4feeee38ef6399965aae2ec7ae5fa2cf8c2620226e99bb40",
+    "staged_sha256": "eac76fe3468801df773b321eb46cba3cfef22c416b5309a1f6a4617ed19b0026",
+    "basis": "white miso marinade chilled, wipe excess and discard, mid-low sear fish to 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-7b85489af7ee8040eaf5": {
+    "name": "韩式牛肉煎饼",
+    "original_sha256": "b35b380d35543d27214ac1174741f85212d8657fed3d2a45d1ed52e785cd1e12",
+    "staged_sha256": "5abf64f806697612cd6cc9d8da2055232707b5efdf5990da9b790249e72a7881",
+    "basis": "flour-then-egg-coated 4 mm sirloin, coating fully set and meat 63°C with 3-minute rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "wheat",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      },
+      "4": {
+        "text_zh": "生抽醋葱调蘸汁，趁热食用。 丢弃接触过生肉的剩余裹料。",
+        "text_en": "Mix soy, rice vinegar and scallion for dipping; serve hot. Discard any remaining coating that touched raw meat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-9765b0e1f050306faf14": {
+    "name": "印度鱼片炸饼",
+    "original_sha256": "c8aa192e75319a832dae1972025d35a0187d48747cdca32996f62d123cf294ca",
+    "staged_sha256": "2aab032c6b3b170eacd16a9461700cc96a034d0bacebab2738301df0469c6583",
+    "basis": "chickpea flour batter hydrated by measured water, heat fully along with cod 63°C, lemon and cilantro garnish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-610aa11ea6da068fdc89": {
+    "name": "巴基斯坦肉饼",
+    "original_sha256": "79630557ad5c0ee8c00a82add7d1407cf9deac32bdc6ebb62dfbda20a44d8eb7",
+    "staged_sha256": "1973fea58f3e8e7cafb154eafa136eaf26abce6facd9732fc27570e384b0a9c6",
+    "basis": "cook potato and cool, chill minced beef, six crumbed patties to 71°C center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-3e6347b2cb42e46bcf12": {
+    "name": "波兰猪排",
+    "original_sha256": "9f4e93db7fb3f5011f7deb915bb9e74671b578b53cd80c612fde0cf01e26ef61",
+    "staged_sha256": "6987577007966d59c62b1be65142c9f939c5dccb116429ee157e69ca5c383b4f",
+    "basis": "8 mm pork loin with salt and pepper, flour-egg-crumbs, 63°C and 3-minute rest before serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "polish",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      },
+      "4": {
+        "text_zh": "沥油配柠檬角。 丢弃接触过生肉的剩余裹料。",
+        "text_en": "Drain and serve with lemon wedges. Discard any remaining coating that touched raw meat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-2da3f1e38da8e35ada12": {
+    "name": "德式猪肉炸排",
+    "original_sha256": "c843cda3d7558ef8291cb40e0b112af7b9b31f07ef34c31269b0292996cc872c",
+    "staged_sha256": "3b434f7c8b01a0e0c0516287e7d63795b805f8a31e89cffa0db056924d656bb7",
+    "basis": "5–7 mm cutlets, crumb gently without pressing, 63°C and 3-minute rest, parsley served with lemon",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      },
+      "4": {
+        "text_zh": "沥油，撒欧芹配柠檬。 丢弃接触过生肉的剩余裹料。",
+        "text_en": "Drain, garnish with parsley and lemon. Discard any remaining coating that touched raw meat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-51e409603298ef70"
+  },
+  "v4d-4dfc9f4d6d2f096df309": {
+    "name": "法式樱桃鸭胸",
+    "original_sha256": "15e071611a936754df5cc33e08a590f3dbd09ac37d3c7774c4ceb92de2b4e10a",
+    "staged_sha256": "bb1a6f729de78cff7bffff8779a1274b1f7feb60300f0ae5465bd777669f9bb4",
+    "basis": "whole duck 74°C after skin renders, remove pits and reduce cherries in wine with honey",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      }
+    },
+    "notes": [
+      "未满1岁的婴儿不应食用蜂蜜。",
+      "Do not give honey to infants under 1 year old."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-275b23fc8f686fc1"
+  },
+  "v4d-2aa44279b4fd0ef947b5": {
+    "name": "法式绿胡椒鸭胸",
+    "original_sha256": "b9fc7c9bb7a8916386288427e8ee710898eb0606b27c401730dd3f90e2cfff19",
+    "staged_sha256": "b055ab1af2219deb79950d7034e4d88f9812d3190b5524455002611cbe0ca889",
+    "basis": "render skin slowly and cook duck 74°C, brined green peppercorn creamy pan sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "mustard",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-275b23fc8f686fc1"
+  },
+  "v4d-b77d6f504513cd72384a": {
+    "name": "法式苹果鸭胸",
+    "original_sha256": "ca9d302f9a120ba674d23973cae7281201bcdf542569aceec5c4f61399057ab4",
+    "staged_sha256": "6e2f958dd3ea71b967438fc4dd3aaedf3e3e7cc99c698abd72151fc5a786127f",
+    "basis": "render duck and finish 74°C, apple wedges in butter and apple juice vinegar reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-275b23fc8f686fc1"
+  },
+  "v4d-dc9695da098a94a8aa6f": {
+    "name": "德式洋葱烤牛排",
+    "original_sha256": "f81b23639793fd033bb96e80e86c8e9da5cd17235fb4e2e96f7b319c840be018",
+    "staged_sha256": "607a0d94068ab079bd4ccb81e00de0c1714839e2f015eda4af46290ee7c34813",
+    "basis": "pan-seared whole sirloin 63°C and 3-minute rest, brown onion after in same pan",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "德式煎牛排配洋葱",
+      "German pan-seared steak with onions"
+    ],
+    "existing_dish": "dish-016482933198c5e8"
+  },
+  "v4d-f6773c4f6b74dce1732d": {
+    "name": "西班牙威士忌猪里脊",
+    "original_sha256": "3bb756c0fc610f5004182e97e9f09cfc1485f1e495a280c72994635a1dfe68bc",
+    "staged_sha256": "73414f626539afaa38db42a47d06d754af27357984205f871e1d3b8f9d6b9adb",
+    "basis": "2 cm whole-cut medallions 63°C then rest, move pan off heat and away from flame before adding whisky, no flambé",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      },
+      "4": {
+        "text_zh": "关火并把锅移离明火，再用量杯倒入威士忌，不从酒瓶直接倒。加入大蒜、高汤和柠檬汁，低火煮至略稠，浇在猪肉上。",
+        "text_en": "Turn off the burner and take the pan away from any flame. Add the measured whisky from a cup, then add garlic, stock and lemon. Return to low heat, reduce gently and spoon over the pork."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-873e58458ec15c2dc4d4": {
+    "name": "美式西部煎蛋卷",
+    "original_sha256": "2eaa2c1707dd50ed0810ca30330a9947fbf882edf491f737cc92488869130983",
+    "staged_sha256": "b8604e67791912e5cfcb89e07e63783ba786881f42ffc8db13f3710e92c2762b",
+    "basis": "dice fully cooked ham, soften peppers and onion and heat ham before fully setting omelet to 71°C with cheese",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-95c1dd6ce956c62c3cba": {
+    "name": "西班牙青椒煎蛋",
+    "original_sha256": "6f94c178ddacbeb64527db0597129849dbee7ccdeaa00ca0b8b6b42aede27f28",
+    "staged_sha256": "9f1b34e8fe450e9e523a649589ce3b5617e1737f43eea22dfed7122ebf300d9b",
+    "basis": "tender green pepper and garlic before beaten egg, center 71°C and parsley finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "生食材与即食配料分开处理，取用熟食时换用干净器具。",
+        "text_en": "Keep raw ingredients separate from ready-to-eat components and use clean utensils for cooked food."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-1219098083f88333ffd3": {
+    "name": "荷兰迷你松饼",
+    "original_sha256": "f0298e5299ed1ef4a1780abc1197020cb7876544ae24e60ddceebce0a4c93122",
+    "staged_sha256": "cc18d67f95039f946dc8c6de76934fa2b5882a41f6ae2003967f98c9099943d2",
+    "basis": "use shallow poffertjes pan, yield and puff from yeast rest, turn and cook until egg batter fully set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "poffertjes_pan",
+      "whisk",
+      "mixing_bowl"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "盖好，等面糊出现明显气泡再舀入模具。",
+        "text_en": "Cover until the batter is visibly bubbly before scooping it into the wells."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-32cd8378abe17d25e0a7": {
+    "name": "德式苹果土豆煎饼",
+    "original_sha256": "8253510fae80a810cc6d2a579bb9eee34a06331d7ce3c94bcf458b3ec4adee12",
+    "staged_sha256": "802dbdd497ecfa590d5276945309eeeef95e571b7ef4f7a36cc7a9c03aff96e9",
+    "basis": "apple in batter plus applesauce garnish, drained before forming 1 cm patties, egg mix 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-c45578990b41fc02"
+  },
+  "v4d-dd5e2dc2610cfa149ce9": {
+    "name": "法式完整荞麦饼",
+    "original_sha256": "7f109956ac3ca4f4ede9c813fe849fe77e0cc4637c70ad03734b5862f168fe02",
+    "staged_sha256": "168c749b800fb448b92c13ecf64533004914f694d0cc310ba7c502c941986bbe",
+    "basis": "separate batter egg and whole topping eggs, chilled rest, folded corners, topping eggs fully set at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "冷藏静置结束后轻轻搅匀面糊，备好另外两个鸡蛋做馅。",
+        "text_en": "After the chilled rest, stir the batter gently and set aside the other two eggs for the filling.",
+        "added_refs": [
+          "i8"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-b55e3edd60201356"
+  },
+  "v4d-633011c2cbdfc879661f": {
+    "name": "法式蘑菇薄饼",
+    "original_sha256": "45d109a424493dc4956def4f934fedda53e27aad3bfa462f6f7e91695222f38c",
+    "staged_sha256": "903575e7588f0a4ba256713825d69d0c96b0df15469b671bc9c16263c40b9194",
+    "basis": "rest once during creamy mushroom prep, split butter, cook thin crepes before filling",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5",
+      "i8"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "静置结束后轻轻搅匀面糊，蘑菇馅保温。",
+        "text_en": "Gently stir the rested batter and keep the mushroom filling warm."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-6e198213c75c41c5117c": {
+    "name": "英式威尔士小圆饼",
+    "original_sha256": "36cc2f8572440a30ad20c02abc5a1cf254600254c7ffb0b2bff4c45fc8499e40",
+    "staged_sha256": "12a946c279e9ca68187691c0358bfa22ce2990d09ef10baa53dd4767a7467246",
+    "basis": "rub cold butter into flour, separate topping sugar, roll 8 mm and cook thoroughly on dry pan",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "rolling_pin"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "粉、泡打粉盐糖混合，搓入黄油成屑，拌葡萄干，蛋和少量奶聚成团，擀8毫米厚切圆。 用配方中的55克糖和20毫升牛奶，剩余糖留作撒面。",
+        "text_en": "Mix flour, baking powder, salt and sugar, rub in butter, stir raisins, bind with egg and a little milk; roll 8 mm thick and cut rounds. Use the measured 55 g sugar and 20 mL milk in the dough, reserving the topping sugar."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-e4d9af8a4b53411805b7": {
+    "name": "日式铜锣烧",
+    "original_sha256": "1b951d146cb1a70b4c150645406f492a0eaa86e250ed4ca83d66db7e05f82c7a",
+    "staged_sha256": "d524cb7d96a84a68f1ba7a0a34250d0ae20661f9e924e7a4e7811197c198aa44",
+    "basis": "single quick rest, cook dimpled pancake through, fill with commercial cooked red bean paste",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "面糊静置后准备烙制，红豆沙留到饼皮熟透后夹入。",
+        "text_en": "Once the batter has rested, get ready to cook. Add the bean paste only after cooking the pancakes through."
+      }
+    },
+    "notes": [
+      "未满1岁的婴儿不应食用蜂蜜。",
+      "Do not give honey to infants under 1 year old."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-57d234e51abf3acf9e82": {
+    "name": "韩式蜂蜜饼",
+    "original_sha256": "d069c2c3a871aabb28272502deb0a6da3e416fd56084b7d48808a3ddb26c66e3",
+    "staged_sha256": "7faabbe9b43e98240b3449de9eb54e9e44e748f75e1615e204c51b15d911794a",
+    "basis": "No honey in either language. Same yeast wheat dough with cinnamon, brown sugar and walnuts; hydration and size differ slightly, without a distinct user-facing recipe.",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "wheat",
+      "walnut"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7",
+      "i8"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": "韩式糖饼",
+    "hold": null
+  },
+  "v4d-dd75593dd46a5c0e5465": {
+    "name": "西班牙复活节奶油吐司",
+    "original_sha256": "bcef8d68ee11ffaba73f09b310c48ff4b9c2c41de1d2492b3530bb945cb5fc60",
+    "staged_sha256": "db712800b90bbc22d23247161decf34f9c82420c40bebfa43a6a944332dea9c4",
+    "basis": "2 cm stale bread soaked in spiced milk, separate cinnamon sugar, pan-fry until egg coating cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "牛奶加35克糖、肉桂棒和柠檬皮加热浸香，取出香料，稍放凉后浸面包至吸收但不散。",
+        "text_en": "Warm milk with 35 g of sugar, cinnamon stick and lemon peel. Remove the aromatics, cool slightly and soak the bread until saturated but intact."
+      },
+      "3": {
+        "text_zh": "面包蘸蛋液，热油中火煎至两面金黄、蛋完全熟透。 在配方油中煎，确认蛋衣完全凝固，中心达到71°C。",
+        "text_en": "Dip soaked bread in egg and pan-fry both sides golden until egg cooked through. Pan-fry in the measured oil and check the egg coating is fully set and the center reaches 71°C."
+      },
+      "4": {
+        "text_zh": "沥油后裹上余下25克糖和肉桂粉的混合物。",
+        "text_en": "Drain and coat in the mixture of the remaining 25 g sugar and ground cinnamon.",
+        "added_refs": [
+          "i8",
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-5a61addd917bc7a80259": {
+    "name": "丹麦球形松饼",
+    "original_sha256": "76de5d19c12febfd3e388e03410f42b735e9f19e48d78b0c0573a483a2d99bc6",
+    "staged_sha256": "58d54265a3738ee42cc3ff2eebb0aad5bd6b6c6e2987bf2e6b5068241390a2df",
+    "basis": "fold whipped whites, rotate in deep wells into spheres, cook until center no longer wet",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "aebleskiver_pan",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "球形松饼模中火预热抹余黄油，各孔倒八成糊，边缘定形后分几次旋转成球，煎至中心熟透。 用另一半黄油刷烤盘凹槽。",
+        "text_en": "Preheat aebleskiver pan and butter wells, fill 80%, rotate in stages once edges set until round and fully cooked. Use the remaining half of the butter to grease the wells."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-906f8c7588443cfd4172": {
+    "name": "比利时布鲁塞尔华夫饼",
+    "original_sha256": "e1e8ad6874dbe9ad9af2768e44a3ec951321a0244b1f3e589798705f40d39b63",
+    "staged_sha256": "fbcb61a6208afc6e69f3bf103d564b774ccfe81905fc66859ef38cf40e2d808b",
+    "basis": "thin yeasted batter with whipped whites, one proof, waffle iron then icing sugar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "waffle_iron",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "面糊起泡后轻轻舀取，不要重新搅打。",
+        "text_en": "Once the batter is bubbly, ladle it gently without beating again."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-a499188bb78b16f227bc": {
+    "name": "比利时列日华夫饼",
+    "original_sha256": "54da57a7c4af0a7c4f35fcf0146b223da08ecb8854a811de6eadaf4a16a7e1e5",
+    "staged_sha256": "6c5eb52baadffda04634bf168575bec3a262fceeafc8a07cc475c6e0a8e15ba2",
+    "basis": "stiffer enriched yeasted dough with pearl sugar folded after proof, warn surface caramel is hot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "waffle_iron",
+      "mixing_bowl"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "分好的面剂盖好，预热华夫饼机。",
+        "text_en": "Cover the portioned dough while the waffle iron heats."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-c6bab773e7e29fb1"
+  },
+  "v4d-af576a9323acb2fc0e5d": {
+    "name": "挪威华夫饼",
+    "original_sha256": "c50b224d0ef7dc6b14913cbf633e2a1faaf4c4aa57911441687b9a8299175cc5",
+    "staged_sha256": "0310454ddbdd7c2b90c6e40fcf56bdc5f3f7cdb6fb13f7ef6a2e454d90e31397",
+    "basis": "heart iron if available, cardamom batter and baking powder, brief single rest, fully cook then sour cream and jam",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "waffle_iron",
+      "mixing_bowl",
+      "whisk"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "静置结束后轻轻搅拌面糊，准备分批烘烤。",
+        "text_en": "Gently stir the batter after resting and prepare to cook in batches."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "挪威豆蔻华夫饼",
+      "Norwegian cardamom waffles"
+    ]
+  }
+}

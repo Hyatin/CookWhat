@@ -1,0 +1,889 @@
+{
+  "v4d-44ddf52781c8faae6f8f": {
+    "name": "日式炒面",
+    "original_sha256": "bb0b3cff8ae4e5deb89a441626bda318a702cec3c7262a0e8af05395247d3ddd",
+    "staged_sha256": "6a4bf9a57df9bde9adf6e2574f66630392f3fcb0dec6bf59690931657dd48098",
+    "basis": "label-loosened yakisoba noodles, shaved pork and cabbage, measured sauce and aonori",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-e64b4c692353e5299e8b": {
+    "name": "日式炒乌冬面",
+    "original_sha256": "5fd9806c56aab0c168338348eba06b8b7d7a2dac165794d1b00c83946eb38d79",
+    "staged_sha256": "042da5d75b7d8c295ac17e93b0d14491d4eb4c9106ab26bd393b07c43b0bb91e",
+    "basis": "thicker udon and shiitake, light soy, mirin and oyster sauce, scallion finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i8"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-415776f528be6b21"
+  },
+  "v4d-e882e236f1675c3f226a": {
+    "name": "泰式酱油炒河粉",
+    "original_sha256": "45af7585694c36460b83e2e51adc1f730b9f16ae49ca918d164015c2868987be",
+    "staged_sha256": "1938be6c1d47291c2f2f542ba64fe988b8602f3e76a24bda89c6d46ef783bf26",
+    "basis": "wide rice noodles and kailan stems before leaves, chicken 74°C and scrambled egg fully set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-6a0685441d9776f5bd96": {
+    "name": "泰式醉面",
+    "original_sha256": "1b36c69be31b4df40189a1027a42456f8deebcc55e2f05a89433eca799999a3c",
+    "staged_sha256": "475002aa8a267763b1b3c200e038397188ff0bce446d58f510de18523ffffcc7",
+    "basis": "minced chicken 74°C and aromatic Thai basil wilted late, sauce made from fish soy and oyster sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6",
+      "i11"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-6da81b2928352b6ddf2d": {
+    "name": "星洲炒米粉",
+    "original_sha256": "1c94f78a798ec7635c2f9d04246e1d05b5a458f5809ea6cd9423f9de0790e457",
+    "staged_sha256": "684a23edc53cab33aacada0ae3768d3dce58c4accb8d399bbf18eacfab2978f4",
+    "basis": "curry-flavored Cantonese vermicelli, char siu reheated to 74°C and shrimp to 63°C, egg fully set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "crustacean",
+      "spice_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "按包装说明浸软或煮米粉，沥干。包装要求煮制时，煮至柔软有弹性后即捞出。",
+        "text_en": "Soak or boil the vermicelli as directed on the package, then drain. If boiling is required, remove once pliable with a little bite."
+      },
+      "4": {
+        "text_zh": "放面条及咖喱粉7克、生抽20毫升、水50毫升翻拌均匀。拌米粉咖喱酱汁至金黄且无硬芯，叉烧复热≥74°C，虾全熟，撒葱。 用温度计确认较厚虾仁达到63°C。",
+        "text_en": "Add noodles and 7 g Curry powder, 20 mL Light soy sauce, 50 mL Water, toss well. Toss vermicelli with curry seasoning until golden and tender; reheat char siu to 74°C, ensure shrimp cooked and add scallion. Check the thicker shrimp reach 63°C using a thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-f844846577d4868e3e0a": {
+    "name": "豉油王炒面",
+    "original_sha256": "18d550fa3629f5a771c3baf2c32cacfe37001b703caf50f50c274c72edb611ce",
+    "staged_sha256": "32c8d39ee889e6de008d28ca551a82a6b7e177869bf7124597af7badbc1dca6e",
+    "basis": "fresh egg noodles, pressed tofu, yellow garlic chives and sprouts cooked steaming hot before serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "sesame",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放面条及生抽25毫升、老抽8毫升、白糖5克翻拌均匀。拌面和酱汁炒至干爽、豆芽全熟，离火加香油。 豆芽应在锅中炒熟并热透。",
+        "text_en": "Add noodles and 25 mL Light soy sauce, 8 mL Dark soy sauce, 5 g Sugar, toss well. Toss noodles and sauce until dry and flavorful and sprouts thoroughly cooked; add sesame oil off heat. Cook the sprouts thoroughly in the pan until steaming hot."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-44fda208c2bf2b66"
+  },
+  "v4d-ad2197838f42df3c716a": {
+    "name": "温州炒粉干",
+    "original_sha256": "a84e44c97634f3e815008da3711094cb886fb32e06185f67756803633b5f4541",
+    "staged_sha256": "1e0e10acb80586d2841d47d37b0bea2ae369acce02b028bb1589bd1e0aec9c30",
+    "basis": "soak according to label without cooking twice, pork and egg thoroughly cooked, loose vermicelli",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "按包装说明浸软或煮米粉，沥干。包装要求煮制时，煮至柔软有弹性后即捞出。",
+        "text_en": "Soak or boil the vermicelli as directed on the package, then drain. If boiling is required, remove once pliable with a little bite."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-36874789b2fd3a4ad416": {
+    "name": "云南大救驾",
+    "original_sha256": "21011ccaafe24f4b1cf04cdba443c5ca832bcc048f9fe0eaa0595f34989cf2cc",
+    "staged_sha256": "bffbd00c3c5c02dfa73018659aa14e08073b0e0e3cfe3f59ff72d764f56cfdb0",
+    "basis": "use sliced Yunnan erkuai rice cakes, not noodles, prepare as labeled; pork and egg fully cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "按包装说明把饵块片加热或短时焯软，沥干。",
+        "text_en": "Heat or briefly blanch the sliced erkuai rice cakes as directed by the package, then drain."
+      },
+      "4": {
+        "text_zh": "加饵块、生抽、盐和水翻匀，炒至饵块软韧、蛋液完全凝固，猪肉较厚处至少71°C。加小葱上桌。",
+        "text_en": "Add erkuai slices, light soy, salt and water and toss until the rice cakes are pliable, the eggs are fully set and thicker pork pieces reach at least 71°C. Serve with scallion."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-cff33f587963488289d2": {
+    "name": "新疆丁丁炒面",
+    "original_sha256": "9f7097ed9c1033c5bd941f039304592e2f7c2fa21f60093ecf426e4ebbf73469",
+    "staged_sha256": "987a00240bfd932f2af6c1e3d72d5309f28f952f3e279ef00a1150ab72b3c223",
+    "basis": "uniform diced lamb and short-cut noodles, tomato pepper cumin base",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i8"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-f2939778a31f702eb3e0": {
+    "name": "兰州炒面片",
+    "original_sha256": "8e65a52de74bf9569a2534380d386c9aa52ca002a882cf4ff6de8840b27111b2",
+    "staged_sha256": "5c83d5104867d87d509e1840f8473c5d454086273d0e3e4b426225dc49b8ca0f",
+    "basis": "broad noodle pieces with thin beef, pepper, tomato and cumin, toss until heated",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i8"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-c19edbb77d7475d14424": {
+    "name": "广西老友炒粉",
+    "original_sha256": "1053b9b61ce51dc6e5f9ee1d0c70c9621b15fb3fb2169b05fd511dff770d7932",
+    "staged_sha256": "d5ac161b2be05627333d82a964c925f478f4508e2bc80fb5b0393129521754ad",
+    "basis": "commercial fully cooked sour bamboo and wine-free chili fermented black bean sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-52da1c7b853f26dce8a1": {
+    "name": "台湾炒米粉",
+    "original_sha256": "98799e77991aec2cc7c5d0f856b77f4ff4745ac5c3d85a3520fbf12342f1f670",
+    "staged_sha256": "aab2b79c6be21272dfdb8a4fb0c773668cf1765d73a82721cb96a1698dcbc4be",
+    "basis": "discard shrimp soaking water and cook dried shrimp through, crumbled celery and shallot sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "crustacean",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "炒锅放配方油，煸香红葱头和沥干的干虾，再加猪肉、香菇和蔬菜炒至软熟。",
+        "text_en": "Heat the measured oil in a wok. Sauté the shallot and drained dried shrimp, then stir-fry the pork, shiitakes and vegetables until tender."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-e98da2b006b4b6388e95": {
+    "name": "莲花炒米粉",
+    "original_sha256": "2779264ea189ba36bedc3dcc677a0bfeadec6d7b022a753e588be37327c5d814",
+    "staged_sha256": "a6cbbab8adad1296d37e7ab0c7fa054cc4baf483a89c5073553f9074e2236496",
+    "basis": "dry vermicelli label preparation, two chili forms with pork, hot wok and scallion",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-67606156736a1865eee8": {
+    "name": "越南牛肉炒粉",
+    "original_sha256": "34f33698afd325583d837385888e023cf9b518a2c40ee45a106c6f6baf306cdc",
+    "staged_sha256": "f4f2c233d51ac4739fc5af8ef60ab4c4b02460b3b12979e2390ec74ac4b90281",
+    "basis": "beef cooked through, bean sprouts thoroughly cooked in pan, fresh lime at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i7"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放面条及鱼露18毫升、生抽15毫升、白糖5克翻拌均匀。拌米粉至热透，牛肉≥63°C并静置3分钟、豆芽全熟，拌香菜青柠汁。 豆芽应在锅中炒熟并热透。",
+        "text_en": "Add noodles and 18 mL Fish sauce, 15 mL Light soy sauce, 5 g Sugar, toss well. Toss noodles until hot, beef reaches 63°C with 3-minute rest and sprouts fully cooked; add coriander and lime. Cook the sprouts thoroughly in the pan until steaming hot."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-82ca24faffb3f6afa4d0": {
+    "name": "泰式鸡肉炒河粉",
+    "original_sha256": "1ead09c2c92ec82d9dccbdbf91347755f5e7d414a55c3a5fbb36f4928cd82337",
+    "staged_sha256": "27e578ce4399d7db7efa9887763a9b85209fd2146449c78523893e77bdc73f30",
+    "basis": "tamarind-fish-sauce sauce (pad Thai style), cook sprouts until steaming hot, chicken 74°C and egg fully set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "thai",
+    "allergens": [
+      "egg",
+      "fish",
+      "peanut"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "放面条及罗望子酱25克、鱼露20毫升、白糖18克、水30毫升翻拌均匀。拌河粉至汁吸收，鸡≥74°C、蛋豆芽全熟，撒花生配青柠。 豆芽应在锅中炒熟并热透。",
+        "text_en": "Add noodles and 25 g Tamarind paste, 20 mL Fish sauce, 18 g Sugar, 30 mL Water, toss well. Toss noodles until sauce absorbed, chicken reaches 74°C and egg and sprouts cooked; add peanuts and lime. Cook the sprouts thoroughly in the pan until steaming hot."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "泰式罗望子鸡肉炒河粉",
+      "Thai tamarind and chicken rice noodles"
+    ]
+  },
+  "v4d-4e7935c84be76bfb0bc4": {
+    "name": "新疆拉条子炒面",
+    "original_sha256": "a388f41b53e9c6b5d31d409a89e79eabbd4a2990f26361fa667cf0015eed62dd",
+    "staged_sha256": "e402ad70268ca668b7fcb791db34f5aa6878956106610d428a467d2c7fab75ed",
+    "basis": "long hand-pulled noodles and thin lamb slices with cumin tomato sauce, variant of diced fried noodles",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5",
+      "i8"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-ab5964f43f15f76d"
+  },
+  "v4d-e52749ecd974796c158c": {
+    "name": "法式香草扇贝",
+    "original_sha256": "cb660dcb6cda65738d3fd58410d382162a448427a2780c93df447978a91c83a6",
+    "staged_sha256": "78e7976a97fdddd40ae74d926388e0926e6154dda28972ec95cc034d8d9dddd4",
+    "basis": "refrigerator thaw, dry sear and measured 63°C, separate herb butter finish with lemon",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将需要生用或即食的配料放在干净的盘上，与生食材分开。",
+        "text_en": "Set aside ready-to-eat components on a clean plate separate from raw ingredients."
+      },
+      "3": {
+        "text_zh": "平底锅放橄榄油12毫升中火加热，扇贝单层放锅内，单面煎2–3分钟至金黄再翻面，至肉不透明且结实。 用食品温度计确认较厚食材中心达到63°C。",
+        "text_en": "Heat 12 mL Olive oil over medium heat in a pan. Sear scallops in one layer 2–3 minutes per side until golden, opaque and firm. Check the center of the thickest pieces reaches 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-93b2b77b81f54912"
+  },
+  "v4d-08037dfaafa89ffbe45a": {
+    "name": "芫爆鱿鱼",
+    "original_sha256": "2488f6ca89e3b678328f3a551a7a0cc5eef9c47ab7150a96d45fcc143ad9355c",
+    "staged_sha256": "9fb4b16a4a9e7c9e8169d8fc009a36c17e88716f2c567fd1d556ccafd5766200",
+    "basis": "clean and score squid, cook through to 63°C then wilt cilantro and finish with vinegar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_shandong",
+    "allergens": [
+      "mollusc",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将需要生用或即食的配料放在干净的盘上，与生食材分开。",
+        "text_en": "Set aside ready-to-eat components on a clean plate separate from raw ingredients."
+      },
+      "3": {
+        "text_zh": "平底锅放菜籽油25毫升中火加热，炒姜蒜，下鱿鱼迅速翻动至卷曲不透明、肉完全熟，调盐胡椒。 用食品温度计确认较厚食材中心达到63°C。",
+        "text_en": "Heat 25 mL Rapeseed oil over medium heat in a pan. Fry ginger and garlic, stir-fry squid briskly until curled, opaque and cooked through; season. Check the center of the thickest pieces reaches 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-30b660e31177c957c472": {
+    "name": "韭菜炒海肠",
+    "original_sha256": "29eeec69a3449df8b17c1628fe645801025b4c8fc4aa5752a2ccdf9ce0055c2d",
+    "staged_sha256": "74d412b620f4b797818576cf50a565115ca79dfe57b89b58866b0597ff6c4ac9",
+    "basis": "commercial cleaned sea worm only, separate clean prep and thoroughly cook before adding chives; specific doneness evidence remains unresolved",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_shandong",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将需要生用或即食的配料放在干净的盘上，与生食材分开。",
+        "text_en": "Set aside ready-to-eat components on a clean plate separate from raw ingredients."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": "Verify the supplied sea worm species and the specific validated cooking endpoint for this ingredient form."
+  },
+  "v4d-28bf2553db4deea977c8": {
+    "name": "火爆腰花",
+    "original_sha256": "3c020bf54e98acc925df9c9eaaee1c7c9de9f2d772fda550393610899f0fdcf4",
+    "staged_sha256": "4fa10e4e538fc55b90467f3aca52c032588039c4790fbba622dc42d8519a4e13",
+    "basis": "remove cores and membranes, cook scored offal to 71°C, return to vinegar-soy glaze",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将需要生用或即食的配料放在干净的盘上，与生食材分开。",
+        "text_en": "Set aside ready-to-eat components on a clean plate separate from raw ingredients."
+      },
+      "3": {
+        "text_zh": "平底锅放菜籽油25毫升中火加热，姜蒜炒香，下腰花翻炒后加椒，确认内脏中心≥71°C再盛出。 用食品温度计确认较厚食材中心达到71°C。",
+        "text_en": "Heat 25 mL Rapeseed oil over medium heat in a pan. Fry aromatics, stir-fry kidney then pepper until organ meat reaches at least 71°C. Check the center of the thickest pieces reaches 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-5ffba8e073bda0091160": {
+    "name": "爆炒腰花",
+    "original_sha256": "36ff3e3e5975ea4e1af5afe4f14308f5fe26bcf1c13f4f040c2d1eb9084eb77b",
+    "staged_sha256": "bb710a34426659d97ca66c86038f8509bb9c960f7f61abdd57e5378e47bbba87",
+    "basis": "trim core and membranes, onion and soy-wine variant with 71°C kidney pieces",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将需要生用或即食的配料放在干净的盘上，与生食材分开。",
+        "text_en": "Set aside ready-to-eat components on a clean plate separate from raw ingredients."
+      },
+      "3": {
+        "text_zh": "平底锅放菜籽油25毫升中火加热，姜蒜和洋葱先炒至香，再放腰花至完全熟透，中心≥71°C。 用食品温度计确认较厚食材中心达到71°C。",
+        "text_en": "Heat 25 mL Rapeseed oil over medium heat in a pan. Fry aromatics and onion, then cook kidneys thoroughly to 71°C. Check the center of the thickest pieces reaches 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-16b402c41eeca712"
+  },
+  "v4d-b678b0a29753ca25a886": {
+    "name": "鱼香肝片",
+    "original_sha256": "fa7ec84ca63822face5d2fbfc82789ba8d7f9b457818182a9c1f3ff33802db6e",
+    "staged_sha256": "b93704068d7745a900d800673b197011e446f13d6390102ef6101f46b45a46dd",
+    "basis": "use commercially prepared hydrated wood ear with short chilled handling; liver 71°C before vinegar-sugar sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将需要生用或即食的配料放在干净的盘上，与生食材分开。",
+        "text_en": "Set aside ready-to-eat components on a clean plate separate from raw ingredients."
+      },
+      "1": {
+        "text_zh": "猪肝切3毫米片擦干拌淀粉，木耳清洗切小块，椒切片，姜蒜泡椒切碎。 需用市售即烹水发木耳，按标签冷藏和处理。",
+        "text_en": "Slice liver 3 mm and dry, coat with starch; wash fungus and cut, slice pepper, mince aromatics and pickled chili. Use commercially packaged hydrated wood ear intended for cooking, and refrigerate and prepare according to the label."
+      },
+      "3": {
+        "text_zh": "平底锅放菜籽油25毫升中火加热，炒泡椒姜蒜至香，再加肝片、木耳和椒炒熟，肝中心≥71°C。 用食品温度计确认较厚食材中心达到71°C。",
+        "text_en": "Heat 25 mL Rapeseed oil over medium heat in a pan. Fry aromatics and pickled chili, then cook liver, fungus and pepper thoroughly, liver to 71°C. Check the center of the thickest pieces reaches 71°C."
+      }
+    },
+    "notes": [
+      "肝脏维生素A含量高，孕期应避免食用。",
+      "Liver is high in vitamin A. Avoid eating it during pregnancy."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-817970fee9811802c47f": {
+    "name": "白油肝片",
+    "original_sha256": "c29c7791847c98fc92cf5bb844a4b2771514724804afc6cb141121cc30bea465",
+    "staged_sha256": "ec68c4b8ad8d2316586b470fe8787fde3cd1cd091022a28c59d503d781dfb708",
+    "basis": "thin pork liver and cucumber, 71°C, mild clear stock and white pepper sauce distinct from sweet sour",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将需要生用或即食的配料放在干净的盘上，与生食材分开。",
+        "text_en": "Set aside ready-to-eat components on a clean plate separate from raw ingredients."
+      },
+      "3": {
+        "text_zh": "平底锅放菜籽油25毫升中火加热，姜蒜炒香，下肝片和黄瓜，翻炒至肝中心≥71°C、黄瓜刚软。 用食品温度计确认较厚食材中心达到71°C。",
+        "text_en": "Heat 25 mL Rapeseed oil over medium heat in a pan. Fry aromatics, add liver and cucumber, cook until liver reaches 71°C and cucumber just tender. Check the center of the thickest pieces reaches 71°C."
+      }
+    },
+    "notes": [
+      "肝脏维生素A含量高，孕期应避免食用。",
+      "Liver is high in vitamin A. Avoid eating it during pregnancy."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-fbae28421061b64f"
+  },
+  "v4d-d09cc4a7e0db3cab49aa": {
+    "name": "鱼香鸡丝",
+    "original_sha256": "88d04ffad18b75e03f9cb443a4f9e4ffef7871aa71b47571a2d100cebb44fee8",
+    "staged_sha256": "1fec8cce1a7f3d4ff4242adcd2fbb6956ba8ff1ca6ef9cdcbff1ae81c0bb9536",
+    "basis": "commercial prehydrated wood ear kept chilled, fully cook both fungi and chicken, tangy chili glaze",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将需要生用或即食的配料放在干净的盘上，与生食材分开。",
+        "text_en": "Set aside ready-to-eat components on a clean plate separate from raw ingredients."
+      },
+      "1": {
+        "text_zh": "鸡肉切细丝拌淀粉，胡萝卜木耳切丝，姜蒜泡椒切碎。 需用市售即烹水发木耳，按标签冷藏和处理。",
+        "text_en": "Julienne chicken, coat with starch, shred carrot and fungus, chop aromatics and pickled chili. Use commercially packaged hydrated wood ear intended for cooking, and refrigerate and prepare according to the label."
+      },
+      "3": {
+        "text_zh": "平底锅放菜籽油25毫升中火加热，炒泡椒姜蒜后加鸡丝炒散，放菜炒至全熟且鸡丝≥74°C。 用食品温度计确认较厚食材中心达到74°C。",
+        "text_en": "Heat 25 mL Rapeseed oil over medium heat in a pan. Fry aromatics, add chicken and separate strands, cook vegetables thoroughly and chicken to 74°C. Check the center of the thickest pieces reaches 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-e93ff04e258acdcf4463": {
+    "name": "干煸鳝丝",
+    "original_sha256": "298f91ae3e3351d9d49a9acb79615d1aea8183afb7365bc2f9992e02e30eb01f",
+    "staged_sha256": "b6fbb2663151e6bb4e382290cc78bb97aea5ef1f2a66430604bcc4e710211808",
+    "basis": "commercially cleaned eel, debone and verify 63°C, celery and chili added before final dry reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "celery",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "将需要生用或即食的配料放在干净的盘上，与生食材分开。",
+        "text_en": "Set aside ready-to-eat components on a clean plate separate from raw ingredients."
+      },
+      "3": {
+        "text_zh": "平底锅放菜籽油25毫升中火加热，先炒鳝丝至表面略干香，再放姜蒜干椒花椒和芹菜；鱼肉中心≥63°C且完全熟。 用食品温度计确认较厚食材中心达到63°C。",
+        "text_en": "Heat 25 mL Rapeseed oil over medium heat in a pan. Cook eel strips until lightly dry and browned, then add aromatics, chilies, peppercorns and celery; cook eel to at least 63°C. Check the center of the thickest pieces reaches 63°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

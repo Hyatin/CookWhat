@@ -1,0 +1,937 @@
+{
+  "v4c-7395b06ddc394c661296": {
+    "name": "意式烤面包肝酱",
+    "original_sha256": "4942c44219353cdcedeb342d6815299f99ebaae7c8e2b600c2169e47b90f0e11",
+    "staged_sha256": "c55a4a3935a27dcc19c310c282a73b00273bd3e06c6bbe8185603aaabfbf7645",
+    "basis": "verify each liver 74°C before blending with anchovy caper and butter, quick cooling left over",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "blender",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "fish",
+      "milk",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i7"
+    ],
+    "steps": {},
+    "notes": [
+      "肝脏维生素A含量高，孕期应避免食用。",
+      "Liver is high in vitamin A. Avoid eating it during pregnancy."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-a40a2f7d53401a13ad12": {
+    "name": "意式炸马苏里拉三明治",
+    "original_sha256": "7d7c028d540c0633f5bb1dcc334bf24e0c34dd98bec26bfda08aff6603b66fb0",
+    "staged_sha256": "6c49b02057d04eddd94687d445d175c785165891e3285722020079fe5423985a",
+    "basis": "low moisture mozzarella inside cut sandwich edges, shallow fry and fully cook egg coating",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "egg",
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "确认内部奶酪融化、蛋衣全熟，沥油趁热切开。 确认含蛋的部分达到71°C。",
+        "text_en": "Ensure cheese melted and egg coating fully cooked, drain and cut while hot. Check the egg mixture reaches 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-8927e51f9bec4cc1b0ea": {
+    "name": "意式威尼斯酸甜沙丁鱼",
+    "original_sha256": "7d476e6301e43fd2d12186dd30f824c9544d3ee374293775b13f0768dbebe0d0",
+    "staged_sha256": "6a8d5a6ae4da90ac6741295b0100eb407d351a8133acd9305f42616432f4a04a",
+    "basis": "cook deboned sardines to 63°C before warm vinegar-onion topping, chill promptly and keep refrigerated",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat",
+      "pine_nut",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-da23147bd8e06c1497cd": {
+    "name": "法式鸡肝慕斯",
+    "original_sha256": "cd08877fb2d7b5df22b0c46fb5564ee01fe8b9f5af9cac61be84bb9bf1167aeb",
+    "staged_sha256": "b4ae08546ac4968fedcf5511181ee6663fd6f41e036124a039572cc8b72a776c",
+    "basis": "measure each chicken liver at 74°C before blending and shallow chilling, chilled preparation",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "blender",
+      "refrigerator",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": [
+      "肝脏维生素A含量高，孕期应避免食用。",
+      "Liver is high in vitamin A. Avoid eating it during pregnancy."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-64f27128bb60c7b19a21": {
+    "name": "法式牛排薯条",
+    "original_sha256": "144991b0069c640f66025e57a3823795d1e8dd43ca8f0309b11840afd14b1dd3",
+    "staged_sha256": "c0e4fd87ec72d7d7b8a67802639d671bd1326bd3a801111f9e881b87942a1147",
+    "basis": "1 cm oven fries, separate oil allocation for whole ribeye, 63°C and 3-minute rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "oven",
+      "baking_sheet",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-6b925a9448eb3aefc5f7": {
+    "name": "法式鸭胸橙汁",
+    "original_sha256": "30cdd476bc7a9ae36e9df6be0199b1ea8c08fc716db2f0707007d761aa000497",
+    "staged_sha256": "2fa7244eef353788937ee14b5b2bc98348a11af358bdabb219523999293bc011",
+    "basis": "skin rendering and fully cooked duck at 74°C, juice one orange and segment another into glaze",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "stock_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": [
+      "未满1岁的婴儿不应食用蜂蜜。",
+      "Do not give honey to infants under 1 year old."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-b1cd8f21720fbfdaac56": {
+    "name": "法式蜂蜜鸭胸",
+    "original_sha256": "dc0e65bea0be0e4a4cc38e9618485bbdf3ea7330a944df89ece47006858ebc72",
+    "staged_sha256": "8b0ed657ffd4ddf7f77c25d2e110d604927c51d8b7ea12e8c11fe731e5f0e12a",
+    "basis": "honey-balsamic stock reduction after duck reaches 74°C, preserve crisp skin",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "stock_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": [
+      "未满1岁的婴儿不应食用蜂蜜。",
+      "Do not give honey to infants under 1 year old."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-275b23fc8f686fc1"
+  },
+  "v4c-48e00f80b90f540b6cc8": {
+    "name": "法式蓝带鸡排",
+    "original_sha256": "8a798f59b5fa562f3b5cb572b3338478d125fd4157c3a2c444ff8c7c268aba7a",
+    "staged_sha256": "db5a9a66027ac4795dc2bd2fd995a2299d07612f34e0b49518a63db764ae8fad",
+    "basis": "boneless escalopes wrapped around cooked ham and cheese; brown then bake until chicken and filling 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "egg",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-ab2ddffb1a3d00a65509": {
+    "name": "法式鸡肝洋葱",
+    "original_sha256": "5c9b53567b41e9b6c0a98e1328b4cdd80da31f1b47c8087d850bc25a7f16a539",
+    "staged_sha256": "cfcdb9dd05e5f269a802c7e88981e6ab350419fe93de473c25722cd6b64eb4fc",
+    "basis": "halved livers all 74°C with wine and pre-softened onions; split butter",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": [
+      "肝脏维生素A含量高，孕期应避免食用。",
+      "Liver is high in vitamin A. Avoid eating it during pregnancy."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-56c45eae1f427a8d50f8": {
+    "name": "法式苹果血肠",
+    "original_sha256": "38582f39a2cd2a529df0016ff0a5bef1d56b996f63f60cd99607d81afb2e637d",
+    "staged_sha256": "9293cb40599f07bb785778fb96eb1ac4fce9fa86ea6bf839c5147306b697d642",
+    "basis": "commercial packaged boudin, use fully cooked product and heat through, apple-cider accompaniment separate",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "选购明确标注全熟的法式黑血肠，查看包装加热说明。苹果去核切角，洋葱切片。",
+        "text_en": "Choose French blood sausage labeled fully cooked and check the package heating directions. Core and wedge the apples and slice the onion."
+      },
+      "3": {
+        "text_zh": "用余下的黄油小火煎血肠，轻翻防裂。按包装加热，确认中心达到74°C。",
+        "text_en": "Gently pan-fry the sausage in the remaining butter, turning carefully to avoid splitting. Follow the label and heat the center to 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-babf738740fe5d2c3653": {
+    "name": "法式诺曼底猪肉",
+    "original_sha256": "c003cdedf67a2e268e954cb561c0f401f198c41e1724d0cb4fcb714e48d0a198",
+    "staged_sha256": "c37a1331f71211cea0d3151aec9c0c4e05f506614b47cfa26f65317bdbbd5ce1",
+    "basis": "whole-cut medallion variant of Normandy pork, finish at 63°C with 3-minute rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "mustard",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-27234ff326582ef8"
+  },
+  "v4c-b4f4f401ea54c2c6ae2e": {
+    "name": "法式黄油煎扇贝",
+    "original_sha256": "ec9f82549030ca35e80811f99b0b06ade11fdc1d301432b2d315501d9b9d6e90",
+    "staged_sha256": "e433a925b20817e38fee88040369ae768e3a9c94719211999435bf338f4c7069",
+    "basis": "dry thawed scallops, half butter for cooking to 63°C and half lemon-parsley finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-93b2b77b81f54912"
+  },
+  "v4c-712daf21daacc5850372": {
+    "name": "法式巴斯克彩椒炒蛋",
+    "original_sha256": "49b602fcc1351620636c42f5d8855a6d9e92e03c8dad0c6fa1b9efc3557055f5",
+    "staged_sha256": "e54c44f06e23ec78d108edda64bec47e89eab22b9c0dd7a267e1928f61036220",
+    "basis": "reduce pepper tomato sauce first, egg fully set but not dry",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "倒蛋液小火翻拌至蛋完全凝固但不干柴，盛盘。 确认含蛋的部分达到71°C。",
+        "text_en": "Add beaten eggs, gently stir over low heat until fully set but not dry, serve. Check the egg mixture reaches 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-6a995da0ca56eea4b602": {
+    "name": "德式煎饼丝清汤",
+    "original_sha256": "70a34cfc41ac121e312aa6e081c31ad1788dd6213fcf789ce95afa54d4df961a",
+    "staged_sha256": "b72c9be9a677ac165e834560d83c177f3b194d9c3808d6f498da21a75952c624",
+    "basis": "cook thin egg pancakes on both sides, slice to 5 mm ribbons and pour hot stock",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot",
+      "whisk",
+      "mixing_bowl"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-5b6aa3cc0f722e46b0ef": {
+    "name": "德式培根四季豆",
+    "original_sha256": "1f7c84daacec0bc353edb0ce10da7d7dde1a53fd886e2374f726ca0ea62427b6",
+    "staged_sha256": "913b96990326e6f578e7d48a93ad09e7785821e63c7ae0dc2aad60f39dda1ba5",
+    "basis": "full boil green beans minimum 10 minutes until tender, cook bacon crisp then reheat beans through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "水沸后下豆，再次沸腾后持续充分沸煮至少10分钟至彻底熟软，沥水。 用配方中的水煮四季豆。",
+        "text_en": "Add beans to boiling water; once boiling again, maintain full boil at least 10 minutes until fully tender, then drain. Use the measured water to boil the green beans.",
+        "added_refs": [
+          "i6"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-9d5252da159b5e77e44c": {
+    "name": "德式柏林猪肝",
+    "original_sha256": "846d2d3f46b9c3c536f2a06dd84a195607655a8b6e7d709be8ab8a8b0cbb004b",
+    "staged_sha256": "b08a3b873b19d3e07415a8e519fee6c14a1ae01b381458588d3fce63a00d3980",
+    "basis": "1 cm flour-dusted pork liver reaches 71°C, apple and onion already softened in reserved butter",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": [
+      "肝脏维生素A含量高，孕期应避免食用。",
+      "Liver is high in vitamin A. Avoid eating it during pregnancy."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-f0166f0d69d580636cab": {
+    "name": "西班牙土豆煎蛋饼",
+    "original_sha256": "480df8b0af9235b6fdd148f9ad1b44e8e4d95071e8427c26d82ab3d754516ed3",
+    "staged_sha256": "aef9101d3e4aff0b8eb0021c367d9b081c0f632883810b1173b1924b4b5f8910",
+    "basis": "drain potato-onion oil first, turn egg tortilla carefully and verify 71°C no liquid egg",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-ba553b3fb0cb9209ce08": {
+    "name": "希腊番茄虾奶酪",
+    "original_sha256": "691ce509929c58b2d23c3960caa20bd67c1426c43df0a0476268d3d6c0e0d00a",
+    "staged_sha256": "fc083659706cabedecd9757dc9f7dbfbac53643ab7a6bd30354066bbd157c673",
+    "basis": "shrimp cooks in already reduced tomato-oregano to 63°C, add feta last to soften",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "crustacean",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-5be139df57f31309c733": {
+    "name": "乌克兰土豆饼",
+    "original_sha256": "72a788226cce08fe7162edadf1f0c52f7c261c86066da76b4575a79445f733ed",
+    "staged_sha256": "5b9c426e1de87f858c82b476ca8cce1ef3cec06a4cb10a7d1f9ab8c4bb2a7d03",
+    "basis": "greater potato and onion ratio, black pepper, 7 mm cake and sour cream finish, set egg",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "grater",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "egg",
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油热中火每勺糊压约7毫米厚饼，分批两面煎金黄，中心全熟无湿生粉。 确认含蛋的部分达到71°C。",
+        "text_en": "Heat oil over medium, flatten spoonfuls to 7 mm pancakes, fry in batches until golden both sides and centers cooked with no raw batter. Check the egg mixture reaches 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-c45578990b41fc02"
+  },
+  "v4c-8369f59e615fc7821fe9": {
+    "name": "俄罗斯薄煎饼",
+    "original_sha256": "c4a7a12e0f055792b59276b18df829ddfb61685d00cb767ef8d69305e23486fc",
+    "staged_sha256": "b407d2a2642f77c57882233a3a8fccc282cb7f1462decd5cb208af6edcb8d2a2",
+    "basis": "milk-rich thin buttered blini, chilled rest and cooked both sides before stacking",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-f2f5bca99b6298040fbd": {
+    "name": "日式猪排盖饭",
+    "original_sha256": "9551f6ff086f5fd6f1a235ddc08fbfaa5b6661852c34a58d242abab3868d275d",
+    "staged_sha256": "27509653566ee89ed092618c6369f28444d204246f132aa9cfb864b241e23a01",
+    "basis": "fry breaded whole pork 63°C and rest before simmer in dashi with set egg, heat rice to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "wheat",
+      "dashi_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i7",
+      "i11"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "熟米饭热至74°C，分碗盖猪排蛋汁。 用新煮的米饭，或煮好后1小时内冷藏的米饭。",
+        "text_en": "Heat cooked rice to 74°C, divide into bowls and top with cutlets and egg sauce. Use freshly cooked rice or rice refrigerated within 1 hour of cooking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-2b3973edd34ce271f84c": {
+    "name": "日式高汤鸡蛋卷",
+    "original_sha256": "d2f09e14a73efa448d70ac00409441778eb76de7f0f10a2782c469cc623ce3df",
+    "staged_sha256": "8335ac2751e25ffb8e9c567649fb62503697d858b841b6a38f7245c7a6016f94",
+    "basis": "progressively roll thin set layers, fully cook layered interior to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "tool_72158a07af69eaa9",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "dashi_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-d7e28fc70de4a976f6fd": {
+    "name": "日式南蛮鸡",
+    "original_sha256": "d4e9363138585bf9d8136411bba83f113e0feb5d996788090ffe74c2cfa522d5",
+    "staged_sha256": "6203ca754016c36dd4cf1b6c2411a5a5631455d3fd7a52b689bcb3c1d819a74e",
+    "basis": "two hard-boiled eggs for chilled commercial mayo tartar, one egg for chicken coating, chicken 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "wheat",
+      "packaged_label",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "两个蛋煮至全凝固剥壳切碎，与蛋黄酱、洋葱酸黄瓜末拌塔塔酱冷藏；鸡切大块裹粉与余蛋液。 酒醋汁和冷藏塔塔酱的器具与生鸡肉分开。",
+        "text_en": "Hard-boil two eggs, peel and chop, mix with mayonnaise, minced onion and pickle for tartar sauce; chill. Cut chicken into large pieces, coat flour and remaining beaten egg. Keep utensils for the sweet-sour and chilled tartar sauces separate from raw chicken."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-c2709014b122f83d8250": {
+    "name": "日式酱烧鸡腿",
+    "original_sha256": "ce25d252fc5ea1991ca9fe812bb2275c1f5ec2c3b1900ba88bda8621c1983d85",
+    "staged_sha256": "0af30ff2ed515610bb290bfe4fa30c659bfb7a042656cef1045b116418d8ceb7",
+    "basis": "score thick boneless thigh so it cooks evenly, reduce clean soy-mirin sauce and coat after 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-73cb86fdf84d4063a585": {
+    "name": "日式豆腐汉堡排",
+    "original_sha256": "f1d1acedb061fd51d597b2681cc3700f3b20b27b544112cf52c1cd764492d448",
+    "staged_sha256": "1f6e1b3c2bb8cb58ba13a1b475189aeac529fc4902f7ae4d7cb781b67b22bfb0",
+    "basis": "press tofu dry first, four chicken and tofu patties cooked to 74°C, soy glaze divided",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-91b2c2307f5a8d1e5d11": {
+    "name": "韩式炒干鳀鱼",
+    "original_sha256": "f321966c200a14931c02db52de8e3fe3da3446bb34140da4cedf8c66234cd32e",
+    "staged_sha256": "34c2bd380fd0fb24eeb10353c43c46f3761753eed8f69cb88efec2f215db78fc",
+    "basis": "use small dried anchovies suitable for cooking, heat fully per label and chill once cool",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "refrigerator"
+    ],
+    "cuisine": "korean",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-2e8029615bcf1e0685ef": {
+    "name": "美式肉酱汉堡",
+    "original_sha256": "96a43b73432155718e2440e5dc61d34be7ac0408d9de045b2b4276e11bdc2480",
+    "staged_sha256": "b44df726f4db739106575aa8146bf6b9f14f7851f66932acf77b769b380d96a6",
+    "basis": "finely diced peppers and onion and spoonable loose beef sauce to 71°C, toasted buns",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "wheat",
+      "mustard",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-adc633e3753c044ae02f": {
+    "name": "美式煎饼",
+    "original_sha256": "881df8866b978848f7e0e84f387b096051f27793bb702498b926de5ff6c9fbff",
+    "staged_sha256": "d2880cad595749080935b155fc60d5851c996f1d8951e4b4242b241542534b99",
+    "basis": "baking powder thick batter, split butter, flip with burst bubbles and cook center completely",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-f3b9aee32b55300786c1": {
+    "name": "墨西哥豆泥",
+    "original_sha256": "d353c62cb1851d7b39e0d3932d4f9b04abf4766097f9648b5bce9a0376770cbc",
+    "staged_sha256": "1210a602e49b5098659b4529a17caf2cc3bc26c15af08511e83e5a80dba5f5b1",
+    "basis": "use cooked canned beans only, boil in measured water before mashing by hand and reducing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "mexican",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-6d16e00b0e3d5d7fac62": {
+    "name": "上海排骨年糕",
+    "original_sha256": "807f9b5f83d3cbe6aaa71e8154caada11fd0412dcd885395aa612f0a2dc37734",
+    "staged_sha256": "5262e587e63696b2b9628a6d91be44ab04937afc3067d84f7d8a892822330786",
+    "basis": "chilled soy marinade, chops at 63°C with 3-minute rest, separately cook tender rice cakes in sweet vinegar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "wheat",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "猪排拍薄至约1厘米，用10毫升生抽腌10分钟；鸡蛋打散，猪排依次裹面粉、蛋液、薄面粉，年糕切1厘米片。 猪排冷藏腌制。",
+        "text_en": "Pound chops to about 1 cm and marinate in 10 ml soy for 10 minutes; beat egg, coat chops with flour, egg and a light second flour coat; slice rice cakes 1 cm thick. Marinate the pork in the refrigerator."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-a7171701839f0972dde7": {
+    "name": "南京牛肉锅贴",
+    "original_sha256": "d0427c91404c33acc6922ab3226bb05f08ec88cf72f2a754273ba3c9467a8aa8",
+    "staged_sha256": "a7ed924b1bc8a352271f92e8d4d8e791ed3ee09535855169c18f95110213edbc",
+    "basis": "long sealed dumplings, chilled beef filling 71°C after steam-frying, vinegar at service",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

@@ -489,13 +489,15 @@
     "name": "西班牙加泰罗尼亚奶油布丁",
     "original_sha256": "b010f7b6080495293a06b997e52041849a82c86049010603cf1808a6c050c3ea",
     "staged_sha256": "fc1cbc8216f622b750bd0fac39f3ee4cd6f2caca29e7142baf7fb5dfe99acd5d",
-    "basis": "Milk is infused and strained, egg custard is measured to 71°C, chilling and immediate service are explicit. Existing canonical toolkit has no culinary torch ID.",
+    "basis": "Milk is infused and strained, egg custard is measured to 71°C, chilling and immediate service are explicit. Reviewed exact required tool: kitchen_torch.",
     "equipment": [
       "pot",
       "whisk",
       "tool_72158a07af69eaa9",
       "refrigerator",
-      "tool_297b602617bb66e7"
+      "tool_297b602617bb66e7",
+      "kitchen_torch",
+      "tool_33b6347ca0cc147f"
     ],
     "cuisine": "spanish",
     "allergens": [
@@ -512,10 +514,13 @@
         "added_refs": [
           "i5"
         ]
+      },
+      "3": {
+        "text_zh": "将蛋奶糊分装在浅耐热碗中快速冷却并冷藏2小时。食用前撒剩余的糖，把碗放在耐热台面上并远离易燃物，用厨房喷枪移动火焰短时烤化糖层，立即上桌。",
+        "text_en": "Cool the custard quickly in shallow heatproof bowls and refrigerate for 2 hours. Just before serving, scatter the remaining sugar. Set the bowls on a heatproof surface away from flammables and use a moving kitchen torch flame briefly to caramelize the sugar. Serve immediately."
       }
     },
     "notes": null,
-    "duplicate": null,
-    "hold": "Caramel crust requires a culinary torch. Approve a canonical torch ID or test a validated broiler-and-dish method."
+    "duplicate": null
   }
 }
