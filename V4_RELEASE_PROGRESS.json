@@ -259,7 +259,7 @@
   },
   "benchmark_context": "Raspberry Pi 5 Model B Rev 1.1; FastAPI TestClient in process; 24 timed requests per cell; peak RSS cumulative per process; final 836-variant catalog supplied for scale tests.",
   "future_package_example": "python scripts/build_v4_release.py BASE.sqlite - PACKAGE_DIR - OUTPUT_DIR --approvals APPROVALS.json",
-  "current_candidate": "data/staging/v4-ontology/cookwhat-v4-repaired.sqlite",
+  "current_candidate": "data/staging/v4-content/cookwhat-v4-content.sqlite",
   "ontology_and_recipe_repair": {
     "resume_from_git_sha": "53f428a8520ef5dba9810fcaf5faad5baf77858b",
     "production_switched": false,
@@ -364,5 +364,110 @@
       "browser": "data/staging/v4-ontology/browser-candidate.json",
       "regressions": "data/staging/v4-ontology/tests-final.log"
     }
+  },
+  "content_admission": {
+    "resume_from_git_sha": "81a65114926a2f0a631b0c8bb0265643941f1997",
+    "starting_catalog": {
+      "active_recipes": 921,
+      "ingredients": 1181,
+      "held_drafts": 1953
+    },
+    "rounds": [
+      {
+        "active_recipes": 1028,
+        "held_drafts": 1846
+      },
+      {
+        "active_recipes": 1067,
+        "held_drafts": 1801
+      }
+    ],
+    "current_catalog": {
+      "active_recipes": 1067,
+      "active_dishes": 1038,
+      "ingredients": 1181,
+      "sha256": "3958e622d3b487434bcf20c22f138feba04c1dd5aca75f6cb7dd4488fe730539"
+    },
+    "decisions": {
+      "quarantined": 1801,
+      "revised_and_added": 136,
+      "merged_duplicate": 6,
+      "independent_variant": 10
+    },
+    "initial_findings": {
+      "recipes": 1953,
+      "by_rule": {
+        "P01": 1953,
+        "P03": 599,
+        "P04": 1385,
+        "P05": 1329,
+        "Q02": 531,
+        "P02": 69,
+        "Q08": 12,
+        "Q05": 34,
+        "Q01": 18,
+        "Q07": 58
+      },
+      "specific_defect_or_mapping_issue": 624,
+      "no_confirmed_defect": 1329,
+      "low_risk_no_detected_defect_no_similarity": 384
+    },
+    "remaining_findings": {
+      "recipes": 1801,
+      "by_rule": {
+        "P01": 1801,
+        "P03": 540,
+        "P04": 1385,
+        "P05": 1203,
+        "Q02": 508,
+        "P02": 52,
+        "Q08": 12,
+        "Q05": 33,
+        "Q01": 16,
+        "Q07": 58
+      },
+      "specific_defect_or_mapping_issue": 598,
+      "no_confirmed_defect": 1203,
+      "low_risk_no_detected_defect_no_similarity": 262
+    },
+    "catalog_gate": {
+      "sqlite_integrity_ok": true,
+      "foreign_key_errors": 0,
+      "previous_active_rows_preserved": true,
+      "hold_scope": "individual unaccepted drafts"
+    },
+    "deterministic_replay": true,
+    "production_gate": {
+      "released": false,
+      "independent_of_held_drafts": true,
+      "user_existing_database_integrity": "needs service-account verification",
+      "backup_job_status": "success, direct snapshot file verification pending",
+      "live_authenticated_validation": "pending",
+      "readonly_user_command": "sudo -u cookwhat -- /opt/cookwhat/venv/bin/python -I - < /home/hyatin/CookWhat/scripts/verify_v4_user_storage.py"
+    },
+    "bundle": {
+      "archive_sha256": "c3ba35477854d6960121c359f9b4620c1cd3454c05ce873d4cd3a4f4437a4b49",
+      "drafts": 1801,
+      "archive": "data/staging/v4-content/CookWhat_Remaining_Recipe_Repair.zip",
+      "verified_files": 13
+    },
+    "artifacts": {
+      "rule_report": "data/staging/v4-content/content-report.json",
+      "full_ledger": "data/staging/v4-content/content-ledger.jsonl",
+      "starting_error_ledger": "data/staging/v4-content/initial-error-ledger.jsonl",
+      "remaining_error_ledger": "data/staging/v4-content/remaining-error-ledger.jsonl",
+      "remaining_full_bilingual_drafts": "data/staging/v4-content/remaining-recipe-drafts-zh-en.jsonl",
+      "equipment_mapping": "data/staging/v4-content/equipment-and-method-mapping.jsonl",
+      "benchmark": "data/staging/v4-content/benchmark/report.json",
+      "candidate_verification": "data/staging/v4-content/verification.json",
+      "browser": "data/staging/v4-content/browser-candidate.json",
+      "production_storage_check": "data/staging/v4-content/production-user-storage.log",
+      "production_health": "data/staging/v4-content/production-health.json",
+      "replay": "data/staging/v4-content/replay-sha256.log"
+    },
+    "resume_commands": [
+      "python scripts/build_v4_content.py data/staging/v4-release/cumulative data/staging/v4-ontology data/staging/v4-content --reviews data/i18n/v4-content-reviews.json",
+      "python scripts/export_v4_repair_bundle.py data/staging/v4-content data/staging/v4-ontology data/staging/v4-content/CookWhat_Remaining_Recipe_Repair.zip"
+    ]
   }
 }

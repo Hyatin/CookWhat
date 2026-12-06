@@ -19,16 +19,19 @@ CUISINES = {"german": ("德国菜", "German"), "british": ("英国菜", "British
             "bulgarian": ("保加利亚菜", "Bulgarian"), "indian": ("印度菜", "Indian"),
             "czech": ("捷克菜", "Czech"), "polish": ("波兰菜", "Polish"),
             "american": ("美国菜", "American"), "korean": ("韩国菜", "Korean"),
-            "spanish": ("西班牙菜", "Spanish"), "swiss": ("瑞士菜", "Swiss"),
+            "spanish": ("西班牙菜", "Spanish"), "thai": ("泰国菜", "Thai"), "swiss": ("瑞士菜", "Swiss"),
             "middle_eastern": ("中东菜", "Middle Eastern"), "mexican": ("墨西哥菜", "Mexican"), "portuguese": ("葡萄牙菜", "Portuguese")}
 EQUIPMENT = {"grater": ("擦丝器", "Grater"), "steaming_mold": ("耐热蒸模", "Heatproof steaming mold"),
              "baking_dish": ("耐热焗盘", "Oven-safe baking dish"), "cake_tin": ("蛋糕模", "Cake tin"), "mixing_bowl": ("搅拌碗", "Mixing bowl"),
-             "mortar": ("研钵和研杵", "Mortar and pestle"), "freezer": ("冷冻柜", "Freezer")}
+             "mortar": ("研钵和研杵", "Mortar and pestle"), "freezer": ("冷冻柜", "Freezer"),
+             "ice_cream_maker": ("冰淇淋机", "Ice cream maker")}
 ALLERGENS = {
     "almond": ("杏仁", "almonds"), "pine_nut": ("松子", "pine nuts"),
     "oats": ("燕麦，请核对麸质交叉接触标签", "oats; check labels for gluten cross-contact"),
     "walnut": ("核桃", "walnuts"), "barley": ("含麸质的大麦", "barley (contains gluten)"),
     "egg": ("蛋", "egg"), "spice_label": ("混合香料过敏原以标签为准", "check the spice blend for allergens"),
+    "pastry_label": ("酥皮可能含奶或蛋", "pastry may contain milk or egg"),
+    "cashew": ("腰果", "cashews"),
     "milk": ("牛奶", "milk"), "soy": ("大豆", "soy"), "sesame": ("芝麻", "sesame"),
     "peanut": ("花生", "peanuts"), "celery": ("芹菜", "celery"), "mustard": ("芥末", "mustard"),
     "wheat": ("小麦", "wheat"), "sulfites_possible": ("醋可能含亚硫酸盐", "vinegar may contain sulfites"),

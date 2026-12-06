@@ -1,0 +1,3195 @@
+{
+  "v4a-203e88d0a52ee1ecf5e4": {
+    "source_sha256": "341654663164f8a977640b29285e1773be5b92fe04fa9fbc357738850ff46c77",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "油麦菜：洗净切5厘米段。",
+        "Prepare chinese lettuce: wash and cut 5 cm lengths."
+      ],
+      "2": [
+        "锅内油热，中大火下油麦菜（有梗先梗后叶），不断翻炒2–3分钟；如锅干加少量水。",
+        "Heat oil in a wok; add chinese lettuce over medium-high heat, stems before leaves where applicable. Stir-fry 2–3 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3"
+    ]
+  },
+  "v4a-430f042d7e81df67d2b4": {
+    "source_sha256": "59f7e9b0fb684898b04864a689697f07a3b08364357e673fd5881eeea28167c7",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "菠菜：洗净，粗根去除；沸水焯1分钟沥干。蒜切末。",
+        "Prepare spinach: wash, trim roots, blanch 1 minute and drain. Mince garlic."
+      ],
+      "2": [
+        "油热后中火炒蒜末约20秒，中大火下菠菜（有梗先梗后叶），不断翻炒1–2分钟；如锅干加少量水。",
+        "Fry minced garlic in hot oil over medium heat for 20 seconds; add spinach over medium-high heat, stems before leaves where applicable. Stir-fry 1–2 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5"
+    ]
+  },
+  "v4a-2ce6c40f495d5883c4a7": {
+    "source_sha256": "dfec7d04d15786a0c55cb6ffc8e37c635dc829b416dd482f5b4c8dd0c6709554",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "将蔬菜洗净。小白菜：梗叶分开切段。",
+        "Wash the vegetables. Prepare bok choy: separate stems and leaves and chop."
+      ],
+      "2": [
+        "锅内油热，中大火下小白菜（有梗先梗后叶），不断翻炒3–4分钟；如锅干加少量水。",
+        "Heat oil in a wok; add bok choy over medium-high heat, stems before leaves where applicable. Stir-fry 3–4 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3"
+    ]
+  },
+  "v4a-c7e3a61395b780a1e719": {
+    "source_sha256": "fcb09cdbb17274562e74440f4c38cb8b0ddc6080f0a74b218b3505d66f772df5",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "油麦菜：洗净切5厘米段。蒜切末。",
+        "Prepare chinese lettuce: wash and cut 5 cm lengths. Mince garlic."
+      ],
+      "2": [
+        "油热后中火炒蒜末约20秒，中大火下油麦菜（有梗先梗后叶），不断翻炒2–3分钟；如锅干加少量水。",
+        "Fry minced garlic in hot oil over medium heat for 20 seconds; add chinese lettuce over medium-high heat, stems before leaves where applicable. Stir-fry 2–3 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "variant_of": "v4a-203e88d0a52ee1ecf5e4"
+  },
+  "v4a-a5aed951766f8a3a42cd": {
+    "source_sha256": "edcebf9d90a99ed3e8db7437f5b0817303b7c00dda777f1e29d049c74de70a4c",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "将蔬菜洗净。菜心：去粗根，梗叶分开切段。蒜切末。",
+        "Wash the vegetables. Prepare choy sum: trim tough ends, separate stems and leaves. Mince garlic."
+      ],
+      "2": [
+        "油热后中火炒蒜末约20秒，中大火下菜心（有梗先梗后叶），不断翻炒3–4分钟；如锅干加少量水。",
+        "Fry minced garlic in hot oil over medium heat for 20 seconds; add choy sum over medium-high heat, stems before leaves where applicable. Stir-fry 3–4 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5"
+    ]
+  },
+  "v4a-cb42ff146ffd0f5cbb03": {
+    "source_sha256": "4cb2c3c8e857c4e74643a7a44377f439f8d38b986efca2b55b41d3922ad43732",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "将蔬菜洗净。芥蓝：粗梗去皮切斜片，叶切段。",
+        "Wash the vegetables. Prepare chinese broccoli: peel and slice stems and chop leaves."
+      ],
+      "2": [
+        "锅内油热，中大火下芥蓝（有梗先梗后叶），不断翻炒4–5分钟；如锅干加少量水。",
+        "Heat oil in a wok; add chinese broccoli over medium-high heat, stems before leaves where applicable. Stir-fry 4–5 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3"
+    ]
+  },
+  "v4a-f49b5188c4ccb41f4b23": {
+    "source_sha256": "c0fbfa789474e9ab65160bc551da841ddbc2dc70838e527507a8dda9c4a81f52",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "将蔬菜洗净。芥蓝：粗梗去皮切斜片，叶切段。蒜切末。",
+        "Wash the vegetables. Prepare chinese broccoli: peel and slice stems and chop leaves. Mince garlic."
+      ],
+      "2": [
+        "油热后中火炒蒜末约20秒，中大火下芥蓝（有梗先梗后叶），不断翻炒4–5分钟；如锅干加少量水。",
+        "Fry minced garlic in hot oil over medium heat for 20 seconds; add chinese broccoli over medium-high heat, stems before leaves where applicable. Stir-fry 4–5 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "variant_of": "v4a-cb42ff146ffd0f5cbb03"
+  },
+  "v4a-66f4c8a7483ea84d92dc": {
+    "source_sha256": "374c5ca4c8225a4fd26e9fc86e05a7bddb5829b8a6a1b1f7d4d9d9e3f9df960f",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "茼蒿：去粗梗洗净切段。蒜切末。",
+        "Prepare garland chrysanthemum greens: trim tough stems, wash and chop. Mince garlic."
+      ],
+      "2": [
+        "油热后中火炒蒜末约20秒，中大火下茼蒿（有梗先梗后叶），不断翻炒2–3分钟；如锅干加少量水。",
+        "Fry minced garlic in hot oil over medium heat for 20 seconds; add garland chrysanthemum greens over medium-high heat, stems before leaves where applicable. Stir-fry 2–3 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5"
+    ]
+  },
+  "v4a-d7460716d3754f9e8606": {
+    "source_sha256": "ab2afef9296481bc7cfb2f84cf5b5db9503a765c55571284c68f79d792fad5a0",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "豌豆苗：洗净去老茎沥水。",
+        "Prepare pea shoots: wash, remove tough stems and drain."
+      ],
+      "2": [
+        "锅内油热，中大火下豌豆苗（有梗先梗后叶），不断翻炒2–3分钟；如锅干加少量水。",
+        "Heat oil in a wok; add pea shoots over medium-high heat, stems before leaves where applicable. Stir-fry 2–3 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3"
+    ]
+  },
+  "v4a-14e6890ac1f6f74b4986": {
+    "source_sha256": "fe37cfdadc6d9a9b9cb2a9bc78e03308bac546ad646ef1d7bc106dda2051f7c5",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "苋菜：去老梗洗净切段。蒜切末。",
+        "Prepare amaranth greens: trim tough stems, wash and chop. Mince garlic."
+      ],
+      "2": [
+        "油热后中火炒蒜末约20秒，中大火下苋菜（有梗先梗后叶），不断翻炒3–4分钟；如锅干加少量水。",
+        "Fry minced garlic in hot oil over medium heat for 20 seconds; add amaranth greens over medium-high heat, stems before leaves where applicable. Stir-fry 3–4 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5"
+    ]
+  },
+  "v4a-5fdcdb4395080b9893bd": {
+    "source_sha256": "1c8973c79ef204ef2b4b529ce69ff03634f72f71a0747796dfc4f1ca803bfead",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "红薯叶：去老梗洗净切段。",
+        "Prepare sweet potato leaves: trim tough stems, wash and chop."
+      ],
+      "2": [
+        "锅内油热，中大火下红薯叶（有梗先梗后叶），不断翻炒3–4分钟；如锅干加少量水。",
+        "Heat oil in a wok; add sweet potato leaves over medium-high heat, stems before leaves where applicable. Stir-fry 3–4 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3"
+    ]
+  },
+  "v4a-f4a62e881946b98956e4": {
+    "source_sha256": "fce3e4fb6db7806085e1489661082d8b2988b640493e8e119dbb57c79f8faea3",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "红薯叶：去老梗洗净切段。蒜切末。",
+        "Prepare sweet potato leaves: trim tough stems, wash and chop. Mince garlic."
+      ],
+      "2": [
+        "油热后中火炒蒜末约20秒，中大火下红薯叶（有梗先梗后叶），不断翻炒3–4分钟；如锅干加少量水。",
+        "Fry minced garlic in hot oil over medium heat for 20 seconds; add sweet potato leaves over medium-high heat, stems before leaves where applicable. Stir-fry 3–4 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "variant_of": "v4a-5fdcdb4395080b9893bd"
+  },
+  "v4a-3889666c359e612bfc84": {
+    "source_sha256": "284cf276fa78681b1bb718f4295e5ae41a9500ea85d2e8b691c9f23cfc4b5ff3",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "将蔬菜洗净。荷兰豆：去两端和筋，沸水预煮3分钟沥干。",
+        "Wash the vegetables. Prepare snow pea: trim strings, preboil for 3 minutes and drain."
+      ],
+      "2": [
+        "锅内油热，中大火下荷兰豆，不断翻炒3–4分钟；如锅干加少量水。",
+        "Heat oil in a wok; add snow pea over medium-high heat. Stir-fry 3–4 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3"
+    ]
+  },
+  "v4a-f5c2b667a91f591fddf4": {
+    "source_sha256": "1b0bc5fecb9ae3448b5c34d8b599c2dc0663f8b2d735f947f452f9c39bf0a232",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "将蔬菜洗净。芦笋：去硬根切4厘米段。蒜切末。",
+        "Wash the vegetables. Prepare asparagus: trim woody ends and cut 4 cm lengths. Mince garlic."
+      ],
+      "2": [
+        "油热后中火炒蒜末约20秒，中大火下芦笋，不断翻炒3–4分钟；如锅干加少量水。",
+        "Fry minced garlic in hot oil over medium heat for 20 seconds; add asparagus over medium-high heat. Stir-fry 3–4 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5"
+    ]
+  },
+  "v4a-8c50deb8c45218c38085": {
+    "source_sha256": "134345c41002f0a41aa598c80c9595f8b7891cf78b31ddc2310e913e0db472ef",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "将蔬菜洗净。芦笋：去硬根切4厘米段。",
+        "Wash the vegetables. Prepare asparagus: trim woody ends and cut 4 cm lengths."
+      ],
+      "2": [
+        "锅内油热，中大火下芦笋，不断翻炒3–4分钟；如锅干加少量水。",
+        "Heat oil in a wok; add asparagus over medium-high heat. Stir-fry 3–4 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3"
+    ],
+    "variant_of": "v4a-f5c2b667a91f591fddf4"
+  },
+  "v4a-a16f8265b35442b10e0a": {
+    "source_sha256": "7ff513685b8fc8d5774d2d11439b2a3c1386bc65b4833e135a80dd65836797ab",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "将蔬菜洗净。莴笋：削皮切3毫米片。",
+        "Wash the vegetables. Prepare celtuce: peel and slice 3 mm thick."
+      ],
+      "2": [
+        "锅内油热，中大火下莴笋，不断翻炒3–4分钟；如锅干加少量水。",
+        "Heat oil in a wok; add celtuce over medium-high heat. Stir-fry 3–4 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3"
+    ]
+  },
+  "v4a-56755fe432f83a2ed3da": {
+    "source_sha256": "85d374e48e8a2422b4ec758a0ccd4b7bad5353267c78d9c003ebf074e0edb12a",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "莲藕：去皮切3毫米片，清水冲洗沥干。",
+        "Prepare lotus root: peel, slice 3 mm thick, rinse and drain."
+      ],
+      "2": [
+        "锅内油热，中大火下莲藕，不断翻炒4–6分钟；如锅干加少量水。",
+        "Heat oil in a wok; add lotus root over medium-high heat. Stir-fry 4–6 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3"
+    ]
+  },
+  "v4a-b832e839207f85bf1e72": {
+    "source_sha256": "865e8373f48755401c0456f2259d7b34accc6fed322234816b8ea0f261d0dd9f",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "将蔬菜洗净。丝瓜：去皮切2厘米块。",
+        "Wash the vegetables. Prepare loofah gourd: peel and cut into 2 cm chunks."
+      ],
+      "2": [
+        "锅内油热，中大火下丝瓜，不断翻炒4–6分钟；如锅干加少量水。",
+        "Heat oil in a wok; add loofah gourd over medium-high heat. Stir-fry 4–6 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3"
+    ]
+  },
+  "v4a-4eb4d7dbea7b8d529ea0": {
+    "source_sha256": "de09bae9ad3fafecfe076732536688e7d76e07c1e6086f5dfd0d5b031ea82619",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "将蔬菜洗净。胡萝卜：去皮切2毫米丝。",
+        "Wash the vegetables. Prepare carrot: peel and shred into 2 mm sticks."
+      ],
+      "2": [
+        "锅内油热，中大火下胡萝卜，不断翻炒4–6分钟；如锅干加少量水。",
+        "Heat oil in a wok; add carrot over medium-high heat. Stir-fry 4–6 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3"
+    ]
+  },
+  "v4a-8a47ef371857d0381c9e": {
+    "source_sha256": "f009cb58e63c686fd52b0dcc5f52fad198c5a87f7868acf3787585cb833c7c98",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "双孢蘑菇：去泥切5毫米片。蒜切末。",
+        "Prepare button mushroom: clean and slice 5 mm thick. Mince garlic."
+      ],
+      "2": [
+        "油热后中火炒蒜末约20秒，中大火下双孢蘑菇，不断翻炒5–7分钟；如锅干加少量水。",
+        "Fry minced garlic in hot oil over medium heat for 20 seconds; add button mushroom over medium-high heat. Stir-fry 5–7 minutes, adding a splash of water if dry."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5"
+    ]
+  },
+  "v4a-cb59af2d44f23da7850a": {
+    "source_sha256": "6cf4eb4e3a7229998ec9fdb8c78f92567e7263acd84df8528cc4101e2fa6f5e1",
+    "cuisine": "chinese_cantonese",
+    "equipment": [
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "edits": {
+      "2": [
+        "用细滤网滤去茶叶。",
+        "Strain through a fine-mesh sieve."
+      ]
+    }
+  },
+  "v4a-98a2359cc898a731dc18": {
+    "source_sha256": "fbea2c7246e53aea8363c86c723bc8d29397f25254f86410b7b78cff2e7b88e7",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "rolling_pin"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [
+      "wheat"
+    ],
+    "edits": {
+      "2": [
+        "面团分4份，擀薄，均分约20毫升油、盐和葱；卷成长条再盘成螺旋，压扁擀成约3毫米厚圆饼。",
+        "Divide the dough into 4 portions. Roll thin, divide about 20 mL of oil, the salt and scallions among them, roll into logs and coil each into a spiral. Flatten and roll into rounds about 3 mm thick."
+      ]
+    }
+  },
+  "v4a-342c961a4419a1d90e76": {
+    "source_sha256": "4c2db4731654335b180ccf4713e98e32cdc88732c0c4536399333d9d9eff0774",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ]
+  },
+  "v4a-48d03df951d1812f11ee": {
+    "source_sha256": "b6869004f16c8e73eb80ab770b5affaacdeb8ac09879f9f8afb8124deac8d531",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ]
+  },
+  "v4a-f3a4a7bc61dce2a3ebc7": {
+    "source_sha256": "1d6400e4ff6e17700d26aaa1c68a29b4954e996ec631e2e6acb902548430032f",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ]
+  },
+  "v4a-c7de557b21b2f587ddfd": {
+    "source_sha256": "36ef6154d9ebf8d2b5998a19b6bbec994fec41e51bfa13c74b18fa6b6d18ca09",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": []
+  },
+  "v4a-150d98d7f39f1e004330": {
+    "source_sha256": "f9bd2866371a8b2dfd69737f6ad04142b4081a9df785a9cad47e97b02acbd652",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ]
+  },
+  "v4a-cdd08a544d7852c8acf5": {
+    "source_sha256": "4b5bcc7dcde7299d6ad86f52f81533a10ec1bf9010ada3c6f66a1dbd76d23554",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ]
+  },
+  "v4a-cb538b9d5a387a4c085d": {
+    "source_sha256": "361ea8bbd703bb1c7628d3906ea00d41ce684f50a61ec2276996e159a3372f95",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "3": [
+        "i1"
+      ]
+    }
+  },
+  "v4a-a443600be10b08cb769f": {
+    "source_sha256": "030dfec8588befbe4c39203879a2a17e23b9df8a6870ba077c42e259068aa358",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "edits": {
+      "2": [
+        "准备一口带盖的宽锅。",
+        "Set out a wide pan with a lid."
+      ]
+    }
+  },
+  "v4a-15fe9a6081471306d98f": {
+    "source_sha256": "b26e3dbba6d1d04a2656bb6de0c1c2ac3071058d980670ce65b6b225aafaf822",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "edits": {
+      "2": [
+        "准备一口带盖的宽锅。",
+        "Set out a wide pan with a lid."
+      ]
+    }
+  },
+  "v4a-fcc7542d93b9fbd32877": {
+    "source_sha256": "d14e01943d6ca3b09127ec4c03532406ad6edb75e45d168820bffc8e66dd0129",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "2": [
+        "准备一口宽平底锅，放入配方橄榄油。",
+        "Set out a wide frying pan and add the measured olive oil."
+      ]
+    },
+    "variant_of": "v4a-430f042d7e81df67d2b4"
+  },
+  "v4a-e83392fb6fe4fdd7cfdf": {
+    "source_sha256": "7cca7635fc56b94a76bdf61417913877a7af8e2a1146cbab7969dccf7b98c2d1",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "2": [
+        "准备一口宽平底锅。",
+        "Set out a wide frying pan."
+      ]
+    }
+  },
+  "v4a-20c22370676a8c337ec5": {
+    "source_sha256": "0ef18148b915dd010cac6592d144c07bed3dd2bdf847d6a6c4e9e6f7c1707698",
+    "cuisine": "dutch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk",
+      "sulfites_possible"
+    ],
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "3": [
+        "i1"
+      ]
+    },
+    "edits": {
+      "1": [
+        "卷心菜洗净、去硬芯，切成细丝。",
+        "Wash and core the cabbage, then shred it finely."
+      ],
+      "2": [
+        "准备一口带盖炖锅，量好配方水。",
+        "Set out a lidded pot and measure the water."
+      ]
+    }
+  },
+  "v4a-641245c57fe4dca56715": {
+    "source_sha256": "ee62469cd8f3289672129e2446453e7659d00823a0caf2bbecdb0e783cef7f4a",
+    "cuisine": "french",
+    "equipment": [
+      "saucepan",
+      "knife",
+      "chopping_board"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "similarity_note": "A cooked lemon-butter finishing sauce, distinct from the existing chilled herb butter and the plain browned butter."
+  },
+  "v4a-838d0334841ff2ed853f": {
+    "source_sha256": "5dbb75c37e653bfacad7cc3fef73003fc01ef96c160ae6195ad40a0c40aab995",
+    "cuisine": "french",
+    "equipment": [
+      "saucepan",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4a-cf629c3d767762a23a35": {
+    "source_sha256": "fcd720d6b0a2011da3794d82af4c731648536bafd45c09179bc8c9d836cd6194",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "allergens": []
+  },
+  "v4a-0256f907e5a1899b986b": {
+    "source_sha256": "dbe3da636c2023fd5ff477a533d05c9d1e73adf47aba44944257d524e0e6ffcd",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "wheat"
+    ],
+    "edits": {
+      "2": [
+        "面团轻压拉伸成约28厘米圆饼，保留1厘米边缘。刷橄榄油，用指腹按出浅凹，撒盐和迷迭香。",
+        "Stretch the dough into a roughly 28 cm circle leaving a 1 cm rim. Brush with olive oil, make shallow dimples with your fingertips and scatter salt and rosemary."
+      ]
+    }
+  },
+  "v4a-be460dc07d4d127516df": {
+    "source_sha256": "28fae6d4433d58a9e11013f41e963fe48805a093a3e7a41b37269174b0e056fb",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": []
+  },
+  "v4a-384655a6a3fe3f7c42ec": {
+    "source_sha256": "c87dd7153dd60fecc22fa11a24e4a3e9dcf4ccba3bfec3c4a4738f993d3342d7",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "allergens": [],
+    "refs": {
+      "1": [
+        "i1",
+        "i2",
+        "i3"
+      ],
+      "2": [
+        "i1",
+        "i2",
+        "i3",
+        "i4"
+      ],
+      "3": [
+        "i1",
+        "i2",
+        "i3",
+        "i4"
+      ]
+    }
+  },
+  "v4a-2fa15f5ba117121e9a11": {
+    "source_sha256": "015da6d9dd5705ba9dcfe6014317ea47f2326d79fd158b793eb5a33c7b91949a",
+    "cuisine": "japanese",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "refs": {
+      "1": [
+        "i2"
+      ],
+      "3": [
+        "i2"
+      ]
+    }
+  },
+  "v4b-6d2aab3bc03e70fbf93e": {
+    "source_sha256": "5d3bc7e1522d0c10da8084ac7c2eb8dee273aa893cad918834e1b2f3c5aeaf40",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible"
+    ]
+  },
+  "v4b-482b1e8b1b263f17a0ea": {
+    "source_sha256": "8f9d17bb0824e5d49ae28ec03934c37455ea7c089a66b91a9c43ac392bdb9ccb",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ]
+  },
+  "v4b-042d47bf22cf51f72346": {
+    "source_sha256": "b3f5e205adb282136f77bcf8324e6f61cd376d1bab0aee93e5dcab32885bf01f",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "3": [
+        "甜椒切宽条，拌蒜末、橄榄油、柠檬汁和盐。现做现吃，剩余加盖冷藏并尽快食用。",
+        "Cut the peppers into wide strips, and toss with garlic, olive oil, lemon juice and salt. Serve fresh, or refrigerate covered and use promptly."
+      ]
+    }
+  },
+  "v4b-a31ea6c56300a773218e": {
+    "source_sha256": "dcece06e22660b2cf2ce7a067b27ad7fc69e0e2e1c8c998d12e46089d0fadd8b",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "2": [
+        "i1"
+      ]
+    }
+  },
+  "v4b-3a14d93ad3320af62800": {
+    "source_sha256": "0d7326c98f47b3004564b98b2a6a4ef50fd8a7db54f876dbfd1d1de51eb53134",
+    "cuisine": "spanish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "refs": {
+      "2": [
+        "i1"
+      ],
+      "3": [
+        "i4"
+      ]
+    }
+  },
+  "v4b-6d8e22969f56d98afdae": {
+    "source_sha256": "57478e29f66f5edae7bdb466602ba6d6f4a14b7daf1ce8491ababd64893f81a9",
+    "cuisine": "spanish",
+    "equipment": [
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "refs": {
+      "1": [
+        "i1"
+      ],
+      "2": [
+        "i1"
+      ],
+      "3": [
+        "i3"
+      ]
+    }
+  },
+  "v4b-9c5907c38c0860381671": {
+    "source_sha256": "47d6086cb690d3b5e0a36c7ec609c75fcc80ad989a898fcf776704e3c146f07c",
+    "cuisine": "middle_eastern",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "refs": {
+      "3": [
+        "i3"
+      ]
+    }
+  },
+  "v4b-71069d8430e998183c5a": {
+    "source_sha256": "b2baf7dc153efcffe538c86d45307927a8a3c024fa14d3d9ddbf4d8f0c5d6a06",
+    "cuisine": "middle_eastern",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "wheat"
+    ]
+  },
+  "v4b-6829979d50e2924f006a": {
+    "source_sha256": "35243c43ed6bc9a4078f6b718e7563fdcb51455a174b175a6dd1df0806f35d33",
+    "cuisine": "middle_eastern",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "allergens": [
+      "wheat"
+    ],
+    "refs": {
+      "1": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5"
+      ],
+      "3": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5"
+      ]
+    }
+  },
+  "v4c-b119aaa49b575ec9f4f2": {
+    "source_sha256": "0746167e79f89bf9fa5a7b732590ce0ec05d1b23cf722796cad4b16e60985843",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "sesame"
+    ]
+  },
+  "v4c-b58bb24acb6f452257ae": {
+    "source_sha256": "48c600fb74d35ce0a734b16261b6a635e461dee436b749f1ee8e95a6b843ee3e",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": []
+  },
+  "v4c-b536ba7f55413cf60dd3": {
+    "source_sha256": "dded1b0877ac30adf8dd37c9df08e0decb5fc6c826702a3752d599e47db6bb99",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "pine_nut"
+    ]
+  },
+  "v4c-72c17b6ae64dd7381990": {
+    "source_sha256": "070c4cef4657d42329a6d84fbb2da9a2e43c3711cc4262b87675513b806f3ea0",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "rolling_pin"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "wheat",
+      "pastry_label"
+    ]
+  },
+  "v4c-08f71522a71d262d04e4": {
+    "source_sha256": "575e239e163bac4d0bcd7e3177ce5d4939a7c2839cfa32f92a1aded308a02c8a",
+    "cuisine": "spanish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "allergens": [
+      "pine_nut"
+    ]
+  },
+  "v4c-fe74a9cb557106c91fbb": {
+    "source_sha256": "6602a4a7e488b75e39d76a46dad5425784b77689fd40e7623e117bd7a817c24f",
+    "cuisine": "american",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4c-b38fe5293fcc81323274": {
+    "source_sha256": "8b2e2b385f0d7efb6ade0dca2c7144e012f0d9be3851592d615caa9fc82c01a5",
+    "cuisine": "mexican",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "blender"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "allergens": []
+  },
+  "v4d-38a77d34c83ac6131bcf": {
+    "source_sha256": "b7d98939081a25af2568eb7052440d38cc651f1b821973eb167bc7cb3b32c946",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "mustard"
+    ],
+    "replace_refs": {
+      "1": [
+        "i1"
+      ],
+      "2": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "3": [
+        "i1",
+        "i5",
+        "i6"
+      ],
+      "4": []
+    }
+  },
+  "v4b-00cbb818b99caf4b63a2": {
+    "source_sha256": "dea3ec8f4fffef0b180ce31276588116304df8b97454ab3df5b70f7bd9463524",
+    "cuisine": "chinese_cantonese",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": []
+  },
+  "v4c-320b44955440423bbfea": {
+    "source_sha256": "324f337d2f9270b8d2d76e2c70995a593c9f17024608e5592d0af37f4b00e922",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": []
+  },
+  "v4c-e14ba48df3e4a84e552f": {
+    "source_sha256": "aaf8ff26d5e3d19d6aa9085e02951e3a81a8b5a646b54c6ecbd33ecaf04de2c9",
+    "cuisine": "french",
+    "equipment": [
+      "saucepan",
+      "whisk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4c-cd2b22c9bc1645345534": {
+    "source_sha256": "43fef01cb3646cbbac2eba60a194d4520d1cbb9e4869a40f5c20ba11c4c77f7c",
+    "cuisine": "italian",
+    "equipment": [
+      "pot",
+      "whisk"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": []
+  },
+  "v4c-6cab2dc11832990da29f": {
+    "source_sha256": "daed3e612248d55595daec7462bcded41fd34082590e37b58aec098ff4f20bfa",
+    "cuisine": "italian",
+    "equipment": [
+      "pot",
+      "frying_pan",
+      "baking_dish"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": []
+  },
+  "v4a-712f3ad08bb011a97612": {
+    "source_sha256": "137c526a7047428268f783cd0708ba90ac043b077023fc686ce4366e65e75fa2",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4b-a986d50320d95b85fcc7": {
+    "source_sha256": "00906885d3afe0f5ed19b32f3c098fa979d6e35a8180398fbdd5697e9af6d603",
+    "cuisine": "british",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot",
+      "rolling_pin"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "wheat",
+      "milk"
+    ]
+  },
+  "v4b-bb294776b10608be5e1d": {
+    "source_sha256": "ca1ba162992ad16b9eab33040cfcbd0879eeaa35caf9b6a9af0668dcc862cdff",
+    "cuisine": "swiss",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot",
+      "grater"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4b-87161dbe889a394b7c2a": {
+    "source_sha256": "c94468b52abc9683c9b2226e9e7ba170b9f7b407ac018aeddc2cf12e24722bdd",
+    "cuisine": "british",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4b-7586fd818179b281198d": {
+    "source_sha256": "6f85f9c7f81d87d87678db10b17689cf4e1f81362b900e838caf949c08c4e0bd",
+    "cuisine": "mexican",
+    "equipment": [
+      "frying_pan",
+      "rolling_pin"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "wheat"
+    ],
+    "edits": {
+      "2": [
+        "分成8团擀成薄圆片，面板轻撒粉防粘。",
+        "Divide into 8 balls and roll into thin rounds on a lightly floured board."
+      ]
+    }
+  },
+  "v4b-79ce74abd467b557932f": {
+    "source_sha256": "5e9602d89e6a0116410d6c56e32fe7c1372b64189b7e4877b81c420ad968f0ff",
+    "cuisine": "thai",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": []
+  },
+  "v4c-27410068322cc3b3adb2": {
+    "source_sha256": "866c0a7b37bf8b057d9d6984dfca7b7a1b20ee3bc3a2d153acaa482281108b1f",
+    "cuisine": "thai",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": []
+  },
+  "v4c-4fee3a740574ff77c6a6": {
+    "source_sha256": "ce8c57a9c93e9749429f6257f662081e221ea43e17ce146a7c8b5dcfd2f84167",
+    "cuisine": "indian",
+    "equipment": [
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4c-5e11b4086b36da685b09": {
+    "source_sha256": "b936687904da2fca993662a3a9341d181db0ea72f4fb39a797acf93e99869731",
+    "cuisine": "american",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "wheat",
+      "milk"
+    ]
+  },
+  "v4c-5dee1d3ad85071776335": {
+    "source_sha256": "06a5094db75a87d2e8214e689a7ab815ea3ead36b3c2346b6099d3a508c49a61",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4b-cf4847cd2924ebab66e5": {
+    "source_sha256": "585daf2ffb207eed79743f915e2b7f1fe09446d18db9216575c13a3833d41c6f",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": []
+  },
+  "v4a-1f9498fbf3fa984d1373": {
+    "source_sha256": "fe57108e5a043f6aaf0cea3270486416cff2dc9e78a3a3ce5935147cc640fddb",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "洗净蔬菜。卷心菜：撕小片去硬梗。蒜切末。",
+        "Wash the cabbage. Prepare white cabbage: tear leaves and remove tough core. Mince garlic."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5",
+      "i6",
+      "i7"
+    ]
+  },
+  "v4a-fc097e0b18eee0dfcc72": {
+    "source_sha256": "516dfe50e9b96987c2d10f8252edea0510e29e7f859937f0dc301ad1edbaece0",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "洗净蔬菜。卷心菜：撕小片去硬梗。蒜切末。",
+        "Wash the cabbage. Prepare white cabbage: tear leaves and remove tough core. Mince garlic."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5",
+      "i6",
+      "i7"
+    ]
+  },
+  "v4a-53c25d41168875f484fe": {
+    "source_sha256": "d52c53d817b5e99057fdedc283138bfc778d1d7a5c5f6e955f5cf691cf7f8858",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "洗净蔬菜。大白菜：切3厘米片，梗叶分开。蒜切末。",
+        "Wash the cabbage. Prepare napa cabbage: chop into 3 cm pieces, separate stems and leaves. Mince garlic."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5",
+      "i6",
+      "i7"
+    ]
+  },
+  "v4a-6fd8cace8bb257ba9261": {
+    "source_sha256": "fbb6d2d9efa51ba13b13ffe4f0a53ac0c4fc5262f4f177488a6321fff7ee6c15",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [],
+    "edits": {
+      "2": [
+        "热锅加油，中火炒辣椒蒜至香，转中大火下土豆丝不断翻炒，必要时补1汤匙水，至刚熟仍脆。",
+        "Heat oil in a wok and fry the chili and garlic over medium heat until fragrant. Stir-fry potatoes over medium-high heat, adding 1 tablespoon of water if necessary, until cooked but crisp."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i4",
+      "i5",
+      "i6"
+    ]
+  },
+  "v4a-78e8137e5bf65d4ff465": {
+    "source_sha256": "1683fa7f89dc4d3bb7d08a0324ff1903cea18948f1954bd59e0f0c633718d25a",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ],
+    "edits": {
+      "2": [
+        "油热后中火炒蒜末约20秒，中大火下莲藕，不断翻炒4–6分钟；如锅干加少量水。",
+        "Fry minced garlic in hot oil over medium heat for 20 seconds; add lotus root over medium-high heat. Stir-fry 4–6 minutes, adding a splash of water if dry."
+      ],
+      "3": [
+        "加入米醋、白糖、生抽和盐，翻炒至薄汁附着。",
+        "Add rice vinegar, white sugar, light soy sauce and salt. Toss until lightly glazed."
+      ]
+    },
+    "seasoning": [
+      "i2",
+      "i3",
+      "i5",
+      "i6",
+      "i7",
+      "i8"
+    ]
+  },
+  "v4a-884e3bb4aa2f8c7fd904": {
+    "source_sha256": "bbc3e61d05b557cd054eb663b1060f10262a0696fc695579ff6c40a1d55caa77",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "celery"
+    ],
+    "edits": {
+      "1": [
+        "将新鲜蔬菜洗净。豆腐干切约5毫米粗条。芹菜：去老筋切4厘米段。蒜切末。",
+        "Wash the fresh vegetables. Cut pressed tofu into 5 mm strips. Prepare celery: remove tough strings and cut into 4 cm pieces. Mince garlic."
+      ]
+    }
+  },
+  "v4a-d380b027e83ad187128c": {
+    "source_sha256": "82fd8ab8d0b1fe8e1cfc8a2478a7103684f4c1b5f82dcb8acb20ee1031d0e84b",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "edits": {
+      "1": [
+        "将新鲜蔬菜洗净。豆腐干切约5毫米粗条。青椒：去籽切细条。蒜切末。",
+        "Wash the fresh vegetables. Cut pressed tofu into 5 mm strips. Prepare long green chili pepper: deseed and cut into strips. Mince garlic."
+      ]
+    }
+  },
+  "v4a-65e1b1c95cfd4ca60360": {
+    "source_sha256": "adc7f51888ccaa14d918176c7f9954b75259af5863d5af6818514a27bfe5ed63",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "edits": {
+      "1": [
+        "将新鲜蔬菜洗净。豆腐干切约5毫米粗条。韭菜：洗净切4厘米段，茎叶分开。蒜切末。",
+        "Wash the fresh vegetables. Cut pressed tofu into 5 mm strips. Prepare chinese garlic chives: wash, cut 4 cm pieces, separate stems and leaves. Mince garlic."
+      ]
+    }
+  },
+  "v4a-8c8673ad7be611fe01e0": {
+    "source_sha256": "acbadc9cb6c468180b8032af23e8d61d4ee727fd828a5833d8b2392740788591",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "celery"
+    ],
+    "edits": {
+      "1": [
+        "将新鲜蔬菜洗净。百叶豆腐皮切约5毫米粗条。芹菜：去老筋切4厘米段。蒜切末。",
+        "Wash the fresh vegetables. Cut pressed tofu sheets into 5 mm strips. Prepare celery: remove tough strings and cut into 4 cm pieces. Mince garlic."
+      ]
+    }
+  },
+  "v4a-d4873776f1f5a8b4f68e": {
+    "source_sha256": "5a48a438d4aa5fd6ee7cec7c65d0f627c697fb56f608888ac51e58ab64fa1864",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "edits": {
+      "1": [
+        "干腐竹按包装要求冷藏泡软，沥干切4厘米段。尖椒洗净去蒂切斜段，蒜切末。",
+        "Rehydrate the dried tofu skin in the refrigerator according to package directions, drain and cut into 4 cm lengths. Wash, trim and slice the chili diagonally. Mince the garlic."
+      ]
+    }
+  },
+  "v4a-af8f499a958c762eba93": {
+    "source_sha256": "d476d5f02b5488570bc50b7176e9ee6e921fcabb4085acf3b8a91cc4a76881e6",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "edits": {
+      "1": [
+        "将新鲜蔬菜洗净。豆腐切1厘米厚片，吸干。大白菜：梗叶分开，切3厘米片。蒜切末。",
+        "Wash the fresh vegetables. Slice firm tofu 1 cm thick and pat dry. Prepare napa cabbage: separate stems and leaves, chop into 3 cm pieces. Mince garlic."
+      ]
+    }
+  },
+  "v4a-dca177d8a8e4126dc223": {
+    "source_sha256": "ab0865e7934a82cdfaa5efe41606424645fef82a238eb97f045ecfcd3a0c560c",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "edits": {
+      "1": [
+        "将新鲜蔬菜洗净。豆腐切1厘米厚片，吸干。青椒：去籽切细条。蒜切末。",
+        "Wash the fresh vegetables. Slice firm tofu 1 cm thick and pat dry. Prepare long green chili pepper: deseed and cut into strips. Mince garlic."
+      ]
+    }
+  },
+  "v4a-ce592d9639588666979e": {
+    "source_sha256": "5aacbb6054b433437483588093e33e5383cb8e31137a543de3fe37e1dbfb82ed",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "edits": {
+      "1": [
+        "番茄：切2厘米块。豆腐切2厘米方块。姜切丝，葱切末。",
+        "Prepare tomato: cut into 2 cm chunks. Cut tofu into 2 cm cubes. Julienne ginger and chop scallion."
+      ]
+    }
+  },
+  "v4a-f800291dfd49d2776ac8": {
+    "source_sha256": "e5a591ecf699674c7967c72f0fed31ae5bc90076ae46fac45f092211f0105abe",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "edits": {
+      "1": [
+        "大白菜：切3厘米块，梗叶分开。豆腐切2厘米方块。姜切丝，葱切末。",
+        "Prepare napa cabbage: cut into 3 cm pieces, separate stems and leaves. Cut tofu into 2 cm cubes. Julienne ginger and chop scallion."
+      ]
+    }
+  },
+  "v4a-dd6914434bfd886b3a5a": {
+    "source_sha256": "e7cd3c440bd463a32c78d3913ee1c24def7313aa17ab3bdf0427a8582aab54cc",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "edits": {
+      "1": [
+        "海带：用泡发可烹饪海带，洗净切细条。豆腐切2厘米方块。姜切丝，葱切末。",
+        "Prepare kelp: rinse rehydrated cooking kelp and slice strips. Cut tofu into 2 cm cubes. Julienne ginger and chop scallion."
+      ]
+    }
+  },
+  "v4a-7632340e70e7fde9eb09": {
+    "source_sha256": "d90fe3774a8dd8963b0cc80c24097d1745e87fb1b8b37d5377051b4251634955",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "edits": {
+      "1": [
+        "菠菜：洗净，沸水焯1分钟，沥水切段。豆腐切2厘米方块。姜切丝，葱切末。",
+        "Prepare spinach: wash, blanch in boiling water 1 minute, drain and chop. Cut tofu into 2 cm cubes. Julienne ginger and chop scallion."
+      ]
+    }
+  },
+  "v4a-7afd837900ebfa3b3023": {
+    "source_sha256": "9b1c05c27343ba51d38206d0da23beaacae61873a017bf1fd7e40f99a4bc0d08",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "edits": {
+      "1": [
+        "丝瓜：去粗皮切2厘米块。豆腐切2厘米方块。姜切丝，葱切末。",
+        "Prepare loofah gourd: peel and cut 2 cm chunks. Cut tofu into 2 cm cubes. Julienne ginger and chop scallion."
+      ]
+    }
+  },
+  "v4a-78fbb017ab25f4093706": {
+    "source_sha256": "566cb7fa00a43356110c1ec3109413e5547193f2528fdad9fcf4107a446a1035",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [],
+    "edits": {
+      "1": [
+        "大白菜：切3厘米块，梗叶分开。粉丝按包装泡软，剪成约8厘米段。姜切丝，葱切末。",
+        "Prepare napa cabbage: cut into 3 cm pieces, separate stems and leaves. Soak glass noodles as directed and cut into 8 cm lengths. Julienne ginger and chop scallion."
+      ]
+    }
+  },
+  "v4a-f4bfcd7192471a34de9f": {
+    "source_sha256": "fc165fa54bac07b29e10554d575d93e95c0295e77a109a2509c76e8d94ce46bc",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "edits": {
+      "1": [
+        "白萝卜：去皮切1厘米薄块。豆腐切2厘米方块。姜切丝，葱切末。",
+        "Prepare daikon radish: peel and cut into 1 cm pieces. Cut tofu into 2 cm cubes. Julienne ginger and chop scallion."
+      ]
+    }
+  },
+  "v4a-9920cdb72b5d38b28084": {
+    "source_sha256": "da6aefc285ef560137b482b8ade45f8fbfa94ef912bcc7949cf31f48d3398f91",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "wheat"
+    ]
+  },
+  "v4a-d3ac53c88380b9d522e3": {
+    "source_sha256": "7950fcd2d8b4fbf27b77660e1ec70e55e802069f6feaaad634923efb225179a0",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i7"
+    ],
+    "allergens": [
+      "wheat"
+    ]
+  },
+  "v4a-3c8e51e421181545b947": {
+    "source_sha256": "1104492e012359214f785b3be6181f992b765467fbc6ca1b8c845f36c904f5b5",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "allergens": [
+      "wheat"
+    ]
+  },
+  "v4a-a9a0d88bb33e9f20f124": {
+    "source_sha256": "9e08048bbef1217a34f6b2b603b895637d329765f0d6677f7f46198fb9352822",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5",
+      "i9"
+    ],
+    "allergens": [
+      "wheat",
+      "milk"
+    ]
+  },
+  "v4a-0f70cb4180aafd19877c": {
+    "source_sha256": "59e266317ae5be2770c6fa54fb47d307ca80a399d4e41835fa2ffac6a1cbf97b",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "wheat",
+      "milk"
+    ]
+  },
+  "v4a-a87f8ba36db3ad350352": {
+    "source_sha256": "19a2f59ff9af6451f01ebd2cf43a21a4ea304395b942837fa60983f3f88a6371",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "wheat",
+      "milk",
+      "walnut"
+    ]
+  },
+  "v4a-e9c61ce5448d9a050c28": {
+    "source_sha256": "4a26d7d21dbeff1c826a4fe097a25439112b507d78d6d8f3f540489cac6f28e6",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "celery"
+    ],
+    "edits": {
+      "4": [
+        "关火后用手持搅拌机打成细泥，加入奶油，小火加热勿大沸。 加盐和黑胡椒调味。",
+        "Remove from the heat before using an immersion blender. Blend smooth, add cream and warm gently. Season with salt and black pepper."
+      ]
+    }
+  },
+  "v4a-1cb719a7e08d0cc4df63": {
+    "source_sha256": "2ba96cee7d2ca980d261ae55ce27236b14d7b174741345d0960d23a26647bc16",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "edits": {
+      "4": [
+        "关火后用手持搅拌机打成泥。加入奶油和芦笋尖，小火煮3分钟至芦笋尖熟，加盐和黑胡椒调味。",
+        "Remove from the heat and blend carefully with an immersion blender. Add the cream and asparagus tips and simmer gently for 3 minutes until the tips are tender. Season with salt and black pepper."
+      ]
+    }
+  },
+  "v4a-cd925c7cd912441977e7": {
+    "source_sha256": "c63bdce329b86b73f8770797662208e734ebf082e58e3e14e099645606a3a06f",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "edits": {
+      "4": [
+        "关火后用手持搅拌机打泥至无硬粒，拌入奶油。 加盐和黑胡椒调味。",
+        "Remove from the heat before using an immersion blender. Blend until no hard pieces remain and stir in cream. Season with salt and black pepper."
+      ]
+    }
+  },
+  "v4a-c409792c626d1b2d16da": {
+    "source_sha256": "240facd5934a721e545ccb7200e0ac1b936c6051bcffd5cadb9b42740fbdecc3",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "edits": {
+      "4": [
+        "关火后用手持搅拌机打成细泥，拌入奶油；可过滤豌豆皮。 加盐和黑胡椒调味。",
+        "Remove from the heat before using an immersion blender. Blend smooth, stir in cream; strain if pea skins remain. Season with salt and black pepper."
+      ]
+    }
+  },
+  "v4a-027f545706b2a7163301": {
+    "source_sha256": "1c76f29ac31fd928b0fd2bb1a384c607dc8b519ac2737062f6f47c7b40950891",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "edits": {
+      "4": [
+        "关火后用手持搅拌机打成均匀浓汤，倒奶油搅匀。 加盐和黑胡椒调味。",
+        "Remove from the heat before using an immersion blender. Blend to an even soup and stir in cream. Season with salt and black pepper."
+      ]
+    }
+  },
+  "v4a-3febbb0772e66d536ada": {
+    "source_sha256": "4c2fd89680e5137aa5624955eb866cf0a2ec99842923fa5dabf6995e7246802f",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "edits": {
+      "4": [
+        "关火后用手持搅拌机打成泥，拌入奶油，若过稠以少量热水调稀。加盐和黑胡椒调味。",
+        "Remove from the heat and blend carefully with an immersion blender. Stir in the cream, loosen with a little hot water if needed, and season with salt and black pepper."
+      ]
+    }
+  },
+  "v4a-41cabf14f9aa893ec7c3": {
+    "source_sha256": "b7e4c353d5824562c051e8a16c03fb27fe93df7097ad4d70c35bd84d295a92ca",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "edits": {
+      "4": [
+        "使用商用西洋菜，煮3分钟至软。关火后用手持搅拌机打成泥，拌入奶油，加盐和黑胡椒调味。",
+        "Simmer commercially grown watercress for 3 minutes until tender. Remove from the heat, blend carefully with an immersion blender, stir in the cream, and season with salt and black pepper."
+      ]
+    }
+  },
+  "v4a-1042c7b12e097fe02cf5": {
+    "source_sha256": "652ee3e2f994c3bd38252b942e483d879f6fa6bdc3f6d252efda6de6edc2bc7f",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "edits": {
+      "4": [
+        "关火后用手持搅拌机打成汤，加入撕碎罗勒。 加盐和黑胡椒调味。",
+        "Remove from the heat before using an immersion blender. Blend and add torn basil. Season with salt and black pepper."
+      ]
+    }
+  },
+  "v4a-ddabdc53b7237c6fe2fd": {
+    "source_sha256": "f639b6ea27a9d755e01a0762d21cb57c05d688aae9ab7f1803934ea065428d6a",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4",
+      "i5"
+    ],
+    "allergens": [
+      "milk",
+      "stock_label",
+      "celery"
+    ]
+  },
+  "v4a-abecbfa198ad59b34b9d": {
+    "source_sha256": "17ffb8b104992057fddeff9e0641e0c3a10005cda8993665de08e79118285221",
+    "reason": "Same pan-browned firm tofu braised with Welsh onion, light soy, sugar and water. The shorter sauce reduction is a proportion adjustment.",
+    "merge_into_recipe_id": 858
+  },
+  "v4a-7532a84b155e7132d334": {
+    "source_sha256": "d2ff2bf2931d7a2d9e055b7e44bf2e56cbb16f6e0b216887addaaf322919d2ee",
+    "reason": "Same leek and potato purée, butter, vegetable stock and cream. The additional salt and pepper do not warrant a separate variant.",
+    "merge_into_recipe_id": 911
+  },
+  "v4a-957893e9c9bfdb957581": {
+    "source_sha256": "7186f6ed3ec252fc082df87fa96aea6b1fc4074f62241d8a7e14f2c8af0986c7",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "similarity_note": "Selected mushroom tagliatelle. The later same-name draft mislabels the finishing herb and is linked here."
+  },
+  "v4b-3c0b21f273105e85f773": {
+    "source_sha256": "f28aea83b7875df783c862e58ea70737d83379d3eec94df7ad9d8651d5eb8f1e",
+    "reason": "Same mushroom tagliatelle finished with garlic, butter, olive oil and Parmesan; the herb disagreement is insufficient basis for a variant.",
+    "duplicate_of": "v4a-957893e9c9bfdb957581"
+  },
+  "v4a-549a4047f0a636558f89": {
+    "source_sha256": "e4d8071c60440e53ef24daa076537f6f0cb40b4e730a0a2d9ca2b4cb3ed90df1",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "similarity_note": "Parmesan and basil version of the zucchini pasta family."
+  },
+  "v4b-69cf5deb04ca01584b03": {
+    "source_sha256": "624d7a4f504c30ca644541da0e95bf0b351b200215b860fca9e911b247d8f0f0",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i6"
+    ],
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "title_en": "Zucchini and lemon pasta",
+    "variant_of": "v4a-549a4047f0a636558f89"
+  },
+  "v4a-0759870ad21e02090c3d": {
+    "source_sha256": "0e47b9ff6f4bae4c43bb88e953bdb9d3d0614290ae99ea3ff5e40fb5e944f89e",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "similarity_note": "Garlic and cream spinach selected as the dish. It has a separate German onion-and-nutmeg variant.",
+    "edits": {
+      "2": [
+        "准备煮锅焯菠菜，另备平底锅。",
+        "Set out a pot for blanching the spinach and a frying pan."
+      ]
+    }
+  },
+  "v4b-cfc4130dcaa626720722": {
+    "source_sha256": "577601f4026d669340f0d244f704da5801044dc74b3fdffdb14ceb1eb65b2e97",
+    "cuisine": "german",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "title_en": "Creamed spinach with onion and nutmeg",
+    "variant_of": "v4a-0759870ad21e02090c3d"
+  },
+  "v4a-de80ccdb72a45afd3217": {
+    "source_sha256": "f7d23a05f6edc86a693fb1070b39f4a7739f5a177dd11a8471d052735c079516",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [],
+    "similarity_note": "Olive-oil garlic mushrooms; the French butter variant materially changes ingredients and allergens.",
+    "edits": {
+      "2": [
+        "准备一口宽平底锅。",
+        "Set out a wide frying pan."
+      ]
+    }
+  },
+  "v4a-1afa6f1c333c9e34eaf0": {
+    "source_sha256": "dd88529ea2ab547e4060cb99e2ed2b6649f1248aac968547f73346407221c0e7",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "title_en": "Garlic mushrooms in butter",
+    "variant_of": "v4a-de80ccdb72a45afd3217",
+    "edits": {
+      "2": [
+        "准备一口宽平底锅。",
+        "Set out a wide frying pan."
+      ]
+    }
+  },
+  "v4b-618724fabe24e22e32be": {
+    "source_sha256": "98ddd45bac117edf63793e623b5ec37a6a07f4685f12d5b5153684fac1bc1326",
+    "reason": "Same browned button mushrooms with oil, garlic and parsley. Finishing lemon is a minor difference.",
+    "duplicate_of": "v4a-de80ccdb72a45afd3217"
+  },
+  "v4a-4f9b1f26dba1dd7e6a42": {
+    "source_sha256": "5f8ce2232b9d564465d0c7c9c3739339beace99cbe25390d33ad91d0446b571c",
+    "cuisine": "dutch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk",
+      "wheat",
+      "stock_label"
+    ],
+    "similarity_note": "Chunky cream-of-mushroom soup. The partly blended thyme version has a distinct texture and tool requirement."
+  },
+  "v4b-870cd7f635c35c2843c8": {
+    "source_sha256": "4def1005d3177246dd559c2d9141189bd9a0a80e49c05f0690d85f9321fe50a9",
+    "cuisine": "british",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "blender"
+    ],
+    "core": [
+      "i1",
+      "i7"
+    ],
+    "allergens": [
+      "milk",
+      "wheat",
+      "stock_label"
+    ],
+    "variant_of": "v4a-4f9b1f26dba1dd7e6a42",
+    "title_en": "Blended mushroom soup with thyme",
+    "edits": {
+      "3": [
+        "小火煮至蘑菇熟透，取出百里香梗。关火，用手持搅拌机小心搅匀，拌入奶油并重新小火加热至热透。",
+        "Simmer until mushrooms are cooked through, then remove the thyme stems. Turn off the heat, blend carefully with an immersion blender, stir in the cream and warm gently until hot throughout."
+      ]
+    }
+  },
+  "v4a-134047048f1b1d60d2a1": {
+    "source_sha256": "5e17f0280b7c358422d522d3b94eaf9a4a362a837cef086e9d0a5cd0235deb46",
+    "cuisine": "french",
+    "equipment": [
+      "saucepan",
+      "ice_cream_maker",
+      "freezer"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "allergens": [],
+    "title_en": "Machine-churned lemon sorbet",
+    "legacy_recipe_id": 919
+  },
+  "v4c-1cb5ae4172865df57f8a": {
+    "source_sha256": "90ba4bc5e437543eb2de5a9edaea67128a08fd70c1b2ea2fa5db570537643635",
+    "cuisine": "italian",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "allergens": [],
+    "similarity_note": "Garlic-rosemary roast potatoes selected; later duplicate retains provenance through merge."
+  },
+  "v4d-3015d620e962b6cc7160": {
+    "source_sha256": "3326dd29f056b108d47d83451cc343a760fa5458aef69e97017ae917f171a8ec",
+    "reason": "The same single-layer oven-roasted potato, garlic and rosemary preparation. Pepper and the small oven setting difference do not justify another listing.",
+    "duplicate_of": "v4c-1cb5ae4172865df57f8a"
+  },
+  "v4a-c5c19d4ad038e369277b": {
+    "source_sha256": "1632e7163dff78300d9d20a707bc0980479aebe73b2ee729bb3601e79bcc245c",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "sulfites_possible"
+    ]
+  },
+  "v4a-95ca6e35aeee59c6ff31": {
+    "source_sha256": "a88d680323335412b58b1259604b3bf0cb1a50eccd6da4c0ef48c50393a3866f",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": []
+  },
+  "v4a-b554109deaa5fb10b8e5": {
+    "source_sha256": "e10839af4eb543cedb58edbf5901e9629b6c7425b74eb7dfcb5b3bb01e9ea5e3",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "celery",
+      "cashew"
+    ]
+  },
+  "v4a-2e0553faa9556a70f165": {
+    "source_sha256": "0fcaa9bc2cc72161f1c1d0a6671d76e5d867a98401fef036f355f83a9bc98018",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ]
+  },
+  "v4a-fb803d5d3ca28725d64b": {
+    "source_sha256": "61e68e6fb0c23ba362046ffaf06ef53623160c9ae0b90dcd46447350fc767ea8",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [],
+    "edits": {
+      "3": [
+        "油炒胡萝卜3分钟，放玉米，加约30毫升额外清水，盖锅煮至玉米和胡萝卜都熟软。",
+        "Fry the carrot for 3 minutes, then add the corn and about 30 mL of extra water. Cover and cook until both vegetables are tender."
+      ]
+    }
+  },
+  "v4a-b2385bc6c1955a727d6c": {
+    "source_sha256": "9fbcba0a31afc31a23d2a11a818b2298331affbc4e658a0e94f6a572246aa21c",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible"
+    ]
+  },
+  "v4a-51325e8ae59ea1f83879": {
+    "source_sha256": "52dd3e965d82486f8ed6345c50cd40eef725e72d934a27f0328fade4f009431b",
+    "reason": "Both use the same chili-Sichuan pepper hot-wok method and white cabbage; a small amount of vinegar and different aromatics are minor seasoning adjustments.",
+    "duplicate_of": "v4a-fc097e0b18eee0dfcc72"
+  },
+  "v4a-b869931471eb82fb7396": {
+    "source_sha256": "1432670a37eb25d6c0a140505e87e3b63e7d9c09e6cc428a985af446a6e4b2df",
+    "cuisine": "dutch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "refs": {
+      "2": [
+        "i2"
+      ],
+      "3": [
+        "i2"
+      ]
+    },
+    "edits": {
+      "2": [
+        "土豆加配方水及半量盐煮沸，转中火。预计土豆还需15分钟熟透时放入羽衣甘蓝。煮至土豆可用叉子穿透，沥水并留50毫升煮水。",
+        "Bring the potatoes, measured water and half the salt to a boil, then reduce to medium. Add the kale for the last 15 minutes of cooking. Drain when a fork pierces the potatoes easily, saving 50 mL of the cooking water."
+      ]
+    }
+  },
+  "v4a-b398ea74cdd062c0d528": {
+    "source_sha256": "37c7b321fe7fc1d700d6a2c7958ffab67e0c776d7334c516b5f82d90992fe108",
+    "cuisine": "dutch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "refs": {
+      "2": [
+        "i2"
+      ],
+      "3": [
+        "i2"
+      ]
+    },
+    "edits": {
+      "2": [
+        "土豆加配方水及半量盐煮沸，转中火。预计土豆还需10分钟熟透时放入苹果。煮至土豆可用叉子穿透，沥水并留50毫升煮水。",
+        "Bring the potatoes, measured water and half the salt to a boil, then reduce to medium. Add the apple for the last 10 minutes of cooking. Drain when a fork pierces the potatoes easily, saving 50 mL of the cooking water."
+      ]
+    }
+  },
+  "v4a-f401ebe399c194ceedaa": {
+    "source_sha256": "b3f955b7cdd979d732884f6a08c33e8a665571fbecca0fdf675e4a595b9b75b9",
+    "cuisine": "dutch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "refs": {
+      "2": [
+        "i2"
+      ],
+      "3": [
+        "i2"
+      ]
+    },
+    "edits": {
+      "2": [
+        "土豆加配方水及半量盐煮沸，转中火。预计土豆还需12分钟熟透时放入卷心菜。煮至土豆可用叉子穿透，沥水并留50毫升煮水。",
+        "Bring the potatoes, measured water and half the salt to a boil, then reduce to medium. Add the white cabbage for the last 12 minutes of cooking. Drain when a fork pierces the potatoes easily, saving 50 mL of the cooking water."
+      ]
+    }
+  },
+  "v4a-ef80c03f5307c0d06dbc": {
+    "source_sha256": "b0557f7ff0dc800f2717d3594ab5a17a90fbe80323cfe498ac829b71bc43df75",
+    "cuisine": "dutch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "refs": {
+      "2": [
+        "i2"
+      ],
+      "3": [
+        "i2"
+      ]
+    },
+    "edits": {
+      "2": [
+        "土豆加配方水及半量盐煮沸，转中火。预计土豆还需8分钟熟透时放入韭葱。煮至土豆可用叉子穿透，沥水并留50毫升煮水。",
+        "Bring the potatoes, measured water and half the salt to a boil, then reduce to medium. Add the leek for the last 8 minutes of cooking. Drain when a fork pierces the potatoes easily, saving 50 mL of the cooking water."
+      ]
+    }
+  },
+  "v4a-53ee26080bcf3bbe483d": {
+    "source_sha256": "268420ea83a9bcab4fca1dd4f92d77d8b20bb0c63550948a90dffdcaaeef56a3",
+    "cuisine": "dutch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "refs": {
+      "2": [
+        "i2"
+      ],
+      "3": [
+        "i2"
+      ]
+    },
+    "edits": {
+      "2": [
+        "土豆加配方水及半量盐煮沸，转中火。预计土豆还需3分钟熟透时放入甜菜根（熟）。煮至土豆可用叉子穿透，沥水并留50毫升煮水。",
+        "Bring the potatoes, measured water and half the salt to a boil, then reduce to medium. Add the cooked beetroot for the last 3 minutes of cooking. Drain when a fork pierces the potatoes easily, saving 50 mL of the cooking water."
+      ]
+    }
+  },
+  "v4a-602af221c735891e1ce5": {
+    "source_sha256": "3844dcd60f589281873fd45c0a54aa7d0167ac2a3b7e818e950d15e1318b42ce",
+    "cuisine": "dutch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk",
+      "celery"
+    ],
+    "refs": {
+      "2": [
+        "i2"
+      ],
+      "3": [
+        "i2"
+      ]
+    },
+    "edits": {
+      "2": [
+        "土豆与根芹加配方水及半量盐煮沸，转中火煮至两者均软。煮至土豆可用叉子穿透，沥水并留50毫升煮水。",
+        "Bring the potatoes, celeriac, measured water and half the salt to a boil. Reduce to medium and cook until both vegetables are tender. Drain when a fork pierces the potatoes easily, saving 50 mL of the cooking water."
+      ]
+    }
+  },
+  "v4a-6bbd864e9eceb370c67b": {
+    "source_sha256": "229774232c029a839ca1bf83443ccd7209ab261d0721920b336aefbee7615d62",
+    "cuisine": "dutch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "refs": {
+      "3": [
+        "i2"
+      ]
+    },
+    "edits": {
+      "2": [
+        "土豆加配方水及半量盐煮沸，转中火。煮至土豆可用叉子穿透，沥水并留50毫升煮水。",
+        "Bring the potatoes, measured water and half the salt to a boil, then reduce to medium. Drain when a fork pierces the potatoes easily, saving 50 mL of the cooking water."
+      ]
+    }
+  },
+  "v4a-517192868e78ca123e4f": {
+    "source_sha256": "a12632b7d0ca9f390a115111627617a3bae1b238cf651f3caca3198042414d0a",
+    "cuisine": "dutch",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "refs": {
+      "3": [
+        "i2"
+      ]
+    },
+    "edits": {
+      "2": [
+        "土豆加配方水及半量盐煮沸，转中火。煮至土豆可用叉子穿透，沥水并留50毫升煮水。",
+        "Bring the potatoes, measured water and half the salt to a boil, then reduce to medium. Drain when a fork pierces the potatoes easily, saving 50 mL of the cooking water."
+      ]
+    }
+  },
+  "v4a-23b6a0a5df26c92b2932": {
+    "source_sha256": "557be90f9909b77b58d2cc10a957961217063d1b665089db042237ced41c8212",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "refs": {
+      "2": [
+        "i2"
+      ],
+      "3": [
+        "i2"
+      ]
+    },
+    "edits": {
+      "2": [
+        "土豆与胡萝卜加配方水及半量盐煮沸，转中火煮至两者均软。煮至土豆可用叉子穿透，沥水并留50毫升煮水。",
+        "Bring the potatoes, carrot, measured water and half the salt to a boil. Reduce to medium and cook until both vegetables are tender. Drain when a fork pierces the potatoes easily, saving 50 mL of the cooking water."
+      ]
+    }
+  },
+  "v4a-460c1ac253e46f3bb63b": {
+    "source_sha256": "45558e9dd79c21de751431a2448227507dc5992d9499eeecc251be76642230e4",
+    "cuisine": "british",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "refs": {
+      "2": [
+        "i2"
+      ],
+      "3": [
+        "i2"
+      ]
+    },
+    "edits": {
+      "2": [
+        "土豆加配方水及半量盐煮沸，转中火。预计土豆还需10分钟熟透时放入卷心菜。煮至土豆可用叉子穿透，沥水并留50毫升煮水。",
+        "Bring the potatoes, measured water and half the salt to a boil, then reduce to medium. Add the white cabbage for the last 10 minutes of cooking. Drain when a fork pierces the potatoes easily, saving 50 mL of the cooking water."
+      ]
+    }
+  },
+  "v4a-6549d385da8b52e47623": {
+    "source_sha256": "c6da6b72c567155327063f983db6e99a96c15cbd5be0c2eabf2b12bc4d75ed58",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "celery",
+      "milk"
+    ]
+  },
+  "v4a-efef82f15246976076b0": {
+    "source_sha256": "34ab5183367ff71b53b2ffa6103ffaadaeba574a6a7e7a2f2401fad297bcbd0f",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4a-d81cd0af7dc33c59a3db": {
+    "source_sha256": "1c177860c75d2f5222c02b1c339447e1978889e34f8efe0d0154b32a7ba465da",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4a-7fb706879181865ae8bd": {
+    "source_sha256": "b5d7643a072bbeaff571866963207d53961bfc4a10cb0f845638700c45fd8c48",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4a-8751de079f459cc02c7f": {
+    "source_sha256": "ca2f8fdc8d83b3a02ff6a15ab78dde0b2c0c8ff76b70dd981129e4654c182591",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "saucepan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": [
+      "milk"
+    ]
+  },
+  "v4a-f90ebb9961cb511b529d": {
+    "source_sha256": "e6234ae246b962831ae3b05aa710c3717e0d256a81ec656435cc5b54c2e36533",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": [
+      "wheat"
+    ]
+  },
+  "v4a-d62ebedbcea043f78277": {
+    "source_sha256": "3071ec1f407e06f31de991effbcbbba0070fd30641be1a9b434f6afcefbab547",
+    "cuisine": "french",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "allergens": [
+      "milk",
+      "wheat"
+    ]
+  },
+  "v4a-4bf392f08e34f57f4685": {
+    "source_sha256": "96200f810eb0f16f906c1fd4d5f89ad4b05388daf9b53c2253e7677f2d521ea8",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": []
+  },
+  "v4a-16114aef4b03805b2691": {
+    "source_sha256": "c148d9f2170023dd37ba17cea82a0c306ace62be44134d99d832d4f9df884cb1",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "frying_pan"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "allergens": []
+  },
+  "v4a-cda0477a8b2c434fad79": {
+    "source_sha256": "37944f06bcb0d21656345e762632278234c867337eb1a6b7d433366ac04fddbc",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": []
+  },
+  "v4a-96a6123916ff548a50ee": {
+    "source_sha256": "229c5070813061d3fd65833b8b493d1681f949620a8085ffb012162ee92534a7",
+    "cuisine": "chinese_home",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot"
+    ],
+    "core": [
+      "i1"
+    ],
+    "allergens": []
+  }
+}

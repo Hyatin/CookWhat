@@ -1,0 +1,28 @@
+# Ingredient label regex | step Chinese regex | step English regex
+高汤	高汤	\bstock\b
+淡奶油	淡?奶油	\bcream\b
+无盐黄油	黄油	\bbutter\b
+全脂牛奶	牛奶	\bmilk\b
+马苏里拉奶酪	奶酪	\b(?:cheese|mozzarella)\b
+帕尔马干酪	帕尔马	\bparmesan\b
+佩科里诺.*奶酪	佩科里诺	\bpecorino\b
+.*奶酪	奶酪	\bcheese\b
+生抽	生抽	\b(?:light )?soy sauce\b
+白糖	白糖	\b(?:white )?sugar\b
+蒸肉粉	蒸肉粉	\b(?:seasoned )?rice flour\b
+柠檬汁	柠檬汁	\blemon juice\b
+.*醋	(?:加|放|倒|拌|用|调|淋|少量)醋	\bvinegar\b
+(?:菜籽油|食用油|橄榄油|花生油|葵花籽油|玉米油)	(?:加油|余油|热油|用油|入油|油炒|油中|刷油|淋油|锅油)	\boil\b
+.*粉丝	粉丝	\b(?:glass noodles|vermicelli)\b
+.*豆腐(?!皮)	豆腐	\btofu\b
+鸡蛋	蛋液	\bbeaten eggs?\b
+干百里香	百里香	\bthyme\b
+新鲜百里香	百里香	\bthyme\b
+新鲜罗勒	罗勒	\bbasil\b
+干牛至	牛至	\boregano\b
+红葡萄酒.*	红酒	\bred wine\b
+白葡萄酒.*	白酒	\bwhite wine\b
+中筋面粉	面粉	\bflour\b
+全麦面粉	全麦粉	\b(?:wholemeal|whole wheat) flour\b
+无盐蔬菜高汤	蔬菜高汤	\bvegetable stock\b
+.*食盐	食盐	\bsalt\b

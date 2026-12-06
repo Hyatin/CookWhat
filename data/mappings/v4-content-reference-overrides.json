@@ -1,0 +1,22 @@
+{
+  "v4d-0472edccf83b3bb23aed": [
+    {
+      "ref": "i3",
+      "name_zh": "熟花生",
+      "name_en": "Cooked peanuts",
+      "canonical_id": "熟花生",
+      "source_sha256": "233f647552bfcee0049afaeaef435899e6d2597e017c32988a80e2867081de10",
+      "basis": "The method simmers cooked peanuts; it does not call for toasted peanuts."
+    }
+  ],
+  "v4d-58d91cc7eabb458cf855": [
+    {
+      "ref": "i7",
+      "name_zh": "玉米粒",
+      "name_en": "Sweetcorn kernels",
+      "canonical_id": "ingredient-ea5466443a31695f",
+      "source_sha256": "6e5ae251d1b9420c5ed606af23345f3c5e931568056783b046c55228a73d6440",
+      "basis": "English specifically identifies sweetcorn kernels, an existing distinct item."
+    }
+  ]
+}
