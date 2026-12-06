@@ -1,0 +1,1241 @@
+{
+  "v4a-930a5a5ce8c208e642c5": {
+    "name": "辣子鸡",
+    "original_sha256": "0e9cf8cd0f8a30ef8e6417fbf5b485a1260e7dbc351448951a832d9b8571a42e",
+    "staged_sha256": "226a51231ff6ee7a4a1c13a5b743b1625d9de58ed9b6edacd31b5b6204f88c50",
+    "basis": "separate chilled marinade, deep pot and batch frying at 170°C to 74°C before measured oil transfer",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2141141467839a307b84": {
+    "name": "豆瓣鱼",
+    "original_sha256": "b84ea66fb5365af86c7e13ef471cf361524061c61a61e89cf707748582452e68",
+    "staged_sha256": "f925f6fb25c07f95f4cd1abb9e4aecdef3b5acde09a176f1f22b64f44c6c1716",
+    "basis": "whole carp scored and dried, cooking liquor split 300 mL and slurry, fish 63°C and bones warning",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "fish",
+      "sulfites_possible",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "鱼盛盘，剩余水调淀粉倒入沸腾汤汁，加入米醋和葱，煮至薄芡淋鱼，食用时小心鱼刺。 起锅前逐份剔刺，仍需提醒食用者注意细刺。",
+        "text_en": "Transfer fish to a plate. Mix starch with remaining water, stir into boiling sauce, add vinegar and scallions and cook until lightly thickened. Pour over fish and watch for bones. Remove bones when portioning and alert diners to watch for fine bones."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-828fbe22bb2649c863b8": {
+    "name": "木须肉",
+    "original_sha256": "5f03fbfd46afc2d64eb7bbf2423ce259f019aa41376630870acebc40410fb855",
+    "staged_sha256": "ea43416415cfe8b70335566783b1b206f2d558252a56f8bce37bff55aa6b0c7d",
+    "basis": "wood ear briefly soaked chilled and fully boiled, pork held 3 minutes after measuring and cooked eggs returned",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "木耳用冷水短时泡发，洗净撕片，沸水煮3分钟沥干；肉切3毫米片，加料酒、5毫升生抽和淀粉；黄瓜切片，蛋打散。 木耳在冷藏中短时泡发，倒掉泡发水后另用净水煮。",
+        "text_en": "Briefly soak wood ear in cold water, rinse, tear and boil for 3 minutes. Slice pork 3 mm thick and coat with wine, 5 mL soy sauce and starch. Slice cucumber and beat eggs. Soak the wood ear briefly in the refrigerator. Discard the soaking water and boil the mushrooms in fresh water."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1c8a24990af30fdf7b4f": {
+    "name": "菠萝咕噜鸡",
+    "original_sha256": "ca45a20557b73b92af62016be571e6a836994c7ef2b0d2d43d65e2271aff3497",
+    "staged_sha256": "da48507704d916c8ddc5176a2de2570173c6a36b11ce5170811160fa4434d5e6",
+    "basis": "45 g starch in chilled egg coating, remainder slurry, fry chicken to 74°C then quickly glaze",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "saucepan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5406acb87a80891615f0": {
+    "name": "茄子炒肉末",
+    "original_sha256": "355213fdc543225c123032a9c651afd3fd7e71669d862393869f561fe75455f6",
+    "staged_sha256": "486332850a1da4a44fdf482882be98515c57faf4e365543f4e175898112ee5f7",
+    "basis": "press salted eggplant dry, mince at 71°C, add measured water without hard white center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-c97d5077477f308b7285": {
+    "name": "干煸牛肉丝",
+    "original_sha256": "52ad921464eb046248d44e0712c61c344e099567c00486521e293fb111157cb6",
+    "staged_sha256": "316e96e53698a7b8363d36a2a35b86c28fd78430bc8f969e42da0e24b1bf91fd",
+    "basis": "dry beef and wok in batches to 71°C then add aromatics and celery",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "celery"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-78b9a6b6130708eb45e6": {
+    "name": "双椒鸡丁",
+    "original_sha256": "2a92328af9ef77f19c195e94c776dbf66080e447345bb6c251d179ab8c5f7146",
+    "staged_sha256": "1b817f68b4bc95ed9ad4c35d7f353194312d9a931be584245edabff2d6f2e82b",
+    "basis": "1.5 cm chicken dice cooked to 74°C before garlic and two peppers",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e9b284292ce7bdaba7ba": {
+    "name": "仔姜牛肉丝",
+    "original_sha256": "153b431bfd32d93455f2ba212b9d9effdf579d2cddfa16b8a445125baa8fd22a",
+    "staged_sha256": "2c82d15375d4e91f963609c0dd5e3198fc7e212e78786191b042ee0e23452816",
+    "basis": "stir-fry beef to 71°C and remove before young ginger and chili then return",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8f5a1f72ca8064b26f87": {
+    "name": "姜爆鸭",
+    "original_sha256": "41f55bba34cbf7c9b66c9c1f24f0cd3d53d47e669e72096f904af14a16bf0bcc",
+    "staged_sha256": "f589b935349ee0a8b7919aad175dfe7a4bec1a13343228d70949cdc58986caaa",
+    "basis": "render duck, add ginger and chili and cook poultry pieces to 74°C before reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-66b47b2fdd7b4a1ed2ab": {
+    "name": "农家小炒肉",
+    "original_sha256": "8877a58a26fb492d8286e96468c90dfbf10a8161022d2246480799355803a036",
+    "staged_sha256": "7454d48d603adcfeb5a0334193083e77849c5752be8fe51f4c3e6a8e652fb84b",
+    "basis": "pork collar thinly sliced and measured to 71°C, fermented beans and peppers tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_hunan",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fe7639fe8af6c0d7cf3c": {
+    "name": "蒜苗炒腊肉",
+    "original_sha256": "3986217b51b02532ad26eb2f8ffc01d9265ac6f0c29276e7d0704cb800f17b1b",
+    "staged_sha256": "d59807de706bd14b06be7101cd4f23e55bfe229c84881e0c05b2205d76f93a13",
+    "basis": "cook cured pork per label, green garlic stems and leaves staged",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      },
+      "4": {
+        "text_zh": "蒜苗熟软、腊肉热透即出锅。 用食品温度计确认腊肉中心热至74°C。",
+        "text_en": "Serve once shoots tender and pork hot. Check the cured pork is heated to 74°C at the center."
+      },
+      "1": {
+        "text_zh": "腊肉按包装预煮至熟，切薄片；蒜苗洗净梗叶分开切段。 另把大蒜切片。",
+        "text_en": "Cook cured pork per package, slice; wash green garlic, chop stems and leaves separately. Slice the garlic cloves separately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-67d38a6f0b02b6529c60": {
+    "name": "小炒腊肉",
+    "original_sha256": "4af17f11a61ee39aaa90783280101734cbc7bea1c6bdfbd1a3b071e38d506951",
+    "staged_sha256": "5821d0402eb67b59acf83bea98754fa15da2606558285cffdcad8a1a6e3d4eed",
+    "basis": "cured pork prepared by label, peppers cooked after fat renders",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_hunan",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      },
+      "4": {
+        "text_zh": "腊肉热透即出锅，不额外加盐。 用食品温度计确认腊肉中心热至74°C。",
+        "text_en": "Serve hot; no extra salt. Check the cured pork is heated to 74°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fcf1936138673a80b5a1": {
+    "name": "藜蒿炒腊肉",
+    "original_sha256": "4043da22e7f8f7412812a2ed2dd933d32b8c4d8c4012c8bdf8f59c755e186dcb",
+    "staged_sha256": "7c92909510e53084800e6bdd84ba2357069fb39a26c34d30160d24c536804e63",
+    "basis": "commercial edible water artemisia stems, staged cured pork and shoots",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      },
+      "4": {
+        "text_zh": "腊肉热透，立即出锅。 用食品温度计确认腊肉中心热至74°C。",
+        "text_en": "Serve immediately once pork heated through. Check the cured pork is heated to 74°C at the center."
+      },
+      "1": {
+        "text_zh": "食用藜蒿去老梗洗净切4厘米段；腊肉按包装煮熟切片。 只用正规食品商家销售的食用藜蒿嫩茎。",
+        "text_en": "Use food-grade mugwort stems, trim and wash, cut 4 cm; cook cured pork per package and slice. Use only edible water artemisia stems sold by a reputable food retailer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-3db4bacca331ea5c8a73": {
+    "name": "江西藜蒿炒肉丝",
+    "original_sha256": "4076cc8748923c0ac4e8434a3bfc0fd67c18736f0b91159942c60c98fc3630c5",
+    "staged_sha256": "6994b6c3cffc4cee175a9f4b998a39721aca8529d1da3e5c942fa54b801040b7",
+    "basis": "commercially sourced edible water artemisia and fresh pork strips cooked to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      },
+      "1": {
+        "text_zh": "里脊切丝，藜蒿选食用嫩茎洗净切段，蒜切末。 只用正规食品商家销售的食用藜蒿嫩茎。",
+        "text_en": "Shred pork, wash food-grade tender mugwort stems and cut pieces, mince garlic. Use only edible water artemisia stems sold by a reputable food retailer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-33b11e6969d596f40ae3": {
+    "name": "井冈烟笋炒肉",
+    "original_sha256": "ebe8d8492a87427bd2dfcdadf73ecf598440893a11f248c6d69738bf4826752b",
+    "staged_sha256": "2d73b88f8bfabb7ebe5eb683b36d56160f9639a40d2e6a043598889cd0e2e21e",
+    "basis": "commercial smoked dried shoots soaked chilled and fully cooked according to label before wok pork at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-70db0cf6b6b4b9c6218a": {
+    "name": "酸菜炒肉丝",
+    "original_sha256": "11e3e860739595a2aba840abfba513d8509d23b7205e2be9b1fed580b47629ea",
+    "staged_sha256": "f9c80a6f44686fcbb2f3d1bf1c6f0e691eb44fbf68e33283ce8903241e82be65",
+    "basis": "commercial pickled napa cabbage squeezed and stir-fried after pork cooked to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      },
+      "1": {
+        "text_zh": "肉切细丝，酸菜冲洗挤水切丝，姜切丝。 使用市售酸白菜。",
+        "text_en": "Shred pork, rinse and squeeze pickled cabbage, shred ginger. Use commercially packaged pickled napa cabbage."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "酸菜炒肉丝",
+      "Shredded pork with pickled napa cabbage"
+    ]
+  },
+  "v4a-6abad3e37d84678a46b5": {
+    "name": "宫保杏鲍菇",
+    "original_sha256": "5d92acdc0f37ddb9525010c793aa1f7d8e9edc3eb44b2a12c54c83c500bb83bf",
+    "staged_sha256": "24cf63b6b7990e9c1e8410d0bd76779bc14eb34176ccc9e5871c2288742c844f",
+    "basis": "cook king oyster mushrooms thoroughly, toast peanuts separately and add off heat after slurry boils",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "peanut",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-cf04cceefc3967192ddd": {
+    "name": "宫保虾球",
+    "original_sha256": "c23fa94633e2d2ccc4cd27aefd603faaaeb589540b5c4a2801ce6ef96b88604d",
+    "staged_sha256": "bb1eb8d40c66d4390d4127a54f92f2b2ce186407dbeca1635ad7b5f17728d5cf",
+    "basis": "shrimp 63°C and opaque, starch slurry boiled, toasted peanuts added off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "peanut",
+      "crustacean",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0f4d17ceca1eb0816d6d": {
+    "name": "蚝油牛肉",
+    "original_sha256": "6b22459f54900037d951845a7d09d97fd4eb957ae53d74d6a985c5c16dfdc488",
+    "staged_sha256": "66f4bfa86b4751484f7cec5a70e1e1b7d839efd4b3c61f854c47fa6c3af0cc99",
+    "basis": "71°C beef with onion and oyster sauce, starch in beef coating",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6d46656e5b500e7964ec": {
+    "name": "豉椒牛肉",
+    "original_sha256": "852a50417d97111c25c01d980c61a8a57dcc0bb787ea244d2729de70406586aa",
+    "staged_sha256": "ab8b4115e54e395eac9ac4d65fcb4c6a0f2a038b36eaa1322ce8e9903f5d4520",
+    "basis": "thin beef cooked to 71°C first, fermented beans and peppers in remaining oil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4e2f7b47e21c627f00ed": {
+    "name": "酱爆鸡丁",
+    "original_sha256": "2ea4eb4b0f746d1449d540f620919c26773c751fa782ecbcf2e077fe0243581c",
+    "staged_sha256": "76d9541f9b23ced73e945d36f4cea3307a73aaa36e5410c5d08f9eb13002d456",
+    "basis": "1.5 cm chicken dice cooked to 74°C, sweet wheat paste fried, cucumbers added a little later",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "soy"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ee0dfb929fbc7caa99b2": {
+    "name": "酱爆肉丁",
+    "original_sha256": "1fa5c794c195367fabec37073447ddfb61a9777d3f956e361665bf440e76a0ca",
+    "staged_sha256": "c70559225798fdd74cd1d53b737813eb6f96745ca4cd5f5b01fe5eb05706604d",
+    "basis": "different pork variation with scallion and 71°C, cucumber kept crisp",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "soy"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-d9ea6d616982b80a"
+  },
+  "v4a-f52b3bf561c0ba589371": {
+    "name": "滑蛋牛肉",
+    "original_sha256": "5433c346243a0f993a12aab193d7228e6290627281566a6769307022b260811f",
+    "staged_sha256": "00c488dd5061656d5aca0675bea55136bc502601537377fede14eacce79f2196",
+    "basis": "beef and egg each reach 71°C, egg stirred over lower heat until set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-54e7a5f02a6831e35a94": {
+    "name": "菠萝鸡片",
+    "original_sha256": "80c5a89c1dd32a65c93d246506aa9917b4edf0b8a81d0857b51bac83f9c76e2a",
+    "staged_sha256": "2bbd193ba8a1475b9a1869b2013e5ebd00a5b277adb08789166e38aee28241b0",
+    "basis": "unbattered chicken slice variation, 74°C, stir fry then quick pineapple glaze",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-afadd49c81397a40"
+  },
+  "v4a-57b10d9d96a679d3c183": {
+    "name": "蒜薹炒肉",
+    "original_sha256": "81e6d02047b62dcad9083525dee0c61fe87c1a86163c461bdbdb511ca2b9d35d",
+    "staged_sha256": "ff44d401fc025619723ca445e1887c00f6d66dcdc17aa13aa774712d7b718ad8",
+    "basis": "pork strips reach 71°C, garlic scapes tender before return",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-1bb5793d904a2526bf18": {
+    "name": "酱爆鱿鱼",
+    "original_sha256": "e785d28439039f6ab0f1cfd3693f616103ae010f8cb5e129a4a2fc592050ba76",
+    "staged_sha256": "ea0c940e7a0b1062938447273a118195f43210e9ec75ab395f7ecf4a182749e1",
+    "basis": "remove cartilage, score squid and cook quickly to 63°C in aromatic sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "soy",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-71dd4493a44362b51ca2": {
+    "name": "豉椒炒鱿鱼",
+    "original_sha256": "5bccf566d13acdfa2e99b864dac57e2ad273ce547e0c62da153b5508a2915a29",
+    "staged_sha256": "100fc4e5f0e355ed08742ec3f0cf08d70aa74e5a909a2317c7ac48e8f830be2a",
+    "basis": "fermented black beans and pepper tender before squid cooked opaque at 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "炒锅预热至中大火，先用适量配方油炒主要食材，留余油给后续配料。锅面挤满时分批。",
+        "text_en": "Preheat the wok over medium-high heat. Use part of the measured oil for the main ingredient and reserve the rest for additions. Work in batches if the pan is crowded."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-353d9894402ff6812c66": {
+    "name": "姜葱炒虾",
+    "original_sha256": "3ced3b332631a2a2426b3f28226ae85fd371b97c2b2f64284f932c135e8c74db",
+    "staged_sha256": "d78cc6b50185cbcb677e71d7785c2400b0a90485a3a09aeed247cd5006383571",
+    "basis": "devein and dry shrimp, separate scallion whites and greens, shrimp opaque at 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "crustacean",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-5a8aa0a245e0c92ed1f2": {
+    "name": "茄汁大虾",
+    "original_sha256": "ee942abe360e47ea33d12613f6f09882ee4962298d4351d63098ea574af6454d",
+    "staged_sha256": "f0fdb199818ffe259e9f2eb1315772f04dbe1d167179bbfa51c48c304e58f71c",
+    "basis": "sear shrimp, reduce garlic-tomato sauce then return promptly and finish to 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0421a573b6b2262de5fa": {
+    "name": "姜葱炒扇贝",
+    "original_sha256": "40bf5c2483f7450fc69d5f163c94df56c96733870356288d816c04ed647b28cc",
+    "staged_sha256": "1b5a655ace908c1780870d1a667692422226c4cb2b1fb6804b8d116727c23318",
+    "basis": "use packaged shucked scallops, sear both sides then cook opaque at 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-21d2cf07113ff296a210": {
+    "name": "姜葱炒花甲",
+    "original_sha256": "ad35c189ae87ccc3ee1daf03cb5e258fdd1f551b717c0736a7d4fdc812237687",
+    "staged_sha256": "756770fd9e32b4c65c833faee4e707358c174bda0ad234eb9655b702a63ea339",
+    "basis": "steam live traceable clams in batches over already boiling liquid and finish in wok aromatics",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "在宽锅内用沸水产生足量蒸汽，将花蛤铺成一层，盖锅蒸4–9分钟至开壳熟透，必要时分批。弃去未开壳的蛤。另起炒锅，用油炒香姜、蒜和葱白。",
+        "text_en": "Bring water to a rolling boil in a wide pot. Steam the clams covered in a single layer for 4–9 minutes until open and cooked through, working in batches if needed. Discard unopened clams. In a separate wok, fry ginger, garlic and scallion whites in oil."
+      },
+      "3": {
+        "text_zh": "将熟花蛤倒入炒锅，加入料酒、生抽和余葱炒匀，煮至酱汁滚沸后立即上桌。",
+        "text_en": "Add the cooked clams to the wok with cooking wine, light soy sauce and the remaining scallions. Toss until the liquid bubbles and serve right away."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a0f38ee2c8f2d929efbc": {
+    "name": "香辣虾",
+    "original_sha256": "6a394a7460a3aba98d390d7ba23f0f5d54e41c3abd0205b192647656cb53e131",
+    "staged_sha256": "b54531b0a0e75b0be480061df1e612fe26cc39160fa8b14f609b69ca28953a5a",
+    "basis": "devein shrimp and briefly sear, finish with aromatics at 63°C without relying on shell color alone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_sichuan",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "crustacean",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-9252a77f3f0f73f9d500": {
+    "name": "仔姜肉丝",
+    "original_sha256": "6c6cf896bc3cebaf71eb31806bcfa3ef61eda231bf2314d3473a44b0c9e4a2c0",
+    "staged_sha256": "e51bcc909be4f1021c35628ac5eaca14ce38cea10d73f00cfd233fb94131cc7d",
+    "basis": "thin pork with measured water-starch marination, finish pork to 71°C and keep ginger crisp",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加青椒肉丝和余生抽炒透，仔姜仍脆，肉丝完全熟。 用食品温度计确认较厚的猪肉条中心达到71°C。",
+        "text_en": "Add pepper, pork and remaining soy, cook through while ginger remains crisp. Check the center of the thicker pork strips reaches 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-efcaa6091f952251fc34": {
+    "name": "炝炒莴笋尖",
+    "original_sha256": "293e655387bd5726b1272899e62d3b4e7cf734246c3c3a9793148b7027775774",
+    "staged_sha256": "e793c50772df03c68d73a752f0c61585ae3fd4932f1a8475bfe194550153ded0",
+    "basis": "use edible tender celtuce tops, cook stems before leaves and discard large peppercorns if desired",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-7898be18e1dd477cab07": {
+    "name": "泡萝卜炒鸡胗",
+    "original_sha256": "938d6a9bf60f96152b9c82e892fc714d06cf4662ece74d8c59b22ff4bdf74a0f",
+    "staged_sha256": "4473b1bde9c33505e011429250775cd15e2aea4d11a245d9ac5db665131b8d60",
+    "basis": "trim and thinly slice gizzards, cook 74°C before pickled aromatics, finish hot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-7322c328774c83eeb6c7": {
+    "name": "腊肉炒藜蒿",
+    "original_sha256": "c990f330f61c8b9a6be09447311318f86e482325431e7316f68192bcfd67f66f",
+    "staged_sha256": "d78ae396d814589271a9972fa058d4b93d154ae263e6e09f48580643a686df5d",
+    "basis": "chili-based and much higher proportion of water artemisia, preserve as distinct variant under the existing reviewed dish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加入藜蒿大火炒至嫩梗完全熟透且仍脆，按腊肉咸度调节。 用食品温度计确认腊肉中心热至74°C。",
+        "text_en": "Toss mugwort over high heat until stems fully cooked and crisp-tender; adjust to pork saltiness. Check the cured pork is heated to 74°C at the center."
+      },
+      "1": {
+        "text_zh": "可靠来源藜蒿去老叶和老梗，洗净切段，腊肉按包装处理切薄片，蒜切片。 只用正规食品商家销售的食用藜蒿嫩茎。",
+        "text_en": "Trim reputable mugwort stems, wash and cut; prepare cured pork per package and slice thinly; slice garlic. Use only edible water artemisia stems sold by a reputable food retailer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-a323692150e67bda"
+  },
+  "v4b-8b7179f816f13c6d1bdb": {
+    "name": "海米冬瓜",
+    "original_sha256": "0456d4422574533d7ae8c020c352b6a210e3c8f1b4ef012494a346caa83367ef",
+    "staged_sha256": "a2b8d1b3914f2158bb4ad08cc8950f5fcf25fa9f828fda3ea6f6f58d59422e30",
+    "basis": "soak dried shrimp briefly and discard soaking water, simmer winter melon and shrimp until fully cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ae4dbb7ead9f95e0858c": {
+    "name": "醋椒白菜",
+    "original_sha256": "03c967feed48ba0734f939e9eeb419272bd87fc2dfffecc67bd4ec2d43479d45",
+    "staged_sha256": "0b28c8484ba6e2478e0502181fa5b2a2aee79b3eab7745223da0c566061e2a2c",
+    "basis": "sauté firm cabbage stems first, then leaves with white pepper and vinegar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-018edc29968016c8ffa8": {
+    "name": "芫爆里脊",
+    "original_sha256": "3feb834cc81eb71a01b299124e3fc3057676e1094d3225fe33010b1ec854e54c",
+    "staged_sha256": "40f8d4235a9191dcfc4a206b75c183ec7d97e781f0594a02cf3d465c911c39ab",
+    "basis": "sear pork and verify 71°C, wilt cilantro stems and toss with vinegar",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_shandong",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "加香菜、白胡椒、醋与余盐大火翻炒至香菜梗熟嫩，立即盛出。 用食品温度计确认较厚的猪肉条中心达到71°C。",
+        "text_en": "Add cilantro, white pepper, vinegar and remaining salt, toss over high heat until stems tender, serve promptly. Check the center of the thicker pork strips reaches 71°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-530fdd5f7b8f94dfa710": {
+    "name": "滑炒鱼片",
+    "original_sha256": "0fc29cbc07b1ca1746f0837cc6af35aed641851a54935bb5c7789f0c1d97c22e",
+    "staged_sha256": "2c1ba309c332e49a6db6f899e7b38814799dec883e94c641cb7dda687cc840c5",
+    "basis": "remove fine bones, split starch between egg coating and sauce, verify fish 63°C and coating fully set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "wok",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "egg",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

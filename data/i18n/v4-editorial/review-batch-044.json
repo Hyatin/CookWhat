@@ -1,0 +1,620 @@
+{
+  "v4b-04c5aea22dc0ce8b3625": {
+    "name": "德式土豆汤",
+    "original_sha256": "e6ed9375ae8569d95ecb528d00e669c8e734dd3bb5562ee598afca0b45912a8e",
+    "staged_sha256": "c4349a656ffc06c4fcb69b06eb765ff80071b55cbc66d497de90c90a57ecee70",
+    "basis": "wash leeks then soften in butter, simmer roots fork-tender, mash by hand before cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-4e7a78f455ee291411d1": {
+    "name": "希腊豆汤",
+    "original_sha256": "e5a802161ae958470535092bc957f5952a27aef3925c3a98eabc29d58db43f62",
+    "staged_sha256": "5632cb4e6c4ea285a840253354b05be83c82e0d840e5e4c0fd00bf7c09b9d25e",
+    "basis": "fully cooked canned beans heated through in softened aromatics and stock, no blending",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "celery",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-8e2ad3e38877d20b4d08": {
+    "name": "保加利亚豆汤",
+    "original_sha256": "2cf476bfdc12cb8a7bc64a7438eea852c330bf62b7515bf7bcb5430270d11ad2",
+    "staged_sha256": "bb051a52b99a88846dc5b0308b6c3852460a4b169d5fbab754cd3e5d339baa30",
+    "basis": "add tomato-water immediately after paprika to avoid burning, finish with mint",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "bulgarian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i4",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱胡萝卜甜椒，低火加甜椒粉，立即加番茄水。 用配方中的油炒香配料。",
+        "text_en": "Sauté onion, carrot and pepper, add paprika over low heat and immediately add tomato and water. Use the measured oil to sauté the aromatics."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-05c06f893abe707953ea": {
+    "name": "意式栗子鹰嘴豆汤",
+    "original_sha256": "52ddc8f326b1f9efa1f78fea0ea5d370ec390d700a09cd28f56c3364a0fcd67a",
+    "staged_sha256": "494cf495aebd791f10ef39bedcfdc36aa75f8154fa0ddcfaeaf43ff1353d0947",
+    "basis": "starting with cooked chestnuts and canned chickpeas, partially mash for body and remove rosemary stems",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱蒜迷迭香，加入栗子鹰嘴豆和汤。 用配方中的油炒香配料。",
+        "text_en": "Sauté onion, garlic and rosemary, add chestnuts, chickpeas and stock. Use the measured oil to sauté the aromatics."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-380f3eaaac23dea79d16": {
+    "name": "波兰黄瓜汤",
+    "original_sha256": "3f6113b716799a230ddcbb9123f860655d4dd5e59ee330e4f5bc8db559bef8d9",
+    "staged_sha256": "032ca88a4aae5ed4a0997256641f60062e665b204f49fea2f68975fce3802d36",
+    "basis": "roots cooked before acidic pickles, tempered sour cream and fresh dill; dill-pickle purchase specification",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "polish",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "黄瓜粗擦，土豆胡萝卜切丁，莳萝切碎。 酸黄瓜选用莳萝风味的市售腌黄瓜。",
+        "text_en": "Grate pickles, dice potatoes and carrot, chop dill. Choose commercially prepared dill-flavored pickled cucumbers."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-aa13b87fb558e540ad7c": {
+    "name": "河南糊涂面",
+    "original_sha256": "b6a11fa9134a261114a2d39593fc96ac28b4f3b1d1cbe8a8ff2cf3347eaa2746",
+    "staged_sha256": "5fe3631f837b2a7e5b04b3b61fc7760b6d305cbfcd8fb4281cca58e2a807579c",
+    "basis": "split measured water, boil peanuts until tender, cook noodles and slurry fully and add greens last",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "whisk"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "peanut",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-18cf666b9a746b3fbd3b": {
+    "name": "越南香蕉椰奶甜汤",
+    "original_sha256": "38a77e293317cdfb0d7b1d67ae5b7a6c263567921fd4b55576dfbed99cb8c9fe",
+    "staged_sha256": "a942ca5c9feeb3932aff726724277c8c55190fd8eb1d8ca665ec4efc28f16fba",
+    "basis": "cook sago pearls to translucence in measured water, heat ripe bananas gently in coconut milk",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "peanut"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-4ae89dba9c4414f95bc5": {
+    "name": "泰式椰奶西米",
+    "original_sha256": "35b1cceb4765518c8a4826465fc494cc11e20786871ae060fd97a4a3ebaf57d4",
+    "staged_sha256": "48f4c37e4e68fcc7de77bcc25b3d9cd21e413f1d759a5d1a03cfa6e5744759f7",
+    "basis": "follow package pearl timing, check no white core, combine with coconut milk and serve or refrigerate promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "tool_72158a07af69eaa9",
+      "refrigerator"
+    ],
+    "cuisine": "thai",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-26104ca54e67ddfbabbe": {
+    "name": "老北京面茶",
+    "original_sha256": "d97c34900dd87dcc84aa46b442de0d4011f971af5d7913a831945cfe65c4cdb6",
+    "staged_sha256": "5faa9ebdd2f103a7ceb8ff68c5fd593807a13a7c19a0e9faae43edecd2d3d56e",
+    "basis": "split water for millet slurry, whisk into boiling water and cook completely, warm sesame topping",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "whisk",
+      "frying_pan",
+      "mortar"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-c6e44e404d47b9531a89": {
+    "name": "伦巴第奶油玉米糊",
+    "original_sha256": "7359a958a4d26fb4a86b17404dedb8c0de7320a20331a229796e5570c719890c",
+    "staged_sha256": "ff6811e9cebc243713be2d4d314ca5feabb3e56c18f39a2dd2dbde7d0fcd9bd0",
+    "basis": "cook coarse polenta in water and milk according to label, off heat add Fontina and butter",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-bbc6c7679e73c789309a": {
+    "name": "法式红酒炖梨",
+    "original_sha256": "353528473d8d48d9ab751d39744b82500106778696956dcabf54e2cd24a4ab31",
+    "staged_sha256": "5e5823663b4be71bf460bc44b5e6ec83c71207f40c4af68f5117136d7859010a",
+    "basis": "poach pears in wine and spiced orange syrup until knife-tender, reduce syrup and cool promptly if storing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-9b46b6b986b6d2decb44": {
+    "name": "丹麦苹果甜点",
+    "original_sha256": "f6bfe40bd3d9a02d65e96979e2796927f1eedac757e41279abdca3536e0f6812",
+    "staged_sha256": "08c0ab89d8dd190be1417068c4a67985571e40edf772a41a86ffb79ce087f2bf",
+    "basis": "split sugar between poached apples and toasted crumbs, cooled layers with chilled cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-7f8a5919a5f44672eff8": {
+    "name": "日式红豆年糕汤",
+    "original_sha256": "5c20d01085f4d5226669080c3f4365e92d273a9d2d5b088703afb873a01cf0ef",
+    "staged_sha256": "a6c92d4a2e1188a9b5352185fb1c455ea8a71d9c732b5277f787a0295798a360",
+    "basis": "soak chilled, boil soaked adzuki 10 minutes then tender, mochi choking precaution",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-765ae802c53d6425093e": {
+    "name": "东北茄子炖土豆",
+    "original_sha256": "85c9de3e66eb70f7e8e5a4b8e1069c4e5b297ef7be43c17c465a9b8c051aae21",
+    "staged_sha256": "ab2a017b4b9ab767cac715846dd381fa673881baff8e248e193331383460c3b7",
+    "basis": "bloom soy paste and aromatics, measured water simmer until potato fork-tender and eggplant soft",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-b5dba444a0572bd8c535": {
+    "name": "奥式土豆炖菜",
+    "original_sha256": "3b075e6f417a2a5725eff5c7e1ae1ba3fe0d781fafbac2bdffdc5fcae8df30bb",
+    "staged_sha256": "f43da8edcbb065e226e428062134b78562a69cbe42cb81cdc69b0d75ea9bed89",
+    "basis": "keep paprika off heat before broth to avoid scorching, mash part tender potato to thicken",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i8"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-5e750c2d22e358a61f09": {
+    "name": "西班牙番茄炖蔬菜",
+    "original_sha256": "174257431ca62d80b14d2ec31e17e70f6bb007fba5140844c579a5e301f21ac2",
+    "staged_sha256": "0a50864a114e7feefa05b0102ed09d83d23553aacca6889a4461597522d63f2a",
+    "basis": "staged peppers, eggplant and zucchini fully cooked before reduction, discard bitter zucchini",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot"
+    ],
+    "cuisine": "spanish",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "茄子西葫芦甜椒切2厘米丁，洋葱蒜切碎，番茄压碎。 西葫芦若有明显苦味应弃用。",
+        "text_en": "Dice eggplant, zucchini and pepper 2 cm, chop onion and garlic, crush tomatoes. Discard any distinctly bitter zucchini."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-027b83026d39d258e8ec": {
+    "name": "萝卜丝饼",
+    "original_sha256": "48c77416afaf504176f2de72eef65ee7a147b39406e9398906aa041c55bcfb2c",
+    "staged_sha256": "281b3c4b7bae3741fe2d92f97ac13217ef24f5766fd382bc69cbfbc12c54b4f2",
+    "basis": "62% hydration dough, salt and squeeze radish, split oil between filling and pan-frying",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "rolling_pin",
+      "frying_pan",
+      "grater"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "面粉、水和2克盐揉成软面团，盖好静置20分钟。白萝卜擦丝，用余盐腌10分钟后挤干，小葱切碎。",
+        "text_en": "Knead flour, water and 2 g of salt to a soft dough. Cover and rest for 20 minutes. Grate the radish, salt with the remaining salt for 10 minutes, then squeeze dry. Chop the scallion."
+      },
+      "2": {
+        "text_zh": "静置结束后检查面团可以擀开且不易回缩。",
+        "text_en": "After resting, check the dough can be rolled without springing back."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-0147a3a708012be8f923": {
+    "name": "意式硬粒小麦面团",
+    "original_sha256": "44e0984ad332541c09662f3fb60dd7959524e2596023ea933e11a29e2632ce79",
+    "staged_sha256": "413b419fdea498d1aaacf691df7b0215c60194595d382769f18c2153667861fe",
+    "basis": "50% hydration semolina dough rests covered, shape and boil through before serving as fresh pasta",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-7fbf550e87ba3819de25": {
+    "name": "意式牛奶杏仁冻",
+    "original_sha256": "70c07f35f1bb4ec0f792968e4570cc407a995c0878d2850faa7fe9e7650dccc5",
+    "staged_sha256": "bb8037359d60ef1ebf873192fe1a22b307091721b52bae66744e566f99c41476",
+    "basis": "starch set at 9%, use heatproof shallow serving dishes instead of specialized molds, chill promptly and add toasted almonds",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "whisk",
+      "frying_pan",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "almond"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "倒入分装用的浅耐热碗，快速放凉后冷藏至凝固。",
+        "text_en": "Pour into shallow heatproof serving bowls, cool promptly and refrigerate until set."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "意式杏仁奶冻",
+      "Italian almond milk pudding"
+    ]
+  },
+  "v4c-fc37f289f21ff3e25eb7": {
+    "name": "意式披萨面团",
+    "original_sha256": "8df32b6154ee231b8c7feb13ead28feca1c203189e4009a6952c70b8427dc31e",
+    "staged_sha256": "29b03d23ffcbdae40dc9ad20994c1fdec3e9362e5b6fa6d5a3ad22c76bfbbe64",
+    "basis": "65.7% hydration yeasted dough, bulk proof and 20-minute bench rest; bake to cooked base with oven-safe tray",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "oven",
+      "baking_sheet"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "4": {
+        "text_zh": "烤箱预热240–250°C，烤至饼边焦香、底部熟透无湿生面；含肉馅料需预熟或确认安全温度。 确认烤盘可在此温度下使用。",
+        "text_en": "Preheat oven to 240–250°C and bake until rim browned and base cooked with no raw dough; precook meat toppings or verify safe temperature. Check that the baking sheet is rated for this temperature."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "披萨饼皮",
+    "identity": "Same pizza crust dish as legacy 216, distinct bread flour and no added sugar with measured formula and two rests."
+  },
+  "v4d-0d7f4abd528d7755b499": {
+    "name": "河南蒸菜",
+    "original_sha256": "babce58b11ffa80eb8e2f8169c0c333ca981e3190dcdbd994697d5a1578a372f",
+    "staged_sha256": "4e5f5ab5b85f597a13431ddbea476005ad0bc70cdc5065c62fb6ecc3bec88e39",
+    "basis": "dry greens and lightly dust, steam fully to cook raw flour, add dressing just before serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "wheat",
+      "sesame",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "蒸锅水烧开，蒸屉垫布并松散铺菜，旺汽蒸7–10分钟至粉层熟透。 用配方的水烧开上汽，确认锅中水不会烧干。",
+        "text_en": "Bring steamer water to a boil, line basket with cloth and spread greens loosely. Steam 7–10 minutes over strong steam until flour is cooked. Bring the measured water to a boil in the steamer and make sure it does not boil dry.",
+        "added_refs": [
+          "i9"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-bbb37c064df00e9d3466": {
+    "name": "云南菠萝饭",
+    "original_sha256": "71f6c8c3649c0d2cf2a17c2b2650069806690aec9e9d9c7d3204ee3ef5662a7e",
+    "staged_sha256": "f008fdc54d0e0b835fa81ad8357737bfabd77624cd6706dc508c33ad92b2c769",
+    "basis": "glutinous rice soaked chilled, steamed until no hard core, finish with diced pineapple and measured coconut milk",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "泡好的米沥干，配方中的水用来给蒸锅上汽。",
+        "text_en": "Drain the soaked rice and use the measured water to bring the steamer to a boil.",
+        "added_refs": [
+          "i6"
+        ]
+      },
+      "4": {
+        "text_zh": "装入洗净的菠萝壳或盘中立即食用。 剩饭尽快分浅容器，1小时内冷藏。",
+        "text_en": "Transfer to clean pineapple shells or plates and serve immediately. Divide any leftover rice promptly into shallow containers and refrigerate within 1 hour."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

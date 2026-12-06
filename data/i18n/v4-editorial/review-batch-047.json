@@ -1,0 +1,657 @@
+{
+  "v4b-a4d6fb829f484558c4fa": {
+    "name": "青椒酿肉",
+    "original_sha256": "0907248574acc9b84f5a18ed0b75396847bc2609418119e05481ecf1e813842b",
+    "staged_sha256": "239a20a9989162cc88ea8b2ffa9941867b34a216cb4e28b7c03af4f4042d9d90",
+    "basis": "split measured water and soy between minced pork and pan sauce; sear filling side then simmer until center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0cd7493760558e416af5": {
+    "name": "糖醋荷包蛋",
+    "original_sha256": "5fc42354a72cba1694291e90c0e8c46040e6340bf908b2e08e32f29940f3bc47",
+    "staged_sha256": "2a002b273c4d7d12c773bdd1be2b9e0c9cadc17bdd700053c3a587d0edab7ec9",
+    "basis": "fry both sides and cook yolks fully set in reduced soy vinegar sugar sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "egg",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-120061619e3d953ca6e7": {
+    "name": "法式奶油烩鸡",
+    "original_sha256": "6b7cfc259b154558c11fdb09c3711a9d3bee59ea3b03417dfe10a54427daea53",
+    "staged_sha256": "d6431c91e2d74172a17316599cd07df59c172b9782f31857f6a3017f77968392",
+    "basis": "browned thigh chunks simmered with wine and mushroom, add cream near end and reach 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c56282442deaa04625d1": {
+    "name": "法式香槟鸡",
+    "original_sha256": "676c953f3168b62044fd77d56bd746a6f376a515203789cf50557e510127f56c",
+    "staged_sha256": "5b558fcc418e9dcfdac1d9f70116286c0ff8bd21718098aa1ed07566b3e91194",
+    "basis": "dry sparkling wine and shallot base, no mushrooms, reduce stocks before adding cream and verify chicken 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6f98d34e321fc63a69cb": {
+    "name": "法式白汁鸡肉",
+    "original_sha256": "cbf038012dbc1687bc955abd4996aef865c13139d05cc4b0b50d2e031c141989",
+    "staged_sha256": "2b3c5bb363f36925b4d0c7a5a9cca5519bb1cc58735d8d0500d93042248f080d",
+    "basis": "poach chicken and roots, prepare roux in butter, measured broth and cream, confirm 74°C before serving",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "pot",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wheat",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "鸡肉蔬菜用高汤小火煮熟，捞出；另锅黄油炒面粉1分钟，分次加煮汤和奶油盐煮成白汁，鸡肉蔬菜回锅。 用配方中的无盐黄油制作面粉糊。",
+        "text_en": "Poach chicken and vegetables in stock until cooked, remove; cook flour in butter 1 minute, whisk in cooking broth, cream and salt, return chicken and vegetables. Use the measured unsalted butter to make the roux."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-7b14c4de32bbd2ee7f6e": {
+    "name": "法式普罗旺斯橄榄鸡",
+    "original_sha256": "d29db824196989c96f1633023f0f23cebd311d371700820df7be817de8c049bf",
+    "staged_sha256": "2277410a7953d01ffd4bf1876788fa48d852831e71c0124c22cb4039396c86a6",
+    "basis": "bone-in chicken browned, cook with tomato and herbs, olives last, verify 74°C away from bone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "用食品温度计在鸡腿最厚处避骨测到至少74°C。鸡肉不足温时继续煮，酱汁若过稠可加少量热水。",
+        "text_en": "Use a food thermometer to measure at least 74°C in the thickest part of the chicken leg, away from bone. Cook longer if needed and thin an overly thick sauce with a little hot water."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2770d9e456570e70b119": {
+    "name": "意式罗马甜椒鸡",
+    "original_sha256": "566264bd186ca6013ce4a299baf5d4fb4d6d332135b1007af05f06252eda0b51",
+    "staged_sha256": "5c5614875a4bb0b01f948a6954922c91a37d0ea6919fbdad4819a96669e03514",
+    "basis": "peppers soften in tomato-wine braise after browning boneless chicken, finish 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-659b46eeb4ed5c850e81": {
+    "name": "意式橄榄鸡腿",
+    "original_sha256": "0c9142c907584c50ce1445823fffd552d724775e169fd32ba8947f44bfc3f4bd",
+    "staged_sha256": "7283de86de6f150cb3a4f7fc3dfeef3793366ee173fb4b9d3da2612337575fe4",
+    "basis": "green olive and rosemary white-wine variant, check chicken leg 74°C away from bone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "用食品温度计在鸡腿最厚处避骨测到至少74°C。鸡肉不足温时继续煮，酱汁若过稠可加少量热水。",
+        "text_en": "Use a food thermometer to measure at least 74°C in the thickest part of the chicken leg, away from bone. Cook longer if needed and thin an overly thick sauce with a little hot water."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-6f8f26b8d5f3b22060bd": {
+    "name": "意大利马沙拉鸡肉",
+    "original_sha256": "16935737090354dd4438df79989972584bff737ce5330d65e1a6ac41dc22d760",
+    "staged_sha256": "771ad31dcba8e38100fccec631f841a18130df1e264608460a165cf45e2cf7eb",
+    "basis": "thin flour-dusted cutlets and mushroom Marsala sauce, cook to 74°C after returning meat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c78a2b9ded172f0a1d9f": {
+    "name": "意式白葡萄酒鸡",
+    "original_sha256": "c1900aea327e5eae61b5558a302581b2e92234e9be1337bcf6f5d3641f8456fd",
+    "staged_sha256": "157d0dc6eff358e33ed47f18d3bd10bfbde244c94b66185d84828ae20a3b9908",
+    "basis": "garlic and white wine without mushroom, thin floured cutlets cooked to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-a38b22bb2799a397"
+  },
+  "v4b-d620d65417e1ca6774d5": {
+    "name": "德式蘑菇奶油猪里脊",
+    "original_sha256": "824fb58955055b969bef9a445f24f3b12a2cac9c0d50929ba78f98a1e6523402",
+    "staged_sha256": "c5ab23bf71573fbf1dd5910c8679ef9b0109e01b3f54224a15be0099a64a523a",
+    "basis": "2 cm medallions seared first before reduced mushroom cream sauce, finish to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-17d69c67453d07b5046d": {
+    "name": "德式奶油蘑菇猪排",
+    "original_sha256": "3a28a722edd6408d0f2ea34b48dcb8cece1dd954ce344579523a78c60b371c96",
+    "staged_sha256": "77e98f41ae83209f6f6712eef62c0ca87b2f4518b608af31079e6a69a6afdb5b",
+    "basis": "unbreaded pork chops variant rather than tenderloin, cook 71°C in cream sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "德式奶油蘑菇猪排",
+      "German pork chops in creamy mushroom sauce"
+    ],
+    "existing_dish": "dish-9b63ae5314efd8ec"
+  },
+  "v4b-21745807bff798bb125f": {
+    "name": "荷兰猪排洋葱汁",
+    "original_sha256": "4d0741e4da08331a57fb9791f97da1d0f00f40d36d2d2a3d4952d64f53b09656",
+    "staged_sha256": "f875f7d992ba39e0b8fc3f21ce87620f983739a8566a460fbd6e374de2815f83",
+    "basis": "golden onions, flour thickening and Dijon define sauce, pork cooked to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "wheat",
+      "mustard",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "用食品温度计确认肉最厚处至少71°C；必要时继续小火加热，酱汁过浓加少量热水。 测猪排时避开骨头。",
+        "text_en": "Check thickest meat reaches at least 71°C using a thermometer; cook longer if needed and loosen sauce with a little hot water if too thick. Keep the thermometer probe away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "荷兰猪排配洋葱汁",
+      "Dutch pork chops with onion sauce"
+    ]
+  },
+  "v4b-0ad089528451dab04164": {
+    "name": "荷兰苹果炖猪排",
+    "original_sha256": "73ebbf2e209374f2578e9c792b2804fdaa5b8b84b2d89cd3623534823f1ba6bd",
+    "staged_sha256": "c577440447cf51d33857f25dff3b84049c0cd6094e7c3f5c093d7e70372bceda",
+    "basis": "thick apple slices added late in cider-onion braise without cream, 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "用食品温度计确认肉最厚处至少71°C；必要时继续小火加热，酱汁过浓加少量热水。 测猪排时避开骨头。",
+        "text_en": "Check thickest meat reaches at least 71°C using a thermometer; cook longer if needed and loosen sauce with a little hot water if too thick. Keep the thermometer probe away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0d194baa60cb6abb4222": {
+    "name": "法式里昂猪肉排",
+    "original_sha256": "8d52e6853b730012e41a24773add113d056f386d0ceeef4e5d81ff5fe2ffe136",
+    "staged_sha256": "4ca6ea69e00fe30be0cd65fb0c55a2a80c859e1235e7d9e99b0656ebf99a262b",
+    "basis": "pork chop instead of minced patty, browned onion and vinegar-wine reduction to finish at 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "sulfites_possible",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "用食品温度计确认肉最厚处至少71°C；必要时继续小火加热，酱汁过浓加少量热水。 测猪排时避开骨头。",
+        "text_en": "Check thickest meat reaches at least 71°C using a thermometer; cook longer if needed and loosen sauce with a little hot water if too thick. Keep the thermometer probe away from any bone."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式里昂洋葱猪排",
+      "Lyon-style pork chops with onions"
+    ]
+  },
+  "v4b-166d1509eb92d9f1e610": {
+    "name": "意大利白葡萄酒小牛肉",
+    "original_sha256": "edbf596376f495e737912a7e602baa23ce65a10f7104dc74d84c5288be09e11f",
+    "staged_sha256": "db85c8bcb6f606e1759c26058e4204ea29ff8871b699c585ee82d16c39b4cf2e",
+    "basis": "floured thin veal, white-wine-and-stock pan reduction and parsley",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-94f9338f9b3295ce"
+  },
+  "v4b-65408c80c59e910a0ee5": {
+    "name": "荷兰煎饼",
+    "original_sha256": "fbfc4ce04bea02b0312fabbaa0b6e94ca96e87f06ce8153ebe325e05144d35e4",
+    "staged_sha256": "e54701e94b5380ad84b758d08d328b1cb0d9b662be3bc9c6233d92eff4b00221",
+    "basis": "thin pourable batter, short rest, set edges before flip and no raw center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-82a74067f9b0207b7f58": {
+    "name": "荷兰培根煎饼",
+    "original_sha256": "5405d19bf6895e4db64b253e4ae05d480a8babbaf540dbcd3e9f0d19acbde011",
+    "staged_sha256": "4c0b94f809986e93afc6e080e4f767bc2ee62b6cf2ef9937438c75240c633812",
+    "basis": "bacon fully cooked before batter poured over it, both sides browned and egg batter set",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "wheat",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "培根分批煎至全熟，倒入面糊覆盖，中火凝固后翻面。 用适量配方黄油润锅；培根全熟后再倒入面糊。",
+        "text_en": "Fry bacon in batches until fully cooked, cover with batter over medium and flip once set. Grease the pan with some of the measured butter. Pour in batter only after the bacon is fully cooked."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-cca19a047d675a2c"
+  },
+  "v4b-05310e4d5bc7a06f94d9": {
+    "name": "荷兰奶酪煎饼",
+    "original_sha256": "af2988a44fc307d9a01c85cbfe8cb04bab47adea9b1f89d545a5a2a32b55cadc",
+    "staged_sha256": "b1c8ab63cb1fadfa3be8a1aa5c116f47279d1491603ff92b74c4fba12bc64acc",
+    "basis": "Gouda scattered over batter before flip, cheese melts and batter fully cooked",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl"
+    ],
+    "cuisine": "dutch",
+    "allergens": [
+      "milk",
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-cca19a047d675a2c"
+  },
+  "v4b-67e6f77271c140ddb88e": {
+    "name": "瑞典煎饼",
+    "original_sha256": "df73563df23c32067c2052981a96dc35bf99a2cf3f8483003c2c11786ba0134c",
+    "staged_sha256": "34be0bef13ce7f22100619a8c7dc7c83d94e6c553f5d688bf57b29f62c6331c4",
+    "basis": "lower flour ratio and melted butter in batter yield very thin folds; no raw batter",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-d89a4c785394537caf82": {
+    "name": "奥地利皇帝煎饼",
+    "original_sha256": "9507a92b3564d164fb5e044c5726092045e2d364b9bd3430a29f1fbb21492529",
+    "staged_sha256": "d5865b7e9e7f4f819f41c62a6fb0eaca59ef9bb24a20d0bcd9d82e3d99bdbc5f",
+    "basis": "separated egg whites folded with raisins, cut and turn thick pancake to cook through before caramelizing pieces",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ca8cdf6f7de73ccf534b": {
+    "name": "荞麦咸薄饼",
+    "original_sha256": "e97cc22921725a64a22901fca0d3345e07f58716874d0a1d4f43c66a376eae71",
+    "staged_sha256": "5d2e75f15373bb8354ddbbd3fc971c7cef063599ae2c6d5cd5cfcc347f3ca18a",
+    "basis": "buckwheat batter rested, thin crepes cooked and folded with ready-to-eat ham and hot melted Gruyere",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "egg",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

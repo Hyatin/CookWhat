@@ -1,0 +1,656 @@
+{
+  "v4a-f5620deb27589aa3a4d3": {
+    "name": "香蕉煎饼",
+    "original_sha256": "e7b1ae6300ca5d10a7847701c65c288bad46af2da63894cebb3464298c71b8bd",
+    "staged_sha256": "7bf5037d80daeea7adbd195bcbee5dcd296098b88668dca13fc5ed5c00993336",
+    "basis": "8 cm batter discs at most 1 cm thick, fully set egg and flour, remove off-topic vegetable template",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "whisk",
+      "mixing_bowl"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "检查中心没有湿面糊，鸡蛋完全凝固。表面上色过快时转小火，盖锅煎至中心熟透。",
+        "text_en": "Check that the center has no wet batter and the egg is fully set. Reduce the heat and cover if the outside colors before the center is cooked."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0b77c56b4ce2dbc9ad26": {
+    "name": "法式蘑菇猎人鸡",
+    "original_sha256": "dc571614ad834526c51c974fa3f2294f3dca7dddef8aeb465d7c0f99176dbf85",
+    "staged_sha256": "588ab2bdfab07484e2010b84f5586c94ace0acf19b7b0d126af5e738fd0e8d38",
+    "basis": "brown chicken separately before mushroom and shallot sauce, return promptly to cook to 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-26f57665554253ea7b18": {
+    "name": "意式普塔内斯卡鳕鱼",
+    "original_sha256": "018542b4fe57f2f6974b2d8e1a17228a7582d3f4637a5c3550d890f35ebc6bfd",
+    "staged_sha256": "b2e0936c1c1f88241848b255c723e446953aa28eca348e4c3b1f7e87c087b2d7",
+    "basis": "specify sauce preparation of aromatics and capers, cod checked at 63°C before serving with bones removed",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "蒜切片，干辣椒剪碎，鳀鱼切碎，橄榄切半，刺山柑沥干。",
+        "text_en": "Slice garlic, snip dried chili, chop anchovies, halve the olives and drain the capers."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fc1dd66b8598b54e9137": {
+    "name": "椒盐虾",
+    "original_sha256": "a499bfb832e34cb6bfe330c7b83fabcb9bcd0d0cb9cd566f6135413841f044e6",
+    "staged_sha256": "763d026f614dfafc15add3dc7238df58b2c8a21db8a97864d212ea74361bc173",
+    "basis": "dry deveined shrimp before starch dusting and batch pan-frying to 63°C; separate oil for sliced garlic",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "mortar",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "crustacean"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "虾薄裹淀粉用热油分批煎脆，内部63°C。 用大部分配方油，留少量炒蒜。",
+        "text_en": "Dust with starch and shallow-fry in batches until crisp and 63°C inside. Use most of the measured oil and reserve a little for frying the garlic."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-26a6d80bdb6bb039b968": {
+    "name": "香煎扇贝",
+    "original_sha256": "4ef17dad34abca7d9a06f1d303d4832dc297c7770ca7eef64fa76dc314b6cf0c",
+    "staged_sha256": "01388cd8bc375465fc73bf740363c52085f510d18f6c997b39729a62126f7309",
+    "basis": "pat dry, sear in single layer, butter baste until opaque and 63°C, add lemon",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "mollusc",
+      "milk"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-af9b1e7886932cb4af44": {
+    "name": "意式罗马风味小牛肉",
+    "original_sha256": "3eb33e81ebcce6579eea9449f934133453bbbd8c9df26abc22e1eacab2cfd075",
+    "staged_sha256": "e23cf4cb3c8f522cf537876f8551e89f0e92d55084c2386597af18e58742f21c",
+    "basis": "5 mm veal layered with prosciutto and sage, wine reduction, remove toothpicks",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8d160f66fcf1fd2990e9": {
+    "name": "意式柠檬小牛肉片",
+    "original_sha256": "4db4ff9c9b777b86b168e9c28a9d013f12ab04e89c185b76f18b531c56ecf4e9",
+    "staged_sha256": "d95d4c636ce262f50f1d0be60388b85cf4f339cf85a51393405569f6d6de538a",
+    "basis": "flour-dusted veal to 71°C, separately reduce lemon juice and stock",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4b8ea8d29c37c7f98f74": {
+    "name": "意式马萨拉酒小牛肉片",
+    "original_sha256": "58072eb6ba97f95f872981e2f6b00e586905fcba510f1e6b6e7a0af71b4491be",
+    "staged_sha256": "6cc73f3798a5f8d8cf7471ec6bf23b183e28e33475362f096aa68d7d272bd142",
+    "basis": "flour-dusted veal to 71°C, Marsala-stock sauce instead of lemon",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-94f9338f9b3295ce"
+  },
+  "v4a-2f58270c3bb55ae77fe1": {
+    "name": "博洛尼亚小牛排",
+    "original_sha256": "f169762897abf3eaae46db21aa3e8755343de0e441ccdb84fe791dde0c9c4786",
+    "staged_sha256": "85d21f0df5586bb20ac9329cfc0e5c94d76c70350f8615bae846eb83f611cede",
+    "basis": "breaded veal cooked to 71°C then covered to melt Parmesan and heat ham with stock",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg",
+      "stock_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-04dde6881c0ed5b07722": {
+    "name": "法式小牛排奶油蘑菇",
+    "original_sha256": "b443ad148be5b46e420bf5aba9d07007a52a90a475de459afdc7cf1ecdd4855b",
+    "staged_sha256": "341b3e6317e514a4764186b9cd060297ca990efe8fdbc6f257bfd51c1e3b3618",
+    "basis": "split measured butter for the veal and mushroom-shallot cream reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-179a473289274d25fbfb": {
+    "name": "法式小牛排诺曼底风味",
+    "original_sha256": "9df1b341d907e1fa8ffed12211a0a1b514e4f91dd469db6d12100f45bb1039ed",
+    "staged_sha256": "415aeb95869df2e2ad299acd63b2392151ddd221e75938e4997fb44365681b32",
+    "basis": "split butter for veal to 71°C and apple wedges, then reduce cider before adding cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "半量黄油煎肉至71°C盛出，余黄油煎苹果软嫩。 先用一半黄油煎小牛肉。",
+        "text_en": "Fry veal to 71°C and reserve, sauté apples in remaining butter. Use half of the butter for the veal."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7015c1bd12ecb45a4d83": {
+    "name": "法式脆皮小牛排",
+    "original_sha256": "4cc9fbb42261d9095be5c14d0f3021d90a3acea90e4bd2fe5de73de1f1e8f216",
+    "staged_sha256": "efcc14d434b12bc8d8a15a1de7e443ee0fcf927f6c30a33bd25165aec35711ea",
+    "basis": "season before breading, shallow-fry veal to 71°C, discard coating contaminated by raw meat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "小牛排拍至1厘米厚，先用盐和黑胡椒调味，再依次裹面粉、蛋液和面包糠。",
+        "text_en": "Pound the veal to 1 cm thick, season with salt and black pepper, then dip into flour, beaten egg and breadcrumbs in that order."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-dbec1d9747857d5a3291": {
+    "name": "法式芥末酱猪排",
+    "original_sha256": "28a1cb87acd48b2e5b14e75c746bf2db193abce47cda41a4fda723b22683db73",
+    "staged_sha256": "3493dbaf83f0011a729fadbeb0f858d01fa54f05669a10437bceb7c486ef1dda",
+    "basis": "pork chops at 71°C, reduce shallot-stock before mustard and cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "mustard",
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-ea72032c2267637bd771": {
+    "name": "法式诺曼底猪排",
+    "original_sha256": "069b6bb14dc5baae6d25ba1c0881158104b9d6513896c64e4cc1b045dacf715d",
+    "staged_sha256": "3e72cbbfd295d88a3ce60345292cedb389a2bbcf432565ec8f1af5d00dc4ba24",
+    "basis": "pork chops at 71°C, apples separately browned, cider reduced before cream",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-175d02aea1b2ab613619": {
+    "name": "法式洋葱煎牛排",
+    "original_sha256": "0f486b815e507813f3668478beaecb62010597e2af42683727bc1bdad87f0ebf",
+    "staged_sha256": "cb490813c1cd8a44eabb2a903f0953793dd3d0ecebad2fe8785389532c57a6b5",
+    "basis": "whole-cut sirloin 63°C and 3-minute rest, butter and onion pan jus",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2326f387b6fb1a2354f6": {
+    "name": "法式红酒洋葱牛排",
+    "original_sha256": "085923af8210e8c83e077b0b8e79f3aea1f41436e941bdcd8eae429a190bb25c",
+    "staged_sha256": "e19f4bb682557b2aa99cba61c8304d86b2964459be8eb8b4874cd9008c0ca11a",
+    "basis": "whole-cut sirloin 63°C and 3-minute rest, red wine-shallot butter emulsion",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油煎牛排两面至至少63°C，取出静置3分钟；炒葱倒酒和高汤。 牛排用配方中的煎制用橄榄油煎。",
+        "text_en": "Sear steaks to at least 63°C, rest 3 minutes; sauté shallot, add wine and stock. Sear the steak in the measured cooking olive oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-016482933198c5e8"
+  },
+  "v4a-b8bde85915d8a970f2a2": {
+    "name": "意式芝麻菜牛排片",
+    "original_sha256": "a6a1df450abf0ea3ca32034f71e1a1c3a52d6a4dd1c1ab867a9fb07a50736041",
+    "staged_sha256": "d70f5a29bd05d5cf19b12b908bfb45930bab2faac73ba616d90a0feb07579314",
+    "basis": "whole sirloin 63°C with 3-minute rest, avoid contact between raw meat and fresh arugula, slice over salad",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油中高火煎牛排两面至至少63°C，静置3分钟切薄片。 牛排用配方中的煎制用橄榄油煎。",
+        "text_en": "Sear steaks to at least 63°C, rest 3 minutes and slice thinly. Sear the steak in the measured cooking olive oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-0e72bfb64b194c214973": {
+    "name": "意式番茄酱牛排",
+    "original_sha256": "0ecd80d4a286467dc488f9f9ebd894c355783aad66d6f15aa02cb2ecd5268d3b",
+    "staged_sha256": "c186c306887bb9093f069b42de33b0514d754bbad0235cf554fb124cb25c91ca",
+    "basis": "sear steak then finish in reduced tomato oregano sauce to 63°C before rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "热油煎牛排表面取出，炒蒜牛至番茄煨15分钟。 牛排用配方中的煎制用橄榄油煎。",
+        "text_en": "Sear steaks and reserve; fry garlic and oregano, simmer tomatoes 15 minutes. Sear the steak in the measured cooking olive oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-9873353197bf5a88d74d": {
+    "name": "意式香醋猪里脊",
+    "original_sha256": "3e247dfaa5fa2450526d91d8bf8e8ebe8e498249e45ef533bc7928dbc1ac036a",
+    "staged_sha256": "a48720f28c95f3aacedfb114b99c0d74c42017cc19a79ac5daea0a7b88992e3d",
+    "basis": "2 cm pork medallions 71°C, reserve before balsamic-honey reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": [
+      "未满1岁的婴儿不应食用蜂蜜。",
+      "Do not give honey to infants under 1 year old."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e7a6271b32edde21abef": {
+    "name": "日式烤饭团",
+    "original_sha256": "31c766f309c0486422408c17c87e08a09da16278088ae1b4630156fd047f1d00",
+    "staged_sha256": "cdcb6397bb131cdc5965958c59c278f886afcfb5f470f5393e903ee8267b4b6e",
+    "basis": "shape freshly cooked rice, sear in skillet, brush seasoning and heat through",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "饭分四份压紧成约2厘米厚三角。 优先用新煮的米饭；若用妥善冷藏的米饭，煎至中心达到74°C。",
+        "text_en": "Divide rice into four, press firmly into 2 cm thick triangles. Use freshly cooked rice where possible. If using properly refrigerated rice, cook until the center reaches 74°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-859ae873966fda1035ac": {
+    "name": "意式白葡萄酒香肠",
+    "original_sha256": "f2bab469863b1420532b8643c4801978c9f66763b0252b39b55c170786d586a7",
+    "staged_sha256": "0618b1e1464c142fabcaa8d0ba1c82910c32b2f2d6c263918d8d90c43a02adfb",
+    "basis": "whole fresh pork sausages browned before wine simmer; verify 71°C or higher per label",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wine_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-e0a0e4375737eea72a16": {
+    "name": "柠檬鸡",
+    "original_sha256": "c445708703c40eb0a9f32fb4e9ea9c1672dd4cbe28e9d2c9ca221f94bb45923e",
+    "staged_sha256": "df26545f144c2ed43be3feb5dd81d9af2c734a233d73c8b7ce116862119907be",
+    "basis": "egg-starch coating on butterflied chicken, shallow-fry to 74°C, thicken separate citrus slurry",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-25d1c0d135d95f9a826f": {
+    "name": "客家酿豆腐",
+    "original_sha256": "2b1b3dbf1a802587671571c572ab5d09e139eccd6dfce28b163cf4003fab6a2c",
+    "staged_sha256": "684b2683b6bde545f772fa4da213fa246f02c751b601ec4c5749dddd95d3ae28",
+    "basis": "six tofu blocks filled with pork mince, sear and simmer until filling center reaches 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan",
+      "tool_297b602617bb66e7",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "mollusc",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

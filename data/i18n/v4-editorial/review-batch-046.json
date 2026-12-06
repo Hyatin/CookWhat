@@ -1,0 +1,682 @@
+{
+  "v4b-59f1f86173348b0d691f": {
+    "name": "法式酸模三文鱼",
+    "original_sha256": "58cc17ac9cac594bbd7aaf5d4101659585c457025723a268a029c61b74c340a5",
+    "staged_sha256": "38642fa79a61a84c0d3339f1d60c247e89c1f9fdd03f28ffd18b38dbbe521b3e",
+    "basis": "sorrel wilted at end of cream reduction, measured butter split for fish and shallot",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "三文鱼柳解冻后擦干，检查鱼刺，切成的两份。酸模去粗梗切丝，红葱头切末；黄油取一半煎鱼。",
+        "text_en": "If frozen, thaw the fish in the refrigerator. pat dry, check for bones and portion into two fillets. Remove tough sorrel stems and shred leaves; mince shallot; use half the butter to sear fish."
+      },
+      "2": {
+        "text_zh": "用留出的油脂在平底锅煎鱼，翻面后继续煎至鱼肉不透明、最厚处达到63°C，取出短时保温。",
+        "text_en": "Pan-sear the fish in the reserved fat, turning once. Cook until opaque and 63°C at the thickest point, then set aside and keep warm briefly."
+      },
+      "3": {
+        "text_zh": "余黄油炒红葱头，加入白酒收至约一半，倒奶油煮稠，最后拌酸模至萎软，盐调味。 将酱汁与熟鱼一起立即上桌。",
+        "text_en": " Soften shallot in remaining butter, reduce wine by half, simmer cream until thick, add sorrel to wilt and season with salt. Serve the sauce with the cooked fish immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-a8594750a707559aea1b": {
+    "name": "法式白黄油酱三文鱼",
+    "original_sha256": "cdd97e38e5a83a073633a8d955c46d17b5e61da39a4a8d1f8febc882c528ee81",
+    "staged_sha256": "f477cfa9c176290bd8883e2c7dbf11bef8f2cbe01d19b4ec697194a7a1c75511",
+    "basis": "wine-vinegar-shallot reduction whisked with cold butter off heat, do not boil",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "frying_pan",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "sulfites_possible",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "三文鱼柳解冻后擦干，检查鱼刺，切成的两份。红葱头切末；用少量黄油煎鱼，余黄油切丁冷藏。",
+        "text_en": "If frozen, thaw the fish in the refrigerator. pat dry, check for bones and portion into two fillets. Mince shallot; use a little butter for fish and dice and chill the rest."
+      },
+      "2": {
+        "text_zh": "用留出的油脂在平底锅煎鱼，翻面后继续煎至鱼肉不透明、最厚处达到63°C，取出短时保温。",
+        "text_en": "Pan-sear the fish in the reserved fat, turning once. Cook until opaque and 63°C at the thickest point, then set aside and keep warm briefly."
+      },
+      "3": {
+        "text_zh": "红葱头与白酒醋煮至约2汤匙汁，离火分次打入冷黄油至乳化，盐调味，不再煮沸。 将酱汁与熟鱼一起立即上桌。",
+        "text_en": " Reduce shallot, wine and vinegar to about 2 tablespoons, whisk in cold butter gradually off heat, season with salt; do not boil. Serve the sauce with the cooked fish immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-8e52494e52b4fd422b5e": {
+    "name": "法式白黄油酱海鲈",
+    "original_sha256": "ccf45a38a687218890b92a19d82391e423f7b5e4f5a212aefd8055c0dab0bc78",
+    "staged_sha256": "e11bba4e7a9c845b23e9c65ea8844a22e9084a9e94afd05f2268c8e161492075",
+    "basis": "same beurre blanc method but distinctly different core fish; reserve 10 g butter before chilling sauce butter",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "frying_pan",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "sulfites_possible",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "海鲈鱼柳解冻后擦干，检查鱼刺，切成的两份。红葱头切末；留10克黄油煎鱼，剩余黄油切小丁冷藏。",
+        "text_en": "If frozen, thaw the fish in the refrigerator. pat dry, check for bones and portion into two fillets. Mince shallot; reserve 10 g butter for fish and chill remaining butter in small cubes."
+      },
+      "2": {
+        "text_zh": "用留出的油脂在平底锅煎鱼，翻面后继续煎至鱼肉不透明、最厚处达到63°C，取出短时保温。",
+        "text_en": "Pan-sear the fish in the reserved fat, turning once. Cook until opaque and 63°C at the thickest point, then set aside and keep warm briefly."
+      },
+      "3": {
+        "text_zh": "白酒醋红葱头煮至仅剩约20毫升液体，离火逐块打入冷黄油乳化，盐调味。 将酱汁与熟鱼一起立即上桌。",
+        "text_en": " Reduce wine, vinegar and shallot to about 20 mL, whisk in cold butter off heat to emulsify, season with salt. Serve the sauce with the cooked fish immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-41bb8b6459489adb"
+  },
+  "v4b-11c0ce78be5f33816649": {
+    "name": "法式白黄油鳕鱼",
+    "original_sha256": "6734436388518afec5678a822d3261b661e2af426e814a4019ea174a7982db4c",
+    "staged_sha256": "3a04df1791da3fc027d95c83d1c828d6d8a861b7d74b5f83a2098efe22c3442b",
+    "basis": "distinct core fish choice, allocate 10 g and 75 g butter, emulsify off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "frying_pan",
+      "whisk"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "sulfites_possible",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鳕鱼柳解冻后擦干，检查鱼刺，切成的两份。红葱头切碎；黄油分成10克煎鱼和冷藏的75克酱汁用量。",
+        "text_en": "If frozen, thaw the fish in the refrigerator. pat dry, check for bones and portion into two fillets. Mince shallot; reserve 10 g butter for fish and chill 75 g for sauce."
+      },
+      "2": {
+        "text_zh": "用留出的油脂在平底锅煎鱼，翻面后继续煎至鱼肉不透明、最厚处达到63°C，取出短时保温。",
+        "text_en": "Pan-sear the fish in the reserved fat, turning once. Cook until opaque and 63°C at the thickest point, then set aside and keep warm briefly."
+      },
+      "3": {
+        "text_zh": "酒、醋、红葱头煮浓到2汤匙液体，离火分次打入冷黄油，盐调味，不煮沸。 将酱汁与熟鱼一起立即上桌。",
+        "text_en": " Reduce wine, vinegar and shallot to 2 tablespoons, whisk in cold butter gradually off heat; salt and avoid boiling. Serve the sauce with the cooked fish immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-41bb8b6459489adb"
+  },
+  "v4b-8b4e17e2cdeb16d79747": {
+    "name": "法式酸豆鳎鱼",
+    "original_sha256": "4f518eef5e6dcc7e171df77c98f81c26b8ca57f445e81e99681a16fd87248804",
+    "staged_sha256": "228d7bdfc5b1a959b8be57184e28d43b86ebfbcb49e9235a94dada5824a46d3e",
+    "basis": "thin fillets cooked by thickness, flour dusting, capers and lemon added to browned butter off heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wheat",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鳎鱼柳解冻后擦干，检查鱼刺，切成的两份。鱼柳薄裹面粉和部分盐，酸豆沥水，柠檬榨汁，荷兰芹切碎。",
+        "text_en": "If frozen, thaw the fish in the refrigerator. pat dry, check for bones and portion into two fillets. Dust fish with flour and some salt, drain capers, juice lemon and chop parsley."
+      },
+      "2": {
+        "text_zh": "用约一半黄油煎鳎鱼柳，鱼柳薄时尽早检查熟度。两面煎至鱼肉不透明，最厚处达到63°C，取出保温。",
+        "text_en": "Pan-sear the sole in about half the butter. Check thin fillets early. Cook on both sides until opaque and 63°C at the thickest point, then set aside and keep warm."
+      },
+      "3": {
+        "text_zh": "余黄油煮至浅褐色坚果香，离火加酸豆、柠檬汁和荷兰芹，尝余盐。 将酱汁与熟鱼一起立即上桌。",
+        "text_en": " Brown remaining butter to a nutty pale brown, remove from heat, add capers, lemon juice and parsley, adjust remaining salt. Serve the sauce with the cooked fish immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-aea5c8fceedef8103e2f": {
+    "name": "法式韭葱三文鱼",
+    "original_sha256": "78315ddfd2ea381a02c074fc0c665f1f85dd5e1b8ca2926f2536f07bcc658e1f",
+    "staged_sha256": "9cde84b714d42cf1b16cdf748061f8d831032185f912fd27fb8bf08f66259355",
+    "basis": "washed half-moon leeks softened in reserved butter, wine reduction and cream separately from salmon",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "三文鱼柳解冻后擦干，检查鱼刺，切成的两份。韭葱纵切洗净泥沙后切半圆；留10克黄油煎鱼。",
+        "text_en": "If frozen, thaw the fish in the refrigerator. pat dry, check for bones and portion into two fillets. Split and rinse leeks, slice into half moons; reserve 10 g butter to sear fish."
+      },
+      "2": {
+        "text_zh": "用留出的油脂在平底锅煎鱼，翻面后继续煎至鱼肉不透明、最厚处达到63°C，取出短时保温。",
+        "text_en": "Pan-sear the fish in the reserved fat, turning once. Cook until opaque and 63°C at the thickest point, then set aside and keep warm briefly."
+      },
+      "3": {
+        "text_zh": "余黄油小火炒韭葱8分钟，加白酒煮干大部分液体，奶油煮至浓稠，加盐，铺盘底。 将酱汁与熟鱼一起立即上桌。",
+        "text_en": " Soften leeks in remaining butter for 8 minutes, reduce wine, simmer cream to thicken, salt and spread on plate. Serve the sauce with the cooked fish immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-4206950210e36a7c3928": {
+    "name": "意式西西里金枪鱼洋葱",
+    "original_sha256": "6ed5273240646135a237e791a92906052d2eb3963fdb6fbb9dbfb23eed7b2a37",
+    "staged_sha256": "16c1b030247a7cc3f9f45f512c351ca2c76e6ecba6158380102ce5e90b933b84",
+    "basis": "whole fresh tuna cooked through to 63°C, sweet-sour red onions soft before glazing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "sulfites_possible",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "金枪鱼解冻后擦干，检查鱼刺，切成的两份。红洋葱切薄片；留一半橄榄油煎鱼。",
+        "text_en": "If frozen, thaw the fish in the refrigerator. pat dry, check for bones and portion into two fillets. Thinly slice red onions; reserve half olive oil for fish."
+      },
+      "2": {
+        "text_zh": "用留出的油脂在平底锅煎鱼，翻面后继续煎至鱼肉不透明、最厚处达到63°C，取出短时保温。",
+        "text_en": "Pan-sear the fish in the reserved fat, turning once. Cook until opaque and 63°C at the thickest point, then set aside and keep warm briefly."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-b9461d181dca38b48213": {
+    "name": "意式煎金枪鱼",
+    "original_sha256": "5fe68384e8f772b3f5abd20db512a88b373f2715e10816d5a89af26961ddceaa",
+    "staged_sha256": "17a8c124cecf28b60c4198b3db654c18ddea5e41a341cee8bbfdb9503787f6a9",
+    "basis": "full-cook tuna to 63°C, lemon-garlic-parsley finish, explicitly avoid rare center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "金枪鱼解冻后擦干，检查鱼刺，切成的两份。蒜切末，柠檬榨汁，荷兰芹切末；鱼抹油，撒盐胡椒。",
+        "text_en": "If frozen, thaw the fish in the refrigerator. pat dry, check for bones and portion into two fillets. Mince garlic, juice lemon, chop parsley; coat fish with oil and season with salt and pepper."
+      },
+      "2": {
+        "text_zh": "将裹油鱼排放入热平底锅，翻面煎至最厚处达到63°C并不透明。",
+        "text_en": "Sear the oiled tuna steaks in a hot skillet, turning once, until opaque and 63°C at the thickest point."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-22d22dddd7d9766d2327": {
+    "name": "法式诺曼底鳎鱼",
+    "original_sha256": "e82b378d9c1d55427fa2c38c64bf9b2b3924863acb10540fc2531f0f579ef0dd",
+    "staged_sha256": "0ec89ed568e802d930a4349370035008abca477c2159d0fa8a87bbbfecdf4c23",
+    "basis": "adjust searing by thickness, creamy wine and mushroom reduction",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鳎鱼柳解冻后擦干，检查鱼刺，切成的两份。蘑菇切片，红葱头切末，留10克黄油煎鱼。",
+        "text_en": "If frozen, thaw the fish in the refrigerator. pat dry, check for bones and portion into two fillets. Slice mushrooms, mince shallot, reserve 10 g butter for fish."
+      },
+      "2": {
+        "text_zh": "用留出的油脂在平底锅煎鱼，翻面后继续煎至鱼肉不透明、最厚处达到63°C，取出短时保温。",
+        "text_en": "Pan-sear the fish in the reserved fat, turning once. Cook until opaque and 63°C at the thickest point, then set aside and keep warm briefly."
+      },
+      "3": {
+        "text_zh": "余黄油炒蘑菇红葱头，加入酒、高汤煮至减半，再加奶油和盐煮浓。 将酱汁与熟鱼一起立即上桌。",
+        "text_en": " Fry mushrooms and shallot in remaining butter, reduce wine and stock by half, simmer cream and salt until thickened. Serve the sauce with the cooked fish immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-7bcfa667cfe04c469a76": {
+    "name": "法式奶油海鱼",
+    "original_sha256": "170b5afc91b9e2481da725e5a5aa0d4ffbfabfa1fdf5fb026b9beceb99ae1cc0",
+    "staged_sha256": "117107f3c140af71fb14e7d4f00530924ff2153f07a9225838811a685e02e00d",
+    "basis": "specify sea bass used, finish separate shallot-stock reduction with cream and lemon",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "stock_label",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "海鲈鱼柳解冻后擦干，检查鱼刺，切成的两份。红葱头切末，柠檬榨汁；黄油取一半煎鱼。",
+        "text_en": "If frozen, thaw the fish in the refrigerator. pat dry, check for bones and portion into two fillets. Mince shallot and juice lemon; use half the butter to sear fish."
+      },
+      "2": {
+        "text_zh": "用留出的油脂在平底锅煎鱼，翻面后继续煎至鱼肉不透明、最厚处达到63°C，取出短时保温。",
+        "text_en": "Pan-sear the fish in the reserved fat, turning once. Cook until opaque and 63°C at the thickest point, then set aside and keep warm briefly."
+      },
+      "3": {
+        "text_zh": "余黄油炒红葱头，加高汤浓缩，再加奶油煮稠，离火拌柠檬汁、盐。 将酱汁与熟鱼一起立即上桌。",
+        "text_en": " Soften shallot in remaining butter, reduce stock, simmer cream until thick; off heat add lemon juice and salt. Serve the sauce with the cooked fish immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "法式奶油海鲈鱼",
+      "Sea bass in French cream sauce"
+    ]
+  },
+  "v4b-77038ed991b7c5d74579": {
+    "name": "法式番茄炖安康鱼",
+    "original_sha256": "d111aa72371318d62cc56036767f6e9085568468143ad3ab0a5bb01ca0bdb6ee",
+    "staged_sha256": "5c21669b9befcd75ecbb671c9109bfdb73c6992af1b4c3a77f84f801094fb7e8",
+    "basis": "trim membrane and bones, simmer thyme and wine in tomato before gentle poaching",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "安康鱼去膜切3厘米块；洋葱蒜切末。 仔细剔除鱼骨鱼刺，鱼肉处理后冷藏至下锅。",
+        "text_en": "Trim monkfish membrane and cube 3 cm; mince onion and garlic. Remove all bones you can find and keep the prepared fish refrigerated until cooking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2a7e46a23635b4ac7c7f": {
+    "name": "法式奶油安康鱼",
+    "original_sha256": "fc8bd24fe7207650a787556d63b8979be1771e6d37db1e9082a3ec917794042d",
+    "staged_sha256": "5eac0239965c60773849188285bdfb64395b79fde8a49b8d234cff042f5a42a6",
+    "basis": "trim membrane and bones, separate shallot stock reduction and cream; 63°C poach in cream sauce",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label",
+      "stock_label",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "安康鱼去膜切3厘米块，红葱头切碎。 仔细剔除鱼骨鱼刺，鱼肉处理后冷藏至下锅。",
+        "text_en": "Trim membrane from monkfish, cube 3 cm and mince shallot. Remove all bones you can find and keep the prepared fish refrigerated until cooking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-49c61546f4f16615ccb2": {
+    "name": "那不勒斯番茄炖鳕鱼",
+    "original_sha256": "40693eea770d97164079bdbf96b614cf658ed02c1ef375a247e059b584bbbca1",
+    "staged_sha256": "0d2e5306bd19e5b56540d4d7504c22de2c644eeb04602187e4501004cc5a31e5",
+    "basis": "tomato and olives with capers, no anchovy or chili; preserves distinct variant",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鱼切4厘米块，蒜切片，橄榄酸豆沥水。 仔细剔除鱼骨鱼刺，鱼肉处理后冷藏至下锅。",
+        "text_en": "Cut cod into 4 cm pieces, slice garlic, drain olives and capers. Remove all bones you can find and keep the prepared fish refrigerated until cooking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-4a1c07adb58511f3"
+  },
+  "v4b-5c12c3284be4a1ef6103": {
+    "name": "西班牙番茄炖鳕鱼",
+    "original_sha256": "ef498cf0a26d94de252a2b1c1d8fda4f228348cc21de71337f54d5add89f81be",
+    "staged_sha256": "9e81bbdc2ea29db595acd9ee3542b310deaf35b7d8ed418c40bad165917d47bd",
+    "basis": "onion and sweet pepper paprika sauce simmered before gently poaching cod",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5",
+      "i7"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "鳕鱼切大块，洋葱甜椒切丁，蒜切片。 仔细剔除鱼骨鱼刺，鱼肉处理后冷藏至下锅。",
+        "text_en": "Cut cod into large pieces, dice onion and red pepper, slice garlic. Remove all bones you can find and keep the prepared fish refrigerated until cooking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-5764ae5d6decab1cba19": {
+    "name": "利古里亚鳕鱼炖土豆",
+    "original_sha256": "071a2b88eac32f33385b361ba2a1b881ecad48475daf4279aa502130b720bd89",
+    "staged_sha256": "848b65718e8e8a750f34e1dc13c43dff5f55a8e4f5550c2eb9c87dec874cbb5c",
+    "basis": "fresh cod adaptation explicitly identified, tomato-potato stew cooked until potato and fish ready",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "土豆切2厘米块，鱼切4厘米块，蒜切片。 仔细剔除鱼骨鱼刺，鱼肉处理后冷藏至下锅。",
+        "text_en": "Cube potatoes 2 cm, fish 4 cm, slice garlic. Remove all bones you can find and keep the prepared fish refrigerated until cooking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "利古里亚风味鲜鳕鱼炖土豆",
+      "Ligurian-style fresh cod and potato stew"
+    ]
+  },
+  "v4b-a73dae2375053364a3d8": {
+    "name": "西班牙金枪鱼土豆炖菜",
+    "original_sha256": "b1463aca900dcf828cf86e1e57fe20f2f1eae436aa5f69edc0652dd5af6ff747",
+    "staged_sha256": "5d19ffa60b2d93b18816e1d89e30e25f0ff2d91b3260aff29dfc9a8675750e10",
+    "basis": "potatoes softened in stock before adding 3 cm tuna cubes, full-cook tuna to 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "refrigerator",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "stock_label",
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "金枪鱼切3厘米块，土豆掰切块，青椒洋葱蒜切碎。 仔细剔除鱼骨鱼刺，鱼肉处理后冷藏至下锅。",
+        "text_en": "Cube tuna 3 cm, cut and snap potato chunks, chop pepper, onion and garlic. Remove all bones you can find and keep the prepared fish refrigerated until cooking."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-298ed0a307a19c123b87": {
+    "name": "意式鱿鱼豌豆",
+    "original_sha256": "d6881a38922b810842b46b147e137ca92aefdba8ef9de1751e2fa6e674a1f46d",
+    "staged_sha256": "aee95c3a329a1e5f0c0da66d5ba7379c4158ecfa46a639b5b788533de9a1363d",
+    "basis": "clean squid tubes then cut rings, long simmer to tender, cook frozen peas thoroughly at finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "mollusc",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "清理鱿鱼切1.5厘米圈，洋葱蒜欧芹切碎，番茄压碎。 处理后冷藏至下锅。",
+        "text_en": "Clean and slice squid 1.5 cm thick, chop onion, garlic and parsley, crush tomatoes. Keep refrigerated after preparation until cooking."
+      },
+      "4": {
+        "text_zh": "撒欧芹盛碗。 确认海鲜最厚处中心达到63°C。",
+        "text_en": "Scatter parsley and serve. Confirm the thickest piece of seafood reaches 63°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-f3233ad83439557f9950": {
+    "name": "意式墨鱼豌豆",
+    "original_sha256": "ea586d0c86411f20492cbf135c239b5a09325c788bccedec5e4873b213d9ad97",
+    "staged_sha256": "2f529292170cd24c01f699959f26dcfb96cdfbe4f4968f5930cb89bf396e9995",
+    "basis": "clean cuttlefish and long simmer in tomato, peas cooked before adding fresh parsley; retain as distinct seafood variant",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "mollusc",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i8"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "墨鱼去内脏、嘴和软骨，切2厘米条；洋葱蒜切碎，欧芹切末。 处理后冷藏至下锅。",
+        "text_en": "Clean cuttlefish, remove viscera, beak and bone, slice into 2 cm strips; chop onion, garlic and parsley. Keep refrigerated after preparation until cooking."
+      },
+      "4": {
+        "text_zh": "加入豌豆、欧芹，加入豌豆煮熟，墨鱼肉软而不硬、中心≥63°C，撒欧芹。 确认海鲜最厚处中心达到63°C。",
+        "text_en": "Add Green peas, Parsley. Cook peas until tender, ensure cuttlefish is tender and at least 63°C, then add parsley. Confirm the thickest piece of seafood reaches 63°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-e02fc80a1aa799f3"
+  }
+}

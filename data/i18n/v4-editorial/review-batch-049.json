@@ -1,0 +1,700 @@
+{
+  "v4b-9c4573e70adc52641d36": {
+    "name": "法式栗子烤火鸡",
+    "original_sha256": "adf7027d7d342f739400ccfbb6213e16a1f5b4ff00f6d0f609b6c651df12c32b",
+    "staged_sha256": "c589a31ce4593022ffebf27f6c7df3bbe8bd05d0f2b08f221ac6f79ea274b25d",
+    "basis": "bone-in leg on onion and thyme, cook away from bone to 74°C, cooked chestnuts added late",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "stock_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "放入烤箱中层185°C烤制，在最后25分钟放入熟栗子一起烤热。用食品温度计避骨确认火鸡腿最厚处达到74°C。",
+        "text_en": "Roast on the middle rack at 185°C. Add the cooked chestnuts for the last 25 minutes. Check the turkey leg reaches 74°C at its thickest point away from bone."
+      },
+      "3": {
+        "text_zh": "出炉后静置10分钟再切。",
+        "text_en": "Rest for 10 minutes before carving."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-9e809af5f75f4696d2f0": {
+    "name": "法式橙汁烤鸭",
+    "original_sha256": "26cf7bbb8c98923f45cfdea741bf0f2682e6d503d3cea4774396f069e9ed3e5f",
+    "staged_sha256": "2af306cedf9b84c9a9782d4d832ee48800388794fa5f26ff2de23461c4bfa2c4",
+    "basis": "skin pricked without puncturing meat, fat drained safely, cooked orange glaze brushed before final measured 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "鸭放烤架和接油盘上，在175°C的中层烤。小锅把余下橙汁、蜂蜜和白葡萄酒熬稠。烤至接近熟度时，小心倒出大部分鸭油，在最后10分钟刷酱。",
+        "text_en": "Roast the duck on a rack over a drip tray on the middle shelf at 175°C. Reduce the remaining orange juice, honey and white wine in a saucepan. When the duck is nearly done, drain excess fat carefully and glaze for the final 10 minutes."
+      },
+      "3": {
+        "text_zh": "确认鸭胸和鸭腿最厚处避骨均达到74°C，继续烤至达标后，取出静置10分钟。",
+        "text_en": "Check the breast and thigh reach 74°C at the thickest point away from bone. Continue roasting if needed and then rest for 10 minutes."
+      }
+    },
+    "notes": [
+      "未满1岁的婴儿不应食用蜂蜜。",
+      "Do not give honey to infants under 1 year old."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2f523993cb26b29da124": {
+    "name": "德式苹果烤鹅",
+    "original_sha256": "7ebb53355973665349b35048c23ef06d6231bc930cb98bc53c6c731dc5378cfa",
+    "staged_sha256": "ce6d5ec8e4bb66fe1f86a0e166e5df6c46b85217c85e8146bc6ff68ade9e445a",
+    "basis": "skin-on goose sized as portions, 74°C at thickest piece, apples and marjoram",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ff9343cb88b505e44850": {
+    "name": "西班牙烤羊肩",
+    "original_sha256": "68e27c54aec1432933f0a3ec9cf96571b210dc658bb6b6c120fc8cc7a257fa01",
+    "staged_sha256": "7a43fb94c6a6d7584741f9eda53f20e4c8a2e6c8d13950c795d1c309aaa064c5",
+    "basis": "covered shoulder joint at 160°C until fork pulls it apart, browned late, verify safe center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "spanish",
+    "allergens": [
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "放烤箱中层160°C盖烤至羊肉用叉子能拨开，最厚处避骨测到至少74°C。出炉前20分钟开盖烤至上色。",
+        "text_en": "Roast covered on the middle rack at 160°C until the meat pulls apart with a fork and measures at least 74°C at the thickest point away from bone. Uncover for the final 20 minutes to brown."
+      },
+      "3": {
+        "text_zh": "出炉静置10分钟，切分上桌。",
+        "text_en": "Rest 10 minutes before portioning."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "西班牙迷迭香烤羊肩",
+      "Spanish lamb shoulder roasted with rosemary"
+    ]
+  },
+  "v4b-081179ec8d78395f11e8": {
+    "name": "法式香草羊肩",
+    "original_sha256": "02f131da0bbbedbfb4797136bdeae05b1f47c62007c10b2719996d398d528d08",
+    "staged_sha256": "b499a226dd1006af07f3322924da521807713b2ba245d6b6fee8db841d886762",
+    "basis": "stock and Provence herbs instead of wine and rosemary, covered then brown and measure center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "stock_label",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "放烤箱中层160°C盖烤至羊肉用叉子能拨开，最厚处避骨测到至少74°C。出炉前20分钟开盖烤至上色。",
+        "text_en": "Roast covered on the middle rack at 160°C until the meat pulls apart with a fork and measures at least 74°C at the thickest point away from bone. Uncover for the final 20 minutes to brown."
+      },
+      "3": {
+        "text_zh": "出炉静置10分钟，切分上桌。",
+        "text_en": "Rest 10 minutes before portioning."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-544d7b8bc482c0a9"
+  },
+  "v4b-5abad76350024ddb5a5a": {
+    "name": "法式芥末烤猪里脊",
+    "original_sha256": "6b52313f2956068079b5685484447f2b41577e54ada2415dfb4471b8cefdd3d1",
+    "staged_sha256": "4a22535c34307aea793fd4451831e8d448cc8c925712135f9350fd68029f3a0e",
+    "basis": "trim silverskin, mustard-thyme rubbed whole tenderloin reaches 63°C before 5-minute rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-1e8ee57ecc9d722ce52b": {
+    "name": "法式苹果烤猪肉",
+    "original_sha256": "31e6be2daafaaf33997d42de498f8a16e01043b5717d772c601259ea305df265",
+    "staged_sha256": "0f39b312198b7525780c7525ca8e06f064ea27ed1d85d7b4d71b2adb5d1a590b",
+    "basis": "whole pork shoulder over onion and cider, add apple near end, 71°C plus tender texture",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "放烤箱中层175°C烤制。最后25分钟放入苹果块同烤。猪肩肉最厚处达到至少71°C且质地软熟。",
+        "text_en": "Roast on the middle rack at 175°C. Add apples for the final 25 minutes. Check that the pork reaches at least 71°C in the center and is tender."
+      },
+      "3": {
+        "text_zh": "出炉后静置10分钟再切。",
+        "text_en": "Rest 10 minutes before slicing."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-4189d16287a5703de71f": {
+    "name": "丹麦烤猪肉",
+    "original_sha256": "3a4146ac3ff1d28d402deb69f846dce892a6cc9ecf0e1eee0144d5a7afb79111",
+    "staged_sha256": "e7f5deedd118a392b3fc5d57119c1c89723c73dab4f4a60eedce17520eb66b81",
+    "basis": "skin-on whole loin scored, remove bay before serving, hold safe 63°C before resting",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "先在烤箱中层190°C烤，再短时升至220°C使外皮酥脆。确认整块猪里脊中心至少63°C。",
+        "text_en": "Roast on the middle rack at 190°C, then raise briefly to 220°C to crisp the crackling. Confirm the whole loin reaches at least 63°C at the center."
+      },
+      "3": {
+        "text_zh": "取出静置10分钟，移去月桂叶再切。",
+        "text_en": "Rest 10 minutes, then remove the bay leaves and slice."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-9ab0f439a4912381b43b": {
+    "name": "希腊柠檬烤土豆",
+    "original_sha256": "629fe08dc1876fa3afafd2729b790aa52cc3a04a4accf0dd0d2b2de2c55dc2bb",
+    "staged_sha256": "e1166dc279e0975b5f9ecbfceec81dd3a747dda4d8b8cfcd03a990100afe5a43",
+    "basis": "200°C moist first phase then 220°C to brown edges and evaporate water",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-c43f4091f980df8690b6": {
+    "name": "芬兰烤箱煎饼",
+    "original_sha256": "f68ac87708aebbf573300d59b4d5588e69abf144e90db9846a915093a84e29b4",
+    "staged_sha256": "be80c217aa477bd6906dbb575bac71720a130dd844fec8be88cfa2d368128806",
+    "basis": "thin batter into hot buttered dish and baked until fully set and 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "whisk",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "中心完全凝固、无湿蛋糊，稍凉切块。 用食品温度计确认含蛋中心至少71°C。",
+        "text_en": "Ensure center fully set, no wet egg batter, cool briefly and cut. Check the egg mixture reaches at least 71°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-e5cb65267ed02b7bb300": {
+    "name": "英式奶酪洋葱派",
+    "original_sha256": "0bd4bfd2ea4ad199b222ff3a3a95d78fd087b146fa683ee7130dccc5d37f92a8",
+    "staged_sha256": "faf3266a210d3e7fc597d1f6f97068b9c6909993a14f3cfa055263a2a5e09009",
+    "basis": "soften then cool onions, assemble pastry with custard and vent lid, measure filling 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "whisk",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "pastry_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "190°C烤35–45分钟至皮金黄中心蛋奶凝固，放10分钟切。 用食品温度计确认含蛋中心至少71°C。",
+        "text_en": "Bake 190°C 35–45 minutes until golden and custard set, rest 10 minutes. Check the egg mixture reaches at least 71°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-87aba747931c4b639985": {
+    "name": "法式北部奶酪派",
+    "original_sha256": "582acd147d4493780dca30e4fd8d6f67a50e6978c6166eb3984836c15ce41d36",
+    "staged_sha256": "9780b7930074d3139774f9651ce489b0bccd32df3fe329eda921facaa730f646",
+    "basis": "Maroilles with egg cream filling, require oven-safe shallow tart dish and center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "pastry_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤30–40分钟至边皮熟、中心蛋液全凝固。 用食品温度计确认含蛋中心至少71°C。",
+        "text_en": "Bake 30–40 minutes until pastry cooked and custard fully set. Check the egg mixture reaches at least 71°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-674d1425775d9df19448": {
+    "name": "内蒙古烤羊排",
+    "original_sha256": "342aa2f38b75ec42ba2cfbaa487578b19060ec198b7b2e59539cbdc97b90b75e",
+    "staged_sha256": "34354cd8a1f4f1e88f67b9889f6fd7f388c7841d928d52075473aa5740b6e92a",
+    "basis": "cumin rub chilled, covered until tender then browned at 220°C, thickest 63°C away from bone and 3-minute rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-1939dd8ccb2c1c5f6910": {
+    "name": "新疆烤包子",
+    "original_sha256": "92c411861a8589e1e1304fabb28efdc25ae0fd0ae9dc9e296d8a1177358e9860",
+    "staged_sha256": "939d6005199c32ea578ce91346d2e48262a769b71fcafa58f3383a1d9b15c765",
+    "basis": "53% hydration dough, minced lamb centers 71°C, mark seam-down square shapes and sesame topping",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "rolling_pin",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "sesame"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-4120b9261f960e62efe9": {
+    "name": "罗马粗麦烤团子",
+    "original_sha256": "e806a98f6c5f99e02247c0a9f9a1c0f3dea951e69272bf44fe28f37310fc728e",
+    "staged_sha256": "31acf0d8e772b620ae3ab04de79a44ed2c5490a0c3ed6dbc588006b08e91bd16",
+    "basis": "semolina thickened in milk, yolks added off heat, bake cut and overlapped to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-9c68d71e7f1bd03e2f4d": {
+    "name": "意式酿西葫芦花",
+    "original_sha256": "bf872865ec17f21e33cf25670e33e7e10a3ee315fd1547b70bc7b5a7395cdb08",
+    "staged_sha256": "c1f4a5c0af8557feb1e7dd5e0f7e377617bea1cc411f9e012af975d692715a6f",
+    "basis": "remove stamens, drain ricotta, fill each with egg-cheese mixture and bake to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-8db29571777b14571918": {
+    "name": "意式焗乳清奶酪",
+    "original_sha256": "68a38a11a7ad536adc2a697be76d5d53e7e2557f35cda8b7d1ad88d7a618cabf",
+    "staged_sha256": "e5268421b0865c82e51baeca59f33ead3595d2d78c03ae2c8e00e26ee8265922",
+    "basis": "drained ricotta mixed with egg and thyme, cook to 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-80ac9b1d01c91cea047c": {
+    "name": "意式盐焗海鲈",
+    "original_sha256": "524ef637abafe15912460ce22c8666a7e85a1ceefde48b4ac66f5b8a722fbdf1",
+    "staged_sha256": "2b562ac55a9e115802ecfa795c085bb8042c138e0e16486bb7c8e15b4539a0bd",
+    "basis": "salt crust encloses skin-on fish, measure 63°C through crust and discard the salt and residual skin before deboning",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-ff3dbdb4b4d1f0cc7d3c": {
+    "name": "意式西西里沙丁鱼卷",
+    "original_sha256": "196cb9258d88e7fc7e8efc18abb3bea2e3f7a541f4773f91ae237132f56025f7",
+    "staged_sha256": "9c89b5b86a059df115ed3974c64727b4ad68f490da19561568941f60a41c35f8",
+    "basis": "butterflied sardine rolls with orange and toasted pine nuts, remove bones and toothpicks, measure 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "frying_pan",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish",
+      "wheat",
+      "pine_nut"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-9485a799f31a875595f5": {
+    "name": "法式乡村肉酱",
+    "original_sha256": "673cc6744864f73d219cb5424c48514f57a27bdbfe1f67e6aa1a659da3583c2e",
+    "staged_sha256": "71581b4274d1f6e61d4a238cefd9950a2d3cfb558973d48cb34302fd1b6abbb2",
+    "basis": "ground pork and chicken liver cooked to measured 74°C in hot water bath, rapid chill in covered shallow portions",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "egg",
+      "wine_label",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "把肉馅装进长20厘米的耐热长方形焗盘，盖好锡纸。置于更深的焗盘，倒入热水至内盘高度一半。",
+        "text_en": "Pack the mixture into a 20 cm ovenproof rectangular dish and cover with foil. Set it in a deeper baking dish and add hot water halfway up the inner dish."
+      },
+      "4": {
+        "text_zh": "出炉后尽快分装到浅容器冷藏，冷透定形再切。这是需冷藏的熟食。",
+        "text_en": "Cool promptly in shallow portions and refrigerate until firm, then slice. Keep the cooked pâté refrigerated."
+      }
+    },
+    "notes": [
+      "肝脏维生素A含量高，孕期应避免食用。",
+      "Liver is high in vitamin A. Avoid eating it during pregnancy."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-d9e902aef2813b002daa": {
+    "name": "法式焗扇贝",
+    "original_sha256": "119683a4b392da86a3ad3204717e82ada8e20e2aea4858dc7b12a7fecf63733e",
+    "staged_sha256": "ef78233f194ed3289d739fc66ddc81aaa0e322080e275135d7cd185051f8b869",
+    "basis": "packaged shucked scallops, wine and mushroom béchamel, measured 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "frying_pan",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "mollusc",
+      "milk",
+      "wheat",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-50a86ab50b99710a09f7": {
+    "name": "法式奶油菠菜鸡蛋盅",
+    "original_sha256": "32664ba694231d69a7b9e9931db4529528cd0b0551ad728c41141b3ec31ae840",
+    "staged_sha256": "60da65790d8288106ee0ae65ac9b521e34d66ecad716868faed8595f600d79f3",
+    "basis": "use individual heatproof cups in a water bath, cook whole eggs until whites and yolks set and center 71°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "frying_pan",
+      "tool_33b6347ca0cc147f",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  }
+}

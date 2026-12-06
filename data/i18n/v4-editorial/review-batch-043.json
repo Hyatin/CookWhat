@@ -1,0 +1,824 @@
+{
+  "v4a-372fdf593b19ec2fea2f": {
+    "name": "小米蒸南瓜",
+    "original_sha256": "3f688eb641d0dcf7617691c4e59d2e41abf147952fd807417d3ab8b199627c27",
+    "staged_sha256": "d835c9c071cfb478b4e2c10d80fa2f2ca644cc63df34f8c5a0b5abb8df576f95",
+    "basis": "soak millet chilled, drain, steam with measured small amount of water and moisture from pumpkin until tender",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "steamer",
+      "tool_33b6347ca0cc147f",
+      "refrigerator"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-6f20b6049619b7a79e84": {
+    "name": "意式香草烤鲷鱼",
+    "original_sha256": "9f3b1ddc6aacde16ac4abc2b6bd6de4105dfb8fd5cefb437ee94828ba250a677",
+    "staged_sha256": "ccaa7cf6745af1dd86c25ead9f694b94ca84435d76ef468f6f7ef1ee4ef1de40",
+    "basis": "gut and clean, fill cavity with aromatic lemon garlic and herbs, roast at 200°C to fleshy thick point 63°C and debone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i7",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "准备宽焗盘，烤箱预热至200°C。",
+        "text_en": "Prepare a wide baking dish and preheat the oven to 200°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-7750a91e09ed533261dc": {
+    "name": "萨瓦奶酪焗土豆",
+    "original_sha256": "d5959d8b9b4b56ac18c0b6a2ec14ac08016c27ccfe7d777765a1bfec9b003a2e",
+    "staged_sha256": "7be9d8c7873a969ab98e22d24d96a6bd5d9711c29b2570c6a5cbe5cef209f1e6",
+    "basis": "parboil potatoes, cook bacon before assembling with onion, cheese and cream to bake",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "frying_pan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "200°C烤25–35分钟至起泡金黄热透。 用食品温度计确认焗菜中心达到74°C。",
+        "text_en": "Bake at 200°C 25–35 minutes until bubbling golden and hot. Check the gratin center reaches 74°C using a food thermometer."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4dae7d3d79aab2f89f38": {
+    "name": "索伦托番茄奶酪团子",
+    "original_sha256": "8850d52e372e446f1d5831d899f72bf6268b9b8b34c57b0d64d5a7e6da8eade4",
+    "staged_sha256": "c54d1de44fcc0320d825c447187323f5f3846435c8adea5d194a95868d5f8820",
+    "basis": "label-cooked gnocchi baked with separately reduced 15-minute tomato sauce and mozzarella",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e71254d9ba63a612cf03": {
+    "name": "法式苹果翻转挞",
+    "original_sha256": "2a22b14d84303c0666fa818b8c9910db51c4a79d259e34e67688eb54fd8ca935",
+    "staged_sha256": "398342100629bd5063e6f4ad8c5ecdf0d8f446fb4a678d78713e743cf25f935f",
+    "basis": "ovenproof pan caramel, chilled pastry covers fruit, invert with protection after resting",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "frying_pan",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "milk",
+      "pastry_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-92d13fea1500aa5dc3e3": {
+    "name": "意式焗茴香",
+    "original_sha256": "e9a68472bd5cb10d3cfe0f5671446923b553c19b1cbf4dabedc9f87d3ea9041e",
+    "staged_sha256": "a7880ca77f3d5b517c790563fa64670906cecfa823f083acfb76764da3b0dfbc",
+    "basis": "fennel blanched then béchamel poured over and baked with Parmesan",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "whisk"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-d5590b9c11a6157cd3de": {
+    "name": "法式芥末番茄派",
+    "original_sha256": "e38df6b77c0f63ab83ae3e44ed2569f561667717a56a3dfead63a3394dfe9106",
+    "staged_sha256": "1cc29b712ccf3b51afd51b22ab76b25318308695db63c0cced113590bfb1b2b5",
+    "basis": "blotted sliced tomatoes over Dijon and Gruyère, bake until pastry base cooked without pooled liquid",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat",
+      "milk",
+      "mustard",
+      "pastry_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-684d664cc4b3bc0e5e26": {
+    "name": "意式茄子小船",
+    "original_sha256": "428ac9c064ffb885df8ca5cc216d0d53e5e03096cdeeb03177ce872c2f34fb5d",
+    "staged_sha256": "936248764e052ea71d8431c43f2ed72e3d0a33825f60ffef7063d33f7bf6ec9c",
+    "basis": "1 cm shell holds pre-reduced tomato and eggplant filling, separate measured oil and breadcrumbs for topping",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-fc31704e7e462cadc7f7": {
+    "name": "希腊巨豆烤菜",
+    "original_sha256": "6e87d41f2ab35291857a5affc1551b70c31899e74638e22879f6ba175c6d7639",
+    "staged_sha256": "e1dc204e59f509a673e3ed9ef231b9fcb77efe42e7180b3d5ecb04a88daeef96",
+    "basis": "use drained canned fully cooked beans, vegetable sauce reduced, bake to piping hot and dill finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot"
+    ],
+    "cuisine": "international",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-5afe2b23256e4a2f59ce": {
+    "name": "格鲁吉亚核桃茄子卷",
+    "original_sha256": "2250453b265fb6cb3327f1b124515c79d1714a1ba19087316599a7c46f17c54c",
+    "staged_sha256": "c25792343be69ce34869052423589d25946fd4429ead9dd04b7a2405c654c33e",
+    "basis": "roasted 5 mm pliable slices, blend walnut filling fresh and cook eggplant fully, serve immediately or refrigerate promptly",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "blender",
+      "refrigerator"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "walnut",
+      "sulfites_possible"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i9"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-05840b6db5994383f65f": {
+    "name": "英式威尔士奶酪吐司",
+    "original_sha256": "3b28583b15f284a45421eaca6c5ae80648b879bc0be7e47a1876b8b82c25f7eb",
+    "staged_sha256": "53e5da5dfe2ff10e02dd833ac2fd6e18bc57aa11ff34cf80a412db1f55b90320",
+    "basis": "roux with beer and cheddar, spread on toast and use oven grill rated for 220°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_sheet",
+      "saucepan",
+      "whisk"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "barley",
+      "wheat",
+      "milk",
+      "mustard",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-e550583ddacf42da91d5": {
+    "name": "英式大黄酥粒",
+    "original_sha256": "d2d305f9f535ffaee6b33133667357e4dbbc25da6a61945dddeb9b2621d2389b",
+    "staged_sha256": "14a240e82fe6175250b63f50ca0475d0e1af88aa5a2d4ca929a5af59908a9c89",
+    "basis": "rhubarb stems only, dispose leaves; split sugar, butter crumb topping with oats baked golden",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "mixing_bowl"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "milk",
+      "wheat",
+      "oats"
+    ],
+    "core": [
+      "i1"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-29a2c2d827d031cd7f8f": {
+    "name": "美式奶酪通心粉",
+    "original_sha256": "92e3ddcb64fc13da3eacbde98f112e302e2149bf8782459ebb312b34e96c7009",
+    "staged_sha256": "204b6793a8a5c36b2738b65d5480035037137d9da7cde17db7001a7a92a57fb0",
+    "basis": "undercook macaroni briefly before a 190°C bake, roux and divided cheddar form base and crust",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "whisk",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-77ffe09b23394980990e": {
+    "name": "意式菠菜千层面",
+    "original_sha256": "4f7c1d62f2dba0bb02f130fd201c83304e48cf6c76fc475bff006c31b73f3bcf",
+    "staged_sha256": "ab6d1b2ce252a9c3267e0a7da14dce551dfa6401952278ff92fb306e6a5dbea7",
+    "basis": "drained spinach and ricotta, nutmeg in béchamel, label-dependent pasta sheets, center 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "frying_pan",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "橄榄油炒蒜菠菜拌乳清奶酪；黄油面粉炒1分钟，分次加奶煮成白酱调盐豆蔻；按包装处理面片，白酱面片菠菜馅交替铺层，顶层白酱奶酪。 用配方中的盐和肉豆蔻粉给白酱调味。",
+        "text_en": "Sauté garlic and spinach in oil and mix with ricotta; cook butter and flour one minute, whisk in milk until thick and season. Prepare sheets as directed, layer sauce, pasta and filling, finish with sauce and cheese. Season the white sauce with the measured salt and nutmeg.",
+        "added_refs": [
+          "i9",
+          "i10"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-ce4d26877e67dd376197": {
+    "name": "意式南瓜千层面",
+    "original_sha256": "2b3b8b0ca98d322f97d41bba3fdf380a1faca5c0174043b89c3873397d1bf7f7",
+    "staged_sha256": "aa0f0955ac3fa8fc6928806eb062d478c4cd43f114d7635cb56f92b4292f38eb",
+    "basis": "mash cooked squash with onion and sage, peppered white sauce, cooked through at 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "frying_pan",
+      "whisk",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat",
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱南瓜鼠尾草并少量水焖软压泥；黄油面粉炒1分钟，加奶煮稠调味；按包装处理面片，交替铺南瓜泥、白酱、面片，顶撒奶酪。 用配方中的盐和黑胡椒粉给白酱调味。",
+        "text_en": "Sauté the onion, pumpkin and sage in oil. Add a splash of water, cook covered until tender and mash. Cook butter and flour for 1 minute, whisk in the milk until thick and season. Prepare the sheets as directed, then layer the pumpkin, white sauce and pasta and top with cheese. Season the white sauce with the measured salt and black pepper.",
+        "added_refs": [
+          "i9",
+          "i10"
+        ]
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-0c0770b974ef6f5aeaa4": {
+    "name": "美式奶酪通心粉焗烤",
+    "original_sha256": "4aab89afc0c059e79045402e4ad5f6182e6a8a1d5970d59840104ecbdf606450",
+    "staged_sha256": "d2e20ea35a5aa3a0c4686a3fc371c4496fb36397d651a9a4bda02a428f6d9265",
+    "basis": "variant with mustard powder and butter-enriched breadcrumb crust baked at 200°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "pot",
+      "whisk",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "american",
+    "allergens": [
+      "wheat",
+      "milk",
+      "mustard"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i7"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-7a98a422ed441485"
+  },
+  "v4a-93f876d7c1c96a044676": {
+    "name": "日式炸豆腐",
+    "original_sha256": "ea42adf1beb368e9eeca408791bdb129b6dc31d8053dbb7260959c5b7cc713c6",
+    "staged_sha256": "2cca3d450ac9ebae4a0b7d221f29c88df398aa1220aafe13caad61e4eae8cfd3",
+    "basis": "press surface dry before starch and hot oil, separately boil and add dashi sauce after frying",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "pot",
+      "grater",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "dashi_label"
+    ],
+    "core": [
+      "i1",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "准备深锅和温度计，豆腐表面用厨房纸擦干。",
+        "text_en": "Prepare a deep pan and thermometer. Pat the tofu dry with kitchen paper."
+      },
+      "1": {
+        "text_zh": "豆腐压水切4厘米块，萝卜磨泥。 深锅内油面不超过锅深的一半。",
+        "text_en": "Press tofu dry, cut 4 cm cubes; grate radish. Fill the deep pan no more than halfway with oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-ee9a2c07759c08b14e5d": {
+    "name": "法式薯条",
+    "original_sha256": "f0a4ae88a04305075dd181345116f664e47d6c1675d51aae19911fe2798edfda",
+    "staged_sha256": "6c52cbf99fafa4bc519d39693e959fa4fe73952a6943db724746f6723e8a44c7",
+    "basis": "wash and completely dry 1 cm sticks, 150°C initial fry softens and 175°C second fry crisps without excess browning",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [],
+    "core": [
+      "i1"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "去皮切1厘米粗条，冷水冲淀粉，彻底擦干。 深锅内油面不超过锅深的一半。",
+        "text_en": "Peel and cut 1 cm sticks, rinse starch and dry thoroughly. Fill the deep pan no more than halfway with oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-fff5a344357b14b560da": {
+    "name": "意式炸西葫芦花",
+    "original_sha256": "b17ad97b397904a93f5885801f040ef588f17488721b625f505ba2a6b0a67d34",
+    "staged_sha256": "ed58781cf43317a908cbfafa8ad24447537b3ab755f6b39b149737b58d495af4",
+    "basis": "dry washed flowers, thin sparkling-water batter fully cooked in monitored shallow batches",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "whisk",
+      "mixing_bowl",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "花朵去蕊轻洗擦干，面粉加冰冷苏打水和2克盐轻搅成流动薄糊，不过度搅。 深锅内油面不超过锅深的一半。",
+        "text_en": "Remove stamens, wash and dry blossoms; lightly whisk flour with ice-cold sparkling water and 2 g salt to make thin batter. Fill the deep pan no more than halfway with oil."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-698067b1185fb7bfc921": {
+    "name": "武汉面窝",
+    "original_sha256": "0cdade1b264806cdc3b8351f2249d63979b9c36888502e9e02c61d935eb7e7a7",
+    "staged_sha256": "45a5017faa9df1672f40a3a0d86f3c2eb1eb94d1d0584d7bb2f0953cfb2abe59",
+    "basis": "chilled soak and fully cooked soybeans, traditional shallow ring ladle shapes the batter as submerged frying begins",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "saucepan",
+      "blender",
+      "refrigerator",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": "Ring-shaped mianwo ladle is needed for frying geometry; no verified canonical match."
+  },
+  "v4b-77007023c6aa3a3baeea": {
+    "name": "意式炒菊苣",
+    "original_sha256": "e03247caadbefbfe8b14cb39391207adb97c17b51730a6b1efae9550919bf443",
+    "staged_sha256": "d79b9a95a72d4426389b8d577b5386b87fd442c1702340a7625613de9bad835e",
+    "basis": "optional blanch for bitterness, drain well, then cook stalks tender with aromatics",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-0b4835ecbdb1fae9a193": {
+    "name": "德式煎土豆",
+    "original_sha256": "6a864b2d377be0b2b8aa055c8f78c8298442c8c0c5062ea3b1a2f53e421c1d4d",
+    "staged_sha256": "7adca224d8953dc153d882bc478ddbc882b94d2cd46eb83fb22df8fd45e786a2",
+    "basis": "cool cooked potatoes briefly for slicing, fry fully cooked bacon and onion and crisp rounds in batches",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-12f688ebfd66d714eb10": {
+    "name": "玉米烙",
+    "original_sha256": "46300902c0851fc2d4f99b06e9d664c678accc8022f4d7558152f0a602e0f1b3",
+    "staged_sha256": "aaefe887a1fff59fb1e6503ac85f4476e6e5f6507ca1656c2afd77940c573a56",
+    "basis": "package-cooked kernels drained and pressed with starch, cook both sides to set starch before sugar garnish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-eeee9e0340c962fec370": {
+    "name": "俄罗斯蘑菇荞麦",
+    "original_sha256": "45efa9f992915047c4e95ad6755c33d866d4c76ba5fde1945cfb4da7b2d3b8d1",
+    "staged_sha256": "8de91369cedaf72c66405347d6c3d3af4f122f481ca69681158e92e376678f9f",
+    "basis": "cook rinsed buckwheat in measured water until tender, separately brown fully cooked mushrooms in butter",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4c-2e52c239b8af76ffb6c7": {
+    "name": "墨西哥蘑菇芝士薄饼",
+    "original_sha256": "8928931e3e712f50f0cc5ffffeaee625b01b0dc614be1781d8da48bf81dce32f",
+    "staged_sha256": "30d63811121f4d5afa7c6adbbbff33ae775a18baeeef204182d7d15d08079a47",
+    "basis": "sauté sliced mushrooms until dry before enclosing, melt cheese in thin tortilla over low heat",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "frying_pan"
+    ],
+    "cuisine": "mexican",
+    "allergens": [
+      "milk",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-4bc516763d67684ece53": {
+    "name": "陕西黄桂柿子饼",
+    "original_sha256": "7a877785f3c0ed052d2f02aec77370d7459819779a80210f795efe288a98927c",
+    "staged_sha256": "b73cebf71d4c1b9c5981c593259ccf9d3d76a8f9ad82c4ba6fd3da023ac7bd31",
+    "basis": "soft ripe fruit hydrates flour, individually filled to 1.5 cm and pan-fried until no raw dough inside",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "mixing_bowl",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "wheat",
+      "walnut",
+      "packaged_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-084fbb2fc9e1caed0383": {
+    "name": "摩洛哥蜂窝煎饼",
+    "original_sha256": "31180677eb9b7c7f2d43e8276e5e351aee8103f7eb424596cfbfa8ffbb3dff35",
+    "staged_sha256": "ed059ae1a9734c56c0d535f0268551b98cbb9a41123ecfbdcebe65a5742301d0",
+    "basis": "single rise and characteristic holes, one-side pan cook until top dry, add hot butter-honey finish",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "blender",
+      "frying_pan",
+      "saucepan"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i8"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "待面糊表面出现气泡后轻轻舀取，不要重新搅打。",
+        "text_en": "When bubbles appear on the surface, ladle gently without blending the batter again."
+      }
+    },
+    "notes": [
+      "未满1岁的婴儿不应食用蜂蜜。",
+      "Do not give honey to infants under 1 year old."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4d-c8fe9e3055a64e4d9166": {
+    "name": "印度土豆馅煎饼",
+    "original_sha256": "439fde9f656458fc4a15a7413c1ad4fa1f296ee7633930b887cfb5a9b72d47ef",
+    "staged_sha256": "6245bfe3f77cfb6b60d06fbd3502f246bd2c8511ffe7102c99eb073fd6157eaa",
+    "basis": "whole wheat dough at 60% hydration encloses spiced potato, pan cook through in ghee, yogurt served separately",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "pot",
+      "frying_pan",
+      "rolling_pin",
+      "mixing_bowl"
+    ],
+    "cuisine": "indian",
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "用3克盐将全麦面粉和水揉成面团，盖好静置15分钟。土豆泥用孜然粉、辣椒粉、余下的2克盐和香菜调味。",
+        "text_en": "Knead the whole wheat flour and water with 3 g salt. Cover and rest for 15 minutes. Season the mashed potatoes with cumin, chili, the remaining 2 g of salt and cilantro."
+      },
+      "3": {
+        "text_zh": "把面团分成6份，每份包入土豆馅，收口后轻轻擀成圆饼。",
+        "text_en": "Divide dough into 6 portions, enclose the potato filling in each, seal and gently roll into discs."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "印度土豆馅煎饼",
+      "Indian potato-stuffed whole-wheat flatbread"
+    ]
+  }
+}

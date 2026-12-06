@@ -1,0 +1,811 @@
+{
+  "v4a-f6c350d335aa12788be0": {
+    "name": "蜜汁叉烧",
+    "original_sha256": "63ebff159bac83f68059842f9dd79d129d4388d323e475057eb39119ebca822e",
+    "staged_sha256": "634f62edc7ccd29a8abb804f49c88eaf4affdd867891d1f73e7412376d2a6997",
+    "basis": "reserve clean hoisin-honey glaze before raw pork; 200°C, whole cut to 63°C and 3-minute rest, discard raw marinade",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_cantonese",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine",
+      "packaged_label",
+      "spice_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i7"
+    ],
+    "steps": {},
+    "notes": [
+      "未满1岁的婴儿不应食用蜂蜜。",
+      "Do not give honey to infants under 1 year old."
+    ],
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-4c932bdc74c026912419": {
+    "name": "新疆烤羊肉串",
+    "original_sha256": "28199e6df0023372b2651c91267cced271ec8375b3b49b2e7b5cf9736fad5524",
+    "staged_sha256": "4e7d90ad9ab130551de122b3ed0e5098446cefc5a31c4662ec04289f05a76fda",
+    "basis": "2 cm pieces, chilled dry spice marinade, oven grill 220°C with broiler-safe skewers, 63°C plus 3-minute rest",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-908cdb50b98c8801c60c": {
+    "name": "香辣鸡翅",
+    "original_sha256": "fd99361c1be11498c9b572a6219e283403cd39c7f225d51aab607929713ed8e2",
+    "staged_sha256": "e6594510f5939ad49758d75c0da5b66991e6e6589785776dbd980c66feb8afb8",
+    "basis": "chili-cumin and ginger, chilled marinade, bone-in wing thickest part 74°C measured away from bone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i7"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤25–35分钟，中途翻面，至两面微焦且最厚处74°C。 用温度计测厚肉处时避开骨头。",
+        "text_en": "Roast 25–35 minutes, turning halfway, until lightly browned and thickest part reaches 74°C.  Keep the thermometer probe away from bone when checking the thickest meat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-d0922d2a823fb7e0722b": {
+    "name": "蒜香鸡翅",
+    "original_sha256": "3d383e5220b60fa85296f7ea9d3c2b16247eb9e1f9cac5d3a6b907c8cbd2e0c7",
+    "staged_sha256": "6bd34cce85cdda508f015799d07f2b421eb6537299c1a7cb4097ef4286b5f871",
+    "basis": "garlic and ginger variant, chilled 20 minutes and no raw chicken washing",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤25–35分钟，中途翻面，至两面微焦且最厚处74°C。 用温度计测厚肉处时避开骨头。",
+        "text_en": "Roast 25–35 minutes, turning halfway, until lightly browned and thickest part reaches 74°C.  Keep the thermometer probe away from bone when checking the thickest meat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-8b3896c7ea4b8e6f"
+  },
+  "v4a-765e78d0e8bd9e747961": {
+    "name": "蜜汁鸡翅",
+    "original_sha256": "21ba676abf60e4313d69cb9e8858ebda548259119009c2599095d3a6ee480032",
+    "staged_sha256": "60331e8b139fa28b6e4dcfc1f97f52ae83f2768e5f1f97ef6be38097d96ef16b",
+    "basis": "clean separated honey glaze final 5 minutes, poultry 74°C without touching bone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "mixing_bowl"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i6"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤25–35分钟，中途翻面，至两面微焦且最厚处74°C。最后5分钟用干净刷子刷蜂蜜，防焦。 用温度计测厚肉处时避开骨头。",
+        "text_en": "Roast 25–35 minutes, turning halfway, until lightly browned and thickest part reaches 74°C. During final 5 minutes brush with honey using a clean brush; avoid burning. Keep the thermometer probe away from bone when checking the thickest meat."
+      }
+    },
+    "notes": [
+      "未满1岁的婴儿不应食用蜂蜜。",
+      "Do not give honey to infants under 1 year old."
+    ],
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-8b3896c7ea4b8e6f"
+  },
+  "v4a-72b3c72a2af525d19359": {
+    "name": "椒盐鸡翅",
+    "original_sha256": "8bf03aee1d8a371d1d652fb9d70d1d672741c16d000adcbba1767c394cf1f580",
+    "staged_sha256": "4374791b175033476572778d4f18c894da5d325acbe32a2020d684e3dcbb77d2",
+    "basis": "toast Sichuan pepper and crush separately, dry season chicken after it reaches 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator",
+      "mixing_bowl",
+      "mortar",
+      "frying_pan"
+    ],
+    "cuisine": "chinese_home",
+    "allergens": [
+      "soy",
+      "wheat_possible",
+      "sulfites_possible_wine"
+    ],
+    "core": [
+      "i1",
+      "i6",
+      "i8"
+    ],
+    "steps": {
+      "3": {
+        "text_zh": "烤25–35分钟，中途翻面，至两面微焦且最厚处74°C。 用温度计测厚肉处时避开骨头。",
+        "text_en": "Roast 25–35 minutes, turning halfway, until lightly browned and thickest part reaches 74°C.  Keep the thermometer probe away from bone when checking the thickest meat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-8b3896c7ea4b8e6f"
+  },
+  "v4a-6688bc4058b33e80e8ff": {
+    "name": "法式纸包三文鱼",
+    "original_sha256": "5ef7aac41a791ab0213b41b29ce85eaa159983e1595697c77a26d15e25c51a84",
+    "staged_sha256": "425001b089902705fd9a8fabad7fcab81531ae4605034d090a2609a60407644e",
+    "basis": "wash leek and layer under salmon, oven-safe parchment at 190°C, open away from steam, fish 63°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "fish",
+      "milk",
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "准备宽焗盘，烤箱预热至190°C。 确认烘焙纸适用于此温度。",
+        "text_en": "Prepare a wide baking dish and preheat the oven to 190°C. Use parchment rated for this temperature."
+      },
+      "4": {
+        "text_zh": "复核鱼肉熟度，去鱼刺后立即食用。 打开纸包时避开热蒸汽。",
+        "text_en": "Check doneness again; remove bones before serving immediately. Open the packet away from escaping steam."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-930b46ff177a8bb5d310": {
+    "name": "意式地中海烤海鲈",
+    "original_sha256": "a91b80e7777d094b75ff0c44d9e0efc12dca9e88b6357cf109ba61c46e63d1dd",
+    "staged_sha256": "1cf6591e4c2742033be34a41eaa40f43fd3a1e94425ab0c6aee882208d34cc0c",
+    "basis": "whole sea bass with lemon rosemary cavity over tomatoes at 200°C, thickest flesh 63°C and bones removed",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i8"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "准备宽焗盘，烤箱预热至200°C。",
+        "text_en": "Prepare a wide baking dish and preheat the oven to 200°C."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-f4e147fd063c23492526": {
+    "name": "意式纸包鲷鱼",
+    "original_sha256": "760cbef54b62c463f91d5e5a5a39736fd86a6176a66b7117ad8bb0aae06209e7",
+    "staged_sha256": "36dfa686219375cd807d5f36884427debb9ebd4944d62717b0a7bb58d828526e",
+    "basis": "sealed food-grade parchment over baking tray at 190°C, with tomatoes and olives, verify 63°C and avoid steam",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i4",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-239ef70060e123531f7a": {
+    "name": "普罗旺斯填馅番茄",
+    "original_sha256": "838be633004536b049b05f95f0d83a84e9c4ebd50076f7244eacd5a502d1faf7",
+    "staged_sha256": "f0746c2681cb3752d77bad4b614c9ea7da0fd2204ffbff9e3ad1086598d161ab",
+    "basis": "pork mince cooked at 71°C before filling four tomatoes then baked to piping-hot center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱蒜，入肉末炒到71°C，拌番茄肉收干，加面包屑欧芹盐。 用配方中的橄榄油炒洋葱和肉馅。",
+        "text_en": "Fry onion and garlic, brown pork to 71°C, reduce with tomato flesh, add crumbs, parsley and salt. Use the measured olive oil for sautéing the onion and meat."
+      },
+      "3": {
+        "text_zh": "填番茄盖顶，180°C烤25–35分钟至番茄软熟且馅热透。 确认烤后馅心达到74°C。",
+        "text_en": "Fill tomatoes, replace tops, bake at 180°C 25–35 minutes until tender and filling hot. Check the baked filling reaches 74°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-b7488a31c6a95b6893b4": {
+    "name": "法式填馅西葫芦",
+    "original_sha256": "8484f8bc1a38b6eb11f0c98d34ff856181cc895d77d3211a82016e0f34821a22",
+    "staged_sha256": "2e8b264058a2b6b34a227fca7ca1e277e8511b5613b1ee7cf3d5b308a0ea2d1b",
+    "basis": "discard bitter zucchini, fill tender shells with fully cooked 71°C beef mince and top Gruyère",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "西葫芦纵剖挖瓤留1厘米壁，瓜瓤洋葱切细。 西葫芦如有明显苦味应弃用。",
+        "text_en": "Halve zucchini, scoop leaving 1 cm walls, chop flesh and onion. Discard any distinctly bitter zucchini."
+      },
+      "2": {
+        "text_zh": "油炒洋葱牛肉末至71°C，加瓜瓤番茄盐收干。 用配方中的橄榄油炒洋葱和肉馅。",
+        "text_en": "Fry onion and mince to 71°C, reduce with zucchini flesh, tomatoes and salt. Use the measured olive oil for sautéing the onion and meat."
+      },
+      "3": {
+        "text_zh": "填瓜撒奶酪，190°C烤25–35分钟至瓜软奶酪金黄。 确认烤后馅心达到74°C。",
+        "text_en": "Fill zucchini, add cheese, bake at 190°C 25–35 minutes until tender and golden. Check the baked filling reaches 74°C at the center."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-fe9aa043646f28eb9154": {
+    "name": "意式肉酱焗通心粉",
+    "original_sha256": "238378b694b869ac6ccb1c5fe4fcf82ee612aaa2f04e8b9e61553c36b8dee4f8",
+    "staged_sha256": "93dad95aa2c7411a06bc9062a1bb69d6e70089706790d4fb0e2cbea79d158f8b",
+    "basis": "brown mince to 71°C, tomato reduction before assembly and covered bake to 74°C center",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "frying_pan",
+      "pot",
+      "tool_72158a07af69eaa9"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4",
+      "i5"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒洋葱牛肉末至71°C，倒番茄煨15分钟，与面及半量奶酪拌匀，入烤皿撒余奶酪。 用配方中的橄榄油炒洋葱和肉馅。",
+        "text_en": "Fry onion and mince to 71°C, simmer tomato 15 minutes, mix pasta and half cheese, top rest in baking dish. Use the measured olive oil for sautéing the onion and meat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-8bcf25baf465dee7a6b2": {
+    "name": "意式肉馅卷面",
+    "original_sha256": "8c26f23ef0c56967edd3080b963debd5cfbdc265f3463bd4202e101909248015",
+    "staged_sha256": "66ee2409d44b1abd6acf0394f20e57461e2f66a871d790da82eddb7a88de04d4",
+    "basis": "prepare cannelloni as directed, stuff with cooked beef at 71°C, coated in tomato so tubes soften, center 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "frying_pan"
+    ],
+    "cuisine": "italian",
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "油炒葱肉末至71°C，加半量番茄收干作馅，面筒按包装处理填馅，余番茄铺底与表面撒奶酪。 用配方中的橄榄油炒洋葱和肉馅。",
+        "text_en": "Fry onion and mince to 71°C, reduce with half tomatoes for filling, prepare tubes per package and fill; line and top with remaining tomatoes and cheese. Use the measured olive oil for sautéing the onion and meat."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-2ce8e09dec27e73ce20a": {
+    "name": "日式盐烤三文鱼",
+    "original_sha256": "58086f35363434261ab35a7980a643a30d3c13e2fa8c62c23c2111b507726ee7",
+    "staged_sha256": "3a0db472e8c8aef9a529a24eeabf3bf5c2b2f0dc292c8a5302f24a11c286ab6f",
+    "basis": "skin-up after chilled dry salting, bake at 210°C until 63°C and serve with lemon",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "fish"
+    ],
+    "core": [
+      "i1",
+      "i2"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-585680adc113c8cb2a8e": {
+    "name": "日式鸡肉丸串",
+    "original_sha256": "d2a7b1b814fcf449a7f0409346e0664cf5b305f06f24d673746316dd8285efe2",
+    "staged_sha256": "d3368eedb1a778a448defbec243ec8fdba1f0ce19beefbb1b97ad849855f2616",
+    "basis": "poach until firm and move promptly to oven to cook through, clean soy-mirin glaze and check center 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "pot",
+      "saucepan",
+      "mixing_bowl"
+    ],
+    "cuisine": "japanese",
+    "allergens": [
+      "soy",
+      "wheat_possible"
+    ],
+    "core": [
+      "i1",
+      "i5",
+      "i6"
+    ],
+    "steps": {
+      "1": {
+        "text_zh": "姜和小葱切碎，拌入鸡肉末和淀粉，捏成12颗小丸子。",
+        "text_en": "Mince the ginger and scallion and mix into the ground chicken with starch. Shape 12 small balls.",
+        "added_refs": [
+          "i2",
+          "i3"
+        ]
+      },
+      "2": {
+        "text_zh": "丸子水煮至定形串起；酱油味醂糖煮浓。 煮至定形后立即串好继续烤制。",
+        "text_en": "Poach balls until firm, skewer; reduce soy, mirin and sugar. Once the meatballs are firm, skewer them and continue to roasting immediately."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4a-e09f56d6140fdec1999f": {
+    "name": "法式土豆肉末派",
+    "original_sha256": "90582c58a7e9fc5fd1bf58a60b3f7e5ddc5450d86c44ea6e73ee3e1f8afc573b",
+    "staged_sha256": "da9e973fd9cdce45880b4c538a922a21fb64dd44ce67cc0b167899a42c08645a",
+    "basis": "warm mash over 71°C beef mince, bake with Gruyère to center 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "pot",
+      "frying_pan"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i6"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-f9981dc9ca00d74e3fbd": {
+    "name": "法式烤鸡",
+    "original_sha256": "bde3e05a28f442af4774c3555d4cd02782686dba4f187f532d2ce1a0bd9f5862",
+    "staged_sha256": "f17710fb8cd4b04bd97099fb17618c63023d0af840c7247bdbb8125393a2f05d",
+    "basis": "whole butter-seasoned chicken with garlic and thyme, thermometer at both breast and thigh 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-e2bf9beb302ac6c76854": {
+    "name": "法式四十瓣蒜烤鸡",
+    "original_sha256": "cf5a72df251ff800664539f5ce12bad152149264d527bff31de2546c6d3f107b",
+    "staged_sha256": "7faed33c210aa620781e5c10199ed4c9e9f18c255cd4a8cb6139798ee4f3ba89",
+    "basis": "wine and a large quantity of garlic under whole chicken, stage lid removal, thermometer in breast and thigh",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "pot"
+    ],
+    "cuisine": "french",
+    "allergens": [
+      "wine_label"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i4"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "放入烤箱中层，180°C盖烤60分钟，然后打开盖子继续烤至上色。用食品温度计确认胸肉和鸡腿最厚处避骨均达到74°C。",
+        "text_en": "Roast covered on the middle rack at 180°C for 60 minutes, then uncover and keep roasting to brown. Check the thickest parts of the breast and thigh both reach 74°C, away from bone."
+      },
+      "3": {
+        "text_zh": "取出静置片刻，把软蒜压在切好的鸡肉上。",
+        "text_en": "Rest briefly after roasting. Squeeze the softened garlic over the carved chicken."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-9b2e5261f7434283"
+  },
+  "v4b-0ff521ed06f77b1ea2a9": {
+    "name": "法式柠檬烤鸡",
+    "original_sha256": "e42b257c63d537ba16d77450f1f50c7bfb8a3995ca916f77cb82b8de914ddc37",
+    "staged_sha256": "6dfb596fa17a6b20d58f2f129b7b11bee41e0e5b2fc5da3221ed79edecc3753a",
+    "basis": "lemon and fresh thyme rub for chicken legs, verify 74°C without contacting bone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "french",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i2",
+      "i5"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-2dff544471717d5ee0b4": {
+    "name": "意式压烤鸡",
+    "original_sha256": "ae2a203e609f98d42ad9c66b3adb057769b227212013d8bcb2c34dc123270278",
+    "staged_sha256": "7cbf26a3f65c332a228e0c92a17278751eff63a2ff0966b1149bb4e5b9cf87bf",
+    "basis": "spatchcocked bird held flat by ovenproof tray, remove weight and crisp skin, breast and thigh 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3",
+      "i4",
+      "i7"
+    ],
+    "steps": {
+      "2": {
+        "text_zh": "放烤箱中层210°C烤制，最后10分钟移走上方烤盘以使鸡皮变脆。确认胸肉和鸡腿最厚处避骨均达到74°C。",
+        "text_en": "Roast on the middle rack at 210°C. Remove the upper tray for the final 10 minutes to crisp the skin. Check the thickest parts of the breast and thigh both reach 74°C, away from bone."
+      },
+      "3": {
+        "text_zh": "出炉后静置10分钟再切。",
+        "text_en": "Rest 10 minutes before carving."
+      }
+    },
+    "notes": null,
+    "duplicate": null,
+    "hold": null
+  },
+  "v4b-1d884f565e6d84280807": {
+    "name": "意大利柠檬香草烤鸡",
+    "original_sha256": "6158e762735aa2a7ffcff7bb791c4d8580dcbcb563a44413e20c0796ece4888b",
+    "staged_sha256": "34a6619f3ca9c33188ac844d522ce6319bc46b96c77cfbcaf94522574ae1cd34",
+    "basis": "rosemary rather than thyme, chilled lemon marinade and check thigh reaches 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7",
+      "refrigerator"
+    ],
+    "cuisine": "italian",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-e3582cd45143ab27"
+  },
+  "v4b-de732df7b070ff5e36a7": {
+    "name": "德式烤鸡",
+    "original_sha256": "a4f1a08c43957ffc7d3b5f2dd6b756b5be8d843dcd36448c2766f927b616cb0b",
+    "staged_sha256": "4f5347a6e4a7102e867a2b98b1ee3a0ce1f838f0d557801159b569968a6c90f6",
+    "basis": "whole bird seasoned with paprika butter, check 74°C in breast and thigh",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "german",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-9b2e5261f7434283"
+  },
+  "v4b-2b62736ce21f60c1848c": {
+    "name": "奥地利烤鸡",
+    "original_sha256": "6c4d61210a697075bab4b8a0c5bc8a19935fe2a3a4d6da9aca3d2d9d545e2edd",
+    "staged_sha256": "fa50ee1bfd67536d2734e3f02f1579b43a0c7e689f56bf2bca996b05b262337f",
+    "basis": "whole roast with marjoram butter, distinguish from breaded fried Austrian poultry, breast and thigh 74°C",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "international",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "奥地利马郁兰烤鸡",
+      "Austrian-style marjoram roast chicken"
+    ],
+    "existing_dish": "dish-9b2e5261f7434283"
+  },
+  "v4b-5eccc711062830a6f8d5": {
+    "name": "英式烤鸡",
+    "original_sha256": "1e94af7eadaab19393d8b64ff6056e44fcda089338a036832d60c62c42866e4a",
+    "staged_sha256": "431866c26bf8b5e32b9e2331b616f12050fedba9a90b170ce8153a0e16f20b84",
+    "basis": "whole bird roasted with lemon thyme and butter, 74°C in breast and thigh before resting",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "british",
+    "allergens": [
+      "milk"
+    ],
+    "core": [
+      "i1",
+      "i2",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "existing_dish": "dish-9b2e5261f7434283"
+  },
+  "v4b-de61b29329790df1e469": {
+    "name": "荷兰烤鸡腿",
+    "original_sha256": "eb4751813809f4d43cf321131492a00907a2637048bdfb36d9b83e92be844178",
+    "staged_sha256": "1e0cd31414085dcf6ac418046a2c971883608f0b8c4b031e4f0d369bc7928a00",
+    "basis": "paprika and garlic coating, place measured pockets of skin up, 74°C thigh away from bone",
+    "equipment": [
+      "knife",
+      "chopping_board",
+      "oven",
+      "baking_dish",
+      "tool_297b602617bb66e7"
+    ],
+    "cuisine": "dutch",
+    "allergens": [],
+    "core": [
+      "i1",
+      "i3",
+      "i4"
+    ],
+    "steps": {},
+    "notes": null,
+    "duplicate": null,
+    "hold": null,
+    "titles": [
+      "荷兰甜椒粉烤鸡腿",
+      "Dutch-style paprika and garlic roast chicken legs"
+    ],
+    "existing_dish": "dish-e3582cd45143ab27"
+  }
+}

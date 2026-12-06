@@ -548,18 +548,18 @@
     "stage": "data/staging/v4-editorial",
     "status": "editorial_review_in_progress",
     "candidate_checkpoint": {
-      "reviewed": 1207,
+      "reviewed": 1368,
       "staged": 1742,
       "baseline_active": 1125,
-      "active": 2316,
-      "dishes": 2243,
+      "active": 2475,
+      "dishes": 2388,
       "ingredients": 1181,
       "decisions": {
-        "admitted": 1191,
-        "quarantined": 544,
+        "admitted": 1350,
+        "quarantined": 385,
         "merged_duplicate": 7
       },
-      "sha256": "ea3dc1e184bc4314b9dd89b58cbbe058fe41b572b6314510aec1bfb4b0cf0fac",
+      "sha256": "9b425ef975091413dd1004434734fd78c1176869b8c16e4024f144663c0be82c",
       "integrity": "ok",
       "foreign_key_errors": 0,
       "baseline_rows_preserved": true
@@ -728,6 +728,38 @@
       "review-batch-041.json": {
         "reviews": 28,
         "sha256": "9b9fe59f9201d4ca07f28f7c42ee6aa12a18b0d5b2b35dda1403bda933f2d9fe"
+      },
+      "review-batch-042.json": {
+        "reviews": 40,
+        "sha256": "ac66c8d637ddefa53d513d43f1e1fb5806e61a2162f442383cd794373cacf325"
+      },
+      "review-batch-043.json": {
+        "reviews": 28,
+        "sha256": "f77329872841bcaac8a28a70d68928a745ece320f922b144078d83bbfb15fce3"
+      },
+      "review-batch-044.json": {
+        "reviews": 22,
+        "sha256": "741281f462a8788c2e8148ad6936f20c870bb8439980cf03e7ed7637af1e3a48"
+      },
+      "review-batch-045.json": {
+        "reviews": 23,
+        "sha256": "70e133fab5bc3124a9e343d1bd4ee1dba5b12460728790925d038267e9316c72"
+      },
+      "review-batch-046.json": {
+        "reviews": 18,
+        "sha256": "01d53d0dabd03eddc4a4e8afd803f193fafe756196fa102cffed9261d36559d6"
+      },
+      "review-batch-047.json": {
+        "reviews": 22,
+        "sha256": "93e4ec655ad8a79e2d2aff44b4c3f78abfef4d92bacaabd5179620eb6b3cc74e"
+      },
+      "review-batch-048.json": {
+        "reviews": 25,
+        "sha256": "fa81cde7c02a1335b39c0dc5b4a285c22e992fc39ad26d9a7f237ac17213a806"
+      },
+      "review-batch-049.json": {
+        "reviews": 22,
+        "sha256": "ce51170e520e8bf4c4de8cc3703ae3bea1494f35b3dfdb88393012268078d798"
       }
     },
     "resume_command": "python data/staging/v4-editorial/rebuild.py",
@@ -743,12 +775,13 @@
       "live_shellfish": "https://www.cdc.gov/vibrio/prevention/index.html",
       "liver_pregnancy": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
     },
-    "reviewed_so_far": 1255,
+    "reviewed_so_far": 1455,
     "detail_handler_sample": {
-      "recipes": 1191,
-      "requests": 2382,
+      "recipes": 1350,
+      "requests": 2700,
       "errors": []
     },
-    "review_repository_path": "data/i18n/v4-editorial"
+    "review_repository_path": "data/i18n/v4-editorial",
+    "production_storage_attempt": "Scoped sudo -n as cookwhat returned password required; requested user run the existing read-only verifier locally."
   }
 }
