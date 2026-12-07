@@ -172,7 +172,10 @@ async function settings(initial) {
 }
 function metadata(r) {
   const difficulty = {EASY:tr('简单','Easy'),NORMAL:tr('普通','Normal'),ADVANCED:tr('进阶','Advanced')};
-  return [r.total_minutes == null ? tr('耗时未知','Time unknown') : r.total_minutes + tr(' 分钟',' min'),
+  const time = r.estimated_minutes
+    ? tr('预计 ','Estimated ') + r.estimated_minutes.join('–') + tr(' 分钟',' min')
+    : r.total_minutes == null ? tr('耗时未知','Time unknown') : r.total_minutes + tr(' 分钟',' min');
+  return [time,
     difficulty[r.difficulty], r.cuisine].filter(Boolean).join(' · ');
 }
 const names = items => items.map(i => i.name).join(tr('、', ', '));
@@ -185,6 +188,8 @@ function cards(id, entries) {
     card.className = 'card';
     card.append(button(entry.name, () => detail(entry.recipe_id)));
     paragraph(metadata(entry), card);
+    if (entry.used_selected?.length) paragraph(tr("用到你选的食材", "Uses your selected ingredients")
+      + " · " + names(entry.used_selected), card);
     for (const role of ['CORE','REQUIRED','SEASONING']) {
       const missing = entry.missing.filter(i => i.role === role);
       const label = {CORE:tr('缺主料','Missing main ingredients'), REQUIRED:tr('缺食材','Missing ingredients'),
@@ -217,6 +222,8 @@ async function recommend() {
     el('near-group').hidden = el('filter-ready').checked;
     cards('now', result.can_cook_now);
     cards('near', result.add_few_ingredients);
+    el('related-group').hidden = el('filter-ready').checked || !result.related?.length;
+    cards('related', result.related || []);
     el('status').textContent = '';
   } catch (error) {
     if (request === recommendationGeneration) {

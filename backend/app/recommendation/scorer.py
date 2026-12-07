@@ -16,6 +16,8 @@ def ranking_key(result: VariantResult, preference: SeasoningPreference) -> tuple
         result.primary_missing,
         -result.exact_primary_matches,
         result.ordinary_missing,
+        -result.core_coverage,
+        -result.required_coverage,
         sum(not group.satisfied for group in result.equipment_results),
         qualities.count(SubstitutionQuality.ACCEPTABLE),
         qualities.count(SubstitutionQuality.GOOD),

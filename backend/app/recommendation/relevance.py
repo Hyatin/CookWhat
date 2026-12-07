@@ -1,5 +1,7 @@
 """Recipe relevance uses explicitly selected foods and is independent of feasibility."""
 
+import re
+
 from backend.app.domain.enums import IngredientRole
 from backend.app.recommendation.config import CAN_COOK_SUBSTITUTIONS
 
@@ -17,7 +19,6 @@ SEASONING_IDS = {
     "soy_sauce", "light_soy_sauce", "dark_soy_sauce", "oyster_sauce",
     "sesame_oil", "vinegar", "ketchup",
 }
-PREFERENCE_FAMILIES = {"beef", "pork", "chicken", "lamb", "tofu", "noodles"}
 # These forms relate to fresh tomato in searches, but cannot satisfy a fresh requirement.
 TOMATO_FORMS = {"canned_tomatoes", "canned_chopped_tomatoes"}
 
@@ -33,20 +34,20 @@ PARENT_OVERRIDES = {
     "chicken_thigh": "chicken", "大鸡腿": "chicken",
     "silken_tofu": "tofu",
 }
-COMPONENT_DISHES = frozenset({
-    "吐司果酱", "油酥", "草莓酱", "酸梅汤半成品加工", "番茄红酱",
-    "速冻水饺", "速冻汤圆", "速冻馄饨", "披萨饼皮",
-    "dish-6fd3a5d03e45514f", "dish-7b21e255b64f68ad", "dish-69f54a494a8cb00f",
-    "dish-61b2d45c7b2fe739", "dish-7078cf9074bd1208", "dish-4f4ecbd0c8485618",
-    "dish-b5fa2fb168527856", "dish-1edeaf04ff224bc1", "dish-26ac0c86e8b109c0",
-    "dish-da54fcef9a931b30", "dish-0877c642abc633a8", "dish-eff8189103e7f317",
-    "dish-94856b0055a58e7f", "dish-c54c716c831ab6e2", "dish-0d4863b0848ee527",
-    "dish-8f8a9c4190caecfd", "dish-91918c3d135a782b", "dish-8e3bd862cbe49016",
-    "dish-f38cfa3788ac8877", "dish-9e09c997468f6603", "dish-db32f832251ac9d0",
-    "dish-851a269a1691b08a", "dish-f7036d59195cf457", "dish-7e98248852dfe23a",
-    "dish-ff52d14d709995c7", "dish-8c6ecef35a916804", "dish-7ce92054217641d6",
-    "dish-3eb17eebe9150b28", "dish-420cbba80cb86097", "dish-2b38a84ea5bd62d5",
-})
+# Product categories inferred conservatively from display labels until the
+# catalog carries reviewed recipe-type metadata. No dish IDs enter this policy.
+COMPONENT_LABEL = re.compile(
+    r"^(?:frozen\b|how to\b|basic recipe for\b)|"
+    r"\b(?:sauce|dough|pastry|crust|stock|jam|marinade|dressing|glaze|paste)(?: recipe)?$",
+    re.IGNORECASE,
+)
+COMPLETE_WITH_COMPONENT = re.compile(
+    r"\b(?:with|in|over|served with)\b", re.IGNORECASE,
+)
+
+
+def is_component(name):
+    return bool(COMPONENT_LABEL.search(name) and not COMPLETE_WITH_COMPONENT.search(name))
 
 
 def is_auxiliary(identifier, ancestors):
@@ -72,7 +73,7 @@ def selected_matches(selected, ancestors):
     for identifier in selected:
         for parent in ancestors.get(identifier, ()):
             matches.setdefault(parent, set()).add(identifier)
-    generic_foods = selected.intersection(PREFERENCE_FAMILIES)
+    generic_foods = selected
     broad_requirements = set()
     if generic_foods:
         for identifier, parents in ancestors.items():
@@ -89,18 +90,20 @@ def selected_matches(selected, ancestors):
 
 
 def coverage(requirements, selected, matches, substitutions, contexts):
-    matched = set()
-    exact = 0
+    matched = {}
+    exact = set()
     for ingredient, role in requirements:
         related = matches.get(ingredient)
         if related:
-            matched.update(related)
-            exact += ingredient in selected
+            matched[ingredient] = tuple(sorted(related))
+            if ingredient in selected:
+                exact.add(ingredient)
             continue
         for available in selected:
             sub = substitutions.get((ingredient, available))
             if sub and sub.quality in CAN_COOK_SUBSTITUTIONS and (
                 not sub.context or sub.context in contexts or sub.context in (role, f"role:{role}")
             ):
-                matched.add(available)
-    return len(matched), exact
+                matched.setdefault(ingredient, tuple())
+                matched[ingredient] += (available,)
+    return matched, exact

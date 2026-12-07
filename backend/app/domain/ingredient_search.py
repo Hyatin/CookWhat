@@ -15,7 +15,7 @@ ALIASES = Path(__file__).resolve().parents[3] / "data/mappings/ingredient_aliase
 
 
 def normalized(text: str) -> str:
-    return unicodedata.normalize("NFKC", text).strip().casefold()
+    return " ".join(unicodedata.normalize("NFKC", text).casefold().split())
 
 
 class IngredientCatalog:
@@ -28,8 +28,6 @@ class IngredientCatalog:
             )).tuples().all())
         self.compatibility = compatibility
         self.names = {}
-        self.primary = defaultdict(set)
-        self.aliases = defaultdict(set)
         self.terms = defaultdict(set)
         for item in session.query(Ingredient).options(selectinload(Ingredient.names)):
             if item.id.startswith("_unresolved:"):
@@ -39,13 +37,8 @@ class IngredientCatalog:
             canonical = compatibility.get(item.id, item.id)
             self.terms[normalized(item.id)].add(canonical)
             for name in item.names:
-                if name.is_primary:
-                    self.primary[name.locale, name.name].add(canonical)
-                else:
-                    self.aliases[name.name].add(canonical)
                 self.terms[normalized(name.name)].add(canonical)
             for alias in aliases.get(item.id, []):
-                self.aliases[alias].add(canonical)
                 self.terms[normalized(alias)].add(canonical)
 
     def label(self, identifier, locale):
@@ -54,8 +47,7 @@ class IngredientCatalog:
     def search(self, query: str, locale: str, limit: int = 12):
         text = query.strip()
         key = normalized(text)
-        exact = ({self.compatibility.get(text, text)} if text in self.names else
-                 self.primary.get((locale, text)) or self.aliases.get(text) or self.terms.get(key, set()))
+        exact = self.terms.get(key, set())
         ordered = sorted(exact)
         if key and not exact:
             terms = sorted((t for t in self.terms if key in t),

@@ -924,5 +924,25 @@
     },
     "runbook": "PYTHONPATH=. python scripts/verify_home_recommendations.py /srv/cookwhat/recipes/1.2.0.sqlite /tmp/cookwhat-home-top10.json",
     "household_gap_list": "docs/COOKWHAT_1_2_1_HOUSEHOLD_RECIPE_GAPS.md"
+  },
+  "recommendation_system_audit": {
+    "base_git_sha": "b11a116dbef32324968f6a57cb25886ec48324d6",
+    "observed_production_build": "734bcee5dd5e91294c07d93ddf769ad5da573dd8",
+    "artifacts": "data/staging/recommendation-audit",
+    "completed": [
+      "production_catalog_inventory",
+      "full_catalog_reverse_and_subset_recall",
+      "24_case_candidate_http",
+      "production_build_http_baseline",
+      "first_pi5_scale_benchmark",
+      "full_catalog_localized_search"
+    ],
+    "pending": [
+      "final_candidate_remeasurement",
+      "public_chromium_candidate_acceptance",
+      "full_semantic_and_dietary_catalog_review"
+    ],
+    "production_changed": false,
+    "resume": "Run the scoped runtime in data/staging/recommendation-audit/runtime against /srv/cookwhat/recipes/1.2.0.sqlite. See candidate household and http-bench reports."
   }
 }

@@ -310,6 +310,8 @@ def classify_variant(
     contexts: frozenset[str] = frozenset(),
     excluded_ids: frozenset[str] = frozenset(),
     related_ids: frozenset[str] = frozenset(),
+    resolutions: dict | None = None,
+    contextual: frozenset[str] = frozenset(),
 ) -> tuple[
     AvailabilityStatus,
     list[IngredientMatch],
@@ -334,16 +336,25 @@ def classify_variant(
     exclusion_conflict = False
     food_cost = 0
 
+    if resolutions is None:
+        resolutions = {}
+        contextual = {required for (required, _), item in substitution_map.items() if item.context}
+
     for ri in recipe_ingredients:
         role = IngredientRole(effective_role(ri))
 
         if role not in (IngredientRole.OPTIONAL, IngredientRole.GARNISH) and ri.ingredient_id in excluded_ids:
             exclusion_conflict = True
-        match_contexts = contexts | {role.value, f"role:{role.value}"}
+        match_contexts = (contexts | {role.value, f"role:{role.value}"}
+                          if ri.ingredient_id in contextual else frozenset())
+        cache_key = (ri.ingredient_id, role, match_contexts)
         if role in (IngredientRole.CORE, IngredientRole.REQUIRED):
-            match = resolve_ingredient(
-                ri, user_ingredient_ids, ingredient_map, ancestor_map, substitution_map, match_contexts,
-            )
+            match = resolutions.get(cache_key)
+            if match is None:
+                match = resolve_ingredient(
+                    ri, user_ingredient_ids, ingredient_map, ancestor_map, substitution_map, match_contexts,
+                )
+                resolutions[cache_key] = match
             if match.match_type == MatchType.MISSING:
                 food_cost += ingredient_shortfall(ri, ancestor_map, related_ids)
                 missing_ingredients.append(ResolvedIngredient(
@@ -372,10 +383,13 @@ def classify_variant(
                         missing_weight += ri.importance
 
         elif role == IngredientRole.SEASONING:
-            resolved = resolve_seasoning(
-                ri, user_ingredient_ids, profile_ingredient_ids,
-                ingredient_map, ancestor_map, substitution_map, match_contexts,
-            )
+            resolved = resolutions.get(cache_key)
+            if resolved is None:
+                resolved = resolve_seasoning(
+                    ri, user_ingredient_ids, profile_ingredient_ids,
+                    ingredient_map, ancestor_map, substitution_map, match_contexts,
+                )
+                resolutions[cache_key] = resolved
             if resolved.matched:
                 if resolved.match_type == MatchType.SUBSTITUTION:
                     subs = find_substitution(

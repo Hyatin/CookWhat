@@ -1,6 +1,8 @@
 """Main recommendation engine — orchestrates classifier + scorer."""
 from collections import defaultdict
+from types import SimpleNamespace
 
+from sqlalchemy import inspect, text
 from sqlalchemy.orm import Session, selectinload
 
 from backend.app.domain.enums import AvailabilityStatus, IngredientRole
@@ -10,6 +12,8 @@ from backend.app.domain.models import (
     Ingredient,
     RecipeEquipment,
     RecipeIngredient,
+    RecipeStep,
+    RecipeStepText,
     RecipeVariant,
     Substitution,
 )
@@ -25,12 +29,12 @@ from backend.app.recommendation.classifier import (
     get_profile_ingredient_ids,
     ingredient_shortfall,
 )
-from backend.app.recommendation.config import ADD_FEW_THRESHOLD
 from backend.app.recommendation.relevance import (
-    COMPONENT_DISHES, FOOD_ROLES, PANTRY, SEASONING_IDS, coverage, effective_role,
+    FOOD_ROLES, PANTRY, SEASONING_IDS, coverage, effective_role, is_component,
     primary_requirements, selected_matches,
 )
 from backend.app.recommendation.scorer import ranking_key, relevance_key
+from backend.app.recommendation.timing import total_time
 
 
 class RecommendationEngine:
@@ -41,6 +45,10 @@ class RecommendationEngine:
         self._substitution_map: dict[tuple[str, str], Substitution] | None = None
         self._snapshot = None
         self._primary_by_variant = None
+        self._requirement_index = None
+        self._component_ids = frozenset()
+        self._equivalent = {}
+        self._editorial_times = None
         self._profile_map: dict[str, list[str]] | None = None
 
     def _ensure_cache(self) -> None:
@@ -52,6 +60,14 @@ class RecommendationEngine:
 
         subs = self.session.query(Substitution).all()
         self._substitution_map = {(s.from_ingredient_id, s.to_ingredient_id): s for s in subs}
+
+        if inspect(self.session.connection()).has_table("ingredient_canonical_compatibility"):
+            equivalent = defaultdict(set)
+            for legacy, canonical in self.session.execute(text(
+                "SELECT legacy_id, canonical_id FROM ingredient_canonical_compatibility"
+            )):
+                equivalent[canonical].update((legacy, canonical))
+            self._equivalent = {item: members for members in equivalent.values() for item in members}
 
         from backend.app.domain.models import SeasoningProfile
         profiles = self.session.query(SeasoningProfile).all()
@@ -65,13 +81,40 @@ class RecommendationEngine:
         """Preload the immutable, versioned web catalog once per app lifespan."""
         engine = cls(session)
         engine._ensure_cache()
-        engine._snapshot = engine._catalog_rows()
+        variants, ingredients, equipment, dishes = engine._catalog_rows()
+        recipe_variants = [SimpleNamespace(
+            id=v.id, dish_id=v.dish_id, variant_type=v.variant_type, difficulty=v.difficulty,
+            prep_minutes=v.prep_minutes, cook_minutes=v.cook_minutes,
+        ) for v in variants]
+        recipe_ingredients = {key: tuple(SimpleNamespace(
+            id=i.id, ingredient_id=i.ingredient_id, role=i.role, importance=i.importance,
+        ) for i in rows) for key, rows in ingredients.items()}
+        recipe_equipment = {key: tuple(SimpleNamespace(
+            equipment_id=e.equipment_id, relation=e.relation, requirement_group=e.requirement_group,
+        ) for e in rows) for key, rows in equipment.items()}
+        engine._snapshot = recipe_variants, recipe_ingredients, recipe_equipment, dishes
         engine._primary_by_variant = {
             key: primary_requirements(items, engine._ancestor_map)
             for key, items in engine._snapshot[1].items()
         }
+        index = defaultdict(set)
+        for recipe_id, requirements in engine._primary_by_variant.items():
+            for ingredient_id, _ in requirements:
+                index[ingredient_id].add(recipe_id)
+        engine._requirement_index = dict(index)
+        engine._component_ids = frozenset(d.id for d in engine._snapshot[3]
+                                          if is_component(resolve_name(d.names, "en", d.id)))
+        tips = engine._read_editorial_times()
+        engine._editorial_times = {v.id: total_time(v, tips.get(v.id)) for v in recipe_variants}
         engine.session = None
         return engine
+
+    def _read_editorial_times(self):
+        return dict(self.session.query(RecipeStep.recipe_id, RecipeStepText.tips)
+                    .join(RecipeStepText, RecipeStep.id == RecipeStepText.step_id)
+                    .join(RecipeVariant, RecipeVariant.id == RecipeStep.recipe_id)
+                    .filter(RecipeVariant.status == "active", RecipeStep.step_number == 1,
+                            RecipeStepText.locale == "en").all())
 
     def _catalog_rows(self):
         if self._snapshot is not None:
@@ -93,7 +136,7 @@ class RecommendationEngine:
         )
         return variants, ri_by_variant, re_by_variant, dishes
 
-    def recommend(self, request: RecommendationRequest, *, include_unavailable=True) -> RecommendationResult:
+    def recommend(self, request: RecommendationRequest, *, include_unavailable=True, explain=None, include_related=False) -> RecommendationResult:
         self._ensure_cache()
 
         user_ingredient_ids = set(request.user_ingredients) | set(request.staple_ingredients) | PANTRY
@@ -106,48 +149,84 @@ class RecommendationEngine:
             self._profile_map,
         )
 
-        excluded = set(request.excluded_ingredients)
+        def expand_equivalence(ids):
+            return ids.union(*(self._equivalent.get(key, ()) for key in ids))
+
+        dietary = expand_equivalence(set(request.dietary_exclusions))
+        if dietary:
+            # Diet restrictions follow raw catalog relationships even when
+            # processing makes an item unsuitable as an availability match.
+            changed = True
+            while changed:
+                children = {i for i, ingredient in self._ingredient_map.items()
+                            if ingredient.parent_id in dietary or dietary.intersection(self._ancestor_map[i])}
+                expanded = expand_equivalence(dietary | children)
+                changed = expanded != dietary
+                dietary = expanded
+        excluded = expand_equivalence(set(request.excluded_ingredients) | dietary)
         excluded.update(i for i, ancestors in self._ancestor_map.items()
                         if excluded.intersection(ancestors))
-        user_ingredient_ids -= excluded
-        profile_ids -= excluded
+        user_ingredient_ids = expand_equivalence(user_ingredient_ids) - excluded
+        profile_ids = expand_equivalence(profile_ids) - excluded
         session_foods = (set(request.user_ingredients or request.staple_ingredients) - excluded) - PANTRY - SEASONING_IDS
         redundant = {parent for child in session_foods for parent in self._ancestor_map.get(child, ())}
         session_foods -= redundant
         selected, related_ids = selected_matches(session_foods, self._ancestor_map)
+        for ingredient_id, inputs in list(selected.items()):
+            for equivalent in self._equivalent.get(ingredient_id, ()):
+                if equivalent not in excluded:
+                    selected.setdefault(equivalent, set()).update(inputs)
 
         variants, ri_by_variant, re_by_variant, catalog_dishes = self._catalog_rows()
+        components = self._component_ids if self._snapshot is not None else {
+            d.id for d in catalog_dishes if is_component(resolve_name(d.names, "en", d.id))
+        }
+        candidate_ids = None
+        if not include_unavailable and self._requirement_index is not None:
+            recall_keys = selected.keys() | {
+                required for required, substitute in self._substitution_map if substitute in session_foods
+            }
+            candidate_ids = set().union(*(self._requirement_index.get(key, ()) for key in recall_keys))
 
-        # A requirement that has neither an exact/hierarchy match nor any
-        # possible substitute contributes its full importance to missing weight.
-        # Ignore substitution context here so only certain misses can prune.
-        def possibly_available(ids):
-            possible = ids.union(*(self._ancestor_map.get(key, ()) for key in ids))
-            possible.update(required for required, substitute in self._substitution_map if substitute in ids)
-            return possible
-
-        possible_foods = possibly_available(user_ingredient_ids)
-
+        times = self._editorial_times
+        tips = self._read_editorial_times() if times is None else {}
         excluded = frozenset(excluded)
         related_ids = frozenset(related_ids)
         by_dish = defaultdict(list)
+        resolutions = {}
+        contextual = {required for (required, _), item in self._substitution_map.items() if item.context}
         for variant in variants:
+            trace = explain.get(variant.id) if explain is not None else None
+            if candidate_ids is not None and variant.id not in candidate_ids:
+                if trace is not None:
+                    trace.update(stage="recall", reason="no_index_match")
+                continue
             recipe_ingredients = ri_by_variant.get(variant.id, [])
             recipe_equipment = re_by_variant.get(variant.id, [])
+            if dietary and any(ri.ingredient_id in dietary for ri in recipe_ingredients):
+                if trace is not None:
+                    trace.update(stage="filter", reason="dietary_exclusion")
+                continue
+            total_minutes, estimate = times[variant.id] if times is not None else total_time(variant, tips.get(variant.id))
+            if ((request.filter_difficulty and variant.difficulty != request.filter_difficulty)
+                or (request.max_minutes is not None and (total_minutes is None or total_minutes > request.max_minutes))
+                or (request.filter_cuisines and variant.dish_id not in request.filter_cuisines)):
+                if trace is not None:
+                    trace.update(stage="filter", reason="explicit_filter", total_minutes=total_minutes,
+                                 estimated_minutes=estimate, difficulty=variant.difficulty)
+                continue
             contexts = frozenset({variant.dish_id, variant.variant_type, f"dish:{variant.dish_id}"})
             primary = (self._primary_by_variant.get(variant.id, ()) if self._primary_by_variant is not None
                        else primary_requirements(recipe_ingredients, self._ancestor_map))
-            hits, exact = coverage(primary, session_foods, selected, self._substitution_map, contexts)
-            if not include_unavailable:
-                if not hits:
-                    continue
-                minimum_missing = sum(
-                    ingredient_shortfall(ri, self._ancestor_map, related_ids)
-                    for ri in recipe_ingredients
-                    if effective_role(ri) in FOOD_ROLES and ri.ingredient_id not in possible_foods
-                )
-                if minimum_missing > ADD_FEW_THRESHOLD:
-                    continue
+            by_ingredient, exact = coverage(primary, session_foods, selected, self._substitution_map, contexts)
+            used = set().union(*by_ingredient.values())
+            hits = len(used)
+            if trace is not None:
+                trace.update(stage="recall", reason="candidate_index", matches=by_ingredient, exact=sorted(exact))
+            if trace is not None and not hits:
+                trace["reason"] = "no_relevant_food"
+            if not include_unavailable and not hits:
+                continue
 
             (
                 availability,
@@ -170,22 +249,36 @@ class RecommendationEngine:
                 contexts=contexts,
                 excluded_ids=excluded,
                 related_ids=related_ids,
+                resolutions=resolutions,
+                contextual=contextual,
             )
 
             if not hits:
                 availability = AvailabilityStatus.NOT_AVAILABLE
-            if not include_unavailable and availability == AvailabilityStatus.NOT_AVAILABLE:
-                continue
+            if trace is not None:
+                trace.update(stage="classification", availability=availability.value,
+                             missing_food=[m.ingredient_id for m in missing],
+                             missing_seasonings=[m.ingredient_id for m in missing_seasonings],
+                             missing_equipment=missing_equipment)
+                if availability == AvailabilityStatus.NOT_AVAILABLE and hits:
+                    trace["reason"] = "excluded_food_or_missing_food_budget_or_substitution"
+            if availability == AvailabilityStatus.NOT_AVAILABLE and not include_unavailable:
+                safety_conflict = any(ri.ingredient_id in excluded and effective_role(ri) not in (
+                    IngredientRole.OPTIONAL, IngredientRole.GARNISH,
+                ) for ri in recipe_ingredients)
+                changes_recipe = any(s.substitution_quality == "CHANGES_RECIPE" for s in substitutions)
+                related = include_related and hits and not safety_conflict and not changes_recipe
+                if trace is not None:
+                    trace["reason"] = ("excluded_ingredient" if safety_conflict else
+                                       "substitution_changes_recipe" if changes_recipe else "missing_food_budget")
+                if not related:
+                    continue
 
             # Count seasonings
             seasoning_count = sum(
                 1 for ri in recipe_ingredients
                 if effective_role(ri) == IngredientRole.SEASONING
             )
-
-            total_minutes = None
-            if variant.prep_minutes is not None and variant.cook_minutes is not None:
-                total_minutes = variant.prep_minutes + variant.cook_minutes
 
             primary_ids = {i for i, role in primary if role == IngredientRole.CORE} or {i for i, _ in primary}
             missing_ids = {m.recipe_ingredient_id for m in missing}
@@ -202,12 +295,16 @@ class RecommendationEngine:
                 missing_seasonings=missing_seasonings,
                 equipment_results=equipment_results,
                 missing_equipment=missing_equipment,
-                total_minutes=total_minutes,
+                total_minutes=total_minutes, estimated_minutes=estimate,
                 prep_minutes=variant.prep_minutes, cook_minutes=variant.cook_minutes,
                 difficulty=variant.difficulty,
                 primary_matches=hits,
-                exact_primary_matches=exact,
-                component=variant.dish_id in COMPONENT_DISHES,
+                exact_primary_matches=len(exact),
+                component=variant.dish_id in components,
+                used_selected_ids=tuple(sorted(used)),
+                utilization=hits / max(len(session_foods), 1),
+                core_coverage=1 - len({m.ingredient_id for m in missing} & primary_ids) / max(len(primary_ids), 1),
+                required_coverage=1 - len(missing) / max(sum(effective_role(r) in FOOD_ROLES for r in recipe_ingredients), 1),
                 primary_missing=sum(m.ingredient_id in primary_ids for m in missing),
                 missing_primary_ids=frozenset(m.ingredient_id for m in missing if m.ingredient_id in primary_ids),
                 ordinary_missing=sum(ingredient_shortfall(ri, self._ancestor_map)
@@ -218,6 +315,10 @@ class RecommendationEngine:
             # Keep the legacy numeric field as a missing-cost indicator.
             vr.score = -float(missing_weight)
             by_dish[variant.dish_id].append(vr)
+            if trace is not None:
+                trace.update(stage="ranking", ranking_key=ranking_key(vr, request.seasoning_preference),
+                             selected_coverage=vr.utilization, core_coverage=vr.core_coverage,
+                             required_coverage=vr.required_coverage, reason="other_variant_or_group")
 
         groups = {status: [] for status in AvailabilityStatus}
         def rank(variant):
@@ -240,8 +341,14 @@ class RecommendationEngine:
 
         for dishes in groups.values():
             dishes.sort(key=lambda d: rank(d.selected_variant))
+            if explain is not None:
+                for position, dish in enumerate(dishes, 1):
+                    trace = explain.get(dish.selected_variant.recipe_id)
+                    if trace is not None:
+                        trace.update(stage="result", rank=position, reason="shown")
         return RecommendationResult(
             can_cook_now=groups[AvailabilityStatus.CAN_COOK_NOW],
             add_few_ingredients=groups[AvailabilityStatus.ADD_FEW_INGREDIENTS],
-            not_available=groups[AvailabilityStatus.NOT_AVAILABLE],
+            not_available=groups[AvailabilityStatus.NOT_AVAILABLE] if include_unavailable else [],
+            related=groups[AvailabilityStatus.NOT_AVAILABLE] if include_related else [],
         )

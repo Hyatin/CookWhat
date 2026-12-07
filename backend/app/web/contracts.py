@@ -14,6 +14,8 @@ class Query(BaseModel):
     user_ingredients: IdList
     staple_ingredients: IdList = []
     excluded_ingredients: IdList = []
+    dietary_exclusions: IdList = []
+    filter_cuisines: IdList = []
     user_equipment: IdList = []
     seasoning_availability: Literal["BASIC", "WELL_STOCKED", "CUSTOM"] = "BASIC"
     custom_seasonings: IdList = []
@@ -65,10 +67,12 @@ class Card(BaseModel):
     recipe_id: int
     cuisine: str | None = None
     difficulty: str | None
+    estimated_minutes: tuple[int, int] | None = None
     total_minutes: int | None
     seasoning_count: int
     missing: list[Missing]
     missing_weight: int
+    used_selected: list[Item] = Field(default_factory=list)
     equipment_groups: list[EquipmentGroup]
     substitutions: list[Swap]
 
@@ -76,6 +80,7 @@ class Card(BaseModel):
 class Groups(BaseModel):
     can_cook_now: list[Card]
     add_few_ingredients: list[Card]
+    related: list[Card] = Field(default_factory=list)
 
 
 class Component(Item):
@@ -109,6 +114,7 @@ class Detail(BaseModel):
     difficulty: str | None
     prep_minutes: int | None
     cook_minutes: int | None
+    estimated_minutes: tuple[int, int] | None = None
     total_minutes: int | None
     ingredients: list[Component]
     steps: list[str]

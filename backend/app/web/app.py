@@ -169,13 +169,14 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
 
     @app.post("/api/v1/recommendations")
     def recommend(query: api.Query, request: Request) -> api.Groups:
-        requested = set(query.user_ingredients + query.staple_ingredients + query.custom_seasonings + query.excluded_ingredients)
-        if requested.difference(app.state.catalog.names) or not app.state.tools.valid(query.user_equipment):
+        requested = set(query.user_ingredients + query.staple_ingredients + query.custom_seasonings + query.excluded_ingredients + query.dietary_exclusions)
+        if (requested.difference(app.state.catalog.names) or not app.state.tools.valid(query.user_equipment)
+                or set(query.filter_cuisines).difference(app.state.cuisines)):
             raise HTTPException(422, "unknown_identifier")
         kitchen = saved_kitchen(request)
         if query.use_saved_kitchen and not kitchen:
             raise HTTPException(401, "sign_in_required")
-        params = query.model_dump(exclude={"use_saved_kitchen", "max_minutes", "filter_difficulty"})
+        params = query.model_dump(exclude={"use_saved_kitchen", "filter_cuisines"})
         if kitchen:
             params.update(
                 staple_ingredients=list(set(kitchen.staple_grains + kitchen.staple_ingredients) & app.state.catalog.names.keys()),
@@ -185,17 +186,24 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                 seasoning_preference=kitchen.seasoning_preference,
             )
         params["user_equipment"] = app.state.tools.expand(params["user_equipment"])
-        result = app.state.recommendations.recommend(RecommendationRequest(**params), include_unavailable=False)
-
-        def preferred_cuisine(dish_id):
+        def matches_cuisine(dish_id, ids):
             cuisine = app.state.dish_cuisines.get(dish_id)
             seen = set()
             while cuisine and cuisine not in seen:
-                if cuisine in kitchen.cuisines:
+                if cuisine in ids:
                     return True
                 seen.add(cuisine)
                 cuisine = app.state.cuisine_parents.get(cuisine)
             return False
+
+        if query.filter_cuisines:
+            params["filter_cuisines"] = frozenset(
+                dish for dish in app.state.dish_cuisines if matches_cuisine(dish, query.filter_cuisines)
+            )
+            if not params["filter_cuisines"]:
+                return {"can_cook_now": [], "add_few_ingredients": [], "related": []}
+        result = app.state.recommendations.recommend(RecommendationRequest(**params), include_unavailable=False,
+                                                     include_related=True)
 
         def preference(dish):
             variant = dish.selected_variant
@@ -205,19 +213,14 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                 variant.primary_missing,
                 -variant.exact_primary_matches,
                 variant.ordinary_missing,
-                bool(kitchen.cuisines) and not preferred_cuisine(dish.dish_id),
+                bool(kitchen.cuisines) and not matches_cuisine(dish.dish_id, kitchen.cuisines),
                 kitchen.difficulty != "ANY" and variant.difficulty != kitchen.difficulty,
                 kitchen.preferred_minutes is not None
                 and (variant.total_minutes is None or variant.total_minutes > kitchen.preferred_minutes),
             )
 
         def display(dishes):
-            filtered = [
-                d for d in dishes
-                if (not query.filter_difficulty or d.selected_variant.difficulty == query.filter_difficulty)
-                and (query.max_minutes is None or (d.selected_variant.total_minutes is not None
-                     and d.selected_variant.total_minutes <= query.max_minutes))
-            ]
+            filtered = list(dishes)
             if kitchen and (kitchen.cuisines or kitchen.difficulty != "ANY" or kitchen.preferred_minutes):
                 filtered.sort(key=preference)
             return [card(d) for d in filtered]
@@ -231,14 +234,16 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
             missed.extend(dict(food(m.ingredient_id), role="SEASONING") for m in v.missing_seasonings)
             return dict(dish_id=dish.dish_id, name=localized.label(dish.dish_name, query.locale), recipe_id=v.recipe_id,
                         cuisine=app.state.cuisines.get(app.state.dish_cuisines.get(dish.dish_id), {}).get(query.locale),
-                        difficulty=v.difficulty, total_minutes=v.total_minutes, seasoning_count=v.seasoning_count,
+                        difficulty=v.difficulty, total_minutes=v.total_minutes, estimated_minutes=v.estimated_minutes, seasoning_count=v.seasoning_count,
                         missing_weight=v.missing_weight, missing=missed,
+                        used_selected=[food(i) for i in v.used_selected_ids],
                         equipment_groups=[dict(options=[tool(i, query.locale) for i in g.required_ids],
                                                satisfied=g.satisfied) for g in v.equipment_results],
                         substitutions=[dict(required=food(s.matched_by), available=food(s.ingredient_id),
                                             quality=s.substitution_quality) for s in v.substitutions])
         return {"can_cook_now": display(result.can_cook_now),
-                "add_few_ingredients": display(result.add_few_ingredients)}
+                "add_few_ingredients": display(result.add_few_ingredients),
+                "related": display(result.related)[:20]}
 
     @app.api_route("/api/v1/recipes/{recipe_id}", methods=["GET", "HEAD"])
     def detail(recipe_id: int, request: Request, locale: api.Locale = "zh-CN", session: Session = Depends(db)) -> api.Detail:
@@ -258,11 +263,13 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         }[locale]
         if locale == "en" and attribution == "HowToCook (程序员做饭指南) by Anduin2017":
             attribution = "HowToCook (A Programmer’s Guide to Cooking) by Anduin2017"
-        total = None if v.prep_minutes is None or v.cook_minutes is None else v.prep_minutes + v.cook_minutes
+        from backend.app.recommendation.timing import total_time
+        tip = next((t.tips for t in steps[0].texts if t.locale == "en"), None) if steps else None
+        total, estimate = total_time(v, tip)
         kitchen = saved_kitchen(request)
         return dict(recipe_id=v.id, name=name, requested_servings=kitchen.servings if kitchen else None, variant=variant, cuisine=app.state.cuisines.get(v.dish.cuisine_id, {}).get(locale),
                     servings=v.servings, difficulty=v.difficulty, prep_minutes=v.prep_minutes,
-                    cook_minutes=v.cook_minutes, total_minutes=total,
+                    cook_minutes=v.cook_minutes, total_minutes=total, estimated_minutes=estimate,
                     ingredients=[dict(ingredient(i.ingredient_id, locale), role=i.role, quantity=i.quantity,
                                       unit=i.unit, quantity_text=translation(i.texts, "quantity_text"),
                                       notes=translation(i.texts, "notes"))
