@@ -14,6 +14,10 @@ from backend.app.domain.models import Ingredient
 ALIASES = Path(__file__).resolve().parents[3] / "data/mappings/ingredient_aliases.json"
 
 
+# English primary names shared by two catalog states.
+ENGLISH_STATE_NAMES = {"rice": "Cooked rice", "uncooked_rice": "Uncooked rice"}
+
+
 def normalized(text: str) -> str:
     return " ".join(unicodedata.normalize("NFKC", text).casefold().split())
 
@@ -34,6 +38,9 @@ class IngredientCatalog:
                 continue
             self.names[item.id] = {locale: resolve_name(item.names, locale, item.id)
                                    for locale in ("zh-CN", "en")}
+            if item.id in ENGLISH_STATE_NAMES:
+                self.names[item.id]["en"] = ENGLISH_STATE_NAMES[item.id]
+                self.terms[normalized(ENGLISH_STATE_NAMES[item.id])].add(item.id)
             canonical = compatibility.get(item.id, item.id)
             self.terms[normalized(item.id)].add(canonical)
             for name in item.names:

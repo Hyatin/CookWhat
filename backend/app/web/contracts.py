@@ -72,6 +72,7 @@ class Card(BaseModel):
     seasoning_count: int
     missing: list[Missing]
     missing_weight: int
+    confirm_ingredients: list[Item] = Field(default_factory=list)
     used_selected: list[Item] = Field(default_factory=list)
     equipment_groups: list[EquipmentGroup]
     substitutions: list[Swap]

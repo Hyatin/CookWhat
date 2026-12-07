@@ -627,3 +627,44 @@ def test_raw_cuts_match_generic_meat_but_not_siblings_or_cured_products():
     matches, _ = selected_matches({"pork_loin"}, ancestors)
     assert matches["pork"] == {"pork_loin"}
     assert "pork_belly" not in matches
+
+
+def test_explicit_dietary_constraint_precedes_availability_and_ranking(session):
+    indexed = RecommendationEngine.from_readonly_catalog(session)
+    trace = {1: {}}
+    request = RecommendationRequest(["tomato", "egg"], user_equipment=["wok"],
+                                    dietary_exclusions=["egg"])
+    response = indexed.recommend(request, include_unavailable=False, include_related=True, explain=trace)
+    cards = response.can_cook_now + response.add_few_ingredients + response.related
+    assert all(card.dish_id != "tomato_scrambled_eggs" for card in cards)
+    assert trace[1]["reason"] == "dietary_exclusion"
+
+
+def test_related_results_expose_missing_requirements(session):
+    indexed = RecommendationEngine.from_readonly_catalog(session)
+    result = indexed.recommend(RecommendationRequest(["egg"]), include_related=True,
+                               include_unavailable=False)
+    cards = result.can_cook_now + result.add_few_ingredients + result.related
+    assert cards
+    for card in cards:
+        variant = card.selected_variant
+        assert variant.used_selected_ids == ("egg",)
+        assert all(m.ingredient_id != "egg" for m in variant.missing_ingredients)
+
+
+def test_catalog_snapshot_refreshes_at_lifespan_boundary(session):
+    from backend.app.domain.models import RecipeVariant
+
+    before = RecommendationEngine.from_readonly_catalog(session)
+    recipe = session.get(RecipeVariant, 1)
+    original_status = recipe.status
+    request = RecommendationRequest(["tomato", "egg"], user_equipment=["wok"])
+    try:
+        recipe.status = "archived"
+        session.flush()
+        after = RecommendationEngine.from_readonly_catalog(session)
+        assert _find_dish(before.recommend(request), "tomato_scrambled_eggs")
+        assert not _find_dish(after.recommend(request), "tomato_scrambled_eggs")
+    finally:
+        recipe.status = original_status
+        session.flush()

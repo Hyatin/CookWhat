@@ -932,17 +932,31 @@
     "completed": [
       "production_catalog_inventory",
       "full_catalog_reverse_and_subset_recall",
-      "24_case_candidate_http",
+      "24_case_household_http",
+      "15_case_cuisine_benchmark",
+      "166_case_household_coverage",
       "production_build_http_baseline",
-      "first_pi5_scale_benchmark",
-      "full_catalog_localized_search"
+      "pi5_serial_and_concurrent_2855_5000_10000",
+      "full_catalog_localized_search",
+      "chromium_production_anonymous",
+      "scoped_candidate_account_and_asgi",
+      "chromium_candidate_desktop_mobile_cuisine_and_exclusions",
+      "55_scoped_automated_tests"
     ],
     "pending": [
-      "final_candidate_remeasurement",
-      "public_chromium_candidate_acceptance",
-      "full_semantic_and_dietary_catalog_review"
+      "compound_allergen_and_full_recipe_semantic_review",
+      "candidate_public_authorized_account_acceptance",
+      "production_cutover"
     ],
     "production_changed": false,
-    "resume": "Run the scoped runtime in data/staging/recommendation-audit/runtime against /srv/cookwhat/recipes/1.2.0.sqlite. See candidate household and http-bench reports."
+    "resume": "See docs/COOKWHAT_RECOMMENDATION_SYSTEM_AUDIT.md and data/staging/recommendation-audit/candidate-build.json.",
+    "blockers": [
+      "Candidate has no confirmed full compound ingredient allergen evidence",
+      "Production ephemeral-account cleanup authorization preflight requires sudo authentication"
+    ],
+    "release_status": "candidate_not_deployed",
+    "database": "/srv/cookwhat/recipes/1.2.0.sqlite",
+    "candidate_database": "data/staging/recommendation-audit/candidate.sqlite",
+    "candidate_db_sha256": "8b2ebd67d0aa7157ef73327ad7716a040c999001ef38b8eaaf7563a8a9a556c4"
   }
 }

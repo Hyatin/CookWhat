@@ -36,7 +36,7 @@ def get_ancestor_ids(ingredient_id: str, ingredient_map: dict[str, Ingredient]) 
     ancestors = []
     visited = {ingredient_id}
     current = ingredient_map.get(ingredient_id)
-    while current and (parent := current.parent_id or PARENT_OVERRIDES.get(current.id)):
+    while current and (parent := PARENT_OVERRIDES.get(current.id) or current.parent_id):
         if parent in visited or (current.id, parent) in INCOMPATIBLE_PARENT_EDGES:
             break  # cycle protection
         ancestors.append(parent)

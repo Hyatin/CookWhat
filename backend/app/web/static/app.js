@@ -162,14 +162,52 @@ function equipmentChecks(id, options, defaults) {
 async function settings(initial) {
   const defaults = initial ? ['wok','saucepan','frying_pan'] : checked('equipment');
   const staples = checked('staples'), custom = checked('seasonings');
-  const [tools, profiles, foods] = await Promise.all([api('equipment'), api('seasoning-profiles'),
-    Promise.all(['rice','flour','egg','pasta'].map(id => api('ingredients/search?q=' + id)))]);
+  const stapleIds = ['rice','flour','egg','pasta'];
+  const cuisineFilter = el('filter-cuisine');
+  const currentCuisine = cuisineFilter.value;
+  const [tools, profiles, cuisines, foods] = await Promise.all([api('equipment'), api('seasoning-profiles'), api('cuisines'),
+    Promise.all(stapleIds.map(id => api('ingredients/search?ingredient_id=' + encodeURIComponent(id))))]);
+  cuisineFilter.replaceChildren(cuisineFilter.options[0], ...cuisines.map(c => new Option(c.name, c.id)));
+  cuisineFilter.value = currentCuisine;
   equipmentChecks('equipment', tools, defaults);
-  checks('staples', foods.flatMap(r => r.status === 'exact' ? r.items : []), staples);
+  checks('staples', foods.flatMap(r => r.items), staples);
   const items = new Map(profiles.flatMap(p => p.ingredients).map(i => [i.id, i]));
   checks('seasonings', [...items.values()], custom);
   el('seasonings').hidden = el('profile').value !== 'CUSTOM';
 }
+const dietary = new Map();
+function renderDietary() {
+  const panel = el('dietary-chips');
+  panel.replaceChildren();
+  for (const [id, name] of dietary) {
+    panel.append(button(tr('取消排除 ', 'Stop excluding ') + name, () => {
+      dietary.delete(id);
+      renderDietary();
+    }));
+  }
+}
+let dietaryTimer;
+el('dietary-food').oninput = () => {
+  clearTimeout(dietaryTimer);
+  const input = el('dietary-food');
+  const panel = el('dietary-options');
+  const term = input.value.trim();
+  panel.replaceChildren();
+  if (!term) return;
+  dietaryTimer = setTimeout(async () => {
+    try {
+      const result = await api('ingredients/search?q=' + encodeURIComponent(term));
+      if (input.value.trim() !== term) return;
+      if (!result.items.length) paragraph(tr('未找到食材', 'No ingredients found'), panel);
+      for (const food of result.items) panel.append(button(food.name, () => {
+        dietary.set(food.id, food.name);
+        input.value = '';
+        panel.replaceChildren();
+        renderDietary();
+      }));
+    } catch { failure(); }
+  }, 120);
+};
 function metadata(r) {
   const difficulty = {EASY:tr('简单','Easy'),NORMAL:tr('普通','Normal'),ADVANCED:tr('进阶','Advanced')};
   const time = r.estimated_minutes
@@ -190,6 +228,8 @@ function cards(id, entries) {
     paragraph(metadata(entry), card);
     if (entry.used_selected?.length) paragraph(tr("用到你选的食材", "Uses your selected ingredients")
       + " · " + names(entry.used_selected), card);
+    if (entry.confirm_ingredients?.length) paragraph(tr('请确认食材规格', 'Confirm ingredient type')
+      + ' · ' + names(entry.confirm_ingredients), card);
     for (const role of ['CORE','REQUIRED','SEASONING']) {
       const missing = entry.missing.filter(i => i.role === role);
       const label = {CORE:tr('缺主料','Missing main ingredients'), REQUIRED:tr('缺食材','Missing ingredients'),
@@ -214,7 +254,8 @@ async function recommend() {
     const result = await api('recommendations', {method:'POST', headers:{'Content-Type':'application/json'},
       body:JSON.stringify({locale:locale(),user_ingredients:[...selected.keys()],
         use_saved_kitchen:Boolean(savedKitchen), staple_ingredients:savedKitchen ? [] : checked('staples'),
-        excluded_ingredients:[...excluded],
+        excluded_ingredients:[...excluded], dietary_exclusions:[...dietary.keys()],
+        filter_cuisines:el('filter-cuisine').value ? [el('filter-cuisine').value] : [],
         max_minutes:el('filter-minutes').valueAsNumber || null, filter_difficulty:el('filter-difficulty').value || null,
         seasoning_availability:el('profile').value,custom_seasonings:checked('seasonings'),
         user_equipment:checked('equipment'),seasoning_preference:el('fewer').checked ? 'PREFER_FEWER' : 'NEUTRAL'})});
@@ -302,6 +343,7 @@ function localeUI() {
   document.querySelectorAll('[data-zh]').forEach(n => { n.textContent = n.dataset[locale() === 'en' ? 'en' : 'zh']; });
   document.querySelectorAll('[data-aria-zh]').forEach(n => n.setAttribute('aria-label', n.dataset[locale() === 'en' ? 'ariaEn' : 'ariaZh']));
   el('food').placeholder = tr('番茄、鸡蛋…','Tomato, egg…');
+  el('dietary-food').placeholder = tr('搜索要排除的食材','Search for an ingredient to exclude');
 }
 let timer;
 el('food').oninput = () => { clearTimeout(timer); timer = setTimeout(search, 120); };
@@ -315,11 +357,15 @@ el('locale').onchange = async () => {
   localeUI();
   try {
     await settings(false);
-    for (const id of selected.keys()) {
-      const result = await api('ingredients/search?q=' + encodeURIComponent(id));
-      if (result.items.length) selected.set(id, result.items[0].name);
+    for (const id of new Set([...selected.keys(), ...dietary.keys()])) {
+      const result = await api('ingredients/search?ingredient_id=' + encodeURIComponent(id));
+      if (result.items.length) {
+        if (selected.has(id)) selected.set(id, result.items[0].name);
+        if (dietary.has(id)) dietary.set(id, result.items[0].name);
+      }
     }
     chips();
+    renderDietary();
     if (el('now').childElementCount || el('near').childElementCount) recommend();
     else showInitialStatus();
   } catch { failure(); }

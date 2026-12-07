@@ -19,20 +19,25 @@ SEASONING_IDS = {
     "soy_sauce", "light_soy_sauce", "dark_soy_sauce", "oyster_sauce",
     "sesame_oil", "vinegar", "ketchup",
 }
-# These forms relate to fresh tomato in searches, but cannot satisfy a fresh requirement.
-TOMATO_FORMS = {"canned_tomatoes", "canned_chopped_tomatoes"}
-
-# A subtype is a valid source of the generic raw ingredient only within
-# the same preparation state.
-INCOMPATIBLE_PARENT_EDGES = {
-    ("canned_tomatoes", "tomato"), ("pancetta", "pork"), ("guanciale", "pork"),
+# These processing edges support discovery from the generic parent. They do
+# not prove the recipe has the needed state or quantity conversion.
+PROCESSING_RECALL_EDGES = {
+    ("canned_tomatoes", "tomato"), ("canned_chopped_tomatoes", "tomato"),
+    ("dried_shiitake", "shiitake"), ("cooked_chestnuts", "栗子"),
+    ("cooked_sausage", "sausage"), ("harbin_smoked_sausage", "sausage"),
+    ("powdered_gelatin", "吉利丁"),
+}
+INCOMPATIBLE_PARENT_EDGES = PROCESSING_RECALL_EDGES | {
+    ("pancetta", "pork"), ("guanciale", "pork"),
     ("fried_tofu_puffs", "tofu"), ("pressed_tofu", "tofu"),
+    ("ingredient-9f4682fa838aabdb", "rice"),
 }
 # Verified raw cuts and plain tofu with missing catalog parent links.
 PARENT_OVERRIDES = {
     "pork_loin": "pork", "ingredient-0fdb97f0fc25cea6": "pork",
     "chicken_thigh": "chicken", "大鸡腿": "chicken",
     "silken_tofu": "tofu",
+    "ingredient-9f4682fa838aabdb": "uncooked_rice",  # Arborio rice is raw.
 }
 # Product categories inferred conservatively from display labels until the
 # catalog carries reviewed recipe-type metadata. No dish IDs enter this policy.
@@ -81,11 +86,10 @@ def selected_matches(selected, ancestors):
             if overlap:
                 matches.setdefault(identifier, set()).update(overlap)
                 broad_requirements.add(identifier)
-    # Fresh and plain canned tomatoes are useful for discovering cooked dishes.
-    if "tomato" in selected:
-        for identifier in TOMATO_FORMS:
-            matches.setdefault(identifier, set()).add("tomato")
-            broad_requirements.add(identifier)
+    for ingredient, parent in PROCESSING_RECALL_EDGES:
+        if parent in selected:
+            matches.setdefault(ingredient, set()).add(parent)
+            broad_requirements.add(ingredient)
     return matches, broad_requirements
 
 

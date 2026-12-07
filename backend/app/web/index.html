@@ -69,7 +69,10 @@
 <details id="filters"><summary data-zh="筛选结果" data-en="Filter results">筛选结果</summary>
 <div class="account-grid"><label><span data-zh="最长耗时（分钟）" data-en="Maximum minutes">最长耗时（分钟）</span><input id="filter-minutes" type="number" min="5" max="480"></label>
 <label><span data-zh="烹饪难度" data-en="Difficulty">烹饪难度</span><select id="filter-difficulty"><option value="" data-zh="不限" data-en="Any">不限</option><option value="EASY" data-zh="简单" data-en="Easy">简单</option><option value="NORMAL" data-zh="普通" data-en="Normal">普通</option><option value="ADVANCED" data-zh="进阶" data-en="Advanced">进阶</option></select></label>
+<label><span data-zh="菜系" data-en="Cuisine">菜系</span><select id="filter-cuisine"><option value="" data-zh="不限" data-en="Any">不限</option></select></label>
 <label><input id="filter-ready" type="checkbox"><span data-zh="仅显示现在就能做" data-en="Ready to cook only">仅显示现在就能做</span></label></div>
+<div><label for="dietary-food" data-zh="排除指定食材" data-en="Exclude specific ingredients">排除指定食材</label>
+<input id="dietary-food" type="search" autocomplete="off"><div id="dietary-options"></div><div id="dietary-chips"></div></div>
 <button id="apply-filters" type="button" data-zh="应用筛选" data-en="Apply filters">应用筛选</button></details>
 <p id="status" role="status"></p><h2 data-zh="现在就能做" data-en="Ready to cook">现在就能做</h2><div id="now"></div><div id="near-group"><h2 data-zh="补一点就能做" data-en="A few things missing">补一点就能做</h2><div id="near"></div></div><div id="related-group" hidden><h2 data-zh="相关菜谱，需要补齐用料" data-en="Related recipes requiring more ingredients">相关菜谱，需要补齐用料</h2><div id="related"></div></div></section></div></div></main>
 <dialog id="recipe"><form method="dialog"><button data-zh="关闭" data-en="Close">关闭</button></form><article id="detail"></article></dialog>

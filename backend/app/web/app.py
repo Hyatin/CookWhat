@@ -152,9 +152,18 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         return {"status": "ok"}
 
     @app.api_route("/api/v1/ingredients/search", methods=["GET", "HEAD"])
-    def search(q: Annotated[str, Param(max_length=128)] = "", locale: api.Locale = "zh-CN") -> api.Search:
+    def search(q: Annotated[str, Param(max_length=128)] = "", locale: api.Locale = "zh-CN",
+               ingredient_id: Annotated[str, Param(max_length=128)] | None = None) -> api.Search:
+        if ingredient_id is not None:
+            if ingredient_id in app.state.catalog.names:
+                return {"status": "exact", "items": [ingredient(ingredient_id, locale)]}
+            return {"status": "unknown", "items": []}
         result = app.state.catalog.search(q, locale)
         return {**result, "items": [ingredient(item["id"], locale) for item in result["items"]]}
+
+    @app.api_route("/api/v1/cuisines", methods=["GET", "HEAD"])
+    def cuisines(locale: api.Locale = "zh-CN") -> list[api.Item]:
+        return [{"id": key, "name": labels[locale]} for key, labels in app.state.cuisines.items()]
 
     @app.api_route("/api/v1/equipment", methods=["GET", "HEAD"])
     def equipment(locale: api.Locale = "zh-CN") -> list[api.EquipmentChoice]:
@@ -219,11 +228,11 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                 and (variant.total_minutes is None or variant.total_minutes > kitchen.preferred_minutes),
             )
 
-        def display(dishes):
+        def display(dishes, limit=None):
             filtered = list(dishes)
             if kitchen and (kitchen.cuisines or kitchen.difficulty != "ANY" or kitchen.preferred_minutes):
                 filtered.sort(key=preference)
-            return [card(d) for d in filtered]
+            return [card(d) for d in filtered[:limit]]
 
         def card(dish):
             v = dish.selected_variant
@@ -237,13 +246,14 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                         difficulty=v.difficulty, total_minutes=v.total_minutes, estimated_minutes=v.estimated_minutes, seasoning_count=v.seasoning_count,
                         missing_weight=v.missing_weight, missing=missed,
                         used_selected=[food(i) for i in v.used_selected_ids],
+                        confirm_ingredients=[food(i) for i in v.confirm_ingredient_ids],
                         equipment_groups=[dict(options=[tool(i, query.locale) for i in g.required_ids],
                                                satisfied=g.satisfied) for g in v.equipment_results],
                         substitutions=[dict(required=food(s.matched_by), available=food(s.ingredient_id),
                                             quality=s.substitution_quality) for s in v.substitutions])
         return {"can_cook_now": display(result.can_cook_now),
                 "add_few_ingredients": display(result.add_few_ingredients),
-                "related": display(result.related)[:20]}
+                "related": display(result.related, 20)}
 
     @app.api_route("/api/v1/recipes/{recipe_id}", methods=["GET", "HEAD"])
     def detail(recipe_id: int, request: Request, locale: api.Locale = "zh-CN", session: Session = Depends(db)) -> api.Detail:

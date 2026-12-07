@@ -302,6 +302,7 @@ class RecommendationEngine:
                 exact_primary_matches=len(exact),
                 component=variant.dish_id in components,
                 used_selected_ids=tuple(sorted(used)),
+                confirm_ingredient_ids=tuple(sorted({m.ingredient_id for m in missing} & related_ids)),
                 utilization=hits / max(len(session_foods), 1),
                 core_coverage=1 - len({m.ingredient_id for m in missing} & primary_ids) / max(len(primary_ids), 1),
                 required_coverage=1 - len(missing) / max(sum(effective_role(r) in FOOD_ROLES for r in recipe_ingredients), 1),
@@ -339,13 +340,13 @@ class RecommendationEngine:
                     ))
                     break
 
-        for dishes in groups.values():
+        for status, dishes in groups.items():
             dishes.sort(key=lambda d: rank(d.selected_variant))
             if explain is not None:
                 for position, dish in enumerate(dishes, 1):
                     trace = explain.get(dish.selected_variant.recipe_id)
                     if trace is not None:
-                        trace.update(stage="result", rank=position, reason="shown")
+                        trace.update(stage="result", rank=position, group=status.value, reason="shown")
         return RecommendationResult(
             can_cook_now=groups[AvailabilityStatus.CAN_COOK_NOW],
             add_few_ingredients=groups[AvailabilityStatus.ADD_FEW_INGREDIENTS],

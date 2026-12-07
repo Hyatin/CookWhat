@@ -66,6 +66,7 @@ class VariantResult:
     difficulty: str | None = None
     score: float = 0.0
     used_selected_ids: tuple[str, ...] = ()
+    confirm_ingredient_ids: tuple[str, ...] = ()
     utilization: float = 0.0
     core_coverage: float = 0.0
     required_coverage: float = 0.0
