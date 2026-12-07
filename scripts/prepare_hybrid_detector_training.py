@@ -8,7 +8,7 @@ import random
 def run(args):
     record = json.loads((args.data / "training-gate.json").read_text())
     if not record.get("hard_pass") or not record.get("explicit_training_approval"):
-        raise SystemExit("Training gate blocked: reviewed assets, independent kitchen test, and approval required.")
+        raise SystemExit("Training gate blocked: licensed and reviewed train/dev data with split isolation and approval required.")
     classes = json.loads((args.data / "classes.json").read_text())
     args.output.mkdir(parents=True, exist_ok=True)
     random.seed(130)

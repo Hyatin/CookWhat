@@ -16,10 +16,10 @@ def rows(path):
 def evaluate(args):
     recipes = json.loads(args.taxonomy.read_text())
     known = {r["ingredient_id"] for r in recipes["classes"]}
-    train = [r for manifest in args.train for r in rows(manifest)]
-    upstream_digests = {r.get("sha256") for r in train}
-    upstream_scenes = {r.get("scene_group") or r.get("source_group") for r in train}
-    upstream_assets = {str(r.get("source_url") or r.get("original_url") or r.get("image_id")) for r in train}
+    reference = [r for manifest in [*args.train, *args.exclude] for r in rows(manifest)]
+    upstream_digests = {r.get("sha256") for r in reference}
+    upstream_scenes = {r.get("scene_group") or r.get("source_group") for r in reference}
+    upstream_assets = {str(r.get("source_url") or r.get("original_url") or r.get("image_id")) for r in reference}
     failure = Counter()
     seen, seen_sha, seen_assets = set(), set(), set()
     scenes = Counter()
@@ -31,7 +31,7 @@ def evaluate(args):
         if not all(row.get(item) for item in required) or row.get("license_for_evaluation") is not True:
             failure["missing_rights_or_review"] += 1
             continue
-        if row.get("domain") != "cookwhat_kitchen" or row.get("synthetic") or row.get("split") != "test":
+        if row.get("domain") != "cookwhat_kitchen" or row.get("synthetic") or row.get("split") != args.split:
             failure["ineligible_domain_or_split"] += 1
             continue
         if row["sha256"] in upstream_digests or row["scene_group"] in upstream_scenes or str(row["source_asset"]) in upstream_assets:
@@ -64,9 +64,10 @@ def evaluate(args):
         photographers.add(row["creator"])
         scenes.update(scenes_for_image)
         accepted.append(row)
-    result = {"accepted":len(accepted),"minimum":300,"creators":len(photographers),
+    minimum = 300 if args.split == "test" else 30
+    result = {"split":args.split,"accepted":len(accepted),"minimum":minimum,"creators":len(photographers),
               "coverage":scenes,"failures":failure,"missing_scenes": sorted(REQUIRED_SCENES-scenes.keys()),
-              "hard_pass":len(accepted)>=300 and not failed_scenes(scenes) and not failure}
+              "hard_pass":len(accepted)>=minimum and not failed_scenes(scenes) and not failure}
     args.output.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
     print(result)
 
@@ -95,4 +96,7 @@ if __name__=="__main__":
     parser.add_argument("holdout",type=Path)
     parser.add_argument("output",type=Path)
     parser.add_argument("--train",type=Path,action="append",default=[])
+    parser.add_argument("--split", choices=("diagnostic", "test"), default="test")
+    parser.add_argument("--exclude", type=Path, action="append", default=[],
+                        help="Manifest of another evaluation split that must stay isolated")
     evaluate(parser.parse_args())

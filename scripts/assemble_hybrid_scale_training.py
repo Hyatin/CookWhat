@@ -75,8 +75,9 @@ def assemble(args):
               "images":images,"categories":categories,"annotations":boxes}
     (args.output/"train_review"/"_annotations.coco.json").write_text(json.dumps(output,ensure_ascii=False)+"\n")
     report = {"hard_pass":False,"explicit_training_approval":False,"counts":totals,
-              "box_count":len(boxes),"class_image_counts":coverage,"independent_kitchen_test_count":0,
-              "blocking":["raw state and exhaustive labels have not passed review","missing 300 independent kitchen images"]}
+              "box_count":len(boxes),"class_image_counts":coverage,
+              "blocking":["raw state and exhaustive labels have not passed review",
+                          "reviewed group-separated training and development splits are unavailable"]}
     (args.output/"training-gate.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     print(report)
 
