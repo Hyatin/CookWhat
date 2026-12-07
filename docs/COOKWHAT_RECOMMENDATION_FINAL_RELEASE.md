@@ -13,3 +13,11 @@
 ## 部署
 
 候选构建、回归、备份、上线和回滚证据存于 `data/staging/recommendation-final/release/`。旧生产目录为 `/opt/cookwhat/releases/1.2.0-734bcee`，旧配方库为 `/srv/cookwhat/recipes/1.2.0.sqlite`。发布只新增应用目录、只读配方库和服务覆盖项。回滚通过移走新增服务覆盖项、重载并重启，恢复旧发布目录及旧库。用户库使用在线备份，生产路径保持原样。
+
+## 已上线
+
+CookWhat 1.2.1 已在公网验收通过。服务运行构建为 `17567098f2d01692141594b3d2d960e4d0b15f88`，生产配方库为 `/srv/cookwhat/recipes/1.2.1-1756709.sqlite`。首次切换因公网代理没有开放独立菜系 API 而回滚。修复将双语菜系选项随已开放的 CookWhat 页面渲染，未调整代理规则。第二次切换通过真实公网 Chromium，包含匿名与登录推荐、菜系与时长筛选、食材排除、荷兰语搜索、双语详情、收藏及厨房设置重新登录后的持久化。测试账户已经清理。
+
+最终 11,851 组回归与 39 组人工基准通过，树莓派 5 的串行与四并发 P95 分别为 91ms 和 470ms。与前一候选相比，人工家庭基准 Top 10 宏平均召回为 97.92%。番茄加牛肉仍命中番茄炒牛肉，要求额外一项核心土豆的炖菜移出该组合的 Top 10。
+
+用户库备份为 `/var/lib/cookwhat/backups/users-pre-1.2.1-20261207T093708Z.sqlite`，已复核完整性为 `ok` 且外键错误为 0。回滚入口为 `/etc/systemd/system/cookwhat-v1.service.d/97-cookwhat-1.2.1.conf`，原 1.2.0 发布目录和配方库仍保留。生产报告见 `data/staging/recommendation-final/release/production-release.json`。

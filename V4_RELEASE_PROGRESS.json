@@ -1020,7 +1020,19 @@
     "variant_cases_reviewed": 1,
     "allergen_unknown_ingredients": 155,
     "production_prerequisite": "sudo service and root checks passed",
-    "production_status": "pending final matrix and protected switch",
-    "resume": "docs/COOKWHAT_RECOMMENDATION_FINAL_RELEASE.md"
+    "production_status": "live",
+    "resume": "docs/COOKWHAT_RECOMMENDATION_FINAL_RELEASE.md",
+    "production_runtime_sha": "17567098f2d01692141594b3d2d960e4d0b15f88",
+    "production_database": "/srv/cookwhat/recipes/1.2.1-1756709.sqlite",
+    "user_backup": "/var/lib/cookwhat/backups/users-pre-1.2.1-20261207T093708Z.sqlite",
+    "rollback_drop_in": "/etc/systemd/system/cookwhat-v1.service.d/97-cookwhat-1.2.1.conf",
+    "production_public_verification": "data/staging/recommendation-final/release/public-chromium.json",
+    "backup_integrity": "ok",
+    "backup_foreign_key_errors": 0,
+    "production_authenticated_persistence": true,
+    "isolated_fixture_cleaned": true,
+    "initial_rollback": "Public proxy did not expose separate cuisine API; cuisine options now render on the existing public page route.",
+    "matrix_cases": 11851,
+    "independent_human_cases": 39
   }
 }
