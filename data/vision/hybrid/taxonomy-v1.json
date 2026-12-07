@@ -1,0 +1,705 @@
+{
+  "version": 1,
+  "classes": [
+    {
+      "ingredient_id": "tomato",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "番茄",
+      "en": "Tomato"
+    },
+    {
+      "ingredient_id": "potato",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "土豆",
+      "en": "Potato"
+    },
+    {
+      "ingredient_id": "carrot",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "胡萝卜",
+      "en": "Carrot"
+    },
+    {
+      "ingredient_id": "onion",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "洋葱",
+      "en": "Onion"
+    },
+    {
+      "ingredient_id": "bell_pepper",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "彩椒",
+      "en": "Bell Pepper"
+    },
+    {
+      "ingredient_id": "黄瓜",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "黄瓜",
+      "en": "Cucumber"
+    },
+    {
+      "ingredient_id": "eggplant",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "茄子",
+      "en": "Eggplant"
+    },
+    {
+      "ingredient_id": "broccoli",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "西兰花",
+      "en": "Broccoli"
+    },
+    {
+      "ingredient_id": "cauliflower",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "花椰菜",
+      "en": "Cauliflower"
+    },
+    {
+      "ingredient_id": "zucchini",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "西葫芦",
+      "en": "Zucchini"
+    },
+    {
+      "ingredient_id": "celery",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "芹菜",
+      "en": "Celery"
+    },
+    {
+      "ingredient_id": "pumpkin",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "南瓜",
+      "en": "Pumpkin"
+    },
+    {
+      "ingredient_id": "white_radish",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "白萝卜",
+      "en": "Daikon radish"
+    },
+    {
+      "ingredient_id": "green_bean",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "四季豆",
+      "en": "Green Bean"
+    },
+    {
+      "ingredient_id": "bok_choy",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "青菜",
+      "en": "Bok Choy"
+    },
+    {
+      "ingredient_id": "spinach",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "菠菜",
+      "en": "Spinach"
+    },
+    {
+      "ingredient_id": "asparagus",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "芦笋",
+      "en": "Asparagus"
+    },
+    {
+      "ingredient_id": "avocado",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "牛油果",
+      "en": "Avocado"
+    },
+    {
+      "ingredient_id": "apple",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "苹果",
+      "en": "Apple"
+    },
+    {
+      "ingredient_id": "banana",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "香蕉",
+      "en": "Banana"
+    },
+    {
+      "ingredient_id": "lemon",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "柠檬",
+      "en": "Lemon"
+    },
+    {
+      "ingredient_id": "lime",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "青柠",
+      "en": "Lime"
+    },
+    {
+      "ingredient_id": "orange",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "橙子",
+      "en": "Orange"
+    },
+    {
+      "ingredient_id": "pear",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "梨",
+      "en": "Pear"
+    },
+    {
+      "ingredient_id": "strawberry",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "草莓",
+      "en": "Strawberries"
+    },
+    {
+      "ingredient_id": "blueberry",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "蓝莓",
+      "en": "Blueberry"
+    },
+    {
+      "ingredient_id": "凤梨",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "凤梨",
+      "en": "Pineapple"
+    },
+    {
+      "ingredient_id": "mango",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "芒果",
+      "en": "Mango"
+    },
+    {
+      "ingredient_id": "cabbage",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "白菜",
+      "en": "Cabbage"
+    },
+    {
+      "ingredient_id": "red_cabbage",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "红甘蓝",
+      "en": "Red cabbage"
+    },
+    {
+      "ingredient_id": "lettuce",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "生菜",
+      "en": "Lettuce"
+    },
+    {
+      "ingredient_id": "lotus_root",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "莲藕",
+      "en": "Lotus root"
+    },
+    {
+      "ingredient_id": "荷兰豆",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "荷兰豆",
+      "en": "Snow peas"
+    },
+    {
+      "ingredient_id": "豌豆",
+      "group": "produce",
+      "evidence_mode": "visual",
+      "zh": "豌豆",
+      "en": "Peas"
+    },
+    {
+      "ingredient_id": "sweet_potato",
+      "group": "produce",
+      "evidence_mode": "ambiguous",
+      "zh": "红薯",
+      "en": "Sweet potato"
+    },
+    {
+      "ingredient_id": "garlic",
+      "group": "aromatics",
+      "evidence_mode": "visual",
+      "zh": "蒜",
+      "en": "Garlic"
+    },
+    {
+      "ingredient_id": "ginger",
+      "group": "aromatics",
+      "evidence_mode": "visual",
+      "zh": "姜",
+      "en": "Ginger"
+    },
+    {
+      "ingredient_id": "scallion",
+      "group": "aromatics",
+      "evidence_mode": "visual",
+      "zh": "葱",
+      "en": "Scallion"
+    },
+    {
+      "ingredient_id": "culinary_leek",
+      "group": "aromatics",
+      "evidence_mode": "visual",
+      "zh": "韭葱",
+      "en": "Leek"
+    },
+    {
+      "ingredient_id": "cilantro",
+      "group": "aromatics",
+      "evidence_mode": "visual",
+      "zh": "香菜",
+      "en": "Cilantro"
+    },
+    {
+      "ingredient_id": "parsley",
+      "group": "aromatics",
+      "evidence_mode": "visual",
+      "zh": "欧芹",
+      "en": "Parsley"
+    },
+    {
+      "ingredient_id": "mint",
+      "group": "aromatics",
+      "evidence_mode": "visual",
+      "zh": "薄荷",
+      "en": "Mint"
+    },
+    {
+      "ingredient_id": "chives",
+      "group": "aromatics",
+      "evidence_mode": "ambiguous",
+      "zh": "韭菜",
+      "en": "Garlic chives"
+    },
+    {
+      "ingredient_id": "shiitake",
+      "group": "fungi",
+      "evidence_mode": "visual",
+      "zh": "香菇",
+      "en": "Shiitake mushrooms"
+    },
+    {
+      "ingredient_id": "button_mushroom",
+      "group": "fungi",
+      "evidence_mode": "visual",
+      "zh": "双孢蘑菇",
+      "en": "Button mushroom"
+    },
+    {
+      "ingredient_id": "enoki",
+      "group": "fungi",
+      "evidence_mode": "visual",
+      "zh": "金针菇",
+      "en": "Enoki mushrooms"
+    },
+    {
+      "ingredient_id": "ingredient-afdf577aa28480c9",
+      "group": "fungi",
+      "evidence_mode": "visual",
+      "zh": "杏鲍菇",
+      "en": "King oyster mushroom"
+    },
+    {
+      "ingredient_id": "ingredient-967124a1c936b236",
+      "group": "fungi",
+      "evidence_mode": "visual",
+      "zh": "平菇",
+      "en": "Oyster mushroom"
+    },
+    {
+      "ingredient_id": "mushroom",
+      "group": "fungi",
+      "evidence_mode": "ambiguous",
+      "zh": "蘑菇",
+      "en": "Mushroom"
+    },
+    {
+      "ingredient_id": "木耳",
+      "group": "fungi",
+      "evidence_mode": "ambiguous",
+      "zh": "木耳",
+      "en": "Wood ear mushrooms"
+    },
+    {
+      "ingredient_id": "chicken",
+      "group": "meat",
+      "evidence_mode": "ambiguous",
+      "zh": "鸡肉",
+      "en": "Chicken"
+    },
+    {
+      "ingredient_id": "chicken_breast",
+      "group": "meat",
+      "evidence_mode": "ambiguous",
+      "zh": "鸡胸肉",
+      "en": "Chicken Breast"
+    },
+    {
+      "ingredient_id": "chicken_thigh",
+      "group": "meat",
+      "evidence_mode": "ambiguous",
+      "zh": "鸡腿肉",
+      "en": "Chicken thigh meat"
+    },
+    {
+      "ingredient_id": "beef",
+      "group": "meat",
+      "evidence_mode": "ambiguous",
+      "zh": "牛肉",
+      "en": "Beef"
+    },
+    {
+      "ingredient_id": "pork",
+      "group": "meat",
+      "evidence_mode": "ambiguous",
+      "zh": "猪肉",
+      "en": "Pork"
+    },
+    {
+      "ingredient_id": "ground_pork",
+      "group": "meat",
+      "evidence_mode": "ambiguous",
+      "zh": "猪肉末",
+      "en": "Ground Pork"
+    },
+    {
+      "ingredient_id": "pork_belly",
+      "group": "meat",
+      "evidence_mode": "ambiguous",
+      "zh": "五花肉",
+      "en": "Pork Belly"
+    },
+    {
+      "ingredient_id": "lamb_shoulder",
+      "group": "meat",
+      "evidence_mode": "ambiguous",
+      "zh": "羊肩",
+      "en": "Lamb shoulder"
+    },
+    {
+      "ingredient_id": "bacon",
+      "group": "meat",
+      "evidence_mode": "ambiguous",
+      "zh": "培根",
+      "en": "Bacon"
+    },
+    {
+      "ingredient_id": "sausage",
+      "group": "meat",
+      "evidence_mode": "ambiguous",
+      "zh": "香肠",
+      "en": "Sausage"
+    },
+    {
+      "ingredient_id": "shrimp",
+      "group": "seafood",
+      "evidence_mode": "visual",
+      "zh": "虾",
+      "en": "Shrimp"
+    },
+    {
+      "ingredient_id": "oyster",
+      "group": "seafood",
+      "evidence_mode": "visual",
+      "zh": "牡蛎",
+      "en": "Oysters"
+    },
+    {
+      "ingredient_id": "clam",
+      "group": "seafood",
+      "evidence_mode": "visual",
+      "zh": "蛤蜊",
+      "en": "Clam"
+    },
+    {
+      "ingredient_id": "squid",
+      "group": "seafood",
+      "evidence_mode": "visual",
+      "zh": "鱿鱼",
+      "en": "Squid"
+    },
+    {
+      "ingredient_id": "scallop",
+      "group": "seafood",
+      "evidence_mode": "visual",
+      "zh": "扇贝柱",
+      "en": "Scallop meat"
+    },
+    {
+      "ingredient_id": "fish",
+      "group": "seafood",
+      "evidence_mode": "ambiguous",
+      "zh": "鱼",
+      "en": "Fish"
+    },
+    {
+      "ingredient_id": "cod_fillet",
+      "group": "seafood",
+      "evidence_mode": "ambiguous",
+      "zh": "鳕鱼柳",
+      "en": "Cod fillet"
+    },
+    {
+      "ingredient_id": "ingredient-d24634d0b359b3ad",
+      "group": "seafood",
+      "evidence_mode": "ambiguous",
+      "zh": "三文鱼柳",
+      "en": "salmon fillets"
+    },
+    {
+      "ingredient_id": "raw_peeled_shrimp",
+      "group": "seafood",
+      "evidence_mode": "ambiguous",
+      "zh": "生虾仁",
+      "en": "Raw peeled shrimp"
+    },
+    {
+      "ingredient_id": "crab",
+      "group": "seafood",
+      "evidence_mode": "ambiguous",
+      "zh": "螃蟹",
+      "en": "Crab"
+    },
+    {
+      "ingredient_id": "egg",
+      "group": "egg_dairy",
+      "evidence_mode": "visual",
+      "zh": "鸡蛋",
+      "en": "Egg"
+    },
+    {
+      "ingredient_id": "milk",
+      "group": "egg_dairy",
+      "evidence_mode": "text",
+      "zh": "牛奶",
+      "en": "Milk"
+    },
+    {
+      "ingredient_id": "plain_yogurt",
+      "group": "egg_dairy",
+      "evidence_mode": "text",
+      "zh": "原味酸奶",
+      "en": "Plain yogurt"
+    },
+    {
+      "ingredient_id": "cream",
+      "group": "egg_dairy",
+      "evidence_mode": "text",
+      "zh": "奶油",
+      "en": "Cream"
+    },
+    {
+      "ingredient_id": "cheddar",
+      "group": "egg_dairy",
+      "evidence_mode": "text",
+      "zh": "切达奶酪",
+      "en": "Cheddar"
+    },
+    {
+      "ingredient_id": "parmesan",
+      "group": "egg_dairy",
+      "evidence_mode": "text",
+      "zh": "帕玛森奶酪",
+      "en": "Parmesan"
+    },
+    {
+      "ingredient_id": "mozzarella",
+      "group": "egg_dairy",
+      "evidence_mode": "text",
+      "zh": "马苏里拉奶酪",
+      "en": "Mozzarella"
+    },
+    {
+      "ingredient_id": "毛豆",
+      "group": "soy_pulses",
+      "evidence_mode": "visual",
+      "zh": "毛豆",
+      "en": "Edamame"
+    },
+    {
+      "ingredient_id": "peanut",
+      "group": "soy_pulses",
+      "evidence_mode": "visual",
+      "zh": "花生",
+      "en": "Peanut"
+    },
+    {
+      "ingredient_id": "tofu",
+      "group": "soy_pulses",
+      "evidence_mode": "ambiguous",
+      "zh": "豆腐",
+      "en": "Tofu"
+    },
+    {
+      "ingredient_id": "firm_tofu",
+      "group": "soy_pulses",
+      "evidence_mode": "ambiguous",
+      "zh": "北豆腐",
+      "en": "Firm tofu"
+    },
+    {
+      "ingredient_id": "silken_tofu",
+      "group": "soy_pulses",
+      "evidence_mode": "ambiguous",
+      "zh": "嫩豆腐",
+      "en": "Silken tofu"
+    },
+    {
+      "ingredient_id": "green_lentil",
+      "group": "soy_pulses",
+      "evidence_mode": "ambiguous",
+      "zh": "绿扁豆",
+      "en": "Green lentil"
+    },
+    {
+      "ingredient_id": "canned_white_beans",
+      "group": "soy_pulses",
+      "evidence_mode": "text",
+      "zh": "罐装白豆",
+      "en": "Canned white beans"
+    },
+    {
+      "ingredient_id": "bread",
+      "group": "starch",
+      "evidence_mode": "visual",
+      "zh": "面包",
+      "en": "Bread"
+    },
+    {
+      "ingredient_id": "rice",
+      "group": "starch",
+      "evidence_mode": "visual",
+      "zh": "米饭",
+      "en": "Rice"
+    },
+    {
+      "ingredient_id": "spaghetti",
+      "group": "starch",
+      "evidence_mode": "visual",
+      "zh": "意面",
+      "en": "Spaghetti"
+    },
+    {
+      "ingredient_id": "uncooked_rice",
+      "group": "starch",
+      "evidence_mode": "ambiguous",
+      "zh": "大米",
+      "en": "Rice"
+    },
+    {
+      "ingredient_id": "noodles",
+      "group": "starch",
+      "evidence_mode": "ambiguous",
+      "zh": "面条",
+      "en": "Noodles"
+    },
+    {
+      "ingredient_id": "dumpling_wrappers",
+      "group": "starch",
+      "evidence_mode": "ambiguous",
+      "zh": "饺子皮",
+      "en": "Dumpling wrappers"
+    },
+    {
+      "ingredient_id": "all_purpose_flour",
+      "group": "starch",
+      "evidence_mode": "text",
+      "zh": "中筋面粉",
+      "en": "All-purpose flour"
+    },
+    {
+      "ingredient_id": "ingredient-fed2bf6382ade64b",
+      "group": "starch",
+      "evidence_mode": "text",
+      "zh": "干意大利面",
+      "en": "dried Italian pasta"
+    },
+    {
+      "ingredient_id": "canned_tomatoes",
+      "group": "packaged",
+      "evidence_mode": "text",
+      "zh": "罐装番茄",
+      "en": "Canned tomatoes"
+    },
+    {
+      "ingredient_id": "tomato_paste",
+      "group": "packaged",
+      "evidence_mode": "text",
+      "zh": "番茄膏",
+      "en": "Tomato Paste"
+    },
+    {
+      "ingredient_id": "soy_sauce",
+      "group": "packaged",
+      "evidence_mode": "text",
+      "zh": "酱油",
+      "en": "Soy Sauce"
+    },
+    {
+      "ingredient_id": "coconut_milk",
+      "group": "packaged",
+      "evidence_mode": "text",
+      "zh": "椰奶",
+      "en": "Coconut milk"
+    },
+    {
+      "ingredient_id": "fish_sauce",
+      "group": "packaged",
+      "evidence_mode": "text",
+      "zh": "鱼露",
+      "en": "Fish sauce"
+    },
+    {
+      "ingredient_id": "oyster_sauce",
+      "group": "packaged",
+      "evidence_mode": "text",
+      "zh": "蚝油",
+      "en": "Oyster sauce"
+    },
+    {
+      "ingredient_id": "mayonnaise",
+      "group": "packaged",
+      "evidence_mode": "text",
+      "zh": "蛋黄酱",
+      "en": "Mayonnaise"
+    },
+    {
+      "ingredient_id": "可口可乐",
+      "group": "packaged",
+      "evidence_mode": "text",
+      "zh": "可口可乐",
+      "en": "Coca-Cola"
+    }
+  ]
+}
