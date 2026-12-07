@@ -8,6 +8,60 @@ import math
 from pathlib import Path
 
 
+def iou(a,b):
+    x,y,w,h=a
+    u,v,j,k=b
+    overlap=max(0,min(x+w,u+j)-max(x,u))*max(0,min(y+h,v+k)-max(y,v))
+    return overlap/(w*h+j*k-overlap) if w*h+j*k-overlap else 0
+
+
+def operating_point(truth,predictions,threshold):
+    from collections import defaultdict
+
+    all_truth=defaultdict(list)
+    all_predictions=defaultdict(list)
+    for row in truth["annotations"]:
+        all_truth[row["image_id"]].append(row)
+    for row in predictions:
+        if row["score"]>=threshold:
+            all_predictions[row["image_id"]].append(row)
+    metrics=defaultdict(Counter)
+    multi_count=complete=negative_count=false_positive_negative=0
+    for image in truth["images"]:
+        iid=image["id"]
+        labels=all_truth[iid]
+        found=set()
+        predicted=sorted(all_predictions[iid],key=lambda r:-r["score"])
+        for r in predicted:
+            candidates=[(iou(r["bbox"],item["bbox"]),i) for i,item in enumerate(labels)
+                        if i not in found and r["category_id"]==item["category_id"]]
+            overlap,index=max(candidates,default=(0,-1))
+            if overlap>=.5:
+                found.add(index)
+                metrics[r["category_id"]]["tp"]+=1
+            else:
+                metrics[r["category_id"]]["fp"]+=1
+        for i,item in enumerate(labels):
+            if i not in found:
+                metrics[item["category_id"]]["fn"]+=1
+        if len({item["category_id"] for item in labels})>=2:
+            multi_count+=1
+            complete+=len(found)==len(labels)
+        if not labels:
+            negative_count+=1
+            false_positive_negative+=bool(predicted)
+    per_class={}
+    for category in truth["categories"]:
+        values=metrics[category["id"]]
+        tp,fp,fn=(values[key] for key in ("tp","fp","fn"))
+        per_class[category["name"]]={"tp":tp,"fp":fp,"fn":fn,"precision":tp/(tp+fp) if tp+fp else None,
+                                     "recall":tp/(tp+fn) if tp+fn else None,
+                                     "f1":2*tp/(2*tp+fp+fn) if 2*tp+fp+fn else None}
+    return {"score_threshold":threshold,"iou_threshold":.5,"by_class":per_class,
+            "multi_scene_count":multi_count,"multi_scene_complete":complete,
+            "negative_scene_count":negative_count,"negative_scene_false_positive":false_positive_negative}
+
+
 def evaluate(ground_truth, result_paths):
     from pycocotools.coco import COCO
     from pycocotools.cocoeval import COCOeval
@@ -30,6 +84,9 @@ def evaluate(ground_truth, result_paths):
         if latency.keys() != expected or any(v <= 0 or not math.isfinite(v) for v in latency.values()):
             raise ValueError(f"{path}: latency must cover the same independent images")
         detections = trial["detections"]
+        threshold = trial["locked_score_threshold"]
+        if not 0 <= threshold <= 1 or any(r["image_id"] not in expected for r in detections):
+            raise ValueError(f"{path}: invalid threshold or prediction image ID")
         if not detections:
             stats = {"mAP": 0.0, "AP50": 0.0, "AR100": 0.0}
         else:
@@ -44,6 +101,7 @@ def evaluate(ground_truth, result_paths):
         ordered = sorted(latency.values())
         stats["p95_ms"] = ordered[math.ceil(0.95 * len(ordered)) - 1]
         stats["test_images"] = len(ordered)
+        stats["operating_point"] = operating_point(annotations,detections,threshold)
         report[path.stem] = stats
     return report
 

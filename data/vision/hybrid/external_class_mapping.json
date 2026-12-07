@@ -1,0 +1,50 @@
+{
+  "openimages_v7": {
+    "Apple": ["apple", "direct"],
+    "Banana": ["banana", "direct"],
+    "Bell pepper": ["bell_pepper", "direct"],
+    "Bread": ["bread", "direct"],
+    "Broccoli": ["broccoli", "direct"],
+    "Cabbage": ["cabbage", "direct"],
+    "Carrot": ["carrot", "direct"],
+    "Cucumber": ["黄瓜", "direct"],
+    "Egg (Food)": ["egg", "review_only_cooked_state"],
+    "Lemon": ["lemon", "direct"],
+    "Mango": ["mango", "direct"],
+    "Orange": ["orange", "direct"],
+    "Pear": ["pear", "direct"],
+    "Pineapple": ["凤梨", "direct"],
+    "Potato": ["potato", "direct"],
+    "Pumpkin": ["pumpkin", "direct"],
+    "Shrimp": ["shrimp", "review_only_live_or_prepared"],
+    "Squid": ["squid", "review_only_live_or_prepared"],
+    "Tomato": ["tomato", "direct"],
+    "Zucchini": ["zucchini", "direct"]
+  },
+  "lvis_v1": {
+    "apple": ["apple", "direct"],
+    "banana": ["banana", "direct"],
+    "bell_pepper": ["bell_pepper", "direct"],
+    "bread": ["bread", "direct"],
+    "broccoli": ["broccoli", "direct"],
+    "carrot": ["carrot", "direct"],
+    "cucumber": ["黄瓜", "direct"],
+    "garlic": ["garlic", "direct"],
+    "lemon": ["lemon", "direct"],
+    "onion": ["onion", "direct"],
+    "pear": ["pear", "direct"],
+    "pineapple": ["凤梨", "direct"],
+    "potato": ["potato", "direct"],
+    "pumpkin": ["pumpkin", "direct"],
+    "strawberry": ["strawberry", "direct"],
+    "tomato": ["tomato", "direct"]
+  },
+  "excluded": {
+    "Chicken": "Animal, not raw chicken meat.",
+    "Cattle": "Animal, not beef.",
+    "Pig": "Animal, not pork.",
+    "Fish": "Species and food state are unspecified.",
+    "Seafood": "Broad category, not a canonical ingredient.",
+    "Mushroom": "Generic class cannot identify individual mushroom species."
+  }
+}
