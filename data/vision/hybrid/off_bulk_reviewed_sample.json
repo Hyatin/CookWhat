@@ -1,0 +1,104 @@
+[
+  {
+    "gtin": "04025839061103",
+    "ingredient_id": "whole_milk",
+    "product_name": "Vollmilch",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "04025968004101",
+    "ingredient_id": "whole_milk",
+    "product_name": "Vollmilch",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "05425024590019",
+    "ingredient_id": "whole_milk",
+    "product_name": "全脂牛奶",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "04718900812161",
+    "ingredient_id": "unsalted_butter",
+    "product_name": "Ongezouten Roomboter",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "08710624293697",
+    "ingredient_id": "unsalted_butter",
+    "product_name": "Ongezouten roomboter",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "04061462888762",
+    "ingredient_id": "unsalted_butter",
+    "product_name": "Ungesalzene Butter",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "03596710516094",
+    "ingredient_id": "spaghetti",
+    "product_name": "Spaghetti n°5",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "03760113765643",
+    "ingredient_id": "spaghetti",
+    "product_name": "Spaghetti n°5",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "03038351165007",
+    "ingredient_id": "spaghetti",
+    "product_name": "Panzani Spaghetti n.5",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "03580282110903",
+    "ingredient_id": "canned_tomatoes",
+    "product_name": "Tomates pelées entières",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "08710624360023",
+    "ingredient_id": "canned_tomatoes",
+    "product_name": "Biologische gepelde tomaten",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "08718265573451",
+    "ingredient_id": "canned_tomatoes",
+    "product_name": "Biologische gepelde tomaten",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "04024297158219",
+    "ingredient_id": "canned_tomatoes",
+    "product_name": "Geschälte Tomaten",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "04260055880415",
+    "ingredient_id": "plain_yogurt",
+    "product_name": "Naturjoghurt",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "09003740094361",
+    "ingredient_id": "plain_yogurt",
+    "product_name": "Naturjoghurt",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "08710400044567",
+    "ingredient_id": "tomato_paste",
+    "product_name": "Tomatenpuree",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  },
+  {
+    "gtin": "08720326000400",
+    "ingredient_id": "tomato_paste",
+    "product_name": "Tomatenpuree",
+    "evidence": "Explicit multilingual product name corroborates the exact product category. Allergen evidence remains independent."
+  }
+]

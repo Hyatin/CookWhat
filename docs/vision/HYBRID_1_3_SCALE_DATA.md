@@ -37,3 +37,9 @@ ssh -o BatchMode=yes -o ConnectTimeout=5 WINDOWS_USER@WINDOWS_TAILSCALE_IP 'wsl.
 ```
 
 交接包内 `handoff/scripts/run_hybrid_detector_comparison_wsl.sh` 复用两个独立 CUDA Python 环境。入口读取同一已审数据目录，使用相同的 epoch 和 batch size，并分别导出 RF-DETR Nano 与 EfficientDet-Lite0。当前交接包的 `training-gate.json` 明确为阻塞。只有真实厨房独立集、训练审核和授权通过后才启动训练。当前没有可比较的训练产物或定位结果。
+
+## 完成的批量导入复核
+
+官方导出实际扫描 4,214,552 条记录，落盘 676,933 个有效去重 GTIN。法国 358,274、德国 92,320、荷兰 15,764，同一商品可能计入多个市场。26,907 条类别候选仍待人工确认，17 条已结合明确商品名称与类别复核通过，27 条存在冲突类别，649,982 条未映射。464,919 条缺少过敏原声明证据，保留未知。商品身份复核没有修改过敏原证据。OLTP 查询入口为独立索引 `data/staging/hybrid-scale/off/products.sqlite`。
+
+最终辅助标注管线在三张真实照片生成 19 个待审候选，9 个高优先级，原始图片及测试集均未被重新标注。数据复核包为 `data/staging/hybrid-scale/CookWhat-1.3-detection-review.tar`。它包含 8,502 张可复核图像、COCO 原框和逐图出处。只提供复核包的 LVIS 元数据，不将作者缺失的图片放入训练候选目录。
