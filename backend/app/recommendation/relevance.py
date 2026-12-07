@@ -31,6 +31,7 @@ INCOMPATIBLE_PARENT_EDGES = PROCESSING_RECALL_EDGES | {
     ("pancetta", "pork"), ("guanciale", "pork"),
     ("fried_tofu_puffs", "tofu"), ("pressed_tofu", "tofu"),
     ("ingredient-9f4682fa838aabdb", "rice"),
+    ("dried_shrimp", "shrimp"), ("dried_shrimp_roe", "shrimp"),
 }
 # Verified raw cuts and plain tofu with missing catalog parent links.
 PARENT_OVERRIDES = {
@@ -43,7 +44,7 @@ PARENT_OVERRIDES = {
 # catalog carries reviewed recipe-type metadata. No dish IDs enter this policy.
 COMPONENT_LABEL = re.compile(
     r"^(?:frozen\b|how to\b|basic recipe for\b)|"
-    r"\b(?:sauce|dough|pastry|crust|stock|jam|marinade|dressing|glaze|paste)(?: recipe)?$",
+    r"\b(?:sauce|dough|pastry|crust|stock|jam|marinade|dressing|glaze|paste|oil|syrup)(?: recipe)?$",
     re.IGNORECASE,
 )
 COMPLETE_WITH_COMPONENT = re.compile(

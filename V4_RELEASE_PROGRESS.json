@@ -958,5 +958,30 @@
     "database": "/srv/cookwhat/recipes/1.2.0.sqlite",
     "candidate_database": "data/staging/recommendation-audit/candidate.sqlite",
     "candidate_db_sha256": "8b2ebd67d0aa7157ef73327ad7716a040c999001ef38b8eaaf7563a8a9a556c4"
+  },
+  "global_household_acceptance": {
+    "base_git_sha": "5916ae84b4520609c250ac061f7ba07f24968a11",
+    "production_git_sha": "734bcee5dd5e91294c07d93ddf769ad5da573dd8",
+    "production_changed": false,
+    "artifacts": "data/staging/recommendation-global",
+    "candidate": "data/staging/recommendation-global/candidate.sqlite",
+    "candidate_sha256": "78c6c10f33e7a7946b53221e7deca23c37ff9f035cd1dc40de5f4671276784e1",
+    "completed": [
+      "evidence_for_1181_ingredients_and_2855_recipes",
+      "two_reverse_recall_exceptions_audited",
+      "14_verified_role_changes_and_missing_crustacean_structured",
+      "11851_final_household_matrix_cases",
+      "365_source_evidence_cases_with_negative_labels",
+      "candidate_index_cpu_optimization"
+    ],
+    "pending": [
+      "full_recipe_and_ontology_editorial_signoff",
+      "review_compound_product_labels_and_restrictions",
+      "human_validation_of_expanded_semantic_benchmark",
+      "public_authorized_candidate_acceptance",
+      "production_cutover"
+    ],
+    "production_account_preflight": "sudo cleanup authentication required before fixture creation",
+    "resume": "docs/COOKWHAT_GLOBAL_HOUSEHOLD_ACCEPTANCE.md"
   }
 }

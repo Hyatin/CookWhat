@@ -46,6 +46,9 @@ class RecommendationEngine:
         self._snapshot = None
         self._primary_by_variant = None
         self._requirement_index = None
+        self._variants_by_id = {}
+        self._dishes_by_id = {}
+        self._requirement_stats = {}
         self._component_ids = frozenset()
         self._equivalent = {}
         self._editorial_times = None
@@ -93,6 +96,11 @@ class RecommendationEngine:
             equipment_id=e.equipment_id, relation=e.relation, requirement_group=e.requirement_group,
         ) for e in rows) for key, rows in equipment.items()}
         engine._snapshot = recipe_variants, recipe_ingredients, recipe_equipment, dishes
+        engine._variants_by_id = {v.id: v for v in recipe_variants}
+        engine._dishes_by_id = {d.id: d for d in dishes}
+        engine._requirement_stats = {
+            key: engine._summarize_requirements(items) for key, items in recipe_ingredients.items()
+        }
         engine._primary_by_variant = {
             key: primary_requirements(items, engine._ancestor_map)
             for key, items in engine._snapshot[1].items()
@@ -108,6 +116,10 @@ class RecommendationEngine:
         engine._editorial_times = {v.id: total_time(v, tips.get(v.id)) for v in recipe_variants}
         engine.session = None
         return engine
+
+    def _summarize_requirements(self, ingredients):
+        roles = tuple(effective_role(item) for item in ingredients)
+        return roles.count(IngredientRole.SEASONING), sum(role in FOOD_ROLES for role in roles)
 
     def _read_editorial_times(self):
         return dict(self.session.query(RecipeStep.recipe_id, RecipeStepText.tips)
@@ -181,12 +193,15 @@ class RecommendationEngine:
         components = self._component_ids if self._snapshot is not None else {
             d.id for d in catalog_dishes if is_component(resolve_name(d.names, "en", d.id))
         }
-        candidate_ids = None
         if not include_unavailable and self._requirement_index is not None:
             recall_keys = selected.keys() | {
                 required for required, substitute in self._substitution_map if substitute in session_foods
             }
             candidate_ids = set().union(*(self._requirement_index.get(key, ()) for key in recall_keys))
+            variants = (self._variants_by_id[key] for key in sorted(candidate_ids))
+            if explain is not None:
+                for key in explain.keys() & self._variants_by_id.keys() - candidate_ids:
+                    explain[key].update(stage="recall", reason="no_index_match")
 
         times = self._editorial_times
         tips = self._read_editorial_times() if times is None else {}
@@ -197,10 +212,6 @@ class RecommendationEngine:
         contextual = {required for (required, _), item in self._substitution_map.items() if item.context}
         for variant in variants:
             trace = explain.get(variant.id) if explain is not None else None
-            if candidate_ids is not None and variant.id not in candidate_ids:
-                if trace is not None:
-                    trace.update(stage="recall", reason="no_index_match")
-                continue
             recipe_ingredients = ri_by_variant.get(variant.id, [])
             recipe_equipment = re_by_variant.get(variant.id, [])
             if dietary and any(ri.ingredient_id in dietary for ri in recipe_ingredients):
@@ -274,11 +285,10 @@ class RecommendationEngine:
                 if not related:
                     continue
 
-            # Count seasonings
-            seasoning_count = sum(
-                1 for ri in recipe_ingredients
-                if effective_role(ri) == IngredientRole.SEASONING
-            )
+            requirement_stats = self._requirement_stats.get(variant.id)
+            if requirement_stats is None:
+                requirement_stats = self._summarize_requirements(recipe_ingredients)
+            seasoning_count, required_count = requirement_stats
 
             primary_ids = {i for i, role in primary if role == IngredientRole.CORE} or {i for i, _ in primary}
             missing_ids = {m.recipe_ingredient_id for m in missing}
@@ -305,7 +315,7 @@ class RecommendationEngine:
                 confirm_ingredient_ids=tuple(sorted({m.ingredient_id for m in missing} & related_ids)),
                 utilization=hits / max(len(session_foods), 1),
                 core_coverage=1 - len({m.ingredient_id for m in missing} & primary_ids) / max(len(primary_ids), 1),
-                required_coverage=1 - len(missing) / max(sum(effective_role(r) in FOOD_ROLES for r in recipe_ingredients), 1),
+                required_coverage=1 - len(missing) / max(required_count, 1),
                 primary_missing=sum(m.ingredient_id in primary_ids for m in missing),
                 missing_primary_ids=frozenset(m.ingredient_id for m in missing if m.ingredient_id in primary_ids),
                 ordinary_missing=sum(ingredient_shortfall(ri, self._ancestor_map)
@@ -325,6 +335,8 @@ class RecommendationEngine:
         def rank(variant):
             return ranking_key(variant, request.seasoning_preference)
 
+        if self._snapshot is not None:
+            catalog_dishes = (self._dishes_by_id[key] for key in sorted(by_dish))
         for dish in catalog_dishes:
             variants = by_dish.get(dish.id, [])
             relevant = [v for v in variants if v.availability != AvailabilityStatus.NOT_AVAILABLE]
