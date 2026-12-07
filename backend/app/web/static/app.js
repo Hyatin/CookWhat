@@ -163,12 +163,8 @@ async function settings(initial) {
   const defaults = initial ? ['wok','saucepan','frying_pan'] : checked('equipment');
   const staples = checked('staples'), custom = checked('seasonings');
   const stapleIds = ['rice','flour','egg','pasta'];
-  const cuisineFilter = el('filter-cuisine');
-  const currentCuisine = cuisineFilter.value;
-  const [tools, profiles, cuisines, foods] = await Promise.all([api('equipment'), api('seasoning-profiles'), api('cuisines'),
+  const [tools, profiles, foods] = await Promise.all([api('equipment'), api('seasoning-profiles'),
     Promise.all(stapleIds.map(id => api('ingredients/search?ingredient_id=' + encodeURIComponent(id))))]);
-  cuisineFilter.replaceChildren(cuisineFilter.options[0], ...cuisines.map(c => new Option(c.name, c.id)));
-  cuisineFilter.value = currentCuisine;
   equipmentChecks('equipment', tools, defaults);
   checks('staples', foods.flatMap(r => r.items), staples);
   const items = new Map(profiles.flatMap(p => p.ingredients).map(i => [i.id, i]));

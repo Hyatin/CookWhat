@@ -30,6 +30,7 @@ def test_deployment_paths(tmp_path, base):
             for path in {"/", base or "/", base + "/"}:
                 page = await client.get(path)
                 assert page.status_code == 200 and f'href="{base}/static/style.css"' in page.text
+                assert '<option value="chinese" data-zh=' in page.text
             assert (await client.get(base + "/static/app.js")).status_code == 200
             assert (await client.head(base + "/api/v1/health")).status_code == 200
             result = await client.post(base + "/api/v1/recommendations",

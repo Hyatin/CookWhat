@@ -4,6 +4,7 @@ import json
 import os
 from dataclasses import asdict
 from contextlib import asynccontextmanager
+from html import escape
 from pathlib import Path
 from typing import Annotated
 
@@ -144,7 +145,12 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
 
     @app.api_route("/", methods=["GET", "HEAD"], include_in_schema=False)
     def index():
-        return HTMLResponse(template)
+        options = "".join(
+            f'<option value="{escape(key)}" data-zh="{escape(names["zh-CN"])}" '
+            f'data-en="{escape(names["en"])}">{escape(names["zh-CN"])}</option>'
+            for key, names in sorted(app.state.cuisines.items())
+        )
+        return HTMLResponse(template.replace("{{cuisine_options}}", options))
 
     @app.api_route("/api/v1/health", methods=["GET", "HEAD"])
     def health(session: Session = Depends(db)) -> api.Health:
