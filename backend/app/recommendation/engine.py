@@ -29,6 +29,7 @@ from backend.app.recommendation.classifier import (
     get_profile_ingredient_ids,
     ingredient_shortfall,
 )
+from backend.app.recommendation.dietary import EXCLUSION_LINKS
 from backend.app.recommendation.relevance import (
     FOOD_ROLES, PANTRY, SEASONING_IDS, coverage, effective_role, is_component,
     primary_requirements, selected_matches,
@@ -172,7 +173,8 @@ class RecommendationEngine:
             while changed:
                 children = {i for i, ingredient in self._ingredient_map.items()
                             if ingredient.parent_id in dietary or dietary.intersection(self._ancestor_map[i])}
-                expanded = expand_equivalence(dietary | children)
+                precautionary = set().union(*(EXCLUSION_LINKS.get(key, ()) for key in dietary))
+                expanded = expand_equivalence(dietary | children | precautionary)
                 changed = expanded != dietary
                 dietary = expanded
         excluded = expand_equivalence(set(request.excluded_ingredients) | dietary)
@@ -180,7 +182,8 @@ class RecommendationEngine:
                         if excluded.intersection(ancestors))
         user_ingredient_ids = expand_equivalence(user_ingredient_ids) - excluded
         profile_ids = expand_equivalence(profile_ids) - excluded
-        session_foods = (set(request.user_ingredients or request.staple_ingredients) - excluded) - PANTRY - SEASONING_IDS
+        explicit_foods = (set(request.user_ingredients or request.staple_ingredients) - excluded) - PANTRY
+        session_foods = explicit_foods - SEASONING_IDS
         redundant = {parent for child in session_foods for parent in self._ancestor_map.get(child, ())}
         session_foods -= redundant
         selected, related_ids = selected_matches(session_foods, self._ancestor_map)
@@ -292,6 +295,13 @@ class RecommendationEngine:
 
             primary_ids = {i for i, role in primary if role == IngredientRole.CORE} or {i for i, _ in primary}
             missing_ids = {m.recipe_ingredient_id for m in missing}
+            supporting = {
+                item.ingredient_id: effective_role(item)
+                for item in recipe_ingredients
+                if item.ingredient_id in explicit_foods and item.ingredient_id not in used
+                and item.id not in missing_ids
+                and effective_role(item) not in (IngredientRole.OPTIONAL, IngredientRole.GARNISH)
+            }
             vr = VariantResult(
                 recipe_id=variant.id,
                 dish_id=variant.dish_id,
@@ -312,6 +322,8 @@ class RecommendationEngine:
                 exact_primary_matches=len(exact),
                 component=variant.dish_id in components,
                 used_selected_ids=tuple(sorted(used)),
+                supporting_selected_ids=tuple(sorted(supporting)),
+                required_supporting_matches=sum(role in FOOD_ROLES for role in supporting.values()),
                 confirm_ingredient_ids=tuple(sorted({m.ingredient_id for m in missing} & related_ids)),
                 utilization=hits / max(len(session_foods), 1),
                 core_coverage=1 - len({m.ingredient_id for m in missing} & primary_ids) / max(len(primary_ids), 1),
@@ -328,7 +340,8 @@ class RecommendationEngine:
             by_dish[variant.dish_id].append(vr)
             if trace is not None:
                 trace.update(stage="ranking", ranking_key=ranking_key(vr, request.seasoning_preference),
-                             selected_coverage=vr.utilization, core_coverage=vr.core_coverage,
+                             selected_coverage=vr.utilization, supporting_selected=vr.supporting_selected_ids,
+                             core_coverage=vr.core_coverage,
                              required_coverage=vr.required_coverage, reason="other_variant_or_group")
 
         groups = {status: [] for status in AvailabilityStatus}

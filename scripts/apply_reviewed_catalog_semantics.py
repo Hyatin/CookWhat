@@ -27,13 +27,35 @@ ROLES = (
 )
 
 
+FOLLOWUP_SHA256 = "78c6c10f33e7a7946b53221e7deca23c37ff9f035cd1dc40de5f4671276784e1"
+FOLLOWUP_ROLES = tuple(
+    (recipe, food, "REQUIRED", "CORE", evidence)
+    for recipe, food, evidence in (
+        (77, "taro", "Taro is both the title ingredient and the pieces cooked in the method."),
+        (193, "millet", "Millet is the grain simmered into porridge."),
+        (204, "enoki", "Enoki is the named mushroom cooked in the soup."),
+        (244, "黄瓜", "The cucumber is smashed and dressed as the base of the dish."),
+        (258, "pumpkin", "Pumpkin is the food steamed for serving."),
+        (260, "eggplant", "Eggplant is the vegetable being stir-fried."),
+        (266, "winter_melon", "Winter melon is the vegetable being braised."),
+        (268, "tofu", "Tofu is the ingredient cooked to form the crispy exterior."),
+        (272, "celery", "Celery is the bulk vegetable; garlic is the flavoring."),
+        (273, "water_spinach", "Water spinach is the bulk vegetable; garlic is the flavoring."),
+        (275, "eggplant", "Eggplant is the base finished with the kabayaki-style sauce."),
+        (277, "lettuce", "Lettuce is the vegetable served with oyster sauce."),
+        (303, "年糕", "Rice cakes are the named starch stir-fried in the method."),
+    )
+)
+
+
 def sha(path):
     with path.open("rb") as stream:
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def build(source, target):
-    if sha(source) != BASE_SHA256:
+def build(source, target, followup=False):
+    input_sha = FOLLOWUP_SHA256 if followup else BASE_SHA256
+    if sha(source) != input_sha:
         raise ValueError("Unexpected source catalog")
     if target.exists():
         raise FileExistsError(target)
@@ -46,28 +68,29 @@ def build(source, target):
         with closing(sqlite3.connect(scratch)) as db:
             db.execute("PRAGMA foreign_keys=ON")
             with db:
-                for recipe, food, old, new, reason in ROLES:
+                for recipe, food, old, new, reason in (FOLLOWUP_ROLES if followup else ROLES):
                     updated = db.execute("UPDATE recipe_ingredients SET role=?, importance=? "
                                          "WHERE recipe_id=? AND ingredient_id=? AND role=?",
                                          (new, {"CORE": 5, "REQUIRED": 4}[new], recipe, food, old))
                     if updated.rowcount != 1:
                         raise ValueError(f"Role evidence mismatch: {recipe}, {food}")
                     changes.append({"recipe_id": recipe, "ingredient": food, "from": old, "to": new, "evidence": reason})
-                latest = db.execute("SELECT MAX(sort_order) FROM recipe_ingredients WHERE recipe_id=74").fetchone()[0]
-                added = db.execute("INSERT INTO recipe_ingredients(recipe_id,ingredient_id,role,importance,sort_order) "
-                                   "VALUES (74,'dried_shrimp','REQUIRED',4,?)", (latest + 1,)).lastrowid
-                db.executemany("INSERT INTO recipe_ingredient_texts(recipe_ingredient_id,locale,notes) VALUES (?,?,?)", (
-                    (added, "zh-CN", "原步骤使用开洋（干虾米），原配方未记录用量。含甲壳类。"),
-                    (added, "en", "The original method uses dried shrimp. The quantity is unrecorded. Contains crustaceans."),
-                ))
-                changes.append({"recipe_id": 74, "ingredient": "dried_shrimp", "to": "REQUIRED",
-                                "evidence": "Chinese step 1 specifies 开洋 and English step 1 specifies dried shrimp."})
-                for food in ("dried_shrimp", "dried_shrimp_roe"):
-                    if db.execute("UPDATE ingredients SET parent_id='shrimp' WHERE id=? AND parent_id IS NULL",
-                                  (food,)).rowcount != 1:
-                        raise ValueError(f"Parent evidence mismatch: {food}")
-                    changes.append({"ingredient": food, "parent": "shrimp",
-                                    "evidence": "Derived from shrimp. Availability matching must distinguish processing."})
+                if not followup:
+                    latest = db.execute("SELECT MAX(sort_order) FROM recipe_ingredients WHERE recipe_id=74").fetchone()[0]
+                    added = db.execute("INSERT INTO recipe_ingredients(recipe_id,ingredient_id,role,importance,sort_order) "
+                                       "VALUES (74,'dried_shrimp','REQUIRED',4,?)", (latest + 1,)).lastrowid
+                    db.executemany("INSERT INTO recipe_ingredient_texts(recipe_ingredient_id,locale,notes) VALUES (?,?,?)", (
+                        (added, "zh-CN", "原步骤使用开洋（干虾米），原配方未记录用量。含甲壳类。"),
+                        (added, "en", "The original method uses dried shrimp. The quantity is unrecorded. Contains crustaceans."),
+                    ))
+                    changes.append({"recipe_id": 74, "ingredient": "dried_shrimp", "to": "REQUIRED",
+                                    "evidence": "Chinese step 1 specifies 开洋 and English step 1 specifies dried shrimp."})
+                    for food in ("dried_shrimp", "dried_shrimp_roe"):
+                        if db.execute("UPDATE ingredients SET parent_id='shrimp' WHERE id=? AND parent_id IS NULL",
+                                      (food,)).rowcount != 1:
+                            raise ValueError(f"Parent evidence mismatch: {food}")
+                        changes.append({"ingredient": food, "parent": "shrimp",
+                                        "evidence": "Derived from shrimp. Availability matching must distinguish processing."})
                 if db.execute("PRAGMA integrity_check").fetchone() != ("ok",) or db.execute("PRAGMA foreign_key_check").fetchone():
                     raise ValueError("Catalog integrity gate failed")
                 assert db.execute("SELECT COUNT(*) FROM recipe_variants WHERE status='active'").fetchone() == (2855,)
@@ -76,7 +99,7 @@ def build(source, target):
         scratch.replace(target)
     finally:
         scratch.unlink(missing_ok=True)
-    return {"source_sha256": BASE_SHA256, "candidate_sha256": sha(target), "changes": changes}
+    return {"source_sha256": input_sha, "candidate_sha256": sha(target), "changes": changes}
 
 
 if __name__ == "__main__":
@@ -84,5 +107,6 @@ if __name__ == "__main__":
     parser.add_argument("source", type=Path)
     parser.add_argument("target", type=Path)
     parser.add_argument("report", type=Path)
+    parser.add_argument("--followup", action="store_true")
     args = parser.parse_args()
-    args.report.write_text(json.dumps(build(args.source, args.target), ensure_ascii=False, indent=2) + "\n")
+    args.report.write_text(json.dumps(build(args.source, args.target, args.followup), ensure_ascii=False, indent=2) + "\n")

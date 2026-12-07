@@ -983,5 +983,30 @@
     ],
     "production_account_preflight": "sudo cleanup authentication required before fixture creation",
     "resume": "docs/COOKWHAT_GLOBAL_HOUSEHOLD_ACCEPTANCE.md"
+  },
+  "recommendation_remediation": {
+    "base_git_sha": "78471954818fcbf5210007a8ee75f267b3115ac5",
+    "production_git_sha": "734bcee5dd5e91294c07d93ddf769ad5da573dd8",
+    "production_changed": false,
+    "artifacts": "data/staging/recommendation-remediation",
+    "resume": "docs/COOKWHAT_RECOMMENDATION_REMEDIATION.md",
+    "candidate": "data/staging/recommendation-remediation/candidate.sqlite",
+    "candidate_sha256": "521aefff2410569c8b9614e0052a0b51cad5495d2448f3a2c3b0b9c63eff4316",
+    "completed": [
+      "470_saved_cases_rechecked",
+      "supporting_ingredient_explanations",
+      "13_core_role_fixes",
+      "cod_cut_hierarchy_fix",
+      "365_labels_relation_screen_and_74_negative_withdrawals",
+      "allergen_unknown_in_api_and_chromium",
+      "56_automated_tests"
+    ],
+    "pending": [
+      "full_editorial_semantic_signoff",
+      "product_label_evidence",
+      "authorized_public_browser_acceptance",
+      "production_cutover"
+    ],
+    "production_account_preflight": "sudo -n -u cookwhat -- /usr/bin/true requires authentication"
   }
 }

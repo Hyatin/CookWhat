@@ -246,6 +246,8 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                         difficulty=v.difficulty, total_minutes=v.total_minutes, estimated_minutes=v.estimated_minutes, seasoning_count=v.seasoning_count,
                         missing_weight=v.missing_weight, missing=missed,
                         used_selected=[food(i) for i in v.used_selected_ids],
+                        supporting_selected=[food(i) for i in v.supporting_selected_ids],
+                        allergen_status="unverified" if query.dietary_exclusions else None,
                         confirm_ingredients=[food(i) for i in v.confirm_ingredient_ids],
                         equipment_groups=[dict(options=[tool(i, query.locale) for i in g.required_ids],
                                                satisfied=g.satisfied) for g in v.equipment_results],

@@ -24,6 +24,7 @@ def ranking_key(result: VariantResult, preference: SeasoningPreference) -> tuple
         len(qualities),
         result.seasoning_count if preference == SeasoningPreference.PREFER_FEWER else 0,
         len(result.missing_seasonings),
+        -result.required_supporting_matches,
         difficulty.get(result.difficulty, 3),
         result.total_minutes is None,
         result.total_minutes,

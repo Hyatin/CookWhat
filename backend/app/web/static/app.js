@@ -226,8 +226,11 @@ function cards(id, entries) {
     card.className = 'card';
     card.append(button(entry.name, () => detail(entry.recipe_id)));
     paragraph(metadata(entry), card);
+    if (entry.allergen_status === "unverified") paragraph(tr("过敏原未核实", "Allergen status unverified"), card);
     if (entry.used_selected?.length) paragraph(tr("用到你选的食材", "Uses your selected ingredients")
       + " · " + names(entry.used_selected), card);
+    if (entry.supporting_selected?.length) paragraph(tr('也会用到你选的辅料或调料', 'Also uses your selected supporting ingredients')
+      + ' · ' + names(entry.supporting_selected), card);
     if (entry.confirm_ingredients?.length) paragraph(tr('请确认食材规格', 'Confirm ingredient type')
       + ' · ' + names(entry.confirm_ingredients), card);
     for (const role of ['CORE','REQUIRED','SEASONING']) {

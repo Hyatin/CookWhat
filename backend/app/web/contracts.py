@@ -74,6 +74,8 @@ class Card(BaseModel):
     missing_weight: int
     confirm_ingredients: list[Item] = Field(default_factory=list)
     used_selected: list[Item] = Field(default_factory=list)
+    supporting_selected: list[Item] = Field(default_factory=list)
+    allergen_status: Literal["unverified"] | None = None
     equipment_groups: list[EquipmentGroup]
     substitutions: list[Swap]
 

@@ -668,3 +668,16 @@ def test_catalog_snapshot_refreshes_at_lifespan_boundary(session):
     finally:
         recipe.status = original_status
         session.flush()
+
+
+def test_selected_seasoning_is_reported_without_becoming_a_main_food(session):
+    indexed = RecommendationEngine.from_readonly_catalog(session)
+    result = indexed.recommend(RecommendationRequest(["tomato", "egg", "salt"], user_equipment=["wok"]),
+                               include_unavailable=False, include_related=True)
+    dish = _find_dish(result, "tomato_scrambled_eggs")
+    assert dish is not None
+    assert set(dish.selected_variant.used_selected_ids) == {"tomato", "egg"}
+    assert "salt" in dish.selected_variant.supporting_selected_ids
+    assert dish.selected_variant.required_supporting_matches == 0
+    pantry = indexed.recommend(RecommendationRequest(["salt"]), include_unavailable=False, include_related=True)
+    assert not (pantry.can_cook_now or pantry.add_few_ingredients or pantry.related)

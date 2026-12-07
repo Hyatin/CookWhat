@@ -68,10 +68,10 @@ try {
       const result=await fetch('/cook/api/v1/recommendations',{method:'POST',headers:{'Content-Type':'application/json'},
         body:JSON.stringify({user_ingredients:['tomato','egg'],max_minutes:20,filter_difficulty:'EASY',filter_cuisines:['chinese'],dietary_exclusions:['carrot']})});
       const data=await result.json();
-      return {accepted:result.ok,cards:Object.values(data).flat().map(x=>[x.total_minutes,x.difficulty])};
+      return {accepted:result.ok,cards:Object.values(data).flat().map(x=>[x.total_minutes,x.difficulty,x.allergen_status])};
     })()`);
     assert.ok(filters.accepted && filters.cards.length > 0);
-    assert.ok(filters.cards.every(([minutes,difficulty])=>minutes>0 && minutes<=20 && difficulty==='EASY'));
+    assert.ok(filters.cards.every(([minutes,difficulty,allergen])=>minutes>0 && minutes<=20 && difficulty==='EASY' && allergen==='unverified'));
     await val("document.querySelector('#locale').value='zh-CN';document.querySelector('#locale').dispatchEvent(new Event('change',{bubbles:true}))");
     await wait("document.documentElement.lang === 'zh-CN'");
     await wait("[...document.querySelectorAll('#chips button')].some(b=>b.textContent.includes('番茄'))");

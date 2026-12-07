@@ -38,6 +38,7 @@ PARENT_OVERRIDES = {
     "pork_loin": "pork", "ingredient-0fdb97f0fc25cea6": "pork",
     "chicken_thigh": "chicken", "大鸡腿": "chicken",
     "silken_tofu": "tofu",
+    "ingredient-89ca01462a3b3077": "cod_fillet",  # A loin is a specific cut of cod fillet.
     "ingredient-9f4682fa838aabdb": "uncooked_rice",  # Arborio rice is raw.
 }
 # Product categories inferred conservatively from display labels until the
