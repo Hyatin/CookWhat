@@ -47,6 +47,8 @@ def triage(coco, evidence, output):
                 ):
                     issues["possible_omitted_or_misclassified_box"].append(candidate)
             for box in row["upstream_box_evidence"]:
+                if box["canonical_id"] == "cabbage":
+                    issues["cabbage_subtype_mapping_required"].append(box["upstream_box_id"])
                 if box["sam_score"] < .75:
                     issues["possible_box_geometry_or_segmentation_issue"].append(box["upstream_box_id"])
                 if any(c["id"] != box["canonical_id"] and c["tier"] == "high" for c in box["siglip_candidates"]):

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "rules": {
+    "apple": "Visible fresh apple. Exclude processed apple, graphic depictions and unidentifiable lookalikes.",
+    "banana": "Visible fresh banana, whole or peeled. Exclude plantain unless its canonical class is explicitly reviewed.",
+    "bell_pepper": "Visible fresh sweet bell pepper, identifiable by shape or cut section. Exclude chili peppers and ornamental peppers.",
+    "bread": "Physical finished bread as a standalone ingredient. Exclude product montages, renderings, and food mixtures where the bread instance cannot be boxed reliably.",
+    "broccoli": "Visible uncooked broccoli crown or florets. Flag cooked dishes and visually uncertain state.",
+    "cabbage": "Upstream Cabbage is broader than CookWhat 白菜. Route every box for subtype review. Actual 卷心菜 uses white_cabbage, confirmed 紫甘蓝 uses red_cabbage, and napa mappings need confirmation against the canonical catalog. Keep the upstream label and evidence intact.",
+    "carrot": "Visible uncooked carrot root or recognizable raw cuts. Exclude cooked mixtures, decorative depictions and boxed carrot illustrations.",
+    "lemon": "Visible fresh lemon or identifiable fresh-cut lemon. Keep lime, preserved lemon and unclear citrus in review.",
+    "mango": "Visible fresh mango or identifiable fresh-cut mango. Exclude dried mango, puree and fruit packaging graphics.",
+    "orange": "Visible fresh sweet orange or identifiable fresh cut. Keep mandarin, tangerine, grapefruit and unclear citrus in review.",
+    "pear": "Visible fresh pear. Review ambiguous pear subtypes against canonical IDs before creating subtype labels.",
+    "potato": "Visible uncooked potato or recognizable raw cuts. Exclude sweet potato, roast potatoes and prepared dishes.",
+    "pumpkin": "Visible culinary pumpkin. Exclude decorative carved lanterns and ambiguous ornamental gourds or other winter squash.",
+    "tomato": "Visible uncooked tomato or recognizable raw cuts. Exclude cooked dishes, tomato paste, and artwork.",
+    "zucchini": "Visible fresh zucchini. Review similarity with cucumber or other squash.",
+    "凤梨": "Visible physical fresh pineapple, whole or recognizable cut. Exclude pineapple graphics and canned fruit.",
+    "黄瓜": "Visible fresh cucumber or identifiable raw cuts. Exclude pickles and resolve zucchini ambiguity."
+  }
+}
