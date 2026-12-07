@@ -681,3 +681,16 @@ def test_selected_seasoning_is_reported_without_becoming_a_main_food(session):
     assert dish.selected_variant.required_supporting_matches == 0
     pantry = indexed.recommend(RecommendationRequest(["salt"]), include_unavailable=False, include_related=True)
     assert not (pantry.can_cook_now or pantry.add_few_ingredients or pantry.related)
+
+
+def test_unverified_compound_is_withheld_with_an_unrelated_dietary_exclusion(session):
+    indexed = RecommendationEngine.from_readonly_catalog(session)
+    request = RecommendationRequest(["tomato", "egg"], user_equipment=["wok"])
+    ordinary = indexed.recommend(request, include_unavailable=False, include_related=True)
+    assert _find_dish(ordinary, "tomato_scrambled_eggs")
+    request.dietary_exclusions = ["potato"]
+    trace = {1: {}}
+    restricted = indexed.recommend(request, include_unavailable=False, include_related=True, explain=trace)
+    assert not _find_dish(restricted, "tomato_scrambled_eggs")
+    assert all(d.dish_id != "tomato_scrambled_eggs" for d in restricted.related)
+    assert trace[1]["reason"] == "unverified_product_composition"

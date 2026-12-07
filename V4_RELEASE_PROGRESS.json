@@ -1008,5 +1008,19 @@
       "production_cutover"
     ],
     "production_account_preflight": "sudo -n -u cookwhat -- /usr/bin/true requires authentication"
+  },
+  "recommendation_final_release": {
+    "base_git_sha": "b2ec59b217f9a1c7115877882dc5f9c66ecd0557",
+    "candidate_sha256": "b7383fa2485caea4b596b8a7a90fcd328f2df157ac71280a3234006c02dc4f90",
+    "candidate": "data/staging/recommendation-final/release/candidate.sqlite",
+    "artifacts": "data/staging/recommendation-final/release",
+    "core_repaired": 245,
+    "special_without_core": 12,
+    "stock_roles_reviewed": 56,
+    "variant_cases_reviewed": 1,
+    "allergen_unknown_ingredients": 155,
+    "production_prerequisite": "sudo service and root checks passed",
+    "production_status": "pending final matrix and protected switch",
+    "resume": "docs/COOKWHAT_RECOMMENDATION_FINAL_RELEASE.md"
   }
 }

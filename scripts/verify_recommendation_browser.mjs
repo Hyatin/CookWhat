@@ -66,12 +66,19 @@ try {
     await wait("!document.querySelector('#recommend').disabled");
     const filters = await val(`(async () => {
       const result=await fetch('/cook/api/v1/recommendations',{method:'POST',headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({user_ingredients:['tomato','egg'],max_minutes:20,filter_difficulty:'EASY',filter_cuisines:['chinese'],dietary_exclusions:['carrot']})});
+        body:JSON.stringify({user_ingredients:['tomato','egg'],max_minutes:20,filter_difficulty:'EASY',filter_cuisines:['chinese']})});
       const data=await result.json();
       return {accepted:result.ok,cards:Object.values(data).flat().map(x=>[x.total_minutes,x.difficulty,x.allergen_status])};
     })()`);
     assert.ok(filters.accepted && filters.cards.length > 0);
-    assert.ok(filters.cards.every(([minutes,difficulty,allergen])=>minutes>0 && minutes<=20 && difficulty==='EASY' && allergen==='unverified'));
+    assert.ok(filters.cards.every(([minutes,difficulty])=>minutes>0 && minutes<=20 && difficulty==='EASY'));
+    const dietary = await val(`(async () => {
+      const r=await fetch('/cook/api/v1/recommendations',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({user_ingredients:['tomato','egg'],user_equipment:['pot','wok'],dietary_exclusions:['carrot']})});
+      return {accepted:r.ok,cards:Object.values(await r.json()).flat().map(x=>[x.recipe_id,x.allergen_status])};
+    })()`);
+    assert.ok(dietary.accepted && dietary.cards.length > 0);
+    assert.ok(dietary.cards.every(([id,status])=>id!==1 && status==='unverified'));
     await val("document.querySelector('#locale').value='zh-CN';document.querySelector('#locale').dispatchEvent(new Event('change',{bubbles:true}))");
     await wait("document.documentElement.lang === 'zh-CN'");
     await wait("[...document.querySelectorAll('#chips button')].some(b=>b.textContent.includes('番茄'))");

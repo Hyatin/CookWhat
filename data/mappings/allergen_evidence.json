@@ -1,0 +1,736 @@
+{
+  "positive_name_evidence": {
+    "alkaline_wheat_noodles": [
+      "wheat"
+    ],
+    "almond": [
+      "tree_nuts"
+    ],
+    "anchovy_fillets": [
+      "fish"
+    ],
+    "black_mustard_seeds": [
+      "mustard"
+    ],
+    "black_sesame_filling": [
+      "sesame"
+    ],
+    "black_sesame_seed": [
+      "sesame"
+    ],
+    "blanched_almonds": [
+      "tree_nuts"
+    ],
+    "blue_cheese": [
+      "milk"
+    ],
+    "buffalo_mozzarella": [
+      "milk"
+    ],
+    "butter": [
+      "milk"
+    ],
+    "canned_butter_beans": [
+      "milk"
+    ],
+    "canned_tuna": [
+      "fish"
+    ],
+    "cashew": [
+      "tree_nuts"
+    ],
+    "celeriac": [
+      "celery"
+    ],
+    "celery": [
+      "celery"
+    ],
+    "century_egg": [
+      "egg"
+    ],
+    "cheddar": [
+      "milk"
+    ],
+    "cheese": [
+      "milk"
+    ],
+    "chinese_sesame_paste": [
+      "sesame"
+    ],
+    "chinese_wheat_noodles": [
+      "wheat"
+    ],
+    "clam": [
+      "molluscs"
+    ],
+    "clam_juice": [
+      "molluscs"
+    ],
+    "clam_meat": [
+      "molluscs"
+    ],
+    "cod": [
+      "fish"
+    ],
+    "cod_fillet": [
+      "fish"
+    ],
+    "commercial_rice_tofu": [
+      "soy"
+    ],
+    "cooked_crab_meat": [
+      "crustaceans"
+    ],
+    "cooked_north_sea_shrimp": [
+      "crustaceans"
+    ],
+    "cooked_octopus": [
+      "molluscs"
+    ],
+    "cooked_peeled_shrimp": [
+      "crustaceans"
+    ],
+    "cooked_salted_egg_yolk": [
+      "egg"
+    ],
+    "cooked_soybeans": [
+      "soy"
+    ],
+    "cooked_wheat_noodles": [
+      "wheat"
+    ],
+    "crab": [
+      "crustaceans"
+    ],
+    "crushed_roasted_peanuts": [
+      "peanut"
+    ],
+    "desalted_cod": [
+      "fish"
+    ],
+    "diced_wheat_noodles": [
+      "wheat"
+    ],
+    "dried_anchovies": [
+      "fish"
+    ],
+    "dried_salted_cod": [
+      "fish"
+    ],
+    "dried_scallop": [
+      "molluscs"
+    ],
+    "dried_shrimp": [
+      "crustaceans"
+    ],
+    "dried_shrimp_roe": [
+      "crustaceans"
+    ],
+    "dried_tofu_skin": [
+      "soy"
+    ],
+    "durum_wheat_flour": [
+      "wheat"
+    ],
+    "egg": [
+      "egg"
+    ],
+    "egg_noodles": [
+      "egg"
+    ],
+    "egg_white": [
+      "egg"
+    ],
+    "egg_yolk": [
+      "egg"
+    ],
+    "evaporated_milk": [
+      "milk"
+    ],
+    "farmer_cheese": [
+      "milk"
+    ],
+    "fermented_soybean_paste": [
+      "soy"
+    ],
+    "firm_tofu": [
+      "soy"
+    ],
+    "fish": [
+      "fish"
+    ],
+    "fish_sauce": [
+      "fish"
+    ],
+    "flaked_almonds": [
+      "tree_nuts"
+    ],
+    "fresh_goat_cheese": [
+      "milk"
+    ],
+    "fried_tofu_puffs": [
+      "soy"
+    ],
+    "fried_wheat_gluten_puffs": [
+      "wheat"
+    ],
+    "frozen_tofu": [
+      "soy"
+    ],
+    "goat_cheese": [
+      "milk"
+    ],
+    "greek_yogurt": [
+      "milk"
+    ],
+    "ground_almonds": [
+      "tree_nuts"
+    ],
+    "ground_hazelnuts": [
+      "tree_nuts"
+    ],
+    "hand_pulled_wheat_noodles": [
+      "wheat"
+    ],
+    "hard_boiled_egg": [
+      "egg"
+    ],
+    "hazelnut": [
+      "tree_nuts"
+    ],
+    "hong_kong_fresh_egg_noodles": [
+      "egg"
+    ],
+    "horse_mackerel": [
+      "fish"
+    ],
+    "ingredient-69820c3b15fb7e98": [
+      "milk"
+    ],
+    "ingredient-83988969a4c30310": [
+      "fish"
+    ],
+    "ingredient-89ca01462a3b3077": [
+      "fish"
+    ],
+    "ingredient-967124a1c936b236": [
+      "molluscs"
+    ],
+    "ingredient-99ee6955da07b747": [
+      "mustard"
+    ],
+    "ingredient-afdf577aa28480c9": [
+      "molluscs"
+    ],
+    "ingredient-d24634d0b359b3ad": [
+      "fish"
+    ],
+    "knotted_tofu_sheets": [
+      "soy"
+    ],
+    "large_prawns": [
+      "crustaceans"
+    ],
+    "large_shell_on_shrimp": [
+      "crustaceans"
+    ],
+    "layered_tofu_product": [
+      "soy"
+    ],
+    "leaf_celery": [
+      "celery"
+    ],
+    "low_moisture_mozzarella": [
+      "milk"
+    ],
+    "mackerel": [
+      "fish"
+    ],
+    "mackerel_fillet": [
+      "fish"
+    ],
+    "manila_clam": [
+      "molluscs"
+    ],
+    "milk": [
+      "milk"
+    ],
+    "mozzarella": [
+      "milk"
+    ],
+    "mussel_meat": [
+      "molluscs"
+    ],
+    "mustard_condiment": [
+      "mustard"
+    ],
+    "mustard_greens": [
+      "mustard"
+    ],
+    "mustard_powder": [
+      "mustard"
+    ],
+    "mustard_seed": [
+      "mustard"
+    ],
+    "northeastern_soybean_paste": [
+      "soy"
+    ],
+    "oiled_anchovies": [
+      "fish"
+    ],
+    "oyster": [
+      "molluscs"
+    ],
+    "oyster_sauce": [
+      "molluscs"
+    ],
+    "paneer": [
+      "milk"
+    ],
+    "parmesan": [
+      "milk"
+    ],
+    "peanut": [
+      "peanut"
+    ],
+    "peanut_butter": [
+      "peanut"
+    ],
+    "pecans": [
+      "tree_nuts"
+    ],
+    "peeled_shrimp": [
+      "crustaceans"
+    ],
+    "pickled_mustard_cabbage": [
+      "mustard"
+    ],
+    "pistachio": [
+      "tree_nuts"
+    ],
+    "plain_yogurt": [
+      "milk"
+    ],
+    "preserved_xuecai": [
+      "mustard"
+    ],
+    "pressed_tofu": [
+      "soy"
+    ],
+    "pressed_tofu_roll": [
+      "soy"
+    ],
+    "pressed_tofu_sheets": [
+      "soy"
+    ],
+    "quail_egg": [
+      "egg"
+    ],
+    "rainbow_trout": [
+      "fish"
+    ],
+    "raw_peeled_shrimp": [
+      "crustaceans"
+    ],
+    "razor_clam": [
+      "molluscs"
+    ],
+    "roasted_almonds": [
+      "tree_nuts"
+    ],
+    "round_dumpling_wrappers": [
+      "wheat"
+    ],
+    "salmon": [
+      "fish"
+    ],
+    "salted_butter": [
+      "milk"
+    ],
+    "salted_duck_egg": [
+      "egg"
+    ],
+    "salted_egg_yolk": [
+      "egg"
+    ],
+    "sardine": [
+      "fish"
+    ],
+    "scallop": [
+      "molluscs"
+    ],
+    "sesame": [
+      "sesame"
+    ],
+    "sesame_oil": [
+      "sesame"
+    ],
+    "shredded_pressed_tofu": [
+      "soy"
+    ],
+    "shrimp": [
+      "crustaceans"
+    ],
+    "sichuan_yacai": [
+      "mustard"
+    ],
+    "silken_tofu": [
+      "soy"
+    ],
+    "sliced_cheese": [
+      "milk"
+    ],
+    "soft_tofu": [
+      "soy"
+    ],
+    "soybean_sprouts": [
+      "soy"
+    ],
+    "spanish_mackerel": [
+      "fish"
+    ],
+    "spanish_mackerel_fillet": [
+      "fish"
+    ],
+    "spelt_berries": [
+      "wheat"
+    ],
+    "squid": [
+      "molluscs"
+    ],
+    "squid_rings": [
+      "molluscs"
+    ],
+    "squid_tubes": [
+      "molluscs"
+    ],
+    "steamed_wheat_gluten": [
+      "wheat"
+    ],
+    "sweet_wheat_paste": [
+      "wheat"
+    ],
+    "swimming_crab": [
+      "crustaceans"
+    ],
+    "tahini": [
+      "sesame"
+    ],
+    "tiny_dried_shrimp": [
+      "crustaceans"
+    ],
+    "toasted_peanuts": [
+      "peanut"
+    ],
+    "toasted_sesame_oil": [
+      "sesame"
+    ],
+    "toasted_soybean_flour": [
+      "soy"
+    ],
+    "tofu": [
+      "soy"
+    ],
+    "tofu_sheet": [
+      "soy"
+    ],
+    "tome_fraiche": [
+      "milk"
+    ],
+    "tuna": [
+      "fish"
+    ],
+    "unsalted_butter": [
+      "milk"
+    ],
+    "unsweetened_almond_drink": [
+      "tree_nuts"
+    ],
+    "unsweetened_peanut_butter": [
+      "peanut"
+    ],
+    "walnut": [
+      "tree_nuts"
+    ],
+    "walnut_oil": [
+      "tree_nuts"
+    ],
+    "wheat_noodle_squares": [
+      "wheat"
+    ],
+    "white_sesame_seed": [
+      "sesame"
+    ],
+    "whole_milk": [
+      "milk"
+    ],
+    "whole_mussels": [
+      "molluscs"
+    ],
+    "whole_wheat_flour": [
+      "wheat"
+    ],
+    "wholegrain_mustard": [
+      "mustard"
+    ],
+    "yellow_mustard": [
+      "mustard"
+    ],
+    "yibin_yacai": [
+      "mustard"
+    ],
+    "yogurt": [
+      "milk"
+    ],
+    "zhacai": [
+      "mustard"
+    ],
+    "中筋面粉": [
+      "wheat"
+    ],
+    "全脂奶粉": [
+      "milk"
+    ],
+    "冷冻去皮基围虾": [
+      "crustaceans"
+    ],
+    "去壳核桃": [
+      "tree_nuts"
+    ],
+    "奶油奶酪": [
+      "milk"
+    ],
+    "干面条": [
+      "wheat"
+    ],
+    "摊鸡蛋皮": [
+      "egg"
+    ],
+    "梅菜": [
+      "mustard"
+    ],
+    "橄榄菜": [
+      "mustard"
+    ],
+    "毛豆": [
+      "soy"
+    ],
+    "水浸金枪鱼罐头": [
+      "fish"
+    ],
+    "海虾": [
+      "crustaceans"
+    ],
+    "炼乳": [
+      "milk"
+    ],
+    "熟花生": [
+      "peanut"
+    ],
+    "牛奶或淡奶油或炼乳或奶粉": [
+      "milk"
+    ],
+    "生花生": [
+      "peanut"
+    ],
+    "红豆腐乳": [
+      "soy"
+    ],
+    "芝麻粒": [
+      "sesame"
+    ],
+    "花生油": [
+      "peanut"
+    ],
+    "芹菜段": [
+      "celery"
+    ],
+    "菜籽油或花生油": [
+      "peanut"
+    ],
+    "蚝油": [
+      "molluscs"
+    ],
+    "酥油或黄油": [
+      "milk"
+    ],
+    "酸奶": [
+      "milk"
+    ],
+    "面筋": [
+      "wheat"
+    ],
+    "黄油": [
+      "milk"
+    ],
+    "黄油或玉米油": [
+      "milk"
+    ],
+    "黄豆": [
+      "soy"
+    ],
+    "黑鳕鱼": [
+      "fish"
+    ]
+  },
+  "schema_version": 1,
+  "unverified_product_labels": {
+    "alkaline_wheat_noodles": "product_label_required",
+    "andouille": "product_label_required",
+    "bacon": "product_label_required",
+    "beef_stock": "product_label_required",
+    "bread": "product_label_required",
+    "brioche": "product_label_required",
+    "cajun_seasoning": "product_label_required",
+    "cantonese_lap_cheong": "product_label_required",
+    "chicken_stock": "product_label_required",
+    "chili_crisp": "product_label_required",
+    "chili_sauce": "product_label_required",
+    "chinese_sesame_paste": "product_label_required",
+    "chinese_wheat_noodles": "product_label_required",
+    "chu_hou_paste": "product_label_required",
+    "cooked_ham": "product_label_required",
+    "cooked_lap_cheong": "product_label_required",
+    "cooked_pork_sausage": "product_label_required",
+    "cooked_sausage": "product_label_required",
+    "cooked_wheat_noodles": "product_label_required",
+    "cooking_oil": "generic_oil_source_unknown",
+    "country_bread": "product_label_required",
+    "country_sourdough": "product_label_required",
+    "curry_powder": "product_label_required",
+    "dark_soy_sauce": "product_label_required",
+    "dashi_stock": "product_label_required",
+    "day_old_bread": "product_label_required",
+    "day_old_white_bread": "product_label_required",
+    "diced_wheat_noodles": "product_label_required",
+    "doenjang": "product_label_required",
+    "doubanjiang": "product_label_required",
+    "dumpling_wrappers": "product_label_required",
+    "egg_noodles": "product_label_required",
+    "fermented_bean_paste": "product_label_required",
+    "fermented_black_bean": "product_label_required",
+    "fermented_soybean_paste": "product_label_required",
+    "filo_pastry": "product_label_required",
+    "fish_sauce": "product_label_required",
+    "fish_stock": "product_label_required",
+    "flat_rice_noodles": "product_label_required",
+    "fresh_pasta_sheets": "product_label_required",
+    "frozen_meat_dumplings": "product_label_required",
+    "ginger_garlic_paste": "product_label_required",
+    "green_curry_paste": "product_label_required",
+    "guanciale": "product_label_required",
+    "guizhou_red_sour_soup_base": "product_label_required",
+    "hand_pulled_wheat_noodles": "product_label_required",
+    "harbin_smoked_sausage": "product_label_required",
+    "hoisin_sauce": "product_label_required",
+    "hong_kong_fresh_egg_noodles": "product_label_required",
+    "hotpot_base": "product_label_required",
+    "ingredient-e93e2ae1a15eed92": "product_label_required",
+    "ingredient-fed2bf6382ade64b": "product_label_required",
+    "italian_fennel_sausage": "product_label_required",
+    "japanese_soy_sauce": "product_label_required",
+    "kecap_manis": "product_label_required",
+    "korean_sweet_potato_glass_noodles": "product_label_required",
+    "light_soy_sauce": "product_label_required",
+    "lotus_seed_paste": "product_label_required",
+    "massaman_curry_paste": "product_label_required",
+    "mayonnaise": "product_label_required",
+    "miso_paste": "product_label_required",
+    "mung_bean_glass_noodles": "product_label_required",
+    "nfc 橙汁": "product_label_required",
+    "noodles": "product_label_required",
+    "northeastern_soybean_paste": "product_label_required",
+    "oyster_sauce": "product_label_required",
+    "panang_curry_paste": "product_label_required",
+    "pancetta": "product_label_required",
+    "pasta": "product_label_required",
+    "pita_bread": "product_label_required",
+    "pixian_doubanjiang": "product_label_required",
+    "pork_bone_stock": "product_label_required",
+    "pork_stock": "product_label_required",
+    "puff_pastry": "product_label_required",
+    "ready_made_puff_pastry": "product_label_required",
+    "red_curry_paste": "product_label_required",
+    "red_miso": "product_label_required",
+    "rice_noodle": "product_label_required",
+    "round_dumpling_wrappers": "product_label_required",
+    "sandwich_bread": "product_label_required",
+    "sausage": "product_label_required",
+    "savory_shortcrust_pastry": "product_label_required",
+    "short_pasta": "product_label_required",
+    "shumai_wrappers": "product_label_required",
+    "small_soup_pasta": "product_label_required",
+    "somen": "product_label_required",
+    "soy_sauce": "product_label_required",
+    "speculaas_spice": "product_label_required",
+    "steamed_fish_soy": "product_label_required",
+    "stock": "product_label_required",
+    "sweet_potato_starch_noodles": "product_label_required",
+    "sweet_red_bean_paste": "product_label_required",
+    "sweet_shortcrust_pastry": "product_label_required",
+    "sweet_wheat_paste": "product_label_required",
+    "tahini": "product_label_required",
+    "tamarind_paste": "product_label_required",
+    "thai_green_curry_paste": "product_label_required",
+    "thai_red_curry_paste": "product_label_required",
+    "thai_yellow_curry_paste": "product_label_required",
+    "thick_dumpling_wrappers": "product_label_required",
+    "thin_wonton_wrappers": "product_label_required",
+    "tomato_pasta_sauce": "product_label_required",
+    "tomato_paste": "product_label_required",
+    "tomato_sauce": "product_label_required",
+    "udon": "product_label_required",
+    "vanilla_extract": "product_label_required",
+    "veal_stock": "product_label_required",
+    "vegetable_stock": "product_label_required",
+    "vermicelli": "product_label_required",
+    "vermicelli_pasta": "product_label_required",
+    "vietnamese_caramel_sauce": "product_label_required",
+    "wasabi": "product_label_required",
+    "wheat_noodle_squares": "product_label_required",
+    "white_bread": "product_label_required",
+    "wide_rice_noodles": "product_label_required",
+    "wonton_wrappers": "product_label_required",
+    "worcestershire_sauce": "product_label_required",
+    "yakisoba_noodles": "product_label_required",
+    "yakisoba_sauce": "product_label_required",
+    "凉皮": "product_label_required",
+    "十三香": "product_label_required",
+    "土豆干粉条": "product_label_required",
+    "干面条": "product_label_required",
+    "意式猪肉香肠": "product_label_required",
+    "新奥尔良烤翅调料": "product_label_required",
+    "方便面": "product_label_required",
+    "方形吐司片": "product_label_required",
+    "昆布酱油": "product_label_required",
+    "未过期的一袋速冻水饺": "product_label_required",
+    "桂林辣椒酱": "product_label_required",
+    "椒盐粉": "product_label_required",
+    "炒河粉": "product_label_required",
+    "烧烤撒料": "product_label_required",
+    "百味来拿坡里意面酱": "product_label_required",
+    "盐焗鸡粉": "product_label_required",
+    "糍粑辣椒": "product_label_required",
+    "荞麦面": "product_label_required",
+    "蒜蓉酱": "product_label_required",
+    "蒲烧汁": "product_label_required",
+    "蚝油": "product_label_required",
+    "血肠": "product_label_required",
+    "豆瓣": "product_label_required",
+    "豉油调味汁": "product_label_required",
+    "辣香肠或午餐肉": "product_label_required",
+    "韩式辣酱": "product_label_required",
+    "韩式酱油": "product_label_required",
+    "饺子": "product_label_required",
+    "饼干": "product_label_required",
+    "高汤": "product_label_required",
+    "高筋或中筋面粉": "product_label_required",
+    "高筋面粉": "product_label_required",
+    "鲜面条": "product_label_required",
+    "鸡精": "product_label_required",
+    "麻辣鲜": "product_label_required",
+    "黔式腊肠": "product_label_required"
+  },
+  "verified_product_labels": {}
+}

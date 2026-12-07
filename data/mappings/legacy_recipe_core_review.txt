@@ -1,0 +1,259 @@
+# Recipe ID followed by editorially selected canonical ingredient IDs.
+# "-" identifies a special preparation, component, or incomplete structured recipe.
+21 crab
+22 eel
+23 crawfish
+24 shrimp
+25 黑鳕鱼
+26 fish
+27 shrimp
+28 fish
+29 oyster
+30 fish
+31 shrimp
+33 fish
+34 fish
+35 crab 年糕
+36 shrimp
+37 mandarin_fish
+38 海虾
+39 shrimp
+40 razor_clam egg
+41 crab
+42 剑骨鱼 tomato
+43 fish
+44 fish 白菜心
+45 fish tofu
+46 shrimp
+47 方形吐司片 果酱
+48 egg
+49 egg
+50 egg
+51 egg
+52 flour egg
+53 egg 意式猪肉香肠
+54 all_purpose_flour
+55 glutinous_rice date longan
+56 新鲜玉米
+58 egg
+59 饺子
+61 bread
+62 egg
+63 egg
+64 - frozen_prepared_food
+65 糍粑 egg
+66 水浸金枪鱼罐头 方形吐司片
+67 egg
+68 egg bread bacon
+69 - flavored_oil_component
+70 - flour_oil_component
+71 - seasoning_sauce_component
+72 - seasoning_sauce_component
+73 - jam_component
+75 - seasoning_sauce_component
+78 淡奶油 饼干
+79 egg 低筋面粉
+80 高筋面粉 honey
+82 奶油奶酪 egg
+83 egg 红柚果肉 flour
+84 低筋面粉 淡奶油
+85 strawberry 淡奶油 炼乳
+87 egg cocoa_powder 魔芋粉
+88 龟苓膏粉
+89 甘露咖啡酒 百利甜酒 伏特加
+90 winter_melon
+91 冰粉籽
+92 black_tea milk
+93 波旁威士忌 可口可乐
+95 "nfc 橙汁" 白朗姆酒 蓝橙力娇酒
+96 耙耙柑 茉莉绿茶
+97 咖啡液 菠萝汁
+98 乌梅
+99 - instant_beverage_preparation
+100 gin 汤力水
+102 龙舌兰酒 伏特加 白朗姆酒 橙味甜酒
+103 duck 啤酒
+104 winter_melon ground_pork
+105 rabbit
+106 chicken_breast
+107 牛腱子
+108 鸡
+109 鸡翅中 可口可乐
+110 带皮猪五花肉 rice
+111 梅头猪肉 凤梨
+112 肥牛卷 potato
+113 带皮猪五花肉 商芝
+114 duck 啤酒
+115 pork_belly
+116 pork_ribs potato
+117 大鸡腿
+119 鸡
+120 chicken_thigh
+121 牛柳或牛肩肉
+122 大鸡腿 熟花生
+123 pork_belly 朝天椒
+124 生鸡肝
+125 牛里脊
+126 pork_belly bird_eye_chili
+127 beef green_pepper
+128 pork_loin garlic_scape
+129 beef
+130 chicken_thigh
+131 beef white_radish
+132 pork_belly
+133 chicken_thigh
+134 chicken_feet
+135 血肠 pickled_cabbage pork_ribs
+136 beef
+137 pork_belly 梅菜
+138 大排
+139 beef
+140 pork_loin
+142 mandarin_fish
+143 鸭子 粘米粉
+144 牛肉末 rice
+145 鸡翅中
+146 lamb
+147 猪皮
+148 鸡全翅
+149 beef
+150 pork_belly cabbage 土豆干粉条
+151 鸡翅中
+152 pork_belly 蒸肉米粉
+153 pork_ribs
+154 pork_loin
+155 pig_trotter
+156 带皮羊排肉
+157 pig_trotter 白芸豆
+158 猪通脊肉
+159 ground_pork egg
+160 带皮猪五花肉
+161 茭白 pork
+162 pork
+163 荷兰豆 sausage
+164 lamb white_radish
+165 chicken_thigh
+166 五花肉薄片 garlic_scape
+167 猪前肘
+168 土豆干粉条 ground_pork
+169 beef potato tomato
+170 鸡
+171 green_pepper pork_loin
+172 pork_ribs
+173 牛腱子
+174 green_pepper potato pork
+175 green_pepper pork
+176 五花肉条 lettuce
+177 大鸡腿 dried_mushroom
+178 chicken_feet
+179 pork_loin carrot green_pepper 木耳
+180 eggplant
+181 chicken_thigh
+182 chicken_thigh shiitake
+183 黄瓜 pork_loin
+184 beef
+185 黔式腊肠 白菜心
+187 鸡翅中
+188 - frozen_prepared_food
+189 - frozen_prepared_food
+190 - frozen_prepared_food
+191 shiitake
+192 白蘑菇
+194 pork_ribs yam corn
+195 pork_ribs bitter_gourd
+196 昂刺鱼或者沙光鱼 tofu
+197 egg
+198 beef tomato egg
+199 century_egg pork rice
+200 rice
+201 egg seaweed
+202 canned_tomatoes cabbage
+203 rice glutinous_rice red_bean
+205 银耳 去心莲子
+206 pork_ribs
+207 pork_ribs
+208 黄瓜 century_egg
+210 豌豆淀粉
+211 中筋面粉
+212 rice egg
+213 rice bok_choy 咸肉
+214 flour ground_pork chives
+215 fried_rice egg 冷冻去皮基围虾 午餐肉
+216 - pizza_dough_component
+217 pasta 肥牛卷
+218 方便面 egg
+219 炒河粉 pork
+220 馒头
+221 flour
+222 flour
+223 chicken_thigh rice
+224 方便面 egg
+225 rice 熟猪油
+226 fish rice
+227 chicken egg
+228 rice_noodle pork
+229 noodles chili_crisp
+230 rice egg ground_pork
+231 干面条
+232 鲜面条 meat green_bean
+233 荞麦面
+234 速冻汤圆 醪糟
+235 rice egg 火锅牛肉卷
+236 chives shrimp egg flour
+237 白菜心
+238 cabbage
+239 木耳
+240 lettuce
+241 lettuce
+242 tofu
+243 enoki
+245 cabbage egg vermicelli
+246 potato cauliflower
+247 eggplant potato green_pepper
+248 silken_tofu
+249 lotus_root
+250 cauliflower
+251 cabbage
+252 potato
+253 corn 熟松子仁
+254 green_bean pork_belly
+255 egg
+257 cauliflower
+259 egg
+261 bok_choy
+262 eggplant
+263 新鲜菜心
+264 tomato
+265 green_bean
+267 青茄子
+269 eggplant potato
+270 莴笋叶 egg
+271 spinach egg
+274 花椰菜
+276 shiitake 蟹味菇 白玉菇
+278 tomato egg
+279 tomato egg tofu
+280 zucchini egg
+281 毛豆
+282 potato
+283 enoki silken_tofu
+284 egg
+285 green_bean potato tomato
+286 century_egg 长条青椒
+287 chives egg
+288 黄瓜 egg ham
+289 egg
+290 egg
+291 egg
+292 egg
+293 海参
+294 egg 手抓饼皮 bacon
+295 egg
+296 棉花糖 混合坚果 饼干
+298 pork egg
+299 白鱔
+300 pigeon 菌菇
+301 高筋或中筋面粉
+302 rice sausage
+304 鲜面条
+305 瓠瓜 鹰嘴豆粉

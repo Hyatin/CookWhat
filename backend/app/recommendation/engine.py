@@ -29,7 +29,7 @@ from backend.app.recommendation.classifier import (
     get_profile_ingredient_ids,
     ingredient_shortfall,
 )
-from backend.app.recommendation.dietary import EXCLUSION_LINKS
+from backend.app.recommendation.dietary import EXCLUSION_LINKS, load_composition_evidence
 from backend.app.recommendation.relevance import (
     FOOD_ROLES, PANTRY, SEASONING_IDS, coverage, effective_role, is_component,
     primary_requirements, selected_matches,
@@ -54,6 +54,7 @@ class RecommendationEngine:
         self._equivalent = {}
         self._editorial_times = None
         self._profile_map: dict[str, list[str]] | None = None
+        self._known_allergens, self._unknown_composition = load_composition_evidence()
 
     def _ensure_cache(self) -> None:
         if self._ingredient_map is not None:
@@ -177,7 +178,13 @@ class RecommendationEngine:
                 expanded = expand_equivalence(dietary | children | precautionary)
                 changed = expanded != dietary
                 dietary = expanded
-        excluded = expand_equivalence(set(request.excluded_ingredients) | dietary)
+        if dietary:
+            selected_allergens = set().union(*(self._known_allergens.get(key, ()) for key in dietary))
+            dietary.update(food for food, groups in self._known_allergens.items() if not groups.isdisjoint(selected_allergens))
+            unknown_composition = expand_equivalence(set(self._unknown_composition))
+        else:
+            unknown_composition = set()
+        excluded = expand_equivalence(set(request.excluded_ingredients) | dietary | unknown_composition)
         excluded.update(i for i, ancestors in self._ancestor_map.items()
                         if excluded.intersection(ancestors))
         user_ingredient_ids = expand_equivalence(user_ingredient_ids) - excluded
@@ -217,10 +224,15 @@ class RecommendationEngine:
             trace = explain.get(variant.id) if explain is not None else None
             recipe_ingredients = ri_by_variant.get(variant.id, [])
             recipe_equipment = re_by_variant.get(variant.id, [])
-            if dietary and any(ri.ingredient_id in dietary for ri in recipe_ingredients):
-                if trace is not None:
-                    trace.update(stage="filter", reason="dietary_exclusion")
-                continue
+            if dietary:
+                if any(ri.ingredient_id in dietary for ri in recipe_ingredients):
+                    if trace is not None:
+                        trace.update(stage="filter", reason="dietary_exclusion")
+                    continue
+                if any(ri.ingredient_id in unknown_composition for ri in recipe_ingredients):
+                    if trace is not None:
+                        trace.update(stage="filter", reason="unverified_product_composition")
+                    continue
             total_minutes, estimate = times[variant.id] if times is not None else total_time(variant, tips.get(variant.id))
             if ((request.filter_difficulty and variant.difficulty != request.filter_difficulty)
                 or (request.max_minutes is not None and (total_minutes is None or total_minutes > request.max_minutes))
