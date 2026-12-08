@@ -961,10 +961,12 @@ and coverage separately. Preserve verified positive boxes from partial labels.
 Treat unreviewed classes and regions as unknown during training, and reserve
 fully verified examples for complete-scene evaluation. Prioritize a confirmed
 ingredient-list workflow on the Pi, including correction and manual entry.
-The first usable Vision release requires at least 100 actually trained and
-independently evaluated ingredient classes with working inference. The
-three-class smoke test and incremental subset experiments are internal
-checkpoints. Track candidate, trained, and validated class counts separately.
+The Vision 300 Beta production pipeline targets 300 actual learned categories.
+100 and 200 are internal checkpoints. The owner authorizes earlier optional
+Beta deployment once real whole-photo utility, unknown rejection, explicit
+confirmation, correction, privacy, independent disable, rollback, and existing
+site regression gates pass. Report actual candidate, trained, and validated
+coverage separately. Keep deterministic restart, provenance and batch logs.
 
 # 19. Vision Architecture
 
@@ -1028,7 +1030,7 @@ UNKNOWN:   top confidence < low_threshold
 
 Default thresholds: high=0.70, low=0.35, gap=0.10
 
-Only CONFIDENT detections are auto-accepted for recommendation.
+Every vision candidate requires explicit user confirmation before entering recommendation inputs.
 
 ### Experimental Vision Provider
 

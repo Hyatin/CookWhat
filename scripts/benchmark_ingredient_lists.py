@@ -70,8 +70,10 @@ def provider(args):
             args.weights, local_files_only=True).to(args.device).eval()
 
         @torch.inference_mode()
-        def infer(image):
-            inputs = processor(images=image, text=prompt, return_tensors="pt").to(args.device)
+        def infer(image, record=None):
+            names = record.get("localization_prompts") if record else None
+            text = ". ".join(names) + "." if names else prompt
+            inputs = processor(images=image, text=text, return_tensors="pt").to(args.device)
             result = processor.post_process_grounded_object_detection(
                 model(**inputs), inputs.input_ids, threshold=.30, text_threshold=.28,
                 target_sizes=[(image.height, image.width)])[0]
@@ -136,7 +138,7 @@ def run(args):
             with Image.open(path) as source:
                 image = ImageOps.exif_transpose(source).convert("RGB")
                 image.thumbnail((768, 768), Image.Resampling.LANCZOS)
-                predictions, raw = model(image)
+                predictions, raw = model(image, record) if args.model == "dino" else model(image)
             if args.device == "cuda":
                 torch.cuda.synchronize()
             row = {"id": record["id"], "sha256": record["sha256"], "raw": raw, "predictions": predictions,

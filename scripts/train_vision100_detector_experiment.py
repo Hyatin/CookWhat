@@ -108,6 +108,7 @@ def train(args):
             loss = partial_query_classification(logits, assignment, absent, complete)
             if q.numel():
                 loss = loss + F.cross_entropy(logits[0, q], classes[m]) + 5*F.l1_loss(boxes[q], target[m])
+            loss = loss * float(row.get("weight", 1.0))
             if not torch.isfinite(loss):
                 raise ValueError("Nonfinite training loss")
             loss.backward()

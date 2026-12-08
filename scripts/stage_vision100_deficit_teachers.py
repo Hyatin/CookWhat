@@ -2,15 +2,18 @@
 import argparse
 from collections import Counter, defaultdict
 import hashlib
+from io import BytesIO
 import json
 import os
 from pathlib import Path
 
+from PIL import Image, ImageOps
+
 from scripts.report_vision100_coverage import rows
 
 
-def stage(sources, exclude, targets, output, cap):
-    excluded={r["sha256"] for file in exclude for r in rows(file) if r.get("sha256")}
+def stage(sources, exclude, targets, output, cap, group_cap=1, resize=False):
+    excluded={r.get("original_sha256",r["sha256"]) for file in exclude for r in rows(file) if r.get("sha256")}
     lexicon={r["ingredient_id"]:r["labels"]["en"].lower() for r in json.loads(targets.read_text())["targets"]}
     grouped=defaultdict(list)
     for source in sources:
@@ -21,25 +24,36 @@ def stage(sources, exclude, targets, output, cap):
     output.mkdir(parents=True,exist_ok=True)
     (output/"images").mkdir(exist_ok=True)
     counts=Counter()
-    groups=set()
+    groups=Counter()
     for label, assets in sorted(grouped.items(),key=lambda x:(len(x[1]),x[0])):
         for source, record in sorted(assets,key=lambda item:item[1]["sha256"]):
             if counts[label]>=cap:
                 break
             digest=record["sha256"]
             group=record["source_group_id"]
-            if digest in excluded or group in groups:
+            if digest in excluded or groups[group]>=group_cap:
                 continue
             path=source/record["path"]
             if hashlib.sha256(path.read_bytes()).hexdigest()!=digest:
                 raise ValueError(f"{path}: asset digest changed")
             dest=output/"images"/(digest+".jpg")
-            if not dest.exists():
+            image_digest = digest
+            if resize:
+                with Image.open(path) as raw:
+                    image=ImageOps.exif_transpose(raw).convert("RGB")
+                image.thumbnail((768,768),Image.Resampling.LANCZOS)
+                buffer=BytesIO()
+                image.save(buffer,format="PNG")
+                dest=dest.with_suffix(".png")
+                dest.write_bytes(buffer.getvalue())
+                image_digest=hashlib.sha256(buffer.getvalue()).hexdigest()
+            elif not dest.exists():
                 os.link(path,dest)
-            groups.add(group)
+            groups[group]+=1
             excluded.add(digest)
             counts[label]+=1
-            yield {"id":record["source_asset_id"],"sha256":digest,"path":str(dest.relative_to(output)),
+            yield {"id":record["source_asset_id"],"sha256":image_digest,"original_sha256":digest,"path":str(dest.relative_to(output)),
+                   "localization_prompts":[lexicon[label]],
                    "truth":[],"source_hint":label,"source_group_id":group,"stratum":"weak_identity",
                    "source_url":record["source_url"],"source_license":record["license_url"]}
 
@@ -51,12 +65,14 @@ if __name__=="__main__":
     parser.add_argument("--source",type=Path,action="append",required=True)
     parser.add_argument("--exclude",type=Path,action="append",default=[])
     parser.add_argument("--cap",type=int,default=80)
+    parser.add_argument("--group-cap",type=int,default=1)
+    parser.add_argument("--resize-losslessly",action="store_true")
     args=parser.parse_args()
     args.output.mkdir(parents=True,exist_ok=True)
     reference=args.output/"reference.jsonl"
     if reference.exists():
         raise ValueError("Frozen teacher wave already exists")
-    records=list(stage(args.source,args.exclude,args.targets,args.output,args.cap))
+    records=list(stage(args.source,args.exclude,args.targets,args.output,args.cap,args.group_cap,args.resize_losslessly))
     reference.write_text("".join(json.dumps(r,ensure_ascii=False)+"\n" for r in records))
     lexicon={r["ingredient_id"]:r["labels"]["en"].lower().replace("(fresh)","").strip()
              for r in json.loads(args.targets.read_text())["targets"]}

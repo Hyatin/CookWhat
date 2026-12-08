@@ -39,9 +39,11 @@ def report(targets, root, hybrid, prior, profiles=None):
         ("grocery_existing_2",prior/"acquisition-gap-v2/assets.jsonl"),
         ("grocery_existing_3",prior/"acquisition-gap-v3/assets.jsonl"),
         ("grocery_new",root/"grocery/assets.jsonl"),
+        ("grocery_beta",root/"grocery-beta/assets.jsonl"),
         ("commons_new",root/"commons/assets.jsonl"),
         ("commons_search_new",root/"commons-v2/assets.jsonl"),
         ("commons_deficit",root/"deficits-v1/assets.jsonl"),
+        ("commons_beta_expanded",root/"deficits-beta-expanded/assets.jsonl"),
     ]:
         for row in rows(file):
             if not row.get("sha256") or row.get("status")=="download_error" or row.get("quality_grade")=="Rejected":
@@ -64,8 +66,16 @@ def report(targets, root, hybrid, prior, profiles=None):
     for row in rows(root/"existing-teacher-lanes.jsonl"):
         for box in row["reviewed_positive_boxes"]:
             allowed_box[box["ingredient_id"]][row["supervision"]+"_"+row["split"]] += 1
+    beta_boxes=defaultdict(Counter)
+    fixture=root/"beta-fixture-v1/manifest.json"
+    if fixture.exists():
+        for row in json.loads(fixture.read_text()):
+            for box in row["boxes"]:
+                beta_boxes[box["ingredient_id"]][row["grade"]+"_"+row["split"]] += 1
     experiments=defaultdict(dict)
-    for result in sorted((root/"detector-results").glob("*/dev.json")):
+    result_files = [*(root/"detector-results").glob("*/dev.json"),
+                    *(root/"beta-production/results").glob("*/dev.json")]
+    for result in sorted(result_files):
         config=json.loads((result.parent/"experiment.json").read_text())
         output=json.loads(result.read_text())
         for label, index in config["classes"].items():
@@ -78,7 +88,7 @@ def report(targets, root, hybrid, prior, profiles=None):
     return {"target_count":len(scope),"targets_with_configured_sources":sum(bool(mapped[k]) for k in scope),"unique_candidate_ingredient_images":len(asset_classes),
             "candidate_images_containing_target":sum(bool(v & scope.keys()) for v in asset_classes.values()),
             "unique_prepared_context_images":len(context_hashes-asset_classes.keys()),
-            "new_unique_candidate_images":sources["openimages_new"]+sources["openimages_third"]+sources["grocery_new"]+sources["commons_new"]+sources["commons_search_new"]+sources["commons_deficit"],
+            "new_unique_candidate_images":sources["openimages_new"]+sources["openimages_third"]+sources["grocery_new"]+sources["grocery_beta"]+sources["commons_new"]+sources["commons_search_new"]+sources["commons_deficit"]+sources["commons_beta_expanded"],
             "counts_by_first_manifest":sources,
             "classes_with_any_source_proposal":len(coverage),
             "classes_without_source_proposals":sorted(scope.keys()-coverage.keys()),
@@ -87,7 +97,7 @@ def report(targets, root, hybrid, prior, profiles=None):
             "first_generation_trained_and_inferable_classes":0,
             "per_target":[{**r,"source_candidate_images":coverage[key],"existing_box_image_incidence":old_counts[key],
                             "verified_box_counts":allowed_box[key], "configured_source_routes":sorted(mapped[key]),
-                            "model_experiments":experiments[key]} for key,r in scope.items()]}
+                            "beta_fixture_boxes":beta_boxes[key], "model_experiments":experiments[key]} for key,r in scope.items()]}
 
 
 if __name__=="__main__":

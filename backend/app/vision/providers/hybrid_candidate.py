@@ -11,7 +11,7 @@ class HybridCandidate:
     model_id = "cookwhat-hybrid-experimental"
 
     def __init__(self, modes, *, detector=None, crop_classifier=None, barcode_reader=None,
-                 product_index=None, ocr_reader=None, packaging_aliases=None, max_regions=6):
+                 product_index=None, ocr_reader=None, packaging_aliases=None, max_regions=6, student=None):
         self.modes = modes
         self.detector = detector
         self.crop_classifier = crop_classifier
@@ -20,16 +20,20 @@ class HybridCandidate:
         self.ocr_reader = ocr_reader
         self.packaging_aliases = packaging_aliases or {}
         self.max_regions = max_regions
+        self.student = student
 
     def recognize_image(self, image, cancelled=lambda: False):
         start = monotonic()
         full = BBox(0, 0, 1, 1)
         evidence, warnings = [], []
+        if self.student:
+            evidence.extend(self.student(image))
         if self.detector:
             proposals = [box for box in self.detector(image) if box.is_valid()][:self.max_regions]
         else:
             proposals = []
-            warnings.append("detector_unavailable")
+            if not self.student:
+                warnings.append("detector_unavailable")
         width, height = image.size
         for box in proposals or [full]:
             if cancelled():
@@ -56,7 +60,7 @@ class HybridCandidate:
                     else:
                         evidence.extend(Evidence(identifier, "ocr", 0.5, box)
                                         for identifier in packaging_candidates(text, self.packaging_aliases))
-        if proposals:
+        if proposals or self.student:
             detections = fuse(evidence, self.modes)
         else:
             # Whole-photo presence scores can refer to several distant objects.

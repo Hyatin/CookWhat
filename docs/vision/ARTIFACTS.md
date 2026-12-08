@@ -47,3 +47,9 @@ Windows 工作目录为 /home/jiang_weiyan/CookWhatHybrid-1.3-e195801/reevaluati
 - 长尾续跑目录为 data/staging/vision-100/deficits-v1/，79 类冻结目录、逐类发现清单和下载清单可重用。resume-deficit-v1.sh 持有任务锁并共享 commons-pacing.state。新版矩阵为 coverage-v3.json。
 - 第二波 GPU 独立任务 CookWhat-Vision100-Teachers-Wave002 使用 teacher-wave-002/run.sh，逐图融合快照由 scripts/fuse_vision100_deficit_teachers.py 生成。
 - 84 张审核回传使用 scripts/apply_vision100_wave_review.py。脚本校验身份、哈希和明示确认框，仅输出观测层校准结果。阈值前沿位于 rejection-frontier.json。
+
+## 300 Beta
+
+- data/vision/hybrid/vision300-targets-v1.json 保存 300 类候选。外部训练权重、标签和独立评估能力单独记数。
+- data/staging/vision-100/beta-fixture-v1/ 保存训练清单、审核台账、分级统计和独立 Windows 启动脚本。CookWhat-Vision300-Beta-Student01 写 results/job.log、last.pt、exit-code 和导出权重。
+- data/staging/vision-100/beta-production/ 保存自动模型回收、Pi 纯推理与私有上传验收脚本。新来源任务入口为 resume-beta-acquisition.sh、resume-beta-grocery.sh。新教师入口为 beta-production/queue-teachers.sh 和 CookWhat-Vision300-Teachers-Wave003。融合脚本按 ID 和输入哈希核对。
