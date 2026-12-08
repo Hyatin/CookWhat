@@ -75,11 +75,12 @@ def provider(args):
             result = processor.post_process_grounded_object_detection(
                 model(**inputs), inputs.input_ids, threshold=.30, text_threshold=.28,
                 target_sizes=[(image.height, image.width)])[0]
-            return ([{"name": name, "score": float(score)} for name, score in
-                     zip(result["text_labels"], result["scores"].cpu(), strict=True)], None)
+            return ([{"name": name, "score": float(score), "bbox_xyxy": box.tolist()}
+                     for name, score, box in zip(result["text_labels"], result["scores"].cpu(),
+                                                  result["boxes"].cpu(), strict=True)], None)
 
         return infer
-    from transformers import AutoProcessor, BitsAndBytesConfig, Qwen3VLForConditionalGeneration
+    from transformers import AutoModelForImageTextToText, AutoProcessor, BitsAndBytesConfig, Qwen3VLForConditionalGeneration
 
     processor = AutoProcessor.from_pretrained(args.weights, local_files_only=True)
     model_options = {"device_map": {"": args.device}, "dtype": torch.bfloat16,
@@ -87,7 +88,8 @@ def provider(args):
     if args.nf4:
         model_options["quantization_config"] = BitsAndBytesConfig(
             load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.bfloat16)
-    model = Qwen3VLForConditionalGeneration.from_pretrained(args.weights, **model_options).eval()
+    architecture = Qwen3VLForConditionalGeneration if args.model == 'qwen' else AutoModelForImageTextToText
+    model = architecture.from_pretrained(args.weights, **model_options).eval()
 
     @torch.inference_mode()
     def infer(image):
@@ -149,7 +151,7 @@ def run(args):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("model", choices=("siglip", "dino", "qwen", "smol"))
+    parser.add_argument("model", choices=("siglip", "dino", "qwen", "smol", "internvl"))
     for name in ("weights", "roster", "output"):
         parser.add_argument(name, type=Path)
     parser.add_argument("--classes", type=Path)

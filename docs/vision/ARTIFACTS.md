@@ -17,3 +17,10 @@
 | 历史审核观察与风险交集 | data/staging/vision-reevaluation/wp3-review-batch.summary.json |
 
 Windows 工作目录为 /home/jiang_weiyan/CookWhatHybrid-1.3-e195801/reevaluation。计划任务分别为 CookWhat-Vision-Diagnostic、CookWhat-Vision-Diagnostic-Extra、CookWhat-Vision-Diagnostic-Precision、CookWhat-Vision-WP3-Semantic。恢复脚本分别是 run.sh、extra.sh 、precision.sh 和 wp3.sh，共享 GPU 独占锁并按图片哈希去重续写。各命令把错误、退出结果和逐图预测写入目录内日志及 JSONL。启动前查询 Task Scheduler 的状态与 LastTaskResult，避免重复执行已完成作业。
+
+## 审核与新增教师任务
+
+- 离线审核包为 data/staging/vision-reevaluation/CookWhat-Vision-Review-v1.zip。Windows 端在 Downloads 中同名。Gold 和 Silver 独立页面分别需要审核 18 张和 26 张。
+- 回传结果可用 scripts/build_vision_gold_packet.py apply 与 scripts/build_vision_silver_pilot.py apply 校验。Gold 命令接收 packet.jsonl、审核 JSONL、capability-inventory.jsonl、输出路径。Silver 命令接收 silver-pilot-v1 数据目录与审核 JSONL。两者不修改生产数据。
+- 8B 与 InternVL 逐图原输出在 data/staging/vision-reevaluation/windows-job-snapshot/。旧框融合数据和核验输出在 wp3-completed/。新候选来源与哈希在 acquisition-gap-v2/assets.jsonl。
+- 新任务 CookWhat-Vision-GapV2-Bronze 在同一 WSL 工作目录通过 gap-v2.sh 启动，证据为 gap-v2/dino.jsonl、gap-v2/4B.jsonl，融合输出为 gap-v2/bronze-proposals.jsonl。使用同一 GPU 锁和图片哈希续跑。

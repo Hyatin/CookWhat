@@ -12,3 +12,9 @@
 - **WP5–WP8 待依赖**。模型质量、标签覆盖和发布门禁按总体任务书继续执行。
 
 先读取 data/staging/vision-reevaluation/progress.json 和 data/staging/hybrid-scale/progress.json，校验现有产物并检查计划任务实际退出或运行状态。下一步收取剩余 VLM 与跨设备实测结果，补充语义教师证据，并把人工批次结果进入可追溯训练门禁。
+
+## 人工校准与新数据
+
+- Windows 8B 和 InternVL3.5-2B 已完成实际同八图对照。18 张旧框语义补证已完成并保留逐图记录。
+- Gold 18 张与 Silver 独立校准 26 张的自包含离线包已复制至 Windows 下载目录。Gold 候选按旧隔离组为 16 张训练候选、2 张开发候选。Silver 采用 26 个独立组抽查 148 个来源组的冻结番茄队列。当前正式 Gold/Silver 为 0/0。
+- 再取得 154 张新的合法公开来源候选，覆盖芦笋、牛油果、甜菜根、青柠、石榴、牛奶、酸奶和酸奶油。新增标注任务 CookWhat-Vision-GapV2-Bronze 用 DINO 定位和 Qwen 4B 身份状态辅助。标签仍为上游存在性线索，候选分级为 Bronze。

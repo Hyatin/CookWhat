@@ -19,7 +19,7 @@ CLASSES = {"Aubergine": "eggplant", "Garlic": "garlic", "Ginger": "ginger", "Lee
            "Mushroom": "mushroom", "Onion": "onion"}
 
 
-def acquire(metadata, historic, holdout, output):
+def acquire(metadata, historic, holdout, output, mapping=CLASSES, maximum=12):
     with (metadata / "classes.csv").open() as stream:
         classes = {int(r["Class ID (int)"]): r for r in csv.DictReader(stream)}
     old = json.loads(historic.read_text())
@@ -46,14 +46,14 @@ def acquire(metadata, historic, holdout, output):
     with (metadata / "train.txt").open() as stream:
         for raw, index, _ in csv.reader(stream):
             label = classes[int(index)]
-            key = CLASSES.get(label["Coarse Class Name (str)"])
+            key = mapping.get(label["Coarse Class Name (str)"])
             if key and (key != "mushroom" or label["Class Name (str)"] == "Brown-Cap-Mushroom"):
                 asset = "grocery:" + raw
                 if asset not in seen_assets and raw.startswith("train/"):
                     pools[key].append((raw, label["Class Name (str)"]))
     pending = []
     for key, items in sorted(pools.items()):
-        selected = sorted(items, key=lambda x: hashlib.sha256(x[0].encode()).digest())[:36]
+        selected = sorted(items, key=lambda x: hashlib.sha256(x[0].encode()).digest())[:max(36, maximum*3)]
         pending.extend((key, raw, label) for raw, label in selected)
     def fetch(request):
         key, raw, label = request
@@ -63,7 +63,7 @@ def acquire(metadata, historic, holdout, output):
             return request, None, type(error).__name__
     with manifest.open("a", buffering=1) as stream, ThreadPoolExecutor(max_workers=4) as pool:
         for (key, raw, label), image, error in pool.map(fetch, pending):
-            if retained[key] >= 12:
+            if retained[key] >= maximum:
                 continue
             if error:
                 counts[error] += 1
@@ -110,5 +110,8 @@ if __name__ == "__main__":
     for name in ("metadata", "historic", "output"):
         parser.add_argument(name, type=Path)
     parser.add_argument("--holdout", type=Path, action="append", default=[])
+    parser.add_argument("--mapping", type=Path)
+    parser.add_argument("--maximum", type=int, default=12)
     args = parser.parse_args()
-    print(json.dumps(acquire(args.metadata,args.historic,args.holdout,args.output),ensure_ascii=False,indent=2))
+    mapping = json.loads(args.mapping.read_text()) if args.mapping else CLASSES
+    print(json.dumps(acquire(args.metadata,args.historic,args.holdout,args.output,mapping,args.maximum),ensure_ascii=False,indent=2))
