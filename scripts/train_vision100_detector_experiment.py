@@ -40,8 +40,8 @@ def example(model, processor, root, row, labels, device):
     boxes = prediction.pred_boxes[0].float()
     w, h = image.size
     target = torch.tensor([[(x+bw/2)/w, (y+bh/2)/h, bw/w, bh/h]
-                           for x, y, bw, bh in (a["bbox"] for a in row["boxes"])], device=device)
-    classes = torch.tensor([labels[a["ingredient_id"]] for a in row["boxes"]], device=device)
+                           for x, y, bw, bh in (a["bbox"] for a in row["boxes"])], device=device).reshape(-1,4)
+    classes = torch.tensor([labels[a["ingredient_id"]] for a in row["boxes"]], device=device,dtype=torch.long)
     return logits, boxes, target, classes
 
 
@@ -50,11 +50,16 @@ def train(args):
     splits = fixture(args.manifest)
     if args.gold_only:
         splits["train"] = [r for r in splits["train"] if r["grade"] == "Gold"]
+    for row in splits["train"]:
+        if (row.get("exhaustive_for_experiment_vocabulary") or row.get("verified_absent")) and not row.get("absence_review_evidence"):
+            raise ValueError(f"{row['id']}: background supervision requires an evidence reference")
+        if not row["boxes"] and not row.get("exhaustive_for_experiment_vocabulary"):
+            raise ValueError(f"{row['id']}: empty positives without verified exhaustive absence")
     labels = {key: i for i, key in enumerate(sorted({a["ingredient_id"] for r in splits["train"] for a in r["boxes"]}))}
     args.output.mkdir(parents=True, exist_ok=True)
     metadata = {"classes": labels, "manifest_sha256": hashlib.sha256(args.manifest.read_bytes()).hexdigest(),
                 "weights": str(args.weights), "gold_only": args.gold_only, "epochs": args.epochs,
-                "balanced": args.balanced}
+                "balanced": args.balanced, "supervision_policy": "explicit-absence-v1"}
     metadata_path = args.output / "experiment.json"
     if metadata_path.exists() and json.loads(metadata_path.read_text()) != metadata:
         raise ValueError("Existing checkpoint belongs to a different experiment")
@@ -73,7 +78,12 @@ def train(args):
         start = state["epoch"]
     image_classes = [{a["ingredient_id"] for a in row["boxes"]} for row in splits["train"]]
     frequencies = Counter(label for group in image_classes for label in group)
-    weights = torch.tensor([max(1 / frequencies[label] for label in group) for group in image_classes])
+    negative_count = sum(not group for group in image_classes)
+    negative_weight = 1 / max(1, negative_count)
+    weights = torch.tensor([
+        max((1 / frequencies[label] for label in group), default=negative_weight)
+        for group in image_classes
+    ])
     for epoch in range(start, args.epochs):
         model.train()
         rng = torch.Generator().manual_seed(epoch+42)
@@ -91,8 +101,13 @@ def train(args):
             assignment = torch.full(logits.shape[:2], -1, device=args.device, dtype=torch.long)
             assignment[0, q] = classes[m]
             absent = torch.zeros((1, len(labels)), dtype=torch.bool, device=args.device)
-            loss = (partial_query_classification(logits, assignment, absent)
-                    + F.cross_entropy(logits[0, q], classes[m]) + 5*F.l1_loss(boxes[q], target[m]))
+            for label in row.get("verified_absent", ()):
+                if label in labels:
+                    absent[0, labels[label]] = True
+            complete = torch.tensor([row.get("exhaustive_for_experiment_vocabulary") is True], device=args.device)
+            loss = partial_query_classification(logits, assignment, absent, complete)
+            if q.numel():
+                loss = loss + F.cross_entropy(logits[0, q], classes[m]) + 5*F.l1_loss(boxes[q], target[m])
             if not torch.isfinite(loss):
                 raise ValueError("Nonfinite training loss")
             loss.backward()

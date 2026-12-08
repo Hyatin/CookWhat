@@ -3,29 +3,57 @@ import argparse
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+import fcntl
 import hashlib
 import html
 from io import BytesIO
 import json
+import os
 from pathlib import Path
 import re
 import sys
+import time
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 
 from PIL import Image
 
-from scripts.acquire_domain_pilot import get
+from scripts.acquire_domain_pilot import get as fetch
 
 API="https://commons.wikimedia.org/w/api.php"
 LICENSE=re.compile(r"^https?://creativecommons.org/(licenses/by(?:-sa)?/|publicdomain/zero/)")
 EXCLUDE=re.compile(r"diagram|logo|icon|drawing|illustration|recipe card",re.I)
 
 
+def get(url, **kwargs):
+    pacing = os.environ.get("CWV_COMMONS_PACING_FILE")
+    if not pacing:
+        return fetch(url, **kwargs)
+    with open(pacing, "a+") as state:
+        fcntl.flock(state, fcntl.LOCK_EX)
+        state.seek(0)
+        deadline = float(state.read().strip() or 0)
+        time.sleep(max(0, deadline - time.time()))
+        delay = 1.5
+        try:
+            return fetch(url, **kwargs)
+        except HTTPError as error:
+            if error.code == 429:
+                retry_after = error.headers.get("Retry-After", "")
+                delay = max(120, int(retry_after)) if retry_after.isdecimal() else 120
+            raise
+        finally:
+            state.seek(0)
+            state.truncate()
+            state.write(str(time.time() + delay))
+            state.flush()
+
+
 def metadata(info,key):
     return html.unescape(re.sub(r"<[^>]*>","",info.get("extmetadata",{}).get(key,{}).get("value",""))).strip()
 
 
-def plan(scope, categories, searches):
+def plan(scope, categories, searches, pages=2):
     seen=set()
     for ingredient in dict.fromkeys([*categories, *searches]):
         if ingredient not in scope:
@@ -38,7 +66,7 @@ def plan(scope, categories, searches):
             if mode == "search":
                 query = {key: value for key, value in query.items() if not key.startswith("gcm")}
                 query.update(generator="search", gsrsearch=category, gsrnamespace=6, gsrlimit=40, iiextmetadatafilter="Artist|LicenseUrl|LicenseShortName")
-            for _ in range(2):
+            for _ in range(pages):
                 response=json.loads(get(API+"?"+urlencode(query), limit=32*1024*1024))
                 for page in response.get("query",{}).get("pages",{}).values():
                     info=next(iter(page.get("imageinfo",())),{})
@@ -61,7 +89,7 @@ def plan(scope, categories, searches):
                 query.update(response["continue"])
 
 
-def download(root, records, excludes, workers=4):
+def download(root, records, excludes, workers=4, quotas=None):
     root.mkdir(exist_ok=True,parents=True)
     (root/"images").mkdir(exist_ok=True)
     manifest=root/"assets.jsonl"
@@ -69,6 +97,7 @@ def download(root, records, excludes, workers=4):
     resume={r["source_asset_id"] for r in previous if (root/r["path"]).is_file()}
     digests={r["sha256"] for r in previous}
     source_urls=set()
+    class_counts=Counter(r["ingredient_hint"] for r in previous if r["source_asset_id"] in resume)
     for file in excludes:
         for record in map(json.loads,file.open()):
             if record.get("sha256"):
@@ -76,6 +105,8 @@ def download(root, records, excludes, workers=4):
             if record.get("source"):
                 source_urls.add(record["source"])
     def receive(row):
+        if quotas is not None and class_counts[row["ingredient_hint"]] >= quotas[row["ingredient_hint"]]:
+            return None
         try:
             data=get(row["original_url"])
             source_sha=row["original_sha1"]
@@ -92,6 +123,8 @@ def download(root, records, excludes, workers=4):
     counts=Counter()
     with manifest.open("a",buffering=1) as stream,ThreadPoolExecutor(max_workers=workers) as pool:
         for row,data in zip(pending,pool.map(receive,pending),strict=True):
+            if quotas is not None and class_counts[row["ingredient_hint"]] >= quotas[row["ingredient_hint"]]:
+                continue
             if data is None:
                 counts["retryable_error"]+=1
                 continue
@@ -105,6 +138,7 @@ def download(root, records, excludes, workers=4):
             row={**row,"sha256":digest,"path":path,"acquired_utc":datetime.now(timezone.utc).isoformat()}
             stream.write(json.dumps(row,ensure_ascii=False)+"\n")
             counts["downloaded"]+=1
+            class_counts[row["ingredient_hint"]]+=1
     print(json.dumps({"selected_with_license":len(records),"new_outcomes":counts},indent=2))
 
 

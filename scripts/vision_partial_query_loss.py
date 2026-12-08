@@ -9,7 +9,7 @@ import torch
 from torch.nn.functional import binary_cross_entropy_with_logits
 
 
-def partial_query_classification(logits, matched_classes, verified_absent):
+def partial_query_classification(logits, matched_classes, verified_absent, exhaustive=None):
     if logits.ndim != 3 or matched_classes.shape != logits.shape[:2]:
         raise ValueError("Expected batch × query × class scores and matched class indices")
     if verified_absent.shape != (logits.shape[0], logits.shape[2]) or verified_absent.dtype != torch.bool:
@@ -20,6 +20,11 @@ def partial_query_classification(logits, matched_classes, verified_absent):
     image_ids, query_ids = torch.where(matched_classes >= 0)
     positive[image_ids,query_ids,matched_classes[image_ids,query_ids]] = True
     negatives = verified_absent[:,None,:].expand_as(positive)
+    if exhaustive is not None:
+        if exhaustive.shape != (logits.shape[0],) or exhaustive.dtype != torch.bool:
+            raise ValueError("Expected a verified exhaustiveness flag per image")
+        # Only exhaustive images supervise unmatched queries as no-object.
+        negatives = negatives | (exhaustive[:,None,None] & ~positive)
     if (positive & negatives).any():
         raise ValueError("A positive conflicts with a verified absence")
     supervised = positive | negatives
@@ -43,7 +48,12 @@ def smoke():
     assert int(torch.count_nonzero(second)) == 13 and second[3,99] < 0
     assert (second[:,12] > 0).all()
     assert logits.grad[0,0].abs().sum()==0
-    print("100-class gradient check passed: partial unknown queries contribute zero loss")
+    logits.grad = None
+    complete = torch.tensor([True, False])
+    partial_query_classification(logits, matches, absent, complete).backward()
+    assert (logits.grad[0,0] > 0).all()
+    assert logits.grad[1,0,10] == 0
+    print("100-class gradient check passed for exhaustive background and partial unknown regions")
 
 
 if __name__=="__main__":
