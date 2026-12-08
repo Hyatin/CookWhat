@@ -12,6 +12,8 @@
 | 全量食材能力清单和数据缺口 | data/staging/vision-reevaluation/capability-inventory.jsonl 与 capability-inventory.summary.json |
 | 新增类别照片、原始标签与许可 | data/staging/vision-reevaluation/acquisition-gap-v1/ |
 | 18 张本地人审界面与分层索引 | data/staging/vision-reevaluation/wp3-review-batch/index.html 与 roster.jsonl |
+| 31 张诊断真值人工签核入口 | data/staging/vision-reevaluation/diagnostic-human-review.html |
+| 综合分级清单 | data/staging/vision-reevaluation/quality-grade-v1.jsonl |
 | 历史审核观察与风险交集 | data/staging/vision-reevaluation/wp3-review-batch.summary.json |
 
-Windows 工作目录为 /home/jiang_weiyan/CookWhatHybrid-1.3-e195801/reevaluation。计划任务分别为 CookWhat-Vision-Diagnostic、CookWhat-Vision-Diagnostic-Extra、CookWhat-Vision-Diagnostic-Precision。恢复脚本分别是 run.sh、extra.sh 和 precision.sh，共享 GPU 独占锁并按图片哈希去重续写。各命令把错误、退出结果和逐图预测写入目录内日志及 JSONL。启动前查询 Task Scheduler 的状态与 LastTaskResult，避免重复执行已完成作业。
+Windows 工作目录为 /home/jiang_weiyan/CookWhatHybrid-1.3-e195801/reevaluation。计划任务分别为 CookWhat-Vision-Diagnostic、CookWhat-Vision-Diagnostic-Extra、CookWhat-Vision-Diagnostic-Precision、CookWhat-Vision-WP3-Semantic。恢复脚本分别是 run.sh、extra.sh 、precision.sh 和 wp3.sh，共享 GPU 独占锁并按图片哈希去重续写。各命令把错误、退出结果和逐图预测写入目录内日志及 JSONL。启动前查询 Task Scheduler 的状态与 LastTaskResult，避免重复执行已完成作业。
