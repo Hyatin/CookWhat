@@ -40,7 +40,7 @@ def fuse(wave, synonyms, output):
                          "semantic_supports_hint":support,"supervision":"Bronze_unverified",
                          "eligible_as_box_truth":False},ensure_ascii=False)+"\n")
     temporary.replace(output)
-    print(json.dumps(counts))
+    return dict(counts)
 
 
 if __name__=="__main__":
@@ -48,4 +48,4 @@ if __name__=="__main__":
     for name in ("wave","aliases","output"):
         parser.add_argument(name,type=Path)
     args=parser.parse_args()
-    fuse(args.wave,json.loads(args.aliases.read_text()),args.output)
+    print(json.dumps(fuse(args.wave,json.loads(args.aliases.read_text()),args.output)))

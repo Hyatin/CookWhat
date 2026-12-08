@@ -309,6 +309,10 @@ Next executable action:
 Deviation from master task (if any, with rationale and approval status):
 ```
 
+### 12.4 自治后台接管
+
+Pi 的 `cookwhat-vision-supervisor.service` 是 300 Beta 的独立调度入口。恢复会话先读取状态、任务锁和退出回执。系统以 Windows 计划任务作为 GPU 计算入口，产物按哈希回收，只有合格训练输入进入后续学生训练。采集、教师、学生及私有验证可在会话结束后继续。未完成的人工校准和公开质量门禁应如实标成等待状态。服务位置和实际恢复命令见 [产物索引](docs/vision/ARTIFACTS.md)。
+
 ## 13. 最终完成定义（Definition of Done）
 
 项目长期完成不是“17 类训练完成”或“网站成功加载模型”，而是同时具备：

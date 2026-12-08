@@ -49,11 +49,12 @@ def stage(sources, exclude, targets, output, cap, group_cap=1, resize=False):
                         with Image.open(path) as raw:
                             image=ImageOps.exif_transpose(raw).convert("RGB")
                         image.thumbnail((768,768),Image.Resampling.LANCZOS)
-                    except (OSError,ValueError,Image.DecompressionBombError) as error:
+                    except (OSError,ValueError,TypeError,Image.DecompressionBombError) as error:
                         with (output/"rejected-decode.jsonl").open("a") as rejected:
                             rejected.write(json.dumps({"sha256":digest,"id":record["source_asset_id"],
                                                        "reason":str(error)})+"\n")
                         continue
+                    image.info.clear()
                     buffer=BytesIO()
                     image.save(buffer,format="PNG",compress_level=1)
                     data=buffer.getvalue()

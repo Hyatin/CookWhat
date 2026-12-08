@@ -55,3 +55,11 @@ Windows 工作目录为 /home/jiang_weiyan/CookWhatHybrid-1.3-e195801/reevaluati
 - data/staging/vision-100/beta-production/ 保存自动模型回收、Pi 纯推理与私有上传验收脚本。新来源任务入口为 resume-beta-acquisition.sh、resume-beta-grocery.sh。新教师入口为 beta-production/queue-teachers.sh 和 CookWhat-Vision300-Teachers-Wave003。融合脚本按 ID 和输入哈希核对。
 - Student01 完整权重已回收，路径为 beta-production/results/dfine-beta-v1/model/model.safetensors。指标和阈值扫描为 beta-production/metrics.json 与 rejection-frontier.json。私有验收日志保留原始上传拒绝及静态副本复测。生产开关未切换。
 - Beta 第三波准备、成果自动收集、背景监督续跑分别使用 beta-production/{stage-teachers,collect-teachers,verified-absence,queue-verified-absence}.sh。损坏的来源 JPEG 记录在 teacher-wave-003/rejected-decode.jsonl。正框或明确缺席均依原始标签或人工证据，未标记项仍忽略。
+
+## 自治调度器
+
+Pi 用户服务 cookwhat-vision-supervisor.service 已启用，用户已设置 linger。服务日志用 systemd 用户日志查询。检查点为 data/staging/vision-100/supervisor/state.json；同目录有各任务的 .heartbeat.json、.result.json、.log 和锁。退出码 2 表示等待输入或已有作业，3 表示禁止继续的门禁。Windows 仍用各批次独立计划任务和共享 GPU 锁。状态使用短 SSH 轮询，远端计算与 SSH 生命周期独立。
+
+已校准的新训练输入放入 supervisor/training-inputs/ 的独立目录，保留图片、manifest.json 和 quality-receipt.json。质量收据使用 cookwhat-source-calibrated-partial-v1，绑定 manifest_sha256 和 audit_sha256。仅源范围吻合的 Gold/Silver 可写入收据。教师输出和待审核分层队列保留在对应批次目录，未校准结果不得转作收据。
+
+检查运行服务使用 `systemctl --user status cookwhat-vision-supervisor`，日志使用 `journalctl --user -u cookwhat-vision-supervisor`。计划任务处于运行状态时，重启 Pi Supervisor 后仍从远端持久化记录接管。恢复单个失败任务优先保留其 .log、.result.json 及检查点，由自动退避重试。连续五次异常才转入阻塞。生产发布路径独立。

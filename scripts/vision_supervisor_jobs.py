@@ -1,0 +1,421 @@
+"""CookWhat-specific, private-only supervisor jobs."""
+import base64
+import hashlib
+import json
+from pathlib import Path
+import shlex
+import subprocess
+import sys
+import time
+
+from scripts.fuse_vision100_deficit_teachers import fuse
+from scripts.report_vision100_coverage import rows
+
+P = Path("data/staging/vision-100")
+B = P / "beta-production"
+S = P / "supervisor"
+TARGETS = Path("data/vision/hybrid/vision300-targets-v1.json")
+REEVAL = Path("data/staging/vision-reevaluation")
+WINDOWS = "/home/jiang_weiyan/CookWhatHybrid-1.3-e195801/reevaluation/vision100"
+SSH = ["ssh", "-F", "/dev/null", "-i", str(Path.home()/".ssh/cookwhat_windows"),
+       "-o", "BatchMode=yes", "-o", "ConnectTimeout=8", "-l", "Jiang Weiyan", "100.117.53.26"]
+WSL = "wsl.exe -d Ubuntu-24.04"
+MODEL_ENV = {"PYTHONPATH": f"{Path.cwd()}/{P}/pi-detector-deps:{Path.cwd()}",
+             "HF_HUB_OFFLINE": "1", "TRANSFORMERS_OFFLINE": "1"}
+
+
+def python(module, *args, **kwargs):
+    return subprocess.run([sys.executable, "-u", "-m", module, *map(str,args)], check=True, **kwargs)
+
+
+def ssh(command, **kwargs):
+    return subprocess.run([*SSH, command], check=True, timeout=kwargs.pop("timeout", 40), **kwargs)
+
+
+def wsl(script, **kwargs):
+    return ssh(f"{WSL} -- bash -s", input=script, text=True, **kwargs)
+
+
+def powershell(script):
+    encoded=base64.b64encode(script.encode("utf-16le")).decode()
+    return ssh(f"powershell.exe -NoProfile -NonInteractive -EncodedCommand {encoded}",
+               capture_output=True,text=True,errors="replace").stdout.strip()
+
+
+def task_state(name):
+    result=powershell(f"$t=Get-ScheduledTask -TaskName '{name}' -ErrorAction SilentlyContinue;"
+          "if ($t) {$i=$t | Get-ScheduledTaskInfo; [PSCustomObject]@{State=$t.State.ToString();"
+          "Result=$i.LastTaskResult}|ConvertTo-Json -Compress} else {'{}'}")
+    return json.loads(result)
+
+
+def schedule(name, runner):
+    powershell(fr"""
+    $ErrorActionPreference='Stop';
+    $a=New-ScheduledTaskAction -Execute 'C:\Windows\System32\wsl.exe' -Argument '-d Ubuntu-24.04 -- bash {runner}';
+    $s=New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Hours 12);
+    Register-ScheduledTask -TaskName '{name}' -Action $a -Settings $s -User ([System.Security.Principal.WindowsIdentity]::GetCurrent().Name) -RunLevel Limited -Force | Out-Null;
+    Start-ScheduledTask -TaskName '{name}'
+    """)
+
+
+def digest(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream,"sha256").hexdigest()
+
+
+def pull(remote, local):
+    partial=local.with_suffix(".part")
+    with partial.open("wb") as stream:
+        ssh(f"{WSL} -- cat {remote}", stdout=stream, timeout=180)
+    expected=ssh(f"{WSL} -- sha256sum {remote}",capture_output=True,text=True).stdout.split()[0]
+    if digest(partial)!=expected:
+        raise ValueError(f"Transfer hash mismatch: {local}")
+    partial.replace(local)
+    return expected
+
+
+def adopt(report):
+    checks=[P/"teacher-wave-003/evidence.final.sha256",B/"student02.sha256"]
+    subprocess.run(["sha256sum","-c",*map(str,checks)],check=True)
+    jobs={"teacher003":"CookWhat-Vision300-Teachers-Wave003",
+          "student02":"CookWhat-Vision300-Beta-VerifiedAbsence"}
+    status={key:task_state(task) for key,task in jobs.items()}
+    codes=wsl(f"cd {WINDOWS}\ncat teacher-wave-003/exit-code beta-fixture-v1/results/exit-code-absence\n",
+              capture_output=True).stdout.split()
+    if codes != ["0","0"]:
+        raise ValueError(f"Unexpected historical exits: {codes}")
+    verify={"wave003":json.loads((P/"teacher-wave-003/evidence.final.summary.json").read_text()),
+            "student02":json.loads((B/"metrics.json").read_text())["dfine-beta-absence-v1"],"scheduler":status}
+    hashes={}
+    for remote,local in [
+        ("teacher-wave-003/dino.jsonl",P/"teacher-wave-003/dino.jsonl"),
+        ("teacher-wave-003/internvl.jsonl",P/"teacher-wave-003/internvl.jsonl"),
+        ("beta-fixture-v1/results/dfine-beta-absence-v1/model/model.safetensors",
+         B/"results/dfine-beta-absence-v1/model/model.safetensors")]:
+        expected=ssh(f"{WSL} -- sha256sum {WINDOWS}/{remote}",capture_output=True,text=True).stdout.split()[0]
+        if digest(local)!=expected:
+            pull(f"{WINDOWS}/{remote}",local)
+        hashes[str(local)]=expected
+    return 0,{**verify,"remote_sha256":hashes}
+
+
+def coverage(report):
+    destination=S/"coverage.json"
+    rules="data/vision/hybrid/vision100-source-profiles-v1.json"
+    temporary=destination.with_suffix(".part")
+    with temporary.open("w") as stream:
+        python("scripts.report_vision100_coverage",TARGETS,P,"data/staging/hybrid-scale",REEVAL,
+               "--profiles",rules,stdout=stream)
+    temporary.replace(destination)
+    data=json.loads(destination.read_text())
+    return 0,{k:data[k] for k in ("target_count","unique_candidate_ingredient_images","classes_with_any_source_proposal")}
+
+
+def acquisition(report):
+    coverage(report)
+    previous=P/"deficits-beta-expanded/assets.jsonl"
+    import fcntl
+    with (P/"deficits-beta-expanded.lock").open("a") as guard:
+        try:
+            fcntl.flock(guard,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        except BlockingIOError:
+            report(phase="waiting_for_existing_acquisition", assets=sum(1 for _ in rows(previous)))
+            return 2,{"existing_acquisition_active":True}
+    from scripts.acquire_vision100_deficits import freeze
+    data=json.loads((S/"coverage.json").read_text())
+    profiles=Path("data/vision/hybrid/vision100-source-profiles-v1.json")
+    pending=freeze(data,json.loads(profiles.read_text()),200)
+    if not pending:
+        return 2, {"reason":"No open 200-image class quota gaps"}
+    output=P/"deficits-supervised"
+    output.mkdir(exist_ok=True)
+    index=output/"deficit-roster.json"
+    if not index.exists():
+        temporary=index.with_suffix(".tmp")
+        temporary.write_text(json.dumps(pending[:20],ensure_ascii=False,indent=2))
+        temporary.replace(index)
+    cutoff=S/"acquisition-next.json"
+    if cutoff.exists() and time.time() < json.loads(cutoff.read_text())["time"]:
+        return 2, {"reason":"Next public acquisition run is in rate backoff"}
+    exclusions=[P/name/"assets.jsonl" for name in
+                ("deficits-beta-expanded","deficits-v1","commons-v2","commons","grocery","grocery-beta","openimages-v2","openimages-v3")]
+    exclusions=[path for path in exclusions if path.exists()]
+    args=[sys.executable,"-u","-m","scripts.acquire_vision100_deficits",str(S/"coverage.json"),
+          str(profiles),str(output),"--pages","3","--workers","1"]
+    for path in exclusions:
+        args.extend(("--exclude",str(path)))
+    env={**__import__("os").environ,"CWV_COMMONS_PACING_FILE":str((P/"commons-pacing.state").resolve())}
+    with subprocess.Popen(args,env=env) as process:
+        started=time.monotonic()
+        while process.poll() is None:
+            report(phase="acquiring",images=sum(1 for _ in rows(output/"assets.jsonl")),pid=process.pid)
+            if time.monotonic()-started>8*3600:
+                process.terminate()
+                raise TimeoutError("Acquisition session time budget exhausted")
+            time.sleep(20)
+        if process.returncode:
+            raise RuntimeError(f"Acquisition failed: {process.returncode}")
+    cutoff.write_text(json.dumps({"time":time.time()+6*3600}))
+    return 2,{"new_source_manifest":str(output/"assets.jsonl"),"open_class_quotas":len(pending)}
+
+
+def calibration(report):
+    audit=list(rows(P/"beta-fixture-v1/review-audit.jsonl"))
+    raw={x["image_id"]:x for x in rows(P/"wave001-review/returned.jsonl")}
+    if len(audit)!=len(raw) or any(row["sha256"]!=raw[row["image_id"]]["sha256"] for row in audit):
+        raise ValueError("Existing calibration provenance does not match the returned reviews")
+    prior=json.loads((P/"beta-fixture-v1/summary.json").read_text())
+    return 0,{"existing_training_fixture":str(P/"beta-fixture-v1/manifest.json"),
+              "existing_train_boxes":prior["boxes"]["train"],
+              "wave003_new_training_boxes":0,
+              "reason":"Wave 003 is a new Commons source, with no matching source/class calibration."}
+
+
+def watch(name, remote, logs, report, exit_file="exit-code", pattern="benchmark.py"):
+    last=None
+    changed=time.monotonic()
+    for _ in range(1600):
+        status=task_state(name)
+        quoted=" ".join(shlex.quote(x) for x in logs)
+        output=wsl(f"""cd {remote} || exit 1
+        if test -f {exit_file}; then printf 'EXIT='; cat {exit_file}; fi
+        if flock -n ../../bench.lock true; then echo LOCK=free; else echo LOCK=busy; fi
+        ps -eo pid,stat,comm,args | awk '$3 ~ /^python/ {{print}}' | grep -F -- {shlex.quote(pattern)} || true
+        nvidia-smi --query-gpu=memory.used,utilization.gpu --format=csv,noheader 2>/dev/null | sed 's/^/GPU=/' || true
+        for f in {quoted}; do if test -f "$f"; then stat -c '%n %s %Y' "$f"; fi; done
+        """,capture_output=True).stdout.splitlines()
+        for line in output:
+            if line.startswith("EXIT="):
+                if line!="EXIT=0":
+                    raise RuntimeError(f"{name} exited with {line}")
+                return {"scheduler":status,"persisted":output}
+        signature=tuple(line for line in output if not line.startswith(("LOCK=","GPU=")))
+        own_process=any(pattern in line for line in signature)
+        waiting_for_gpu=not own_process and "LOCK=busy" in output and not any(
+            line.startswith(("dino.jsonl ","internvl.jsonl ","results/job.log ")) for line in signature
+        )
+        if signature!=last or waiting_for_gpu:
+            last,changed=signature,time.monotonic()
+        stalled=time.monotonic()-changed>1800 and status.get("State")=="Running"
+        phase="stalled" if stalled else ("waiting_gpu_or_startup" if not own_process else "computing")
+        report(phase=phase,scheduler=status,progress=output,unchanged_seconds=round(time.monotonic()-changed))
+        if stalled:
+            if "EXIT=0" not in wsl(f"cd {remote}\nif test -f {exit_file}; then printf 'EXIT='; cat {exit_file}; fi",
+                                  capture_output=True).stdout.splitlines():
+                powershell(f"Stop-ScheduledTask -TaskName '{name}' -ErrorAction Stop")
+            raise TimeoutError(f"{name}: no persisted progress for 30 minutes; retry from checkpoint")
+        if status.get("State") not in {"Queued","Running"}:
+            raise RuntimeError(f"{name}: inactive task without durable successful exit: {status}")
+        time.sleep(30)
+    raise TimeoutError(name)
+
+
+def teacher(name, report):
+    number=int(name.split("-")[1])
+    wave=P/f"teacher-wave-{number:03}"
+    remote=f"{WINDOWS}/{wave.name}"
+    task=f"CookWhat-Vision300-Teachers-Wave{number:03}"
+    reference=wave/"reference.jsonl"
+    if not reference.exists():
+        report(phase="freezing_candidates")
+        all_prior=[p for p in sorted(P.glob("teacher-wave-*/reference.jsonl")) if p.parent!=wave]
+        sources=[P/name for name in ("deficits-supervised","deficits-beta-expanded","deficits-v1","commons-v2")
+                 if (P/name/"assets.jsonl").exists()]
+        old={r.get("original_sha256",r["sha256"]) for p in all_prior for r in rows(p)}
+        novel={r["sha256"] for source in sources for r in rows(source/"assets.jsonl")} - old
+        if len(novel)<200:
+            return 2,{"new_source_candidates":len(novel)}
+        for source in sources:
+            if not (source/"assets.jsonl").exists():
+                raise FileNotFoundError(source)
+        python("scripts.vision_supervisor_stage",wave,TARGETS,timeout=3600)
+    record_count=sum(1 for _ in rows(reference))
+    if not record_count:
+        return 2,{"reason":"No eligible candidates"}
+    archived=(wave/"evidence.final.summary.json")
+    if archived.exists():
+        result=json.loads(archived.read_text())
+        if result["frozen"]==result["dino"]==result["internvl"]==record_count:
+            return 0,result
+    status=task_state(task)
+    if status.get("State") not in {"Running","Queued"}:
+        report(phase="transferring",images=record_count)
+        sha_marker=wave/"transferred.sha256"
+        reference_hash=digest(reference)
+        if not sha_marker.exists() or sha_marker.read_text().strip()!=reference_hash:
+            worker=(P/"teacher-wave-003/run.sh").read_text().replace('trap ', 'rm -f exit-code\ntrap ',1)
+            (wave/"run.sh").write_text(worker)
+            (wave/"benchmark.py").write_bytes(Path("scripts/benchmark_ingredient_lists.py").read_bytes())
+            with subprocess.Popen(["tar","-cf","-","-C",str(P),wave.name],stdout=subprocess.PIPE) as archive:
+                ssh(f"{WSL} -- tar -xf - -C {WINDOWS}",stdin=archive.stdout,timeout=1200)
+                archive.stdout.close()
+                if archive.wait()!=0:
+                    raise RuntimeError("Teacher archive transfer failed")
+            check=ssh(f"{WSL} -- sha256sum {remote}/reference.jsonl",capture_output=True,text=True).stdout.split()[0]
+            if reference_hash!=check:
+                raise ValueError("Frozen reference hash mismatch")
+            sha_marker.write_text(reference_hash)
+        # Reuse a completed remote job if a reboot interrupted collection.
+        terminal=wsl(f"cd {remote}\ncat exit-code 2>/dev/null || true\n",capture_output=True).stdout.strip()
+        if terminal!="0":
+            wsl(f"cd {remote}\nif test -f exit-code; then cp exit-code exit-code.previous; rm exit-code; fi\n")
+            schedule(task,f"{remote}/run.sh")
+            time.sleep(8)
+    terminal=watch(task,remote,["dino.jsonl","internvl.jsonl","dino.log","internvl.log"],report,
+                   pattern=f"{wave.name}/benchmark.py")
+    report(phase="collecting",**terminal)
+    hashes={x:pull(f"{remote}/{x}",wave/x) for x in ("dino.jsonl","internvl.jsonl")}
+    result=fuse(wave,json.loads((REEVAL/"aliases.json").read_text()),wave/"evidence.final.jsonl")
+    if not (result["frozen"]==result["dino"]==result["internvl"]==record_count):
+        raise ValueError("Teacher coverage incomplete")
+    observed=set()
+    calibration_path=wave/"calibration-candidates.jsonl"
+    calibration_temp=calibration_path.with_suffix(".tmp")
+    with calibration_temp.open("w") as stream:
+        evidence=rows(wave/"evidence.final.jsonl")
+        # Prefer conflicts and keep one image per source/class group.
+        for item in sorted(evidence,key=lambda x:(x["semantic_supports_hint"],x["source_hint"],x["sha256"])):
+            key=(item["source_hint"],item["source_group_id"])
+            if key in observed:
+                continue
+            observed.add(key)
+            stream.write(json.dumps({k:item[k] for k in ("id","sha256","source_hint","source_license",
+                         "source_group_id","semantic_supports_hint","source_url")},ensure_ascii=False)+"\n")
+    calibration_temp.replace(calibration_path)
+    result={**result,"hashes":hashes,"training_eligible":0,
+            "quality_scope":"Bronze, awaiting source/class calibration",
+            "calibration_candidates":len(observed)}
+    temporary=archived.with_suffix(".tmp")
+    temporary.write_text(json.dumps(result,ensure_ascii=False))
+    temporary.replace(archived)
+    return 0,result
+
+
+def private(report):
+    script=(B/"private-acceptance.sh").read_text()
+    script=script.replace('cd "$(dirname "$0")/../../../.."','cd '+shlex.quote(str(Path.cwd())))
+    script=script.replace('"$job/private-acceptance.log"','"$job/private-student02.log"').replace("private-acceptance.exit","private-student02.exit")
+    script=script.replace("collect-student.exit","collect-absence.exit").replace("dfine-beta-v1","dfine-beta-absence-v1")
+    script=script.replace("student-private.json","student02-private.json").replace("private-e2e.json","student02-private-e2e.json")
+    report(phase="private_socket_regression")
+    subprocess.run(["bash","-s"],input=script,text=True,check=True,timeout=450)
+    report(phase="targeted_regression_tests")
+    python("pytest","-q","tests/vision/test_hybrid.py","tests/vision/test_schemas.py","tests/vision/test_preprocessing.py",timeout=120)
+    data=json.loads((B/"student02-private-e2e.json").read_text())
+    return 0,{"socket_photos":len(data["per_image"]),"p95_seconds":data["p95"],
+              "promotion":"held_for_model_quality","report":str(B/"student02-private-e2e.json")}
+
+
+def execute(name, report):
+    actions={"adopt":adopt,"coverage":coverage,"acquisition":acquisition,"calibrate":calibration,
+             "student02-private":private,"training-input":training_input}
+    if name.startswith("teacher-"):
+        return teacher(name,report)
+    if name.startswith("student-"):
+        return student(name,report)
+    return actions[name](report)
+
+
+def training_input(report):
+    approved=S/"approved-training"
+    approved.mkdir(exist_ok=True)
+    inbox=S/"training-inputs"
+    inbox.mkdir(exist_ok=True)
+    fixtures=[]
+    # Only the existing audit builder may endorse a source-specific or human tier.
+    for source in sorted(inbox.glob("*/quality-receipt.json")):
+        data=json.loads(source.read_text())
+        folder=source.parent
+        manifest=folder/"manifest.json"
+        if data.get("policy")!="cookwhat-source-calibrated-partial-v1" or not manifest.is_file():
+            continue
+        sha=digest(manifest)
+        if sha!=data.get("manifest_sha256") or not data.get("audit_sha256"):
+            continue
+        name=sha[:16]
+        with (approved/f"{name}.json").open("w") as stream:
+            json.dump({"manifest":str(manifest),"sha256":sha},stream)
+        fixtures.append(name)
+    return 2,{"approved_manifests":fixtures,
+              "reason":"The new teacher waves have no eligible source-matched human calibration yet."}
+
+
+def student(name, report):
+    from PIL import Image, ImageOps
+    from scripts.build_vision300_beta_fixture import perceptual, safe_box
+    record=json.loads((S/"approved-training"/(name.removeprefix("student-")+".json")).read_text())
+    manifest=Path(record["manifest"])
+    if digest(manifest)!=record["sha256"]:
+        raise ValueError(f"{name}: approved manifest hash changed")
+    cohort=json.loads(manifest.read_text())
+    train=[r for r in cohort if r["split"]=="train"]
+    dev=[r for r in cohort if r["split"]=="dev"]
+    if not train or not dev or any(r["grade"]!="Gold" for r in dev):
+        return 3,{"reason":"No independently verified development split"}
+    classes={r["ingredient_id"] for r in json.loads(TARGETS.read_text())["targets"]}
+    for field in ("sha256","group","id"):
+        if {r[field] for r in train}&{r[field] for r in dev}:
+            return 3,{"reason":f"Split overlap: {field}"}
+    for r in cohort:
+        path=manifest.parent/r["path"]
+        if not path.resolve().is_relative_to(manifest.parent.resolve()) or digest(path)!=r["sha256"]:
+            return 3,{"reason":f"Unconfined or changed asset: {r['id']}"}
+        with Image.open(path) as src:
+            size=ImageOps.exif_transpose(src).size
+        if size!=tuple(r["size"]) or any(not safe_box(b,*size,classes) for b in r["boxes"]):
+            return 3,{"reason":f"Bad annotation geometry: {r['id']}"}
+        if r["grade"] not in {"Gold","Silver"} or not r.get("license") or not r.get("source_url"):
+            return 3,{"reason":f"Missing provenance: {r['id']}"}
+    development=[perceptual(manifest.parent/r["path"])[0] for r in dev]
+    development.extend(perceptual(REEVAL/r["path"])[0] for r in rows(REEVAL/"roster.jsonl"))
+    train_hashes=[perceptual(manifest.parent/r["path"])[0] for r in train]
+    if any((candidate^h).bit_count()<=6 for candidate in train_hashes for h in development):
+        return 3,{"reason":"Perceptual split overlap"}
+    folder=S/name
+    folder.mkdir(exist_ok=True)
+    remote=f"{WINDOWS}/{name}"
+    task=f"CookWhat-Vision300-{name}"
+    if task_state(task).get("State") not in {"Running","Queued"}:
+        report(phase="transferring_verified_training")
+        remote_exit=wsl(f"cat {remote}/results/exit-code 2>/dev/null || true\n",capture_output=True).stdout.strip()
+        if remote_exit!="0":
+            wsl(f"mkdir -p {remote}\nrm -f {remote}/results/exit-code\n")
+            run=(P/"beta-fixture-v1/run.sh").read_text()
+            (folder/"run.sh").write_text(run)
+            names=[str(manifest.relative_to(manifest.parent)),*sorted({r["path"] for r in cohort})]
+            with subprocess.Popen(["tar","-cf","-","-C",str(manifest.parent),*names,
+                                   "-C",str(folder.resolve()),"run.sh","-C",str(Path.cwd()),
+                                   "scripts/train_vision100_detector_experiment.py",
+                                   "scripts/vision_partial_query_loss.py"],stdout=subprocess.PIPE) as pipe:
+                ssh(f"{WSL} -- tar -xf - -C {remote}",stdin=pipe.stdout,timeout=1200)
+                pipe.stdout.close()
+                if pipe.wait()!=0:
+                    raise RuntimeError("Training pack transfer failed")
+            if manifest.name!="manifest.json":
+                wsl(f"cd {remote}\ncp {shlex.quote(manifest.name)} manifest.json\n")
+            schedule(task,f"{remote}/run.sh")
+            time.sleep(8)
+    terminal=watch(task,remote,["results/job.log","results/dfine-beta-v1/last.pt"],report,
+                   exit_file="results/exit-code",pattern="train_vision100_detector_experiment")
+    report(phase="collecting_model",**terminal)
+    model=folder/"model"
+    model.mkdir(exist_ok=True)
+    for entry in ("model.safetensors","config.json","preprocessor_config.json"):
+        pull(f"{remote}/results/dfine-beta-v1/model/{entry}",model/entry)
+    for entry in ("experiment.json","dev.json"):
+        pull(f"{remote}/results/dfine-beta-v1/{entry}",folder/entry)
+    env={**__import__("os").environ,**MODEL_ENV}
+    python("scripts.probe_vision100_backbone",model,REEVAL/"roster.jsonl",folder/"pi-diagnostic.json",
+           "--device","cpu",env=env,timeout=300)
+    # The same bounded private queue and score gate is also applied to the new student.
+    script=(B/"private-acceptance.sh").read_text()
+    script=script.replace('cd "$(dirname "$0")/../../../.."','cd '+shlex.quote(str(Path.cwd())))
+    script=script.replace('job="$p/beta-production"',f'job="{folder}"')
+    script=script.replace('d'+'irectory=p/\'results/dfine-beta-v1\'','directory=p')
+    script=script.replace("results/dfine-beta-v1/model","model")
+    (folder/"collect-student.exit").write_text("0\n")
+    subprocess.run(["bash","-s"],input=script,text=True,check=True,timeout=450)
+    python("pytest","-q","tests/vision/test_hybrid.py","tests/vision/test_schemas.py","tests/vision/test_preprocessing.py",timeout=120)
+    return 0,{"weights_sha256":digest(model/"model.safetensors"),
+              "private_report":str(folder/"private-e2e.json"),"promotion":"private validation only"}

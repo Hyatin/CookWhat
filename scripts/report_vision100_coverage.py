@@ -44,6 +44,7 @@ def report(targets, root, hybrid, prior, profiles=None):
         ("commons_search_new",root/"commons-v2/assets.jsonl"),
         ("commons_deficit",root/"deficits-v1/assets.jsonl"),
         ("commons_beta_expanded",root/"deficits-beta-expanded/assets.jsonl"),
+        ("commons_supervisor",root/"deficits-supervised/assets.jsonl"),
     ]:
         for row in rows(file):
             if not row.get("sha256") or row.get("status")=="download_error" or row.get("quality_grade")=="Rejected":
@@ -88,7 +89,7 @@ def report(targets, root, hybrid, prior, profiles=None):
     return {"target_count":len(scope),"targets_with_configured_sources":sum(bool(mapped[k]) for k in scope),"unique_candidate_ingredient_images":len(asset_classes),
             "candidate_images_containing_target":sum(bool(v & scope.keys()) for v in asset_classes.values()),
             "unique_prepared_context_images":len(context_hashes-asset_classes.keys()),
-            "new_unique_candidate_images":sources["openimages_new"]+sources["openimages_third"]+sources["grocery_new"]+sources["grocery_beta"]+sources["commons_new"]+sources["commons_search_new"]+sources["commons_deficit"]+sources["commons_beta_expanded"],
+            "new_unique_candidate_images":sources["openimages_new"]+sources["openimages_third"]+sources["grocery_new"]+sources["grocery_beta"]+sources["commons_new"]+sources["commons_search_new"]+sources["commons_deficit"]+sources["commons_beta_expanded"]+sources["commons_supervisor"],
             "counts_by_first_manifest":sources,
             "classes_with_any_source_proposal":len(coverage),
             "classes_without_source_proposals":sorted(scope.keys()-coverage.keys()),
