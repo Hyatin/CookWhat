@@ -12,7 +12,7 @@ def norm(name):
     return " ".join(re.sub(r"[^\w]+", " ", unicodedata.normalize("NFKC", name).casefold()).split())
 
 
-def score(roster, aliases, predictions):
+def score(roster, aliases, predictions, parents=None):
     lookup = defaultdict(set)
     for key, names in aliases.items():
         for name in [key, *names]:
@@ -68,6 +68,17 @@ def score(roster, aliases, predictions):
             if isinstance(item.get("state"), str):
                 state.setdefault(result, set()).add(item["state"].casefold())
         truth = set(expected["truth"])
+        if parents:
+            for ingredient in sorted(prediction - truth):
+                parent = ingredient
+                seen_parents = {parent}
+                while (parent := parents.get(parent)) and parent not in seen_parents:
+                    if parent in truth:
+                        prediction.remove(ingredient)
+                        prediction.add(parent)
+                        counts["generic_truth_specific_prediction"] += 1
+                        break
+                    seen_parents.add(parent)
         matches, extras, missing = truth & prediction, prediction - truth, truth - prediction
         fp = len(extras) + len(unresolved)
         full = not (fp or missing)
@@ -90,6 +101,14 @@ def score(roster, aliases, predictions):
         raise ValueError("No predictions")
     ratio = lambda n, d: n / d if d else None
     latencies = sorted(item["seconds"] for item in report)
+    classes = defaultdict(Counter)
+    for row in report:
+        expected = set(row["truth"])
+        mapped = set(row["mapped"])
+        for key in expected | mapped:
+            classes[key].update(tp=key in expected & mapped, fp=key in mapped - expected,
+                                fn=key in expected - mapped)
+
     return {
         "scored_images":len(report),"roster_size":len(roster),"counts":counts,
         "precision":ratio(counts["tp"], counts["tp"] + counts["fp"]),
@@ -104,6 +123,7 @@ def score(roster, aliases, predictions):
         "max_cuda_reserved_mib":max((row["cuda_peak_reserved_mib"] or 0) for row in predictions),
         "classes_in_truth":len({k for row in report for k in row["truth"]}),
         "classes_hit":len({k for row in report for k in (set(row["truth"]) & set(row["mapped"]))}),
+        "per_class":dict(sorted(classes.items())),
         "per_image":report,
     }
 
@@ -112,9 +132,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("roster", "aliases", "predictions"):
         parser.add_argument(name, type=Path)
+    parser.add_argument("--parents", type=Path, help="Secondary score allowing catalog subtypes for broad truth")
     args = parser.parse_args()
     with args.roster.open() as stream:
         roster = {row["id"]:row for row in map(json.loads,stream)}
     with args.predictions.open() as stream:
         predictions = list(map(json.loads,stream))
-    print(json.dumps(score(roster,json.loads(args.aliases.read_text()),predictions),ensure_ascii=False,indent=2))
+    print(json.dumps(score(roster,json.loads(args.aliases.read_text()),predictions,
+                           json.loads(args.parents.read_text()) if args.parents else None),ensure_ascii=False,indent=2))
