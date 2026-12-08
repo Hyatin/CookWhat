@@ -946,6 +946,15 @@ Keep quantity logic extensible for future improvements.
 
 ---
 
+## CookWhat Vision mandatory workflow
+
+Before any CookWhat Vision work, read the repository-root
+`COOKWHAT_VISION_MASTER_TASK.md` and the current [Vision status](docs/vision/STATUS.md).
+Use the master task as the long-term technical baseline. Preserve existing
+repository and production safety rules, scope, quality standards, and release gates.
+Verify checkpoints and active jobs before execution, then update the status,
+experiment log, decision record, and artifact index linked from the status.
+
 # 19. Vision Architecture
 
 ## Core Principles
