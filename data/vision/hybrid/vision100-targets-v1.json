@@ -1,0 +1,1317 @@
+{
+  "version": 1,
+  "ontology_entities": 1181,
+  "minimum_trained_and_inferable": 100,
+  "family_counts": {
+    "aromatic": 10,
+    "vegetable": 26,
+    "protein": 22,
+    "dairy": 6,
+    "fruit": 12,
+    "distinct_seasoning": 4,
+    "fungi_legume_nut": 12,
+    "staple": 8
+  },
+  "targets": [
+    {
+      "ingredient_id": "garlic",
+      "family": "aromatic",
+      "labels": {
+        "en": "Garlic",
+        "zh-CN": "蒜"
+      },
+      "active_recipe_uses": 994,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with useful views; abstain where leaves or cuts are indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "onion",
+      "family": "vegetable",
+      "labels": {
+        "en": "Onion",
+        "zh-CN": "洋葱"
+      },
+      "active_recipe_uses": 507,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "egg",
+      "family": "protein",
+      "labels": {
+        "en": "Egg",
+        "zh-CN": "鸡蛋"
+      },
+      "active_recipe_uses": 472,
+      "canonical_parent": null,
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "ginger",
+      "family": "aromatic",
+      "labels": {
+        "en": "Ginger",
+        "zh-CN": "姜"
+      },
+      "active_recipe_uses": 431,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with useful views; abstain where leaves or cuts are indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "potato",
+      "family": "vegetable",
+      "labels": {
+        "en": "Potato",
+        "zh-CN": "土豆"
+      },
+      "active_recipe_uses": 259,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 214,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "scallion",
+      "family": "aromatic",
+      "labels": {
+        "en": "Scallion",
+        "zh-CN": "葱"
+      },
+      "active_recipe_uses": 230,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with useful views; abstain where leaves or cuts are indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "carrot",
+      "family": "vegetable",
+      "labels": {
+        "en": "Carrot",
+        "zh-CN": "胡萝卜"
+      },
+      "active_recipe_uses": 214,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 532,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "parmesan",
+      "family": "dairy",
+      "labels": {
+        "en": "Parmesan",
+        "zh-CN": "帕玛森奶酪"
+      },
+      "active_recipe_uses": 190,
+      "canonical_parent": "cheese",
+      "evidence_requirement": "visual product candidate requires label or verified packaging evidence if visually indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "butter",
+      "family": "dairy",
+      "labels": {
+        "en": "Butter",
+        "zh-CN": "黄油"
+      },
+      "active_recipe_uses": 189,
+      "canonical_parent": null,
+      "evidence_requirement": "visual product candidate requires label or verified packaging evidence if visually indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "tomato",
+      "family": "vegetable",
+      "labels": {
+        "en": "Tomato",
+        "zh-CN": "番茄"
+      },
+      "active_recipe_uses": 158,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 1160,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "chicken_thigh",
+      "family": "protein",
+      "labels": {
+        "en": "Chicken thigh meat",
+        "zh-CN": "鸡腿肉"
+      },
+      "active_recipe_uses": 120,
+      "canonical_parent": null,
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "milk",
+      "family": "dairy",
+      "labels": {
+        "en": "Milk",
+        "zh-CN": "牛奶"
+      },
+      "active_recipe_uses": 113,
+      "canonical_parent": null,
+      "evidence_requirement": "visual product candidate requires label or verified packaging evidence if visually indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "pork_loin",
+      "family": "protein",
+      "labels": {
+        "en": "Pork tenderloin",
+        "zh-CN": "猪里脊"
+      },
+      "active_recipe_uses": 100,
+      "canonical_parent": null,
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "lemon",
+      "family": "fruit",
+      "labels": {
+        "en": "Lemon",
+        "zh-CN": "柠檬"
+      },
+      "active_recipe_uses": 93,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; verify maturity and processing if visually uncertain",
+      "baseline_source_box_images": 574,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "parsley",
+      "family": "aromatic",
+      "labels": {
+        "en": "Parsley",
+        "zh-CN": "欧芹"
+      },
+      "active_recipe_uses": 88,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with useful views; abstain where leaves or cuts are indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "ground_pork",
+      "family": "protein",
+      "labels": {
+        "en": "Ground Pork",
+        "zh-CN": "猪肉末"
+      },
+      "active_recipe_uses": 85,
+      "canonical_parent": "pork",
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "bell_pepper",
+      "family": "vegetable",
+      "labels": {
+        "en": "Bell Pepper",
+        "zh-CN": "彩椒"
+      },
+      "active_recipe_uses": 83,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 195,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "dried_chili",
+      "family": "distinct_seasoning",
+      "labels": {
+        "en": "Dried Chili",
+        "zh-CN": "干辣椒"
+      },
+      "active_recipe_uses": 81,
+      "canonical_parent": null,
+      "evidence_requirement": "recognizable whole or dried form; powdered or ambiguous forms require corroboration",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "celery",
+      "family": "vegetable",
+      "labels": {
+        "en": "Celery",
+        "zh-CN": "芹菜"
+      },
+      "active_recipe_uses": 79,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "chicken_breast",
+      "family": "protein",
+      "labels": {
+        "en": "Chicken Breast",
+        "zh-CN": "鸡胸肉"
+      },
+      "active_recipe_uses": 71,
+      "canonical_parent": "chicken",
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "mushroom",
+      "family": "fungi_legume_nut",
+      "labels": {
+        "en": "Mushroom",
+        "zh-CN": "蘑菇"
+      },
+      "active_recipe_uses": 70,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with morphology or package evidence; abstain where subtype is indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "zucchini",
+      "family": "vegetable",
+      "labels": {
+        "en": "Zucchini",
+        "zh-CN": "西葫芦"
+      },
+      "active_recipe_uses": 70,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 235,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "eggplant",
+      "family": "vegetable",
+      "labels": {
+        "en": "Eggplant",
+        "zh-CN": "茄子"
+      },
+      "active_recipe_uses": 63,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "spinach",
+      "family": "vegetable",
+      "labels": {
+        "en": "Spinach",
+        "zh-CN": "菠菜"
+      },
+      "active_recipe_uses": 62,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "cream",
+      "family": "dairy",
+      "labels": {
+        "en": "Cream",
+        "zh-CN": "奶油"
+      },
+      "active_recipe_uses": 60,
+      "canonical_parent": null,
+      "evidence_requirement": "visual product candidate requires label or verified packaging evidence if visually indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "shiitake",
+      "family": "fungi_legume_nut",
+      "labels": {
+        "en": "Shiitake mushrooms",
+        "zh-CN": "香菇"
+      },
+      "active_recipe_uses": 59,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with morphology or package evidence; abstain where subtype is indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "shallot",
+      "family": "aromatic",
+      "labels": {
+        "en": "Shallot",
+        "zh-CN": "红葱头"
+      },
+      "active_recipe_uses": 55,
+      "canonical_parent": "onion",
+      "evidence_requirement": "visible identity with useful views; abstain where leaves or cuts are indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "cilantro",
+      "family": "aromatic",
+      "labels": {
+        "en": "Cilantro",
+        "zh-CN": "香菜"
+      },
+      "active_recipe_uses": 53,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with useful views; abstain where leaves or cuts are indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "rice",
+      "family": "staple",
+      "labels": {
+        "en": "Rice",
+        "zh-CN": "米饭"
+      },
+      "active_recipe_uses": 52,
+      "canonical_parent": null,
+      "evidence_requirement": "visual geometry and cooking state; packaging evidence when product identity is ambiguous",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "ingredient-fed2bf6382ade64b",
+      "family": "staple",
+      "labels": {
+        "en": "dried Italian pasta",
+        "zh-CN": "干意大利面"
+      },
+      "active_recipe_uses": 50,
+      "canonical_parent": "pasta",
+      "evidence_requirement": "visual geometry and cooking state; packaging evidence when product identity is ambiguous",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "黄瓜",
+      "family": "vegetable",
+      "labels": {
+        "en": "Cucumber",
+        "zh-CN": "黄瓜"
+      },
+      "active_recipe_uses": 49,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 421,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "pork_ribs",
+      "family": "protein",
+      "labels": {
+        "en": "Pork Ribs",
+        "zh-CN": "排骨"
+      },
+      "active_recipe_uses": 48,
+      "canonical_parent": "pork",
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "tofu",
+      "family": "fungi_legume_nut",
+      "labels": {
+        "en": "Tofu",
+        "zh-CN": "豆腐"
+      },
+      "active_recipe_uses": 48,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with morphology or package evidence; abstain where subtype is indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "pumpkin",
+      "family": "vegetable",
+      "labels": {
+        "en": "Pumpkin",
+        "zh-CN": "南瓜"
+      },
+      "active_recipe_uses": 47,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 1200,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "uncooked_rice",
+      "family": "staple",
+      "labels": {
+        "en": "Rice",
+        "zh-CN": "大米"
+      },
+      "active_recipe_uses": 47,
+      "canonical_parent": null,
+      "evidence_requirement": "visual geometry and cooking state; packaging evidence when product identity is ambiguous",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "white_radish",
+      "family": "vegetable",
+      "labels": {
+        "en": "Daikon radish",
+        "zh-CN": "白萝卜"
+      },
+      "active_recipe_uses": 46,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "firm_tofu",
+      "family": "fungi_legume_nut",
+      "labels": {
+        "en": "Firm tofu",
+        "zh-CN": "北豆腐"
+      },
+      "active_recipe_uses": 45,
+      "canonical_parent": "tofu",
+      "evidence_requirement": "visible identity with morphology or package evidence; abstain where subtype is indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "button_mushroom",
+      "family": "fungi_legume_nut",
+      "labels": {
+        "en": "Button mushroom",
+        "zh-CN": "双孢蘑菇"
+      },
+      "active_recipe_uses": 44,
+      "canonical_parent": "mushroom",
+      "evidence_requirement": "visible identity with morphology or package evidence; abstain where subtype is indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "beef",
+      "family": "protein",
+      "labels": {
+        "en": "Beef",
+        "zh-CN": "牛肉"
+      },
+      "active_recipe_uses": 43,
+      "canonical_parent": null,
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "豌豆",
+      "family": "vegetable",
+      "labels": {
+        "en": "Peas",
+        "zh-CN": "豌豆"
+      },
+      "active_recipe_uses": 43,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "ingredient-ad3ce8a1dbe0c0f8",
+      "family": "vegetable",
+      "labels": {
+        "en": "Napa cabbage",
+        "zh-CN": "大白菜"
+      },
+      "active_recipe_uses": 39,
+      "canonical_parent": "cabbage",
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "thyme",
+      "family": "distinct_seasoning",
+      "labels": {
+        "en": "Thyme",
+        "zh-CN": "百里香"
+      },
+      "active_recipe_uses": 38,
+      "canonical_parent": null,
+      "evidence_requirement": "recognizable whole or dried form; powdered or ambiguous forms require corroboration",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "broccoli",
+      "family": "vegetable",
+      "labels": {
+        "en": "Broccoli",
+        "zh-CN": "西兰花"
+      },
+      "active_recipe_uses": 37,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 273,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "culinary_leek",
+      "family": "aromatic",
+      "labels": {
+        "en": "Leek",
+        "zh-CN": "韭葱"
+      },
+      "active_recipe_uses": 37,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with useful views; abstain where leaves or cuts are indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "pork_belly",
+      "family": "protein",
+      "labels": {
+        "en": "Pork Belly",
+        "zh-CN": "五花肉"
+      },
+      "active_recipe_uses": 37,
+      "canonical_parent": "pork",
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "raw_peeled_shrimp",
+      "family": "protein",
+      "labels": {
+        "en": "Raw peeled shrimp",
+        "zh-CN": "生虾仁"
+      },
+      "active_recipe_uses": 37,
+      "canonical_parent": "shrimp",
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "shrimp",
+      "family": "protein",
+      "labels": {
+        "en": "Shrimp",
+        "zh-CN": "虾"
+      },
+      "active_recipe_uses": 37,
+      "canonical_parent": null,
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "star_anise",
+      "family": "distinct_seasoning",
+      "labels": {
+        "en": "Star Anise",
+        "zh-CN": "八角"
+      },
+      "active_recipe_uses": 37,
+      "canonical_parent": null,
+      "evidence_requirement": "recognizable whole or dried form; powdered or ambiguous forms require corroboration",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "cauliflower",
+      "family": "vegetable",
+      "labels": {
+        "en": "Cauliflower",
+        "zh-CN": "花椰菜"
+      },
+      "active_recipe_uses": 35,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "bay_leaf",
+      "family": "distinct_seasoning",
+      "labels": {
+        "en": "Bay Leaf",
+        "zh-CN": "香叶"
+      },
+      "active_recipe_uses": 34,
+      "canonical_parent": null,
+      "evidence_requirement": "recognizable whole or dried form; powdered or ambiguous forms require corroboration",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "apple",
+      "family": "fruit",
+      "labels": {
+        "en": "Apple",
+        "zh-CN": "苹果"
+      },
+      "active_recipe_uses": 33,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; verify maturity and processing if visually uncertain",
+      "baseline_source_box_images": 935,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "spaghetti",
+      "family": "staple",
+      "labels": {
+        "en": "Spaghetti",
+        "zh-CN": "意面"
+      },
+      "active_recipe_uses": 33,
+      "canonical_parent": "noodles",
+      "evidence_requirement": "visual geometry and cooking state; packaging evidence when product identity is ambiguous",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "chinese_wheat_noodles",
+      "family": "staple",
+      "labels": {
+        "en": "Chinese wheat noodles",
+        "zh-CN": "中式小麦面条"
+      },
+      "active_recipe_uses": 30,
+      "canonical_parent": "noodles",
+      "evidence_requirement": "visual geometry and cooking state; packaging evidence when product identity is ambiguous",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "green_bean",
+      "family": "vegetable",
+      "labels": {
+        "en": "Green Bean",
+        "zh-CN": "四季豆"
+      },
+      "active_recipe_uses": 30,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "white_cabbage",
+      "family": "vegetable",
+      "labels": {
+        "en": "White cabbage",
+        "zh-CN": "卷心菜"
+      },
+      "active_recipe_uses": 28,
+      "canonical_parent": "cabbage",
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "peanut",
+      "family": "fungi_legume_nut",
+      "labels": {
+        "en": "Peanut",
+        "zh-CN": "花生"
+      },
+      "active_recipe_uses": 26,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with morphology or package evidence; abstain where subtype is indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "rosemary",
+      "family": "aromatic",
+      "labels": {
+        "en": "Rosemary",
+        "zh-CN": "迷迭香"
+      },
+      "active_recipe_uses": 23,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with useful views; abstain where leaves or cuts are indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "ingredient-afdf577aa28480c9",
+      "family": "fungi_legume_nut",
+      "labels": {
+        "en": "King oyster mushroom",
+        "zh-CN": "杏鲍菇"
+      },
+      "active_recipe_uses": 22,
+      "canonical_parent": "mushroom",
+      "evidence_requirement": "visible identity with morphology or package evidence; abstain where subtype is indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "bacon",
+      "family": "protein",
+      "labels": {
+        "en": "Bacon",
+        "zh-CN": "培根"
+      },
+      "active_recipe_uses": 21,
+      "canonical_parent": null,
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "bok_choy",
+      "family": "vegetable",
+      "labels": {
+        "en": "Bok Choy",
+        "zh-CN": "青菜"
+      },
+      "active_recipe_uses": 21,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "cod_fillet",
+      "family": "protein",
+      "labels": {
+        "en": "Cod fillet",
+        "zh-CN": "鳕鱼柳"
+      },
+      "active_recipe_uses": 20,
+      "canonical_parent": "fish",
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "dumpling_wrappers",
+      "family": "staple",
+      "labels": {
+        "en": "Dumpling wrappers",
+        "zh-CN": "饺子皮"
+      },
+      "active_recipe_uses": 19,
+      "canonical_parent": null,
+      "evidence_requirement": "visual geometry and cooking state; packaging evidence when product identity is ambiguous",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "mozzarella",
+      "family": "dairy",
+      "labels": {
+        "en": "Mozzarella",
+        "zh-CN": "马苏里拉奶酪"
+      },
+      "active_recipe_uses": 19,
+      "canonical_parent": "cheese",
+      "evidence_requirement": "visual product candidate requires label or verified packaging evidence if visually indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "plain_yogurt",
+      "family": "dairy",
+      "labels": {
+        "en": "Plain yogurt",
+        "zh-CN": "原味酸奶"
+      },
+      "active_recipe_uses": 19,
+      "canonical_parent": "yogurt",
+      "evidence_requirement": "visual product candidate requires label or verified packaging evidence if visually indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "lotus_root",
+      "family": "vegetable",
+      "labels": {
+        "en": "Lotus root",
+        "zh-CN": "莲藕"
+      },
+      "active_recipe_uses": 18,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "dill",
+      "family": "aromatic",
+      "labels": {
+        "en": "Dill",
+        "zh-CN": "莳萝"
+      },
+      "active_recipe_uses": 17,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with useful views; abstain where leaves or cuts are indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "ingredient-0fdb97f0fc25cea6",
+      "family": "protein",
+      "labels": {
+        "en": "Pork shoulder",
+        "zh-CN": "猪肩肉"
+      },
+      "active_recipe_uses": 17,
+      "canonical_parent": null,
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "ingredient-d24634d0b359b3ad",
+      "family": "protein",
+      "labels": {
+        "en": "salmon fillets",
+        "zh-CN": "三文鱼柳"
+      },
+      "active_recipe_uses": 17,
+      "canonical_parent": "fish",
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "lamb_shoulder",
+      "family": "protein",
+      "labels": {
+        "en": "Lamb shoulder",
+        "zh-CN": "羊肩"
+      },
+      "active_recipe_uses": 17,
+      "canonical_parent": "lamb",
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "basil",
+      "family": "aromatic",
+      "labels": {
+        "en": "Basil",
+        "zh-CN": "罗勒"
+      },
+      "active_recipe_uses": 16,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with useful views; abstain where leaves or cuts are indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "bread",
+      "family": "staple",
+      "labels": {
+        "en": "Bread",
+        "zh-CN": "面包"
+      },
+      "active_recipe_uses": 16,
+      "canonical_parent": null,
+      "evidence_requirement": "visual geometry and cooking state; packaging evidence when product identity is ambiguous",
+      "baseline_source_box_images": 1209,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "ingredient-967124a1c936b236",
+      "family": "fungi_legume_nut",
+      "labels": {
+        "en": "Oyster mushroom",
+        "zh-CN": "平菇"
+      },
+      "active_recipe_uses": 15,
+      "canonical_parent": "mushroom",
+      "evidence_requirement": "visible identity with morphology or package evidence; abstain where subtype is indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "walnut",
+      "family": "fungi_legume_nut",
+      "labels": {
+        "en": "Walnut",
+        "zh-CN": "核桃"
+      },
+      "active_recipe_uses": 15,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with morphology or package evidence; abstain where subtype is indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "荷兰豆",
+      "family": "vegetable",
+      "labels": {
+        "en": "Snow peas",
+        "zh-CN": "荷兰豆"
+      },
+      "active_recipe_uses": 15,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "beef_chuck",
+      "family": "protein",
+      "labels": {
+        "en": "Beef chuck",
+        "zh-CN": "牛肩肉"
+      },
+      "active_recipe_uses": 14,
+      "canonical_parent": "beef",
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "lettuce",
+      "family": "vegetable",
+      "labels": {
+        "en": "Lettuce",
+        "zh-CN": "生菜"
+      },
+      "active_recipe_uses": 14,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "whole_mussels",
+      "family": "protein",
+      "labels": {
+        "en": "Whole mussels",
+        "zh-CN": "带壳青口贝"
+      },
+      "active_recipe_uses": 13,
+      "canonical_parent": null,
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "almond",
+      "family": "fungi_legume_nut",
+      "labels": {
+        "en": "Almond",
+        "zh-CN": "杏仁"
+      },
+      "active_recipe_uses": 12,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with morphology or package evidence; abstain where subtype is indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "ingredient-04c88dcbf8d3528f",
+      "family": "vegetable",
+      "labels": {
+        "en": "Kale",
+        "zh-CN": "羽衣甘蓝"
+      },
+      "active_recipe_uses": 11,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "pear",
+      "family": "fruit",
+      "labels": {
+        "en": "Pear",
+        "zh-CN": "梨"
+      },
+      "active_recipe_uses": 11,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; verify maturity and processing if visually uncertain",
+      "baseline_source_box_images": 194,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "pizza_dough",
+      "family": "staple",
+      "labels": {
+        "en": "Pizza Dough",
+        "zh-CN": "披萨面团"
+      },
+      "active_recipe_uses": 11,
+      "canonical_parent": "flour",
+      "evidence_requirement": "visual geometry and cooking state; packaging evidence when product identity is ambiguous",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "pork",
+      "family": "protein",
+      "labels": {
+        "en": "Pork",
+        "zh-CN": "猪肉"
+      },
+      "active_recipe_uses": 11,
+      "canonical_parent": null,
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "salmon",
+      "family": "protein",
+      "labels": {
+        "en": "Salmon",
+        "zh-CN": "三文鱼"
+      },
+      "active_recipe_uses": 11,
+      "canonical_parent": "fish",
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "squid",
+      "family": "protein",
+      "labels": {
+        "en": "Squid",
+        "zh-CN": "鱿鱼"
+      },
+      "active_recipe_uses": 11,
+      "canonical_parent": null,
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "凤梨",
+      "family": "fruit",
+      "labels": {
+        "en": "Pineapple",
+        "zh-CN": "凤梨"
+      },
+      "active_recipe_uses": 11,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; verify maturity and processing if visually uncertain",
+      "baseline_source_box_images": 229,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "cashew",
+      "family": "fungi_legume_nut",
+      "labels": {
+        "en": "Cashews",
+        "zh-CN": "腰果"
+      },
+      "active_recipe_uses": 10,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity with morphology or package evidence; abstain where subtype is indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "mung_bean_sprouts",
+      "family": "fungi_legume_nut",
+      "labels": {
+        "en": "Mung bean sprouts",
+        "zh-CN": "豆芽"
+      },
+      "active_recipe_uses": 10,
+      "canonical_parent": "bean_sprout",
+      "evidence_requirement": "visible identity with morphology or package evidence; abstain where subtype is indistinguishable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "orange",
+      "family": "fruit",
+      "labels": {
+        "en": "Orange",
+        "zh-CN": "橙子"
+      },
+      "active_recipe_uses": 9,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; verify maturity and processing if visually uncertain",
+      "baseline_source_box_images": 823,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "winter_melon",
+      "family": "vegetable",
+      "labels": {
+        "en": "Winter melon",
+        "zh-CN": "冬瓜"
+      },
+      "active_recipe_uses": 9,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "asparagus",
+      "family": "vegetable",
+      "labels": {
+        "en": "Asparagus",
+        "zh-CN": "芦笋"
+      },
+      "active_recipe_uses": 6,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "sweet_potato",
+      "family": "vegetable",
+      "labels": {
+        "en": "Sweet potato",
+        "zh-CN": "红薯"
+      },
+      "active_recipe_uses": 6,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; require source form when prepared, sliced or visually confusable",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "banana",
+      "family": "fruit",
+      "labels": {
+        "en": "Banana",
+        "zh-CN": "香蕉"
+      },
+      "active_recipe_uses": 5,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; verify maturity and processing if visually uncertain",
+      "baseline_source_box_images": 651,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "blueberry",
+      "family": "fruit",
+      "labels": {
+        "en": "Blueberry",
+        "zh-CN": "蓝莓"
+      },
+      "active_recipe_uses": 5,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; verify maturity and processing if visually uncertain",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "lime",
+      "family": "fruit",
+      "labels": {
+        "en": "Lime",
+        "zh-CN": "青柠"
+      },
+      "active_recipe_uses": 5,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; verify maturity and processing if visually uncertain",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "crab",
+      "family": "protein",
+      "labels": {
+        "en": "Crab",
+        "zh-CN": "螃蟹"
+      },
+      "active_recipe_uses": 4,
+      "canonical_parent": null,
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "strawberry",
+      "family": "fruit",
+      "labels": {
+        "en": "Strawberries",
+        "zh-CN": "草莓"
+      },
+      "active_recipe_uses": 4,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; verify maturity and processing if visually uncertain",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "grape",
+      "family": "fruit",
+      "labels": {
+        "en": "Grape",
+        "zh-CN": "葡萄"
+      },
+      "active_recipe_uses": 3,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; verify maturity and processing if visually uncertain",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "mango",
+      "family": "fruit",
+      "labels": {
+        "en": "Mango",
+        "zh-CN": "芒果"
+      },
+      "active_recipe_uses": 3,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; verify maturity and processing if visually uncertain",
+      "baseline_source_box_images": 116,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "oyster",
+      "family": "protein",
+      "labels": {
+        "en": "Oysters",
+        "zh-CN": "牡蛎"
+      },
+      "active_recipe_uses": 3,
+      "canonical_parent": null,
+      "evidence_requirement": "visual hierarchy plus required cut/species/state corroboration when ambiguous; no animal or generic prepared-food labels",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    },
+    {
+      "ingredient_id": "avocado",
+      "family": "fruit",
+      "labels": {
+        "en": "Avocado",
+        "zh-CN": "牛油果"
+      },
+      "active_recipe_uses": 2,
+      "canonical_parent": null,
+      "evidence_requirement": "visible identity; verify maturity and processing if visually uncertain",
+      "baseline_source_box_images": 0,
+      "scope_status": "candidate_target"
+    }
+  ]
+}

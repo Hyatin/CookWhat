@@ -1,0 +1,357 @@
+{
+  "openimages_v7": {
+    "openimages_v7": {
+      "Apple": [
+        "apple",
+        "direct"
+      ],
+      "Banana": [
+        "banana",
+        "direct"
+      ],
+      "Bell pepper": [
+        "bell_pepper",
+        "direct"
+      ],
+      "Bread": [
+        "bread",
+        "direct"
+      ],
+      "Broccoli": [
+        "broccoli",
+        "direct"
+      ],
+      "Cabbage": [
+        "cabbage",
+        "direct"
+      ],
+      "Carrot": [
+        "carrot",
+        "direct"
+      ],
+      "Cucumber": [
+        "黄瓜",
+        "direct"
+      ],
+      "Egg (Food)": [
+        "egg",
+        "review_only_cooked_state"
+      ],
+      "Lemon": [
+        "lemon",
+        "direct"
+      ],
+      "Mango": [
+        "mango",
+        "direct"
+      ],
+      "Orange": [
+        "orange",
+        "direct"
+      ],
+      "Pear": [
+        "pear",
+        "direct"
+      ],
+      "Pineapple": [
+        "凤梨",
+        "direct"
+      ],
+      "Potato": [
+        "potato",
+        "direct"
+      ],
+      "Pumpkin": [
+        "pumpkin",
+        "direct"
+      ],
+      "Shrimp": [
+        "shrimp",
+        "review_only_live_or_prepared"
+      ],
+      "Squid": [
+        "squid",
+        "review_only_live_or_prepared"
+      ],
+      "Tomato": [
+        "tomato",
+        "direct"
+      ],
+      "Zucchini": [
+        "zucchini",
+        "direct"
+      ],
+      "Milk": [
+        "milk",
+        "review_identity_state_or_packaging"
+      ],
+      "Cheese": [
+        "cheese",
+        "review_identity_state_or_packaging"
+      ],
+      "Mushroom": [
+        "mushroom",
+        "review_identity_state_or_packaging"
+      ],
+      "Pasta": [
+        "pasta",
+        "review_identity_state_or_packaging"
+      ],
+      "Crab": [
+        "crab",
+        "review_identity_state_or_packaging"
+      ],
+      "Winter melon": [
+        "winter_melon",
+        "direct"
+      ],
+      "Grape": [
+        "grape",
+        "direct"
+      ],
+      "Strawberry": [
+        "strawberry",
+        "direct"
+      ],
+      "Garden Asparagus": [
+        "asparagus",
+        "direct"
+      ],
+      "Coconut": [
+        "coconut",
+        "direct"
+      ],
+      "Grapefruit": [
+        "grapefruit",
+        "direct"
+      ],
+      "Pomegranate": [
+        "pomegranate",
+        "direct"
+      ]
+    },
+    "lvis_v1": {
+      "apple": [
+        "apple",
+        "direct"
+      ],
+      "banana": [
+        "banana",
+        "direct"
+      ],
+      "bell_pepper": [
+        "bell_pepper",
+        "direct"
+      ],
+      "bread": [
+        "bread",
+        "direct"
+      ],
+      "broccoli": [
+        "broccoli",
+        "direct"
+      ],
+      "carrot": [
+        "carrot",
+        "direct"
+      ],
+      "cucumber": [
+        "黄瓜",
+        "direct"
+      ],
+      "garlic": [
+        "garlic",
+        "direct"
+      ],
+      "lemon": [
+        "lemon",
+        "direct"
+      ],
+      "onion": [
+        "onion",
+        "direct"
+      ],
+      "pear": [
+        "pear",
+        "direct"
+      ],
+      "pineapple": [
+        "凤梨",
+        "direct"
+      ],
+      "potato": [
+        "potato",
+        "direct"
+      ],
+      "pumpkin": [
+        "pumpkin",
+        "direct"
+      ],
+      "strawberry": [
+        "strawberry",
+        "direct"
+      ],
+      "tomato": [
+        "tomato",
+        "direct"
+      ]
+    },
+    "excluded": {
+      "Chicken": "Animal, not raw chicken meat.",
+      "Cattle": "Animal, not beef.",
+      "Pig": "Animal, not pork.",
+      "Fish": "Species and food state are unspecified.",
+      "Seafood": "Broad category, not a canonical ingredient.",
+      "Mushroom": "Generic class cannot identify individual mushroom species."
+    }
+  },
+  "grocery_store": {
+    "Apple": "apple",
+    "Asparagus": "asparagus",
+    "Aubergine": "eggplant",
+    "Avocado": "avocado",
+    "Banana": "banana",
+    "Carrots": "carrot",
+    "Cucumber": "黄瓜",
+    "Garlic": "garlic",
+    "Ginger": "ginger",
+    "Leek": "culinary_leek",
+    "Lemon": "lemon",
+    "Lime": "lime",
+    "Mango": "mango",
+    "Mushroom": "mushroom",
+    "Onion": "onion",
+    "Orange": "orange",
+    "Pear": "pear",
+    "Pineapple": "凤梨",
+    "Potato": "potato",
+    "Tomato": "tomato",
+    "Zucchini": "zucchini",
+    "Milk": "milk",
+    "Green-Bell-Pepper": "bell_pepper",
+    "Orange-Bell-Pepper": "bell_pepper",
+    "Red-Bell-Pepper": "bell_pepper",
+    "Yellow-Bell-Pepper": "bell_pepper"
+  },
+  "commons": {
+    "beef": [
+      "Raw beef",
+      "Beef cuts"
+    ],
+    "pork": [
+      "Raw pork",
+      "Cuts of pork"
+    ],
+    "chicken_breast": [
+      "Chicken breasts"
+    ],
+    "chicken_wing": [
+      "Chicken wings"
+    ],
+    "pork_belly": [
+      "Pork belly"
+    ],
+    "pork_ribs": [
+      "Pork ribs"
+    ],
+    "bacon": [
+      "Bacon"
+    ],
+    "salmon": [
+      "Salmon as food"
+    ],
+    "ingredient-d24634d0b359b3ad": [
+      "Salmon fillets"
+    ],
+    "cod_fillet": [
+      "Cod as food"
+    ],
+    "shrimp": [
+      "Shrimp as food"
+    ],
+    "squid": [
+      "Squid as food"
+    ],
+    "crab": [
+      "Crabs as food"
+    ],
+    "oyster": [
+      "Oysters as food"
+    ],
+    "tofu": [
+      "Tofu"
+    ],
+    "shiitake": [
+      "Lentinula edodes"
+    ],
+    "enoki": [
+      "Enoki"
+    ],
+    "peanut": [
+      "Peanuts"
+    ],
+    "almond": [
+      "Almonds"
+    ],
+    "cashew": [
+      "Cashew nuts"
+    ],
+    "bok_choy": [
+      "Bok choy"
+    ],
+    "lotus_root": [
+      "Lotus root"
+    ],
+    "spinach": [
+      "Spinach as food"
+    ],
+    "cauliflower": [
+      "Cauliflowers"
+    ],
+    "celery": [
+      "Celery"
+    ],
+    "spring_onion": [
+      "Scallions"
+    ],
+    "scallion": [
+      "Scallions"
+    ],
+    "cilantro": [
+      "Coriander leaves"
+    ],
+    "parsley": [
+      "Parsley"
+    ],
+    "basil": [
+      "Basil as food"
+    ],
+    "star_anise": [
+      "Star anise"
+    ],
+    "cinnamon": [
+      "Cinnamon"
+    ],
+    "bay_leaf": [
+      "Bay leaves"
+    ],
+    "dried_chili": [
+      "Dried chili peppers"
+    ],
+    "rice": [
+      "Cooked rice"
+    ],
+    "uncooked_rice": [
+      "Uncooked rice"
+    ],
+    "mozzarella": [
+      "Mozzarella"
+    ],
+    "parmesan": [
+      "Parmigiano Reggiano"
+    ],
+    "butter": [
+      "Butter"
+    ]
+  }
+}

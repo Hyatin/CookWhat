@@ -19,12 +19,14 @@ def plan(args):
     taxonomy = {row["ingredient_id"] for row in json.loads(args.taxonomy.read_text())["classes"]}
     assert all(value[0] in taxonomy for value in rules.values())
     accepted = {class_ids[name]: (name, *rule) for name, rule in rules.items()}
+    excluded = {r["image_id"] for manifest in args.exclude_manifest
+                for r in map(json.loads, manifest.open())}
     by_class, annotations = defaultdict(set), defaultdict(list)
     with args.boxes.open(newline="") as stream:
         next(stream)
         for line in stream:
             image, source, mid, score, x1, x2, y1, y2, occluded, truncated, grouped, depicted, inside = line.rstrip().split(",")
-            if mid not in accepted:
+            if mid not in accepted or image in excluded:
                 continue
             if depicted != "0" or grouped != "0" or not (0 <= float(x1) < float(x2) <= 1 and 0 <= float(y1) < float(y2) <= 1):
                 continue
@@ -38,7 +40,7 @@ def plan(args):
     candidates = set()
     for mid, images in sorted(by_class.items()):
         direct = accepted[mid][-1] == "direct"
-        cap = args.per_class if direct else min(150, args.per_class)
+        cap = args.per_class if direct else min(args.review_per_class, args.per_class)
         candidates.update(sorted(images, key=lambda x: hashlib.sha256(x.encode()).digest())[:cap])
     result = []
     with args.metadata.open(newline="") as stream:
@@ -93,6 +95,9 @@ if __name__ == "__main__":
         parser.add_argument(name, type=Path)
     parser.add_argument("--per-class", type=int, default=1200)
     parser.add_argument("--workers", type=int, default=24)
+    parser.add_argument("--review-per-class", type=int, default=150)
+    parser.add_argument("--exclude-manifest", type=Path, action="append", default=[])
+    parser.add_argument("--resume", action="store_true")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / "images").mkdir(exist_ok=True)
@@ -103,8 +108,18 @@ if __name__ == "__main__":
         temporary.write_text("".join(json.dumps(row,ensure_ascii=False)+"\n" for row in records))
         temporary.replace(manifest)
     records = list(map(json.loads,manifest.open()))
+    done_path = args.output/"assets.jsonl"
+    completed = set()
     counts = Counter()
-    with ThreadPoolExecutor(args.workers) as pool, (args.output/"assets.jsonl").open("w",buffering=1) as stream:
+    if args.resume and done_path.exists():
+        with done_path.open() as previous:
+            for row in map(json.loads, previous):
+                if row["status"] == "staged_upstream_boxes" and (args.output/row["path"]).is_file():
+                    completed.add(row["image_id"])
+        counts["staged_upstream_boxes"] = len(completed)
+        records = [row for row in records if row["image_id"] not in completed]
+    mode = "a" if args.resume else "w"
+    with ThreadPoolExecutor(args.workers) as pool, done_path.open(mode,buffering=1) as stream:
         for row in pool.map(lambda record:acquire(record,args.output), records):
             stream.write(json.dumps(row,ensure_ascii=False)+"\n")
             counts[row["status"]] += 1

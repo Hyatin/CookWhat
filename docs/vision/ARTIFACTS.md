@@ -30,3 +30,10 @@ Windows 工作目录为 /home/jiang_weiyan/CookWhatHybrid-1.3-e195801/reevaluati
 - 人工原始 JSONL、Gold 输出及校准统计位于 data/staging/vision-reevaluation/human-return/。部分 Silver 与独立人工正框校准在 silver-pilot-v1/。
 - RTX 实验输入与产物位于 data/staging/vision-reevaluation/student-crop-v1/。Windows 独立训练任务为 CookWhat-Vision-CropStudent-V1。训练入口为 scripts/train_vision_crop_student.py。
 - Windows 回环内测独立任务为 CookWhat-Vision-CropStudent-Demo-V1，运行 scripts/run_vision_student_demo.py。页面入口为 http://127.0.0.1:18297/，通过计划任务按需启动。用户图像在内存处理，支持确认、删除和手动补充。
+
+## 第一代 100 类
+
+- 目标及来源映射位于 data/vision/hybrid/vision100-targets-v1.json 和 vision100-source-profiles-v1.json。
+- 续跑状态与 SHA256 位于 data/staging/vision-100/progress.json。该目录下保留逐类覆盖、旧证据链接、图像来源清单及四个采集恢复脚本。
+- Windows 计划任务 CookWhat-Vision100-Teachers-Wave001 在 WSL 的 ~/CookWhatHybrid-1.3-e195801/reevaluation/vision100/run-wave-001.sh 运行。teacher-wave-001/reference.jsonl 固定输入 ID 和哈希，dino.jsonl 与 internvl.jsonl 为持久化输出。全波次齐备后可用 scripts/fuse_vision100_teacher_wave.py 生成逐框证据。Pi 侧保留当前融合快照。
+- 两个全图预训练学生架构的 CPU 实测摘要与权重 revision 位于 data/staging/vision-100/architectures/。

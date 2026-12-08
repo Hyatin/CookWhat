@@ -1,0 +1,117 @@
+"""Acquire license-verified Commons candidates for underserved target classes."""
+import argparse
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+import hashlib
+import html
+from io import BytesIO
+import json
+from pathlib import Path
+import re
+from urllib.parse import urlencode
+
+from PIL import Image
+
+from scripts.acquire_domain_pilot import get
+
+API="https://commons.wikimedia.org/w/api.php"
+LICENSE=re.compile(r"^https?://creativecommons.org/(licenses/by(?:-sa)?/|publicdomain/zero/)")
+EXCLUDE=re.compile(r"diagram|logo|icon|drawing|illustration|recipe card",re.I)
+
+
+def metadata(info,key):
+    return html.unescape(re.sub(r"<[^>]*>","",info.get("extmetadata",{}).get(key,{}).get("value",""))).strip()
+
+
+def plan(scope, categories):
+    seen=set()
+    for ingredient, names in categories.items():
+        if ingredient not in scope:
+            continue
+        for category in names:
+            query={"action":"query","generator":"categorymembers","gcmtitle":"Category:"+category,
+                   "gcmtype":"file","gcmlimit":70,"prop":"imageinfo","iiprop":"url|extmetadata|size|mime|sha1",
+                   "format":"json"}
+            for _ in range(2):
+                response=json.loads(get(API+"?"+urlencode(query)))
+                for page in response.get("query",{}).get("pages",{}).values():
+                    info=next(iter(page.get("imageinfo",())),{})
+                    author=metadata(info,"Artist")
+                    license_url=metadata(info,"LicenseUrl")
+                    key=page["pageid"]
+                    if (key in seen or not author or not LICENSE.match(license_url)
+                            or info.get("mime")!="image/jpeg" or info["size"]>8*1024*1024
+                            or info["width"]*info["height"]>24_000_000 or EXCLUDE.search(page["title"])):
+                        continue
+                    seen.add(key)
+                    yield {"source_asset_id":"commons:"+str(key),"ingredient_hint":ingredient,
+                           "source_category":category,"upstream_title":page["title"],"source_url":info["descriptionurl"],
+                           "original_url":info["url"],"original_sha1":info["sha1"],"creator":author,
+                           "license":metadata(info,"LicenseShortName"),"license_url":license_url,
+                           "source_group_id":"commons:"+author,"label_status":"category_hint_needs_identity_and_state_review",
+                           "grade":"Bronze","approved_for_training":False}
+                if not response.get("continue"):
+                    break
+                query.update(response["continue"])
+
+
+def download(root, records, excludes):
+    root.mkdir(exist_ok=True,parents=True)
+    (root/"images").mkdir(exist_ok=True)
+    manifest=root/"assets.jsonl"
+    previous=list(map(json.loads,manifest.open())) if manifest.exists() else []
+    resume={r["source_asset_id"] for r in previous if (root/r["path"]).is_file()}
+    digests={r["sha256"] for r in previous}
+    source_urls=set()
+    for file in excludes:
+        for record in map(json.loads,file.open()):
+            if record.get("sha256"):
+                digests.add(record["sha256"])
+            if record.get("source"):
+                source_urls.add(record["source"])
+    def receive(row):
+        try:
+            data=get(row["original_url"])
+            source_sha=row["original_sha1"]
+            base=16 if re.fullmatch(r"[a-f0-9]{40}",source_sha) else 36
+            if int(hashlib.sha1(data).hexdigest(),16)!=int(source_sha,base):
+                raise ValueError("Source checksum changed")
+            with Image.open(BytesIO(data),formats=["JPEG"]) as image:
+                image.verify()
+            return data
+        except (OSError,ValueError):
+            return None
+    pending=[r for r in records if r["source_asset_id"] not in resume and r["source_url"] not in source_urls]
+    counts=Counter()
+    with manifest.open("a",buffering=1) as stream,ThreadPoolExecutor(max_workers=4) as pool:
+        for row,data in zip(pending,pool.map(receive,pending),strict=True):
+            if data is None:
+                counts["retryable_error"]+=1
+                continue
+            digest=hashlib.sha256(data).hexdigest()
+            if digest in digests:
+                counts["exact_duplicate"]+=1
+                continue
+            digests.add(digest)
+            path="images/"+digest+".jpg"
+            (root/path).write_bytes(data)
+            row={**row,"sha256":digest,"path":path,"acquired_utc":datetime.now(timezone.utc).isoformat()}
+            stream.write(json.dumps(row,ensure_ascii=False)+"\n")
+            counts["downloaded"]+=1
+    print(json.dumps({"selected_with_license":len(records),"new_outcomes":counts},indent=2))
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    for key in ("targets","mapping","output"):
+        p.add_argument(key,type=Path)
+    p.add_argument("--exclude",type=Path,action="append",default=[])
+    a=p.parse_args()
+    a.output.mkdir(parents=True,exist_ok=True)
+    selection=a.output/"selection.jsonl"
+    if not selection.exists():
+        scope={r["ingredient_id"] for r in json.loads(a.targets.read_text())["targets"]}
+        result=list(plan(scope,json.loads(a.mapping.read_text())))
+        selection.write_text("".join(json.dumps(r,ensure_ascii=False)+"\n" for r in result))
+    download(a.output,list(map(json.loads,selection.open())),a.exclude)
