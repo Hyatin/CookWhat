@@ -18,16 +18,23 @@ def build(labels, class_names, source_map, fixture, output):
     candidates=defaultdict(set)
     positives=defaultdict(set)
     with labels.open() as stream:
-        for record in csv.DictReader(stream):
-            key,mid=record["ImageID"],record["LabelName"]
-            if key not in boxes or mid not in canonical or canonical[mid] not in vocabulary:
+        header=next(stream)
+        if next(csv.reader([header]))!=["ImageID","Source","LabelName","Confidence"]:
+            raise ValueError("Unexpected Open Images verified label schema")
+        for line in stream:
+            key=line.partition(",")[0]
+            if key not in boxes:
                 continue
-            if record["Source"] not in {"verification","crowdsource-verification"}:
+            _, provenance, mid, confidence=next(csv.reader([line]))
+            if mid not in canonical or canonical[mid] not in vocabulary:
+                continue
+            if provenance not in {"verification","crowdsource-verification"}:
                 continue
             label=canonical[mid]
-            if record["Confidence"]=="0":
+            value=float(confidence)
+            if value==0:
                 candidates[key].add(label)
-            elif record["Confidence"]=="1":
+            elif value==1:
                 positives[key].add(label)
     annotation_hash=None
     with labels.open("rb") as stream:
