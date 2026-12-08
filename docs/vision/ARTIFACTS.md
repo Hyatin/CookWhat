@@ -53,3 +53,5 @@ Windows 工作目录为 /home/jiang_weiyan/CookWhatHybrid-1.3-e195801/reevaluati
 - data/vision/hybrid/vision300-targets-v1.json 保存 300 类候选。外部训练权重、标签和独立评估能力单独记数。
 - data/staging/vision-100/beta-fixture-v1/ 保存训练清单、审核台账、分级统计和独立 Windows 启动脚本。CookWhat-Vision300-Beta-Student01 写 results/job.log、last.pt、exit-code 和导出权重。
 - data/staging/vision-100/beta-production/ 保存自动模型回收、Pi 纯推理与私有上传验收脚本。新来源任务入口为 resume-beta-acquisition.sh、resume-beta-grocery.sh。新教师入口为 beta-production/queue-teachers.sh 和 CookWhat-Vision300-Teachers-Wave003。融合脚本按 ID 和输入哈希核对。
+- Student01 完整权重已回收，路径为 beta-production/results/dfine-beta-v1/model/model.safetensors。指标和阈值扫描为 beta-production/metrics.json 与 rejection-frontier.json。私有验收日志保留原始上传拒绝及静态副本复测。生产开关未切换。
+- Beta 第三波准备、成果自动收集、背景监督续跑分别使用 beta-production/{stage-teachers,collect-teachers,verified-absence,queue-verified-absence}.sh。损坏的来源 JPEG 记录在 teacher-wave-003/rejected-decode.jsonl。正框或明确缺席均依原始标签或人工证据，未标记项仍忽略。

@@ -39,14 +39,28 @@ def stage(sources, exclude, targets, output, cap, group_cap=1, resize=False):
             dest=output/"images"/(digest+".jpg")
             image_digest = digest
             if resize:
-                with Image.open(path) as raw:
-                    image=ImageOps.exif_transpose(raw).convert("RGB")
-                image.thumbnail((768,768),Image.Resampling.LANCZOS)
-                buffer=BytesIO()
-                image.save(buffer,format="PNG")
                 dest=dest.with_suffix(".png")
-                dest.write_bytes(buffer.getvalue())
-                image_digest=hashlib.sha256(buffer.getvalue()).hexdigest()
+                if dest.exists():
+                    with Image.open(dest,formats=["PNG"]) as cached:
+                        cached.verify()
+                    image_digest=hashlib.sha256(dest.read_bytes()).hexdigest()
+                else:
+                    try:
+                        with Image.open(path) as raw:
+                            image=ImageOps.exif_transpose(raw).convert("RGB")
+                        image.thumbnail((768,768),Image.Resampling.LANCZOS)
+                    except (OSError,ValueError,Image.DecompressionBombError) as error:
+                        with (output/"rejected-decode.jsonl").open("a") as rejected:
+                            rejected.write(json.dumps({"sha256":digest,"id":record["source_asset_id"],
+                                                       "reason":str(error)})+"\n")
+                        continue
+                    buffer=BytesIO()
+                    image.save(buffer,format="PNG",compress_level=1)
+                    data=buffer.getvalue()
+                    temporary=dest.with_suffix(".tmp")
+                    temporary.write_bytes(data)
+                    temporary.replace(dest)
+                    image_digest=hashlib.sha256(data).hexdigest()
             elif not dest.exists():
                 os.link(path,dest)
             groups[group]+=1

@@ -46,6 +46,8 @@ class FoodStudent:
             if threshold is None or not math.isfinite(score) or score < threshold:
                 continue
             x1, y1, x2, y2 = raw_box.tolist()
+            if not all(math.isfinite(value) for value in (x1, y1, x2, y2)):
+                continue
             box = BBox(*(min(1.0, max(0.0, x)) for x in (x1/width,y1/height,x2/width,y2/height)))
             if box.is_valid():
                 evidence.append(Evidence(ingredient, "student", score, box))

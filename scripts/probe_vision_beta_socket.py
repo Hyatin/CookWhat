@@ -1,11 +1,13 @@
 """Measure upload, queue, model and candidate output over the private Beta socket."""
 import argparse
 import hashlib
+from io import BytesIO
 import json
 from pathlib import Path
 import time
 
 import httpx
+from PIL import Image, ImageOps
 
 from scripts.score_vision100_detector_experiment import score_scene
 
@@ -24,20 +26,33 @@ def run(socket, roster, output):
             if hashlib.sha256(data).hexdigest()!=row["sha256"]:
                 raise ValueError(f"{row['id']}: holdout hash mismatch")
             start=time.monotonic()
-            job=client.post("/jobs",headers={**owner,"X-Photo-Sizes":str(len(data))},content=data).raise_for_status().json()
-            while job["status"] not in {"complete","cancelled","timeout"}:
-                if time.monotonic()-start>35:
-                    raise TimeoutError(job["id"])
-                time.sleep(.15)
-                job=client.get("/jobs/"+job["id"],headers=owner).raise_for_status().json()
-            assert client.get("/jobs/"+job["id"],headers={"X-Vision-Owner":"b"*64}).status_code==404
+            def send(payload):
+                job=client.post("/jobs",headers={**owner,"X-Photo-Sizes":str(len(payload))},content=payload).raise_for_status().json()
+                while job["status"] not in {"complete","cancelled","timeout"}:
+                    if time.monotonic()-start>35:
+                        raise TimeoutError(job["id"])
+                    time.sleep(.15)
+                    job=client.get("/jobs/"+job["id"],headers=owner).raise_for_status().json()
+                assert client.get("/jobs/"+job["id"],headers={"X-Vision-Owner":"b"*64}).status_code==404
+                return job
+
+            job=send(data)
+            upload_form="original"
+            if job["photos"] and job["photos"][0].get("error")=="invalid_image":
+                with Image.open(BytesIO(data)) as original:
+                    image=ImageOps.exif_transpose(original).convert("RGB")
+                    image.thumbnail((1024,1024),Image.Resampling.LANCZOS)
+                normalized=BytesIO()
+                image.save(normalized,format="PNG")
+                job=send(normalized.getvalue())
+                upload_form="static_derivative_after_original_rejection"
             elapsed=time.monotonic()-start
             durations.append(elapsed)
             if job["status"]!="complete" or len(job["photos"])!=1 or job["photos"][0].get("error"):
                 raise RuntimeError(f"{row['id']}: {job}")
             hits=job["photos"][0]["candidates"]
             assert all(h.get("tier")=="review" for h in hits), "Candidate bypasses review"
-            results.append({"id":row["id"],"seconds":elapsed,"detections":[{"name":h["id"]} for h in hits]})
+            results.append({"id":row["id"],"seconds":elapsed,"upload_form":upload_form,"detections":[{"name":h["id"]} for h in hits]})
     from math import ceil
     from statistics import median
     saved={"per_image":results,"p50":median(durations),"p95":sorted(durations)[ceil(.95*len(durations))-1]}
