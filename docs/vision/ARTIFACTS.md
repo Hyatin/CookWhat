@@ -37,3 +37,10 @@ Windows 工作目录为 /home/jiang_weiyan/CookWhatHybrid-1.3-e195801/reevaluati
 - 续跑状态与 SHA256 位于 data/staging/vision-100/progress.json。该目录下保留逐类覆盖、旧证据链接、图像来源清单及四个采集恢复脚本。
 - Windows 计划任务 CookWhat-Vision100-Teachers-Wave001 在 WSL 的 ~/CookWhatHybrid-1.3-e195801/reevaluation/vision100/run-wave-001.sh 运行。teacher-wave-001/reference.jsonl 固定输入 ID 和哈希，dino.jsonl 与 internvl.jsonl 为持久化输出。全波次齐备后可用 scripts/fuse_vision100_teacher_wave.py 生成逐框证据。Pi 侧保留当前融合快照。
 - 两个全图预训练学生架构的 CPU 实测摘要与权重 revision 位于 data/staging/vision-100/architectures/。
+
+### 来源扩展与全图学生实验
+
+- 逐类矩阵为 data/staging/vision-100/coverage-v2.json，包含来源配置、已下载候选、已核实训练/开发框及学生结果。用 scripts/report_vision100_coverage.py 的 --profiles 参数更新。
+- Commons 及 Open Images 新增任务恢复入口分别为 resume-commons-v2.sh、resume-openimages-v3.sh。教师两路原始输出、完整融合及分层抽检页面保存在同一暂存目录。
+- 学生模型和预测保存在 detector-results/。Windows 独立任务 CookWhat-Vision100-Student-E0E1 和 CookWhat-Vision100-Student-Balanced 使用 WSL 的 vision100/detector-exp/run.sh 和 run-balanced.sh。last.pt 包含模型、优化器和 epoch。Pi 诊断入口为 run-pi-diagnostics.sh。
+- 带作者、许可与感知哈希的可复现训练清单由 scripts/build_vision100_detector_fixture.py 构建。逆频率对照也已完成 GPU 测试并回收模型。Pi 补充诊断入口为 run-pi-balanced.sh，模型分数用 scripts/score_vision100_detector_experiment.py 汇总。

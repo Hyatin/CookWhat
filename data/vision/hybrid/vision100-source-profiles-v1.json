@@ -353,5 +353,252 @@
     "butter": [
       "Butter"
     ]
+  },
+  "commons_file_search_v2": {
+    "chicken_thigh": {
+      "queries": [
+        "raw chicken thighs",
+        "鸡腿肉"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "pork_loin": {
+      "queries": [
+        "raw pork loin tenderloin cut",
+        "猪里脊"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ground_pork": {
+      "queries": [
+        "raw minced pork meat",
+        "猪肉末"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "cream": {
+      "queries": [
+        "cream dairy whipping cream package",
+        "奶油"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "shallot": {
+      "queries": [
+        "fresh whole shallot bulbs",
+        "红葱头"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ingredient-fed2bf6382ade64b": {
+      "queries": [
+        "uncooked dried pasta",
+        "干意大利面"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "white_radish": {
+      "queries": [
+        "harvested daikon radish root",
+        "白萝卜"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "firm_tofu": {
+      "queries": [
+        "firm tofu block raw",
+        "北豆腐"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "button_mushroom": {
+      "queries": [
+        "Button mushroom ingredient",
+        "双孢蘑菇"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "豌豆": {
+      "queries": [
+        "Peas ingredient",
+        "豌豆"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ingredient-ad3ce8a1dbe0c0f8": {
+      "queries": [
+        "napa Chinese cabbage head",
+        "大白菜"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "thyme": {
+      "queries": [
+        "Thyme ingredient",
+        "百里香"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "raw_peeled_shrimp": {
+      "queries": [
+        "Raw peeled shrimp ingredient",
+        "生虾仁"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "spaghetti": {
+      "queries": [
+        "Spaghetti ingredient",
+        "意面"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "chinese_wheat_noodles": {
+      "queries": [
+        "Chinese wheat noodles ingredient",
+        "中式小麦面条"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "green_bean": {
+      "queries": [
+        "Green Bean ingredient",
+        "四季豆"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "white_cabbage": {
+      "queries": [
+        "White cabbage ingredient",
+        "卷心菜"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "rosemary": {
+      "queries": [
+        "Rosemary ingredient",
+        "迷迭香"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ingredient-afdf577aa28480c9": {
+      "queries": [
+        "King oyster mushroom ingredient",
+        "杏鲍菇"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "dumpling_wrappers": {
+      "queries": [
+        "Dumpling wrappers ingredient",
+        "饺子皮"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "plain_yogurt": {
+      "queries": [
+        "Plain yogurt ingredient",
+        "原味酸奶"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "dill": {
+      "queries": [
+        "Dill ingredient",
+        "莳萝"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ingredient-0fdb97f0fc25cea6": {
+      "queries": [
+        "raw pork shoulder cut",
+        "猪肩肉"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "lamb_shoulder": {
+      "queries": [
+        "Lamb shoulder ingredient",
+        "羊肩"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ingredient-967124a1c936b236": {
+      "queries": [
+        "Oyster mushroom ingredient",
+        "平菇"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "walnut": {
+      "queries": [
+        "Walnut ingredient",
+        "核桃"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "荷兰豆": {
+      "queries": [
+        "Snow peas ingredient",
+        "荷兰豆"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "beef_chuck": {
+      "queries": [
+        "Beef chuck ingredient",
+        "牛肩肉"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "lettuce": {
+      "queries": [
+        "Lettuce ingredient",
+        "生菜"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "whole_mussels": {
+      "queries": [
+        "Whole mussels ingredient",
+        "带壳青口贝"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ingredient-04c88dcbf8d3528f": {
+      "queries": [
+        "Kale ingredient",
+        "羽衣甘蓝"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "pizza_dough": {
+      "queries": [
+        "raw pizza dough ball",
+        "披萨面团"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "mung_bean_sprouts": {
+      "queries": [
+        "Mung bean sprouts ingredient",
+        "豆芽"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "sweet_potato": {
+      "queries": [
+        "Sweet potato ingredient",
+        "红薯"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "blueberry": {
+      "queries": [
+        "Blueberry ingredient",
+        "蓝莓"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    }
   }
 }

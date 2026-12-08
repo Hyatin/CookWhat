@@ -9,6 +9,7 @@ from io import BytesIO
 import json
 from pathlib import Path
 import re
+import sys
 from urllib.parse import urlencode
 
 from PIL import Image
@@ -24,17 +25,21 @@ def metadata(info,key):
     return html.unescape(re.sub(r"<[^>]*>","",info.get("extmetadata",{}).get(key,{}).get("value",""))).strip()
 
 
-def plan(scope, categories):
+def plan(scope, categories, searches):
     seen=set()
-    for ingredient, names in categories.items():
+    for ingredient in dict.fromkeys([*categories, *searches]):
         if ingredient not in scope:
             continue
-        for category in names:
+        for mode, category in [*(("category", name) for name in categories.get(ingredient, ())),
+                               *(("search", name) for name in searches.get(ingredient, {}).get("queries", ()))]:
             query={"action":"query","generator":"categorymembers","gcmtitle":"Category:"+category,
                    "gcmtype":"file","gcmlimit":70,"prop":"imageinfo","iiprop":"url|extmetadata|size|mime|sha1",
                    "format":"json"}
+            if mode == "search":
+                query = {key: value for key, value in query.items() if not key.startswith("gcm")}
+                query.update(generator="search", gsrsearch=category, gsrnamespace=6, gsrlimit=40, iiextmetadatafilter="Artist|LicenseUrl|LicenseShortName")
             for _ in range(2):
-                response=json.loads(get(API+"?"+urlencode(query)))
+                response=json.loads(get(API+"?"+urlencode(query), limit=32*1024*1024))
                 for page in response.get("query",{}).get("pages",{}).values():
                     info=next(iter(page.get("imageinfo",())),{})
                     author=metadata(info,"Artist")
@@ -46,7 +51,7 @@ def plan(scope, categories):
                         continue
                     seen.add(key)
                     yield {"source_asset_id":"commons:"+str(key),"ingredient_hint":ingredient,
-                           "source_category":category,"upstream_title":page["title"],"source_url":info["descriptionurl"],
+                           "source_discovery_method":mode,"source_category":category,"upstream_title":page["title"],"source_url":info["descriptionurl"],
                            "original_url":info["url"],"original_sha1":info["sha1"],"creator":author,
                            "license":metadata(info,"LicenseShortName"),"license_url":license_url,
                            "source_group_id":"commons:"+author,"label_status":"category_hint_needs_identity_and_state_review",
@@ -56,7 +61,7 @@ def plan(scope, categories):
                 query.update(response["continue"])
 
 
-def download(root, records, excludes):
+def download(root, records, excludes, workers=4):
     root.mkdir(exist_ok=True,parents=True)
     (root/"images").mkdir(exist_ok=True)
     manifest=root/"assets.jsonl"
@@ -80,11 +85,12 @@ def download(root, records, excludes):
             with Image.open(BytesIO(data),formats=["JPEG"]) as image:
                 image.verify()
             return data
-        except (OSError,ValueError):
+        except (OSError,ValueError) as error:
+            print(f"{row['source_asset_id']}: {error}", file=sys.stderr, flush=True)
             return None
     pending=[r for r in records if r["source_asset_id"] not in resume and r["source_url"] not in source_urls]
     counts=Counter()
-    with manifest.open("a",buffering=1) as stream,ThreadPoolExecutor(max_workers=4) as pool:
+    with manifest.open("a",buffering=1) as stream,ThreadPoolExecutor(max_workers=workers) as pool:
         for row,data in zip(pending,pool.map(receive,pending),strict=True):
             if data is None:
                 counts["retryable_error"]+=1
@@ -107,11 +113,16 @@ if __name__=="__main__":
     for key in ("targets","mapping","output"):
         p.add_argument(key,type=Path)
     p.add_argument("--exclude",type=Path,action="append",default=[])
+    p.add_argument("--file-search", action="store_true")
+    p.add_argument("--workers",type=int,choices=range(1,5),default=4)
     a=p.parse_args()
     a.output.mkdir(parents=True,exist_ok=True)
     selection=a.output/"selection.jsonl"
     if not selection.exists():
         scope={r["ingredient_id"] for r in json.loads(a.targets.read_text())["targets"]}
-        result=list(plan(scope,json.loads(a.mapping.read_text())))
+        mapping=json.loads(a.mapping.read_text())
+        searches=mapping["commons_file_search_v2"] if a.file_search else {}
+        categories={} if a.file_search else mapping
+        result=list(plan(scope,categories,searches))
         selection.write_text("".join(json.dumps(r,ensure_ascii=False)+"\n" for r in result))
-    download(a.output,list(map(json.loads,selection.open())),a.exclude)
+    download(a.output,list(map(json.loads,selection.open())),a.exclude,a.workers)
