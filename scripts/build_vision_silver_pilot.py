@@ -106,17 +106,35 @@ def apply(output, review):
     total=len(sample)
     if decisions.keys()!=sample.keys():
         raise ValueError(f"Only {len(decisions)}/{total} independent calibration decisions were returned")
-    good=sum(item["decision"]=="confirm" and not item.get("box_edits") for item in decisions.values())
+    if any(item.get("box_edits") for item in decisions.values() if item["decision"]=="confirm"):
+        raise ValueError("Confirmations with box edits require explicit adjudication")
+    positives = sum(item["decision"]=="confirm" for item in decisions.values())
+    complete = sum(item["decision"]=="confirm" and not item.get("note","").strip()
+                   for item in decisions.values())
     z=NormalDist().inv_cdf(policy["confidence_one_sided"])
-    rate=good/total
-    lower=(rate+z*z/(2*total)-z*(rate*(1-rate)/total+z*z/(4*total*total))**.5)/(1+z*z/total)
-    passed=lower>=policy["minimum_lower_bound"]
+
+    def lower_bound(count):
+        rate=count/total
+        return (rate+z*z/(2*total)-z*(rate*(1-rate)/total+z*z/(4*total*total))**.5)/(1+z*z/total)
+
+    positive_lower = lower_bound(positives)
+    complete_lower = lower_bound(complete)
+    passed = positive_lower >= policy["minimum_lower_bound"]
     groups={item["group"] for item in sample.values()}
-    eligible=[{**item,"grade":"Silver","purpose":"auxiliary_train_only","policy":policy["id"]}
+    eligible=[{**item,"grade":"Silver","purpose":"auxiliary_train_only","policy":policy["id"],
+               "supervision":"verified_rule_positive_crop_only","exhaustive":False,
+               "unlabelled_objects":"ignore"}
               for item in rows(output/"population.jsonl") if passed and item["group"] not in groups]
     jsonl(output/"silver.jsonl",eligible)
-    print(json.dumps({"approved":len(eligible),"audited":total,"passed":good,
-                      "wilson_lower":lower,"calibration_pass":passed}))
+    jsonl(output/"human-positive-audit.jsonl",[
+        {**sample[key],"grade":"Gold","split":"audit","state":"raw","exhaustive":not item.get("note","").strip(),
+         "human_note":item.get("note",""),"reviewer":item["reviewer"]}
+        for key,item in decisions.items() if item["decision"]=="confirm"])
+    print(json.dumps({"approved_partial_silver":len(eligible),"audited":total,
+                      "positive_identity_and_box_confirmations":positives,
+                      "complete_scene_confirmations":complete,
+                      "positive_lower_bound":positive_lower,"complete_lower_bound":complete_lower,
+                      "complete_scene_gate_pass":complete_lower>=policy["minimum_lower_bound"]}))
 
 
 if __name__=="__main__":

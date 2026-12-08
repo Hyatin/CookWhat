@@ -46,7 +46,7 @@ def acquire(metadata, historic, holdout, output, mapping=CLASSES, maximum=12):
     with (metadata / "train.txt").open() as stream:
         for raw, index, _ in csv.reader(stream):
             label = classes[int(index)]
-            key = mapping.get(label["Coarse Class Name (str)"])
+            key = mapping.get(label["Class Name (str)"]) or mapping.get(label["Coarse Class Name (str)"])
             if key and (key != "mushroom" or label["Class Name (str)"] == "Brown-Cap-Mushroom"):
                 asset = "grocery:" + raw
                 if asset not in seen_assets and raw.startswith("train/"):

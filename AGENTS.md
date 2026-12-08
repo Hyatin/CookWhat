@@ -955,6 +955,13 @@ repository and production safety rules, scope, quality standards, and release ga
 Verify checkpoints and active jobs before execution, then update the status,
 experiment log, decision record, and artifact index linked from the status.
 
+Follow the current phase in master task §1.3: expand ingredient coverage, train
+eligible subsets promptly, and measure identity, localization, completeness,
+and coverage separately. Preserve verified positive boxes from partial labels.
+Treat unreviewed classes and regions as unknown during training, and reserve
+fully verified examples for complete-scene evaluation. Prioritize a confirmed
+ingredient-list workflow on the Pi, including correction and manual entry.
+
 # 19. Vision Architecture
 
 ## Core Principles
