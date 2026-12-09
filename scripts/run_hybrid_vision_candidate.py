@@ -50,7 +50,8 @@ if __name__ == "__main__":
         if student:
             from backend.app.vision.providers.food_student import FoodStudent
             detector = FoodStudent(args.student_manifest.parent / student["model_dir"],
-                                   student["thresholds"], student["weights_sha256"], modes)
+                                   student["thresholds"], student["weights_sha256"], modes,
+                                   margin=student.get("margin",0.0), max_ingredients=student.get("max_ingredients",6))
         beta = None if args.student_only else load_provider()
         return HybridCandidate(
             modes, student=detector,

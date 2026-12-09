@@ -1,0 +1,2545 @@
+{
+  "openimages_v7": {
+    "openimages_v7": {
+      "Apple": [
+        "apple",
+        "direct"
+      ],
+      "Banana": [
+        "banana",
+        "direct"
+      ],
+      "Bell pepper": [
+        "bell_pepper",
+        "direct"
+      ],
+      "Bread": [
+        "bread",
+        "direct"
+      ],
+      "Broccoli": [
+        "broccoli",
+        "direct"
+      ],
+      "Cabbage": [
+        "cabbage",
+        "direct"
+      ],
+      "Carrot": [
+        "carrot",
+        "direct"
+      ],
+      "Cucumber": [
+        "黄瓜",
+        "direct"
+      ],
+      "Egg (Food)": [
+        "egg",
+        "review_only_cooked_state"
+      ],
+      "Lemon": [
+        "lemon",
+        "direct"
+      ],
+      "Mango": [
+        "mango",
+        "direct"
+      ],
+      "Orange": [
+        "orange",
+        "direct"
+      ],
+      "Pear": [
+        "pear",
+        "direct"
+      ],
+      "Pineapple": [
+        "凤梨",
+        "direct"
+      ],
+      "Potato": [
+        "potato",
+        "direct"
+      ],
+      "Pumpkin": [
+        "pumpkin",
+        "direct"
+      ],
+      "Shrimp": [
+        "shrimp",
+        "review_only_live_or_prepared"
+      ],
+      "Squid": [
+        "squid",
+        "review_only_live_or_prepared"
+      ],
+      "Tomato": [
+        "tomato",
+        "direct"
+      ],
+      "Zucchini": [
+        "zucchini",
+        "direct"
+      ],
+      "Milk": [
+        "milk",
+        "review_identity_state_or_packaging"
+      ],
+      "Cheese": [
+        "cheese",
+        "review_identity_state_or_packaging"
+      ],
+      "Mushroom": [
+        "mushroom",
+        "review_identity_state_or_packaging"
+      ],
+      "Pasta": [
+        "pasta",
+        "review_identity_state_or_packaging"
+      ],
+      "Crab": [
+        "crab",
+        "review_identity_state_or_packaging"
+      ],
+      "Winter melon": [
+        "winter_melon",
+        "direct"
+      ],
+      "Grape": [
+        "grape",
+        "direct"
+      ],
+      "Strawberry": [
+        "strawberry",
+        "direct"
+      ],
+      "Garden Asparagus": [
+        "asparagus",
+        "direct"
+      ],
+      "Coconut": [
+        "coconut",
+        "direct"
+      ],
+      "Grapefruit": [
+        "grapefruit",
+        "direct"
+      ],
+      "Pomegranate": [
+        "pomegranate",
+        "direct"
+      ]
+    },
+    "lvis_v1": {
+      "apple": [
+        "apple",
+        "direct"
+      ],
+      "banana": [
+        "banana",
+        "direct"
+      ],
+      "bell_pepper": [
+        "bell_pepper",
+        "direct"
+      ],
+      "bread": [
+        "bread",
+        "direct"
+      ],
+      "broccoli": [
+        "broccoli",
+        "direct"
+      ],
+      "carrot": [
+        "carrot",
+        "direct"
+      ],
+      "cucumber": [
+        "黄瓜",
+        "direct"
+      ],
+      "garlic": [
+        "garlic",
+        "direct"
+      ],
+      "lemon": [
+        "lemon",
+        "direct"
+      ],
+      "onion": [
+        "onion",
+        "direct"
+      ],
+      "pear": [
+        "pear",
+        "direct"
+      ],
+      "pineapple": [
+        "凤梨",
+        "direct"
+      ],
+      "potato": [
+        "potato",
+        "direct"
+      ],
+      "pumpkin": [
+        "pumpkin",
+        "direct"
+      ],
+      "strawberry": [
+        "strawberry",
+        "direct"
+      ],
+      "tomato": [
+        "tomato",
+        "direct"
+      ]
+    },
+    "excluded": {
+      "Chicken": "Animal, not raw chicken meat.",
+      "Cattle": "Animal, not beef.",
+      "Pig": "Animal, not pork.",
+      "Fish": "Species and food state are unspecified.",
+      "Seafood": "Broad category, not a canonical ingredient.",
+      "Mushroom": "Generic class cannot identify individual mushroom species."
+    }
+  },
+  "grocery_store": {
+    "Apple": "apple",
+    "Asparagus": "asparagus",
+    "Aubergine": "eggplant",
+    "Avocado": "avocado",
+    "Banana": "banana",
+    "Carrots": "carrot",
+    "Cucumber": "黄瓜",
+    "Garlic": "garlic",
+    "Ginger": "ginger",
+    "Leek": "culinary_leek",
+    "Lemon": "lemon",
+    "Lime": "lime",
+    "Mango": "mango",
+    "Mushroom": "mushroom",
+    "Onion": "onion",
+    "Orange": "orange",
+    "Pear": "pear",
+    "Pineapple": "凤梨",
+    "Potato": "potato",
+    "Tomato": "tomato",
+    "Zucchini": "zucchini",
+    "Milk": "milk",
+    "Green-Bell-Pepper": "bell_pepper",
+    "Orange-Bell-Pepper": "bell_pepper",
+    "Red-Bell-Pepper": "bell_pepper",
+    "Yellow-Bell-Pepper": "bell_pepper"
+  },
+  "commons": {
+    "beef": [
+      "Raw beef",
+      "Beef cuts"
+    ],
+    "pork": [
+      "Raw pork",
+      "Cuts of pork"
+    ],
+    "chicken_breast": [
+      "Chicken breasts"
+    ],
+    "chicken_wing": [
+      "Chicken wings"
+    ],
+    "pork_belly": [
+      "Pork belly"
+    ],
+    "pork_ribs": [
+      "Pork ribs"
+    ],
+    "bacon": [
+      "Bacon"
+    ],
+    "salmon": [
+      "Salmon as food"
+    ],
+    "ingredient-d24634d0b359b3ad": [
+      "Salmon fillets"
+    ],
+    "cod_fillet": [
+      "Cod as food"
+    ],
+    "shrimp": [
+      "Shrimp as food"
+    ],
+    "squid": [
+      "Squid as food"
+    ],
+    "crab": [
+      "Crabs as food"
+    ],
+    "oyster": [
+      "Oysters as food"
+    ],
+    "tofu": [
+      "Tofu"
+    ],
+    "shiitake": [
+      "Lentinula edodes"
+    ],
+    "enoki": [
+      "Enoki"
+    ],
+    "peanut": [
+      "Peanuts"
+    ],
+    "almond": [
+      "Almonds"
+    ],
+    "cashew": [
+      "Cashew nuts"
+    ],
+    "bok_choy": [
+      "Bok choy"
+    ],
+    "lotus_root": [
+      "Lotus root"
+    ],
+    "spinach": [
+      "Spinach as food"
+    ],
+    "cauliflower": [
+      "Cauliflowers"
+    ],
+    "celery": [
+      "Celery"
+    ],
+    "spring_onion": [
+      "Scallions"
+    ],
+    "scallion": [
+      "Scallions"
+    ],
+    "cilantro": [
+      "Coriander leaves"
+    ],
+    "parsley": [
+      "Parsley"
+    ],
+    "basil": [
+      "Basil as food"
+    ],
+    "star_anise": [
+      "Star anise"
+    ],
+    "cinnamon": [
+      "Cinnamon"
+    ],
+    "bay_leaf": [
+      "Bay leaves"
+    ],
+    "dried_chili": [
+      "Dried chili peppers"
+    ],
+    "rice": [
+      "Cooked rice"
+    ],
+    "uncooked_rice": [
+      "Uncooked rice"
+    ],
+    "mozzarella": [
+      "Mozzarella"
+    ],
+    "parmesan": [
+      "Parmigiano Reggiano"
+    ],
+    "butter": [
+      "Butter"
+    ]
+  },
+  "commons_file_search_v2": {
+    "chicken_thigh": {
+      "queries": [
+        "raw chicken thighs",
+        "鸡腿肉"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "pork_loin": {
+      "queries": [
+        "raw pork loin tenderloin cut",
+        "猪里脊"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ground_pork": {
+      "queries": [
+        "raw minced pork meat",
+        "猪肉末"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "cream": {
+      "queries": [
+        "cream dairy whipping cream package",
+        "奶油"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "shallot": {
+      "queries": [
+        "fresh whole shallot bulbs",
+        "红葱头"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ingredient-fed2bf6382ade64b": {
+      "queries": [
+        "uncooked dried pasta",
+        "干意大利面"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "white_radish": {
+      "queries": [
+        "harvested daikon radish root",
+        "白萝卜"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "firm_tofu": {
+      "queries": [
+        "firm tofu block raw",
+        "北豆腐"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "button_mushroom": {
+      "queries": [
+        "Button mushroom ingredient",
+        "双孢蘑菇"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "豌豆": {
+      "queries": [
+        "Peas ingredient",
+        "豌豆"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ingredient-ad3ce8a1dbe0c0f8": {
+      "queries": [
+        "napa Chinese cabbage head",
+        "大白菜"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "thyme": {
+      "queries": [
+        "Thyme ingredient",
+        "百里香"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "raw_peeled_shrimp": {
+      "queries": [
+        "Raw peeled shrimp ingredient",
+        "生虾仁"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "spaghetti": {
+      "queries": [
+        "Spaghetti ingredient",
+        "意面"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "chinese_wheat_noodles": {
+      "queries": [
+        "Chinese wheat noodles ingredient",
+        "中式小麦面条"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "green_bean": {
+      "queries": [
+        "Green Bean ingredient",
+        "四季豆"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "white_cabbage": {
+      "queries": [
+        "White cabbage ingredient",
+        "卷心菜"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "rosemary": {
+      "queries": [
+        "Rosemary ingredient",
+        "迷迭香"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ingredient-afdf577aa28480c9": {
+      "queries": [
+        "King oyster mushroom ingredient",
+        "杏鲍菇"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "dumpling_wrappers": {
+      "queries": [
+        "Dumpling wrappers ingredient",
+        "饺子皮"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "plain_yogurt": {
+      "queries": [
+        "Plain yogurt ingredient",
+        "原味酸奶"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "dill": {
+      "queries": [
+        "Dill ingredient",
+        "莳萝"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ingredient-0fdb97f0fc25cea6": {
+      "queries": [
+        "raw pork shoulder cut",
+        "猪肩肉"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "lamb_shoulder": {
+      "queries": [
+        "Lamb shoulder ingredient",
+        "羊肩"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ingredient-967124a1c936b236": {
+      "queries": [
+        "Oyster mushroom ingredient",
+        "平菇"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "walnut": {
+      "queries": [
+        "Walnut ingredient",
+        "核桃"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "荷兰豆": {
+      "queries": [
+        "Snow peas ingredient",
+        "荷兰豆"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "beef_chuck": {
+      "queries": [
+        "Beef chuck ingredient",
+        "牛肩肉"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "lettuce": {
+      "queries": [
+        "Lettuce ingredient",
+        "生菜"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "whole_mussels": {
+      "queries": [
+        "Whole mussels ingredient",
+        "带壳青口贝"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "ingredient-04c88dcbf8d3528f": {
+      "queries": [
+        "Kale ingredient",
+        "羽衣甘蓝"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "pizza_dough": {
+      "queries": [
+        "raw pizza dough ball",
+        "披萨面团"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "mung_bean_sprouts": {
+      "queries": [
+        "Mung bean sprouts ingredient",
+        "豆芽"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "sweet_potato": {
+      "queries": [
+        "Sweet potato ingredient",
+        "红薯"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    },
+    "blueberry": {
+      "queries": [
+        "Blueberry ingredient",
+        "蓝莓"
+      ],
+      "label_status": "discovery_only_requires_identity_state_and_license_verification"
+    }
+  },
+  "configured_commons_discovery": {
+    "garlic": {
+      "queries": [
+        "Garlic ingredient",
+        "蒜 食材"
+      ]
+    },
+    "onion": {
+      "queries": [
+        "Onion ingredient",
+        "洋葱 食材"
+      ]
+    },
+    "egg": {
+      "queries": [
+        "Egg ingredient",
+        "鸡蛋 食材"
+      ]
+    },
+    "ginger": {
+      "queries": [
+        "Ginger ingredient",
+        "姜 食材"
+      ]
+    },
+    "potato": {
+      "queries": [
+        "Potato ingredient",
+        "土豆 食材"
+      ]
+    },
+    "scallion": {
+      "queries": [
+        "Scallion ingredient",
+        "葱 食材"
+      ]
+    },
+    "carrot": {
+      "queries": [
+        "Carrot ingredient",
+        "胡萝卜 食材"
+      ]
+    },
+    "parmesan": {
+      "queries": [
+        "Parmesan ingredient",
+        "帕玛森奶酪 食材"
+      ]
+    },
+    "butter": {
+      "queries": [
+        "Butter ingredient",
+        "黄油 食材"
+      ]
+    },
+    "tomato": {
+      "queries": [
+        "Tomato ingredient",
+        "番茄 食材"
+      ]
+    },
+    "chicken_thigh": {
+      "queries": [
+        "Chicken thigh meat ingredient",
+        "鸡腿肉 食材"
+      ]
+    },
+    "milk": {
+      "queries": [
+        "Milk ingredient",
+        "牛奶 食材"
+      ]
+    },
+    "pork_loin": {
+      "queries": [
+        "Pork tenderloin ingredient",
+        "猪里脊 食材"
+      ]
+    },
+    "lemon": {
+      "queries": [
+        "Lemon ingredient",
+        "柠檬 食材"
+      ]
+    },
+    "parsley": {
+      "queries": [
+        "Parsley ingredient",
+        "欧芹 食材"
+      ]
+    },
+    "ground_pork": {
+      "queries": [
+        "Ground Pork ingredient",
+        "猪肉末 食材"
+      ]
+    },
+    "bell_pepper": {
+      "queries": [
+        "Bell Pepper ingredient",
+        "彩椒 食材"
+      ]
+    },
+    "dried_chili": {
+      "queries": [
+        "Dried Chili ingredient",
+        "干辣椒 食材"
+      ]
+    },
+    "celery": {
+      "queries": [
+        "Celery ingredient",
+        "芹菜 食材"
+      ]
+    },
+    "chicken_breast": {
+      "queries": [
+        "Chicken Breast ingredient",
+        "鸡胸肉 食材"
+      ]
+    },
+    "mushroom": {
+      "queries": [
+        "Mushroom ingredient",
+        "蘑菇 食材"
+      ]
+    },
+    "zucchini": {
+      "queries": [
+        "Zucchini ingredient",
+        "西葫芦 食材"
+      ]
+    },
+    "eggplant": {
+      "queries": [
+        "Eggplant ingredient",
+        "茄子 食材"
+      ]
+    },
+    "spinach": {
+      "queries": [
+        "Spinach ingredient",
+        "菠菜 食材"
+      ]
+    },
+    "cream": {
+      "queries": [
+        "Cream ingredient",
+        "奶油 食材"
+      ]
+    },
+    "shiitake": {
+      "queries": [
+        "Shiitake mushrooms ingredient",
+        "香菇 食材"
+      ]
+    },
+    "shallot": {
+      "queries": [
+        "Shallot ingredient",
+        "红葱头 食材"
+      ]
+    },
+    "cilantro": {
+      "queries": [
+        "Cilantro ingredient",
+        "香菜 食材"
+      ]
+    },
+    "rice": {
+      "queries": [
+        "Rice ingredient",
+        "米饭 食材"
+      ]
+    },
+    "ingredient-fed2bf6382ade64b": {
+      "queries": [
+        "dried Italian pasta ingredient",
+        "干意大利面 食材"
+      ]
+    },
+    "黄瓜": {
+      "queries": [
+        "Cucumber ingredient",
+        "黄瓜 食材"
+      ]
+    },
+    "pork_ribs": {
+      "queries": [
+        "Pork Ribs ingredient",
+        "排骨 食材"
+      ]
+    },
+    "tofu": {
+      "queries": [
+        "Tofu ingredient",
+        "豆腐 食材"
+      ]
+    },
+    "pumpkin": {
+      "queries": [
+        "Pumpkin ingredient",
+        "南瓜 食材"
+      ]
+    },
+    "uncooked_rice": {
+      "queries": [
+        "Rice ingredient",
+        "大米 食材"
+      ]
+    },
+    "white_radish": {
+      "queries": [
+        "Daikon radish ingredient",
+        "白萝卜 食材"
+      ]
+    },
+    "firm_tofu": {
+      "queries": [
+        "Firm tofu ingredient",
+        "北豆腐 食材"
+      ]
+    },
+    "button_mushroom": {
+      "queries": [
+        "Button mushroom ingredient",
+        "双孢蘑菇 食材"
+      ]
+    },
+    "beef": {
+      "queries": [
+        "Beef ingredient",
+        "牛肉 食材"
+      ]
+    },
+    "豌豆": {
+      "queries": [
+        "Peas ingredient",
+        "豌豆 食材"
+      ]
+    },
+    "ingredient-ad3ce8a1dbe0c0f8": {
+      "queries": [
+        "Napa cabbage ingredient",
+        "大白菜 食材"
+      ]
+    },
+    "thyme": {
+      "queries": [
+        "Thyme ingredient",
+        "百里香 食材"
+      ]
+    },
+    "broccoli": {
+      "queries": [
+        "Broccoli ingredient",
+        "西兰花 食材"
+      ]
+    },
+    "culinary_leek": {
+      "queries": [
+        "Leek ingredient",
+        "韭葱 食材"
+      ]
+    },
+    "pork_belly": {
+      "queries": [
+        "Pork Belly ingredient",
+        "五花肉 食材"
+      ]
+    },
+    "raw_peeled_shrimp": {
+      "queries": [
+        "Raw peeled shrimp ingredient",
+        "生虾仁 食材"
+      ]
+    },
+    "shrimp": {
+      "queries": [
+        "Shrimp ingredient",
+        "虾 食材"
+      ]
+    },
+    "star_anise": {
+      "queries": [
+        "Star Anise ingredient",
+        "八角 食材"
+      ]
+    },
+    "cauliflower": {
+      "queries": [
+        "Cauliflower ingredient",
+        "花椰菜 食材"
+      ]
+    },
+    "bay_leaf": {
+      "queries": [
+        "Bay Leaf ingredient",
+        "香叶 食材"
+      ]
+    },
+    "apple": {
+      "queries": [
+        "Apple ingredient",
+        "苹果 食材"
+      ]
+    },
+    "spaghetti": {
+      "queries": [
+        "Spaghetti ingredient",
+        "意面 食材"
+      ]
+    },
+    "chinese_wheat_noodles": {
+      "queries": [
+        "Chinese wheat noodles ingredient",
+        "中式小麦面条 食材"
+      ]
+    },
+    "green_bean": {
+      "queries": [
+        "Green Bean ingredient",
+        "四季豆 食材"
+      ]
+    },
+    "white_cabbage": {
+      "queries": [
+        "White cabbage ingredient",
+        "卷心菜 食材"
+      ]
+    },
+    "peanut": {
+      "queries": [
+        "Peanut ingredient",
+        "花生 食材"
+      ]
+    },
+    "rosemary": {
+      "queries": [
+        "Rosemary ingredient",
+        "迷迭香 食材"
+      ]
+    },
+    "ingredient-afdf577aa28480c9": {
+      "queries": [
+        "King oyster mushroom ingredient",
+        "杏鲍菇 食材"
+      ]
+    },
+    "bacon": {
+      "queries": [
+        "Bacon ingredient",
+        "培根 食材"
+      ]
+    },
+    "bok_choy": {
+      "queries": [
+        "Bok Choy ingredient",
+        "青菜 食材"
+      ]
+    },
+    "cod_fillet": {
+      "queries": [
+        "Cod fillet ingredient",
+        "鳕鱼柳 食材"
+      ]
+    },
+    "dumpling_wrappers": {
+      "queries": [
+        "Dumpling wrappers ingredient",
+        "饺子皮 食材"
+      ]
+    },
+    "mozzarella": {
+      "queries": [
+        "Mozzarella ingredient",
+        "马苏里拉奶酪 食材"
+      ]
+    },
+    "plain_yogurt": {
+      "queries": [
+        "Plain yogurt ingredient",
+        "原味酸奶 食材"
+      ]
+    },
+    "lotus_root": {
+      "queries": [
+        "Lotus root ingredient",
+        "莲藕 食材"
+      ]
+    },
+    "dill": {
+      "queries": [
+        "Dill ingredient",
+        "莳萝 食材"
+      ]
+    },
+    "ingredient-0fdb97f0fc25cea6": {
+      "queries": [
+        "Pork shoulder ingredient",
+        "猪肩肉 食材"
+      ]
+    },
+    "ingredient-d24634d0b359b3ad": {
+      "queries": [
+        "salmon fillets ingredient",
+        "三文鱼柳 食材"
+      ]
+    },
+    "lamb_shoulder": {
+      "queries": [
+        "Lamb shoulder ingredient",
+        "羊肩 食材"
+      ]
+    },
+    "basil": {
+      "queries": [
+        "Basil ingredient",
+        "罗勒 食材"
+      ]
+    },
+    "bread": {
+      "queries": [
+        "Bread ingredient",
+        "面包 食材"
+      ]
+    },
+    "ingredient-967124a1c936b236": {
+      "queries": [
+        "Oyster mushroom ingredient",
+        "平菇 食材"
+      ]
+    },
+    "walnut": {
+      "queries": [
+        "Walnut ingredient",
+        "核桃 食材"
+      ]
+    },
+    "荷兰豆": {
+      "queries": [
+        "Snow peas ingredient",
+        "荷兰豆 食材"
+      ]
+    },
+    "beef_chuck": {
+      "queries": [
+        "Beef chuck ingredient",
+        "牛肩肉 食材"
+      ]
+    },
+    "lettuce": {
+      "queries": [
+        "Lettuce ingredient",
+        "生菜 食材"
+      ]
+    },
+    "whole_mussels": {
+      "queries": [
+        "Whole mussels ingredient",
+        "带壳青口贝 食材"
+      ]
+    },
+    "almond": {
+      "queries": [
+        "Almond ingredient",
+        "杏仁 食材"
+      ]
+    },
+    "ingredient-04c88dcbf8d3528f": {
+      "queries": [
+        "Kale ingredient",
+        "羽衣甘蓝 食材"
+      ]
+    },
+    "pear": {
+      "queries": [
+        "Pear ingredient",
+        "梨 食材"
+      ]
+    },
+    "pizza_dough": {
+      "queries": [
+        "Pizza Dough ingredient",
+        "披萨面团 食材"
+      ]
+    },
+    "pork": {
+      "queries": [
+        "Pork ingredient",
+        "猪肉 食材"
+      ]
+    },
+    "salmon": {
+      "queries": [
+        "Salmon ingredient",
+        "三文鱼 食材"
+      ]
+    },
+    "squid": {
+      "queries": [
+        "Squid ingredient",
+        "鱿鱼 食材"
+      ]
+    },
+    "凤梨": {
+      "queries": [
+        "Pineapple ingredient",
+        "凤梨 食材"
+      ]
+    },
+    "cashew": {
+      "queries": [
+        "Cashews ingredient",
+        "腰果 食材"
+      ]
+    },
+    "mung_bean_sprouts": {
+      "queries": [
+        "Mung bean sprouts ingredient",
+        "豆芽 食材"
+      ]
+    },
+    "orange": {
+      "queries": [
+        "Orange ingredient",
+        "橙子 食材"
+      ]
+    },
+    "winter_melon": {
+      "queries": [
+        "Winter melon ingredient",
+        "冬瓜 食材"
+      ]
+    },
+    "asparagus": {
+      "queries": [
+        "Asparagus ingredient",
+        "芦笋 食材"
+      ]
+    },
+    "sweet_potato": {
+      "queries": [
+        "Sweet potato ingredient",
+        "红薯 食材"
+      ]
+    },
+    "banana": {
+      "queries": [
+        "Banana ingredient",
+        "香蕉 食材"
+      ]
+    },
+    "blueberry": {
+      "queries": [
+        "Blueberry ingredient",
+        "蓝莓 食材"
+      ]
+    },
+    "lime": {
+      "queries": [
+        "Lime ingredient",
+        "青柠 食材"
+      ]
+    },
+    "crab": {
+      "queries": [
+        "Crab ingredient",
+        "螃蟹 食材"
+      ]
+    },
+    "strawberry": {
+      "queries": [
+        "Strawberries ingredient",
+        "草莓 食材"
+      ]
+    },
+    "grape": {
+      "queries": [
+        "Grape ingredient",
+        "葡萄 食材"
+      ]
+    },
+    "mango": {
+      "queries": [
+        "Mango ingredient",
+        "芒果 食材"
+      ]
+    },
+    "oyster": {
+      "queries": [
+        "Oysters ingredient",
+        "牡蛎 食材"
+      ]
+    },
+    "avocado": {
+      "queries": [
+        "Avocado ingredient",
+        "牛油果 食材"
+      ]
+    },
+    "cabbage": {
+      "queries": [
+        "Cabbage ingredient",
+        "白菜 食材"
+      ]
+    },
+    "mint": {
+      "queries": [
+        "Mint ingredient",
+        "薄荷 食材"
+      ]
+    },
+    "scallop": {
+      "queries": [
+        "Scallop meat ingredient",
+        "扇贝柱 食材"
+      ]
+    },
+    "clam": {
+      "queries": [
+        "Clam ingredient",
+        "蛤蜊 食材"
+      ]
+    },
+    "enoki": {
+      "queries": [
+        "Enoki mushrooms ingredient",
+        "金针菇 食材"
+      ]
+    },
+    "毛豆": {
+      "queries": [
+        "Edamame ingredient",
+        "毛豆 食材"
+      ]
+    },
+    "red_cabbage": {
+      "queries": [
+        "Red cabbage ingredient",
+        "红甘蓝 食材"
+      ]
+    },
+    "black_pepper": {
+      "queries": [
+        "Black Pepper ingredient",
+        "黑胡椒 食材"
+      ]
+    },
+    "unsalted_butter": {
+      "queries": [
+        "Unsalted butter ingredient",
+        "无盐黄油 食材"
+      ]
+    },
+    "淡奶油": {
+      "queries": [
+        "Whipping cream ingredient",
+        "淡奶油 食材"
+      ]
+    },
+    "whole_milk": {
+      "queries": [
+        "Whole milk ingredient",
+        "全脂牛奶 食材"
+      ]
+    },
+    "chinese_welsh_onion": {
+      "queries": [
+        "Chinese scallion ingredient",
+        "大葱 食材"
+      ]
+    },
+    "葱": {
+      "queries": [
+        "Green onion ingredient",
+        "葱 食材"
+      ]
+    },
+    "姜": {
+      "queries": [
+        "Fresh ginger ingredient",
+        "姜 食材"
+      ]
+    },
+    "ground_black_pepper": {
+      "queries": [
+        "ground black pepper ingredient",
+        "黑胡椒粉 食材"
+      ]
+    },
+    "ingredient-c94cb6a258dc18f5": {
+      "queries": [
+        "Dried thyme ingredient",
+        "干百里香 食材"
+      ]
+    },
+    "ingredient-69820c3b15fb7e98": {
+      "queries": [
+        "Gruyère cheese ingredient",
+        "格吕耶尔奶酪 食材"
+      ]
+    },
+    "white_pepper": {
+      "queries": [
+        "White pepper ingredient",
+        "白胡椒 食材"
+      ]
+    },
+    "rock_sugar": {
+      "queries": [
+        "Rock sugar ingredient",
+        "冰糖 食材"
+      ]
+    },
+    "bird_eye_chili": {
+      "queries": [
+        "Bird's-eye chili ingredient",
+        "小米辣 食材"
+      ]
+    },
+    "leek": {
+      "queries": [
+        "Yellow garlic chives ingredient",
+        "韭黄 食材"
+      ]
+    },
+    "ground_cumin": {
+      "queries": [
+        "Ground cumin ingredient",
+        "孜然粉 食材"
+      ]
+    },
+    "ingredient-10d3affad7ccde33": {
+      "queries": [
+        "Dried oregano ingredient",
+        "干牛至 食材"
+      ]
+    },
+    "日式味淋": {
+      "queries": [
+        "Japanese mirin ingredient",
+        "日式味淋 食材"
+      ]
+    },
+    "蒜": {
+      "queries": [
+        "Fresh garlic ingredient",
+        "蒜 食材"
+      ]
+    },
+    "长条青椒": {
+      "queries": [
+        "Long green chili pepper ingredient",
+        "长条青椒 食材"
+      ]
+    },
+    "sichuan_peppercorn": {
+      "queries": [
+        "Sichuan Peppercorn ingredient",
+        "花椒 食材"
+      ]
+    },
+    "garam_masala": {
+      "queries": [
+        "Garam masala ingredient",
+        "印度混合香料 食材"
+      ]
+    },
+    "ground_turmeric": {
+      "queries": [
+        "Ground turmeric ingredient",
+        "印度姜黄粉 食材"
+      ]
+    },
+    "ingredient-8cdd21aa5fee8dd4": {
+      "queries": [
+        "Fennel bulb ingredient",
+        "茴香球 食材"
+      ]
+    },
+    "bread_crumb": {
+      "queries": [
+        "Breadcrumbs ingredient",
+        "面包糠 食材"
+      ]
+    },
+    "risotto_rice": {
+      "queries": [
+        "Risotto rice ingredient",
+        "意大利烩饭米 食材"
+      ]
+    },
+    "raisin": {
+      "queries": [
+        "Raisins ingredient",
+        "葡萄干 食材"
+      ]
+    },
+    "ingredient-bd6d5d158d403daf": {
+      "queries": [
+        "Green asparagus ingredient",
+        "绿芦笋 食材"
+      ]
+    },
+    "boneless_chicken_thigh": {
+      "queries": [
+        "Boneless chicken thigh ingredient",
+        "去骨鸡腿肉 食材"
+      ]
+    },
+    "doubanjiang": {
+      "queries": [
+        "Doubanjiang ingredient",
+        "豆瓣酱 食材"
+      ]
+    },
+    "牛里脊": {
+      "queries": [
+        "Beef tenderloin ingredient",
+        "牛里脊 食材"
+      ]
+    },
+    "green_pepper": {
+      "queries": [
+        "Green Pepper ingredient",
+        "青椒 食材"
+      ]
+    },
+    "牛肉末": {
+      "queries": [
+        "Ground beef ingredient",
+        "牛肉末 食材"
+      ]
+    },
+    "ground_cinnamon": {
+      "queries": [
+        "Ground cinnamon ingredient",
+        "肉桂粉 食材"
+      ]
+    },
+    "甜椒粉": {
+      "queries": [
+        "Sweet paprika ingredient",
+        "甜椒粉 食材"
+      ]
+    },
+    "lemon_zest": {
+      "queries": [
+        "Lemon zest ingredient",
+        "柠檬皮屑 食材"
+      ]
+    },
+    "孜然粒": {
+      "queries": [
+        "Cumin seeds ingredient",
+        "孜然粒 食材"
+      ]
+    },
+    "pitted_black_olives": {
+      "queries": [
+        "Pitted black olives ingredient",
+        "黑橄榄（去核） 食材"
+      ]
+    },
+    "cinnamon": {
+      "queries": [
+        "Cinnamon ingredient",
+        "桂皮 食材"
+      ]
+    },
+    "white_sesame_seed": {
+      "queries": [
+        "White sesame seed ingredient",
+        "白芝麻 食材"
+      ]
+    },
+    "八角": {
+      "queries": [
+        "Star anise ingredient",
+        "八角 食材"
+      ]
+    },
+    "香叶": {
+      "queries": [
+        "Bay leaves ingredient",
+        "香叶 食材"
+      ]
+    },
+    "ingredient-9f4682fa838aabdb": {
+      "queries": [
+        "Arborio rice ingredient",
+        "意式阿尔博里奥米 食材"
+      ]
+    },
+    "大鸡腿": {
+      "queries": [
+        "Large chicken leg ingredient",
+        "大鸡腿 食材"
+      ]
+    },
+    "brown_sugar": {
+      "queries": [
+        "Brown sugar ingredient",
+        "红糖 食材"
+      ]
+    },
+    "ingredient-00fd916e37a589d2": {
+      "queries": [
+        "Veal cutlet ingredient",
+        "小牛肉片 食材"
+      ]
+    },
+    "sesame": {
+      "queries": [
+        "Sesame seeds ingredient",
+        "芝麻 食材"
+      ]
+    },
+    "sweet_shortcrust_pastry": {
+      "queries": [
+        "Ready-rolled sweet shortcrust pastry ingredient",
+        "预制甜酥皮 食材"
+      ]
+    },
+    "fermented_black_bean": {
+      "queries": [
+        "Fermented black beans ingredient",
+        "豆豉 食材"
+      ]
+    },
+    "ground_almonds": {
+      "queries": [
+        "Ground almonds ingredient",
+        "杏仁粉 食材"
+      ]
+    },
+    "honey": {
+      "queries": [
+        "Honey ingredient",
+        "蜂蜜 食材"
+      ]
+    },
+    "chives": {
+      "queries": [
+        "Garlic chives ingredient",
+        "韭菜 食材"
+      ]
+    },
+    "fresh_basil": {
+      "queries": [
+        "Fresh basil ingredient",
+        "新鲜罗勒 食材"
+      ]
+    },
+    "ingredient-ea96c272031c8527": {
+      "queries": [
+        "Turkey breast ingredient",
+        "火鸡胸肉 食材"
+      ]
+    },
+    "red_onion": {
+      "queries": [
+        "Red onion ingredient",
+        "红洋葱 食材"
+      ]
+    },
+    "savory_shortcrust_pastry": {
+      "queries": [
+        "Shortcrust pastry ingredient",
+        "咸派酥皮 食材"
+      ]
+    },
+    "ground_white_pepper": {
+      "queries": [
+        "Ground white pepper ingredient",
+        "白胡椒粉 食材"
+      ]
+    },
+    "icing_sugar": {
+      "queries": [
+        "Icing sugar ingredient",
+        "糖粉 食材"
+      ]
+    },
+    "ingredient-ea5466443a31695f": {
+      "queries": [
+        "sweetcorn kernels ingredient",
+        "甜玉米粒 食材"
+      ]
+    },
+    "pepper": {
+      "queries": [
+        "Pepper ingredient",
+        "胡椒 食材"
+      ]
+    },
+    "pine_nut": {
+      "queries": [
+        "Pine nut ingredient",
+        "松子 食材"
+      ]
+    },
+    "香菜": {
+      "queries": [
+        "Coriander leaves ingredient",
+        "香菜 食材"
+      ]
+    },
+    "egg_yolk": {
+      "queries": [
+        "Egg yolk ingredient",
+        "蛋黄 食材"
+      ]
+    },
+    "ground_nutmeg": {
+      "queries": [
+        "Ground nutmeg ingredient",
+        "肉豆蔻粉 食材"
+      ]
+    },
+    "ricotta": {
+      "queries": [
+        "Ricotta ingredient",
+        "里科塔奶酪 食材"
+      ]
+    },
+    "sage": {
+      "queries": [
+        "Sage ingredient",
+        "鼠尾草 食材"
+      ]
+    },
+    "鸡": {
+      "queries": [
+        "Whole chicken ingredient",
+        "鸡 食材"
+      ]
+    },
+    "basmati_rice": {
+      "queries": [
+        "Basmati rice ingredient",
+        "巴斯马蒂米 食材"
+      ]
+    },
+    "capers": {
+      "queries": [
+        "Capers ingredient",
+        "刺山柑 食材"
+      ]
+    },
+    "chinese_cured_pork_belly": {
+      "queries": [
+        "Chinese cured pork belly ingredient",
+        "中式腊肉 食材"
+      ]
+    },
+    "cooked_ham": {
+      "queries": [
+        "Cooked ham ingredient",
+        "熟火腿 食材"
+      ]
+    },
+    "dried_wood_ear": {
+      "queries": [
+        "Dried wood ear ingredient",
+        "干木耳 食材"
+      ]
+    },
+    "green_chili": {
+      "queries": [
+        "Green chili ingredient",
+        "青辣椒 食材"
+      ]
+    },
+    "ingredient-2881dc7de3c9028b": {
+      "queries": [
+        "Celtuce ingredient",
+        "莴笋 食材"
+      ]
+    },
+    "pecorino_romano": {
+      "queries": [
+        "Pecorino Romano ingredient",
+        "佩科里诺奶酪 食材"
+      ]
+    },
+    "花椒": {
+      "queries": [
+        "Sichuan peppercorns ingredient",
+        "花椒 食材"
+      ]
+    },
+    "cherry_tomato": {
+      "queries": [
+        "Cherry tomato ingredient",
+        "樱桃番茄 食材"
+      ]
+    },
+    "chili": {
+      "queries": [
+        "Chili ingredient",
+        "辣椒 食材"
+      ]
+    },
+    "egg_white": {
+      "queries": [
+        "Egg white ingredient",
+        "蛋清 食材"
+      ]
+    },
+    "glutinous_rice": {
+      "queries": [
+        "Glutinous rice ingredient",
+        "糯米 食材"
+      ]
+    },
+    "lamb_leg": {
+      "queries": [
+        "Leg of lamb ingredient",
+        "羊腿 食材"
+      ]
+    },
+    "peeled_shrimp": {
+      "queries": [
+        "Peeled shrimp ingredient",
+        "虾仁 食材"
+      ]
+    },
+    "sour_cream": {
+      "queries": [
+        "Sour cream ingredient",
+        "酸奶油 食材"
+      ]
+    },
+    "清水": {
+      "queries": [
+        "Plain water ingredient",
+        "清水 食材"
+      ]
+    },
+    "鸡翅中": {
+      "queries": [
+        "Chicken wing flats ingredient",
+        "鸡翅中 食材"
+      ]
+    },
+    "baby_bok_choy": {
+      "queries": [
+        "Baby bok choy ingredient",
+        "上海青 食材"
+      ]
+    },
+    "ingredient-6134ebf4a2c79458": {
+      "queries": [
+        "Nutmeg ingredient",
+        "肉豆蔻 食材"
+      ]
+    },
+    "italian_fennel_sausage": {
+      "queries": [
+        "Italian fennel sausage ingredient",
+        "意式茴香鲜香肠 食材"
+      ]
+    },
+    "leaf_celery": {
+      "queries": [
+        "Leaf celery ingredient",
+        "荷兰芹 食材"
+      ]
+    },
+    "long_grain_rice": {
+      "queries": [
+        "Long-grain rice ingredient",
+        "长粒米 食材"
+      ]
+    },
+    "msg": {
+      "queries": [
+        "Monosodium glutamate ingredient",
+        "味精 食材"
+      ]
+    },
+    "soft_tofu": {
+      "queries": [
+        "Soft southern Chinese tofu ingredient",
+        "南豆腐 食材"
+      ]
+    },
+    "黄油": {
+      "queries": [
+        "Butter ingredient",
+        "黄油 食材"
+      ]
+    },
+    "apple_cider": {
+      "queries": [
+        "Cider for cooking ingredient",
+        "苹果酒（烹饪用） 食材"
+      ]
+    },
+    "century_egg": {
+      "queries": [
+        "Century egg ingredient",
+        "皮蛋 食材"
+      ]
+    },
+    "dark_chocolate": {
+      "queries": [
+        "Dark chocolate ingredient",
+        "黑巧克力 食材"
+      ]
+    },
+    "frozen_green_peas": {
+      "queries": [
+        "Frozen green peas ingredient",
+        "冷冻青豌豆 食材"
+      ]
+    },
+    "green_bell_pepper": {
+      "queries": [
+        "Green bell pepper ingredient",
+        "青甜椒 食材"
+      ]
+    },
+    "ground_coriander": {
+      "queries": [
+        "Ground coriander ingredient",
+        "芫荽籽粉 食材"
+      ]
+    },
+    "ingredient-cbb121f49cdd3202": {
+      "queries": [
+        "Turnip ingredient",
+        "芜菁 食材"
+      ]
+    },
+    "tagliatelle": {
+      "queries": [
+        "Tagliatelle ingredient",
+        "意大利宽面 食材"
+      ]
+    },
+    "牛腱子": {
+      "queries": [
+        "Beef shank ingredient",
+        "牛腱子 食材"
+      ]
+    },
+    "bitter_gourd": {
+      "queries": [
+        "Bitter melon ingredient",
+        "苦瓜 食材"
+      ]
+    },
+    "date": {
+      "queries": [
+        "Jujube ingredient",
+        "红枣 食材"
+      ]
+    },
+    "duck": {
+      "queries": [
+        "Duck meat ingredient",
+        "鸭肉 食材"
+      ]
+    },
+    "fish": {
+      "queries": [
+        "Fish ingredient",
+        "鱼 食材"
+      ]
+    },
+    "ingredient-5621782cb8098c04": {
+      "queries": [
+        "Swiss chard ingredient",
+        "瑞士甜菜 食材"
+      ]
+    },
+    "ingredient-89ca01462a3b3077": {
+      "queries": [
+        "Cod loin ingredient",
+        "鳕鱼腰肉 食材"
+      ]
+    },
+    "ingredient-9a4c91f39f9954c8": {
+      "queries": [
+        "Sugar snap peas ingredient",
+        "糖荚豌豆 食材"
+      ]
+    },
+    "ingredient-d5b8589a0297289a": {
+      "queries": [
+        "Choy sum ingredient",
+        "菜心 食材"
+      ]
+    },
+    "pickled_chili": {
+      "queries": [
+        "Pickled chilies ingredient",
+        "泡椒 食材"
+      ]
+    },
+    "pickled_cucumber": {
+      "queries": [
+        "Pickled cucumber ingredient",
+        "酸黄瓜 食材"
+      ]
+    },
+    "pork_chop": {
+      "queries": [
+        "Pork chop ingredient",
+        "猪排 食材"
+      ]
+    },
+    "red_bell_pepper": {
+      "queries": [
+        "Red bell pepper ingredient",
+        "红甜椒 食材"
+      ]
+    },
+    "rolled_oats": {
+      "queries": [
+        "Rolled oats ingredient",
+        "燕麦片 食材"
+      ]
+    },
+    "round_dumpling_wrappers": {
+      "queries": [
+        "Round wheat dumpling wrappers ingredient",
+        "水饺皮 食材"
+      ]
+    },
+    "sandwich_bread": {
+      "queries": [
+        "Sliced sandwich bread ingredient",
+        "吐司面包 食材"
+      ]
+    },
+    "啤酒": {
+      "queries": [
+        "Beer ingredient",
+        "啤酒 食材"
+      ]
+    },
+    "熟猪油": {
+      "queries": [
+        "Rendered lard ingredient",
+        "熟猪油 食材"
+      ]
+    },
+    "baking_soda": {
+      "queries": [
+        "Baking soda ingredient",
+        "小苏打 食材"
+      ]
+    },
+    "beef_brisket": {
+      "queries": [
+        "Beef brisket ingredient",
+        "牛腩 食材"
+      ]
+    },
+    "beef_sirloin": {
+      "queries": [
+        "Sirloin steak ingredient",
+        "牛西冷 食材"
+      ]
+    },
+    "clove": {
+      "queries": [
+        "Cloves ingredient",
+        "丁香 食材"
+      ]
+    },
+    "common_chives": {
+      "queries": [
+        "Chives ingredient",
+        "细香葱 食材"
+      ]
+    },
+    "cooked_sliced_ham": {
+      "queries": [
+        "Cooked sliced ham ingredient",
+        "熟火腿片 食材"
+      ]
+    },
+    "desiccated_coconut": {
+      "queries": [
+        "Desiccated coconut ingredient",
+        "椰丝 食材"
+      ]
+    },
+    "fermented_napa_cabbage": {
+      "queries": [
+        "Fermented napa cabbage ingredient",
+        "酸白菜 食材"
+      ]
+    },
+    "ground_chicken": {
+      "queries": [
+        "Minced chicken ingredient",
+        "鸡肉末 食材"
+      ]
+    },
+    "ice": {
+      "queries": [
+        "Ice cubes ingredient",
+        "冰块 食材"
+      ]
+    },
+    "ingredient-b2d5bb0556f166fc": {
+      "queries": [
+        "cooked beetroot ingredient",
+        "甜菜根（熟） 食材"
+      ]
+    },
+    "rabbit_leg": {
+      "queries": [
+        "Farmed rabbit legs ingredient",
+        "兔腿（养殖） 食材"
+      ]
+    },
+    "roasted_nori_sheets": {
+      "queries": [
+        "Roasted nori sheets ingredient",
+        "海苔片 食材"
+      ]
+    },
+    "turmeric": {
+      "queries": [
+        "Turmeric ingredient",
+        "姜黄 食材"
+      ]
+    },
+    "去壳核桃": {
+      "queries": [
+        "Shelled walnuts ingredient",
+        "去壳核桃 食材"
+      ]
+    },
+    "baguette": {
+      "queries": [
+        "Baguette ingredient",
+        "法棍 食材"
+      ]
+    },
+    "bigoli": {
+      "queries": [
+        "Bigoli ingredient",
+        "意式粗意面 食材"
+      ]
+    },
+    "cassia_bark": {
+      "queries": [
+        "Cassia bark ingredient",
+        "桂皮 食材"
+      ]
+    },
+    "conchiglie": {
+      "queries": [
+        "Conchiglie ingredient",
+        "意式小贝壳面 食材"
+      ]
+    },
+    "cumin": {
+      "queries": [
+        "Cumin ingredient",
+        "孜然 食材"
+      ]
+    },
+    "dried_shiitake": {
+      "queries": [
+        "Dried shiitake ingredient",
+        "干香菇 食材"
+      ]
+    },
+    "duck_breast": {
+      "queries": [
+        "Duck breast ingredient",
+        "鸭胸 食材"
+      ]
+    },
+    "fresh_rosemary": {
+      "queries": [
+        "Fresh rosemary ingredient",
+        "新鲜迷迭香 食材"
+      ]
+    },
+    "fresh_thyme": {
+      "queries": [
+        "Fresh thyme ingredient",
+        "新鲜百里香 食材"
+      ]
+    },
+    "gorgonzola": {
+      "queries": [
+        "Gorgonzola ingredient",
+        "戈贡佐拉蓝纹奶酪 食材"
+      ]
+    },
+    "ground_lamb": {
+      "queries": [
+        "Ground lamb ingredient",
+        "羊肉末 食材"
+      ]
+    },
+    "herbes_de_provence": {
+      "queries": [
+        "Herbes de Provence ingredient",
+        "法式普罗旺斯香草 食材"
+      ]
+    },
+    "ingredient-838b20672351babc": {
+      "queries": [
+        "hake fillets ingredient",
+        "无须鳕鱼柳 食材"
+      ]
+    },
+    "ketchup": {
+      "queries": [
+        "Ketchup ingredient",
+        "番茄沙司 食材"
+      ]
+    },
+    "millet": {
+      "queries": [
+        "Millet ingredient",
+        "小米 食材"
+      ]
+    },
+    "red_pepper": {
+      "queries": [
+        "Red pepper ingredient",
+        "红椒 食材"
+      ]
+    },
+    "vermicelli": {
+      "queries": [
+        "Glass noodles ingredient",
+        "粉丝 食材"
+      ]
+    },
+    "yam": {
+      "queries": [
+        "Chinese yam ingredient",
+        "山药 食材"
+      ]
+    },
+    "caraway_seeds": {
+      "queries": [
+        "Caraway seeds ingredient",
+        "葛缕子 食材"
+      ]
+    },
+    "cheese": {
+      "queries": [
+        "Cheese ingredient",
+        "奶酪 食材"
+      ]
+    },
+    "chili_flake": {
+      "queries": [
+        "Chili Flake ingredient",
+        "辣椒碎 食材"
+      ]
+    },
+    "country_bread": {
+      "queries": [
+        "Country bread ingredient",
+        "乡村面包 食材"
+      ]
+    },
+    "duck_leg": {
+      "queries": [
+        "Duck leg ingredient",
+        "鸭腿 食材"
+      ]
+    },
+    "fine_breadcrumbs": {
+      "queries": [
+        "Fine breadcrumbs ingredient",
+        "法式面包屑 食材"
+      ]
+    },
+    "fontina": {
+      "queries": [
+        "Fontina ingredient",
+        "意大利方提娜奶酪 食材"
+      ]
+    },
+    "ghee": {
+      "queries": [
+        "Ghee ingredient",
+        "酥油 食材"
+      ]
+    },
+    "gochugaru": {
+      "queries": [
+        "Gochugaru ingredient",
+        "韩式辣椒粉 食材"
+      ]
+    },
+    "ham": {
+      "queries": [
+        "Ham ingredient",
+        "火腿 食材"
+      ]
+    },
+    "ingredient-43346c6b95c4fca6": {
+      "queries": [
+        "Chicken drumstick ingredient",
+        "鸡小腿 食材"
+      ]
+    },
+    "ingredient-7bf991b3b702e21a": {
+      "queries": [
+        "Beef brisket chunks ingredient",
+        "牛腩块 食材"
+      ]
+    },
+    "large_prawns": {
+      "queries": [
+        "Large prawns ingredient",
+        "大虾 食材"
+      ]
+    },
+    "paneer": {
+      "queries": [
+        "Paneer ingredient",
+        "印度奶酪 食材"
+      ]
+    },
+    "penne": {
+      "queries": [
+        "Penne ingredient",
+        "笔管面 食材"
+      ]
+    },
+    "pitted_green_olives": {
+      "queries": [
+        "Pitted green olives ingredient",
+        "绿橄榄（去核） 食材"
+      ]
+    },
+    "pressed_tofu": {
+      "queries": [
+        "Pressed tofu ingredient",
+        "豆腐干 食材"
+      ]
+    },
+    "pudding_rice": {
+      "queries": [
+        "Short-grain pudding rice ingredient",
+        "米布丁米 食材"
+      ]
+    },
+    "red_bean": {
+      "queries": [
+        "Red adzuki beans ingredient",
+        "红豆 食材"
+      ]
+    },
+    "red_lentil": {
+      "queries": [
+        "Red lentil ingredient",
+        "红扁豆 食材"
+      ]
+    },
+    "semolina": {
+      "queries": [
+        "Semolina ingredient",
+        "粗粒小麦粉 食材"
+      ]
+    },
+    "sweet_potato_starch_noodles": {
+      "queries": [
+        "Sweet potato noodles ingredient",
+        "红薯粉条 食材"
+      ]
+    },
+    "light_soy_sauce": {
+      "queries": [
+        "Light soy sauce ingredient",
+        "生抽 食材"
+      ]
+    },
+    "菜籽油": {
+      "queries": [
+        "Rapeseed oil ingredient",
+        "菜籽油 食材"
+      ]
+    },
+    "olive_oil": {
+      "queries": [
+        "Olive Oil ingredient",
+        "橄榄油 食材"
+      ]
+    },
+    "corn_starch": {
+      "queries": [
+        "Corn Starch ingredient",
+        "玉米淀粉 食材"
+      ]
+    },
+    "all_purpose_flour": {
+      "queries": [
+        "All-purpose flour ingredient",
+        "中筋面粉 食材"
+      ]
+    },
+    "cooking_wine": {
+      "queries": [
+        "Chinese cooking wine ingredient",
+        "料酒 食材"
+      ]
+    },
+    "sesame_oil": {
+      "queries": [
+        "Sesame Oil ingredient",
+        "香油 食材"
+      ]
+    },
+    "dark_soy_sauce": {
+      "queries": [
+        "Dark soy sauce ingredient",
+        "老抽 食材"
+      ]
+    },
+    "white_wine": {
+      "queries": [
+        "White wine ingredient",
+        "白葡萄酒（烹饪） 食材"
+      ]
+    },
+    "canned_tomatoes": {
+      "queries": [
+        "Canned tomatoes ingredient",
+        "罐装番茄 食材"
+      ]
+    },
+    "flour": {
+      "queries": [
+        "Flour ingredient",
+        "面粉 食材"
+      ]
+    },
+    "ingredient-99ee6955da07b747": {
+      "queries": [
+        "Dijon mustard ingredient",
+        "第戎芥末 食材"
+      ]
+    },
+    "japanese_soy_sauce": {
+      "queries": [
+        "Japanese soy sauce ingredient",
+        "日式酱油 食材"
+      ]
+    },
+    "lemon_juice": {
+      "queries": [
+        "Lemon juice ingredient",
+        "柠檬汁 食材"
+      ]
+    },
+    "black_vinegar": {
+      "queries": [
+        "Chinese black vinegar ingredient",
+        "香醋 食材"
+      ]
+    },
+    "ingredient-ec0e9700e6357f6f": {
+      "queries": [
+        "Canned crushed tomatoes ingredient",
+        "碎番茄罐头 食材"
+      ]
+    },
+    "rice_vinegar": {
+      "queries": [
+        "Rice vinegar ingredient",
+        "米醋 食材"
+      ]
+    },
+    "fish_sauce": {
+      "queries": [
+        "Fish sauce ingredient",
+        "鱼露 食材"
+      ]
+    },
+    "starch": {
+      "queries": [
+        "Starch ingredient",
+        "淀粉 食材"
+      ]
+    },
+    "蚝油": {
+      "queries": [
+        "Oyster sauce ingredient",
+        "蚝油 食材"
+      ]
+    }
+  },
+  "openimages_verified_presence_discovery": {
+    "garlic": "/m/0dbrl",
+    "onion": "/m/0dj75",
+    "egg": "/m/033cnk",
+    "ginger": "/m/0f9n3",
+    "potato": "/m/05vtc",
+    "scallion": "/m/02bctl",
+    "carrot": "/m/0fj52s",
+    "butter": "/m/0chyh",
+    "tomato": "/m/07j87",
+    "milk": "/m/04zpv",
+    "parsley": "/m/05s28",
+    "bell_pepper": "/m/0jg57",
+    "celery": "/m/01xj_",
+    "chicken_breast": "/m/0k5sv46",
+    "mushroom": "/m/052sf",
+    "zucchini": "/m/027pcv",
+    "eggplant": "/m/0cdk2",
+    "spinach": "/m/016rh7",
+    "cream": "/m/08p92x",
+    "shallot": "/m/0c2qc",
+    "黄瓜": "/m/015x4r",
+    "pork_ribs": "/m/078k8j",
+    "tofu": "/m/07s28",
+    "pumpkin": "/m/05zsy",
+    "beef": "/m/0971v",
+    "豌豆": "/m/029cw2",
+    "thyme": "/m/07clf",
+    "broccoli": "/m/0hkxq",
+    "culinary_leek": "/m/013__5",
+    "pork_belly": "/m/058ksc",
+    "shrimp": "/m/0ll1f78",
+    "star_anise": "/m/01bbvg",
+    "cauliflower": "/m/015w7p",
+    "bay_leaf": "/m/015rt",
+    "apple": "/m/014j1m",
+    "spaghetti": "/m/0772h",
+    "green_bean": "/m/054hcy",
+    "peanut": "/m/0fg0m",
+    "rosemary": "/m/06cd7",
+    "bacon": "/m/0h0xm",
+    "mozzarella": "/m/055w7",
+    "dill": "/m/02729",
+    "basil": "/m/01yt8c",
+    "bread": "/m/09728",
+    "ingredient-967124a1c936b236": "/m/054bkc",
+    "walnut": "/m/015_77",
+    "荷兰豆": "/m/02rqpfq",
+    "lettuce": "/m/0fqlj",
+    "almond": "/m/0m4v",
+    "ingredient-04c88dcbf8d3528f": "/m/02r5_b",
+    "pear": "/m/061_f",
+    "salmon": "/m/09777",
+    "squid": "/m/09gys",
+    "凤梨": "/m/0fp6w",
+    "winter_melon": "/m/02cvgx",
+    "asparagus": "/m/02g7g2",
+    "sweet_potato": "/m/0dm32",
+    "banana": "/m/09qck",
+    "blueberry": "/m/0ftbs",
+    "crab": "/m/0n28_",
+    "strawberry": "/m/0fbdb",
+    "grape": "/m/0388q",
+    "mango": "/m/0fldg",
+    "avocado": "/m/01645p",
+    "cabbage": "/m/0fbw6",
+    "clam": "/m/0ffhy",
+    "毛豆": "/m/02wv6b8",
+    "red_cabbage": "/m/06vm6n",
+    "black_pepper": "/m/0139zp",
+    "unsalted_butter": "/m/05yr18_",
+    "ground_black_pepper": "/m/0ggm4tq",
+    "ingredient-c94cb6a258dc18f5": "/m/0ggm5g2",
+    "ingredient-69820c3b15fb7e98": "/m/0f0x2",
+    "garam_masala": "/m/01bp38",
+    "牛里脊": "/m/03jmrd",
+    "cinnamon": "/m/0f0ch",
+    "八角": "/m/01bbvg",
+    "ingredient-9f4682fa838aabdb": "/m/09drxk",
+    "brown_sugar": "/m/02kr76",
+    "honey": "/m/03qmh",
+    "chives": "/m/02m26k",
+    "red_onion": "/m/0cwzg2",
+    "ground_white_pepper": "/m/0dfxdkp",
+    "pine_nut": "/m/01vg5z",
+    "egg_yolk": "/m/02dmz4",
+    "ricotta": "/m/034n3h",
+    "sage": "/m/06p4j",
+    "ingredient-2881dc7de3c9028b": "/m/062dl2",
+    "pecorino_romano": "/m/068kk",
+    "cherry_tomato": "/m/08b4g7",
+    "egg_white": "/m/01zvtl",
+    "glutinous_rice": "/m/01dttb",
+    "sour_cream": "/m/01hn_d",
+    "ingredient-6134ebf4a2c79458": "/m/09lnn",
+    "msg": "/m/0gv88",
+    "黄油": "/m/0chyh",
+    "century_egg": "/m/02sf4s",
+    "dark_chocolate": "/m/0_vpmtw",
+    "green_bell_pepper": "/m/0dj2wpn",
+    "ingredient-cbb121f49cdd3202": "/m/0cl46",
+    "tagliatelle": "/m/02bpwp",
+    "bitter_gourd": "/g/11vjpd_gr",
+    "duck": "/m/07pb77",
+    "ingredient-d5b8589a0297289a": "/m/0cp1qf9",
+    "pickled_cucumber": "/m/0dwn8",
+    "pork_chop": "/m/05hc9_",
+    "red_bell_pepper": "/m/0dfxcvl",
+    "rolled_oats": "/m/08186b",
+    "啤酒": "/m/01599",
+    "beef_sirloin": "/m/04fyb1",
+    "common_chives": "/m/01n40",
+    "turmeric": "/m/07cnc",
+    "baguette": "/m/01rrrx",
+    "bigoli": "/m/0263_br",
+    "conchiglie": "/m/08llml",
+    "cumin": "/m/01qs2",
+    "gorgonzola": "/m/01z2x2",
+    "herbes_de_provence": "/m/016p7h",
+    "ketchup": "/m/0ht80",
+    "millet": "/m/09gpl",
+    "cheese": "/m/01nkt",
+    "ghee": "/m/01f3v2",
+    "ham": "/m/03q2b",
+    "paneer": "/m/03r1s9",
+    "penne": "/m/050_xm",
+    "semolina": "/m/0294h7",
+    "olive_oil": "/m/05ml4",
+    "corn_starch": "/m/02dszx",
+    "all_purpose_flour": "/m/05yr1lg",
+    "sesame_oil": "/m/03nn2g",
+    "white_wine": "/m/02wsb25",
+    "flour": "/m/0fkw3",
+    "ingredient-99ee6955da07b747": "/m/0dfxcnz",
+    "lemon_juice": "/m/04ggf3y",
+    "fish_sauce": "/m/0ckpn",
+    "starch": "/m/06x3w",
+    "蚝油": "/m/05nqf_"
+  }
+}

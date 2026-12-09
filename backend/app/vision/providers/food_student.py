@@ -8,7 +8,7 @@ from ..schemas import BBox
 
 
 class FoodStudent:
-    def __init__(self, model_dir, thresholds, weights_sha256, allowed_classes, threads=2):
+    def __init__(self, model_dir, thresholds, weights_sha256, allowed_classes, threads=2, *, margin=0.0, max_ingredients=6):
         import torch
         from transformers import AutoImageProcessor, AutoModelForObjectDetection
 
@@ -27,28 +27,36 @@ class FoodStudent:
         self.labels = self.model.config.id2label
         if not set(thresholds) <= set(self.labels.values()):
             raise ValueError("Thresholds reference untrained labels")
+        if not math.isfinite(margin) or not 0 <= margin <= 1 or not 1 <= max_ingredients <= 12:
+            raise ValueError("Invalid student candidate limits")
         self.thresholds = thresholds
+        self.margin = margin
+        self.max_ingredients = max_ingredients
 
     def __call__(self, image):
-        width, height = image.size
         with self.torch.inference_mode():
             inputs = self.processor(images=image, return_tensors="pt")
             prediction = self.model(**inputs)
-            floor = min((v for v in self.thresholds.values() if v is not None), default=1)
-            detections = self.processor.post_process_object_detection(
-                prediction, threshold=floor, target_sizes=[(height, width)]
-            )[0]
-        evidence = []
-        for label, score, raw_box in zip(detections["labels"], detections["scores"], detections["boxes"], strict=True):
-            ingredient = self.labels[int(label)]
+            # A large sigmoid score alone is weak for partially labeled training.
+            # Compare the strongest two labels for the same query before emitting it.
+            scores = prediction.logits[0].sigmoid()
+            values, labels = scores.topk(min(2, scores.shape[1]), dim=1)
+            raw = prediction.pred_boxes[0]
+        best = {}
+        for indices, confidence, normalized_box in zip(labels, values, raw, strict=True):
+            ingredient = self.labels[int(indices[0])]
             threshold = self.thresholds.get(ingredient)
-            score = float(score)
-            if threshold is None or not math.isfinite(score) or score < threshold:
+            score = float(confidence[0])
+            runner_up = float(confidence[1]) if confidence.numel()>1 else 0.0
+            if (threshold is None or not math.isfinite(score) or score < threshold
+                    or score-runner_up < self.margin):
                 continue
-            x1, y1, x2, y2 = raw_box.tolist()
+            cx,cy,w,h=normalized_box.tolist()
+            raw_box=(cx-w/2,cy-h/2,cx+w/2,cy+h/2)
+            x1, y1, x2, y2 = raw_box
             if not all(math.isfinite(value) for value in (x1, y1, x2, y2)):
                 continue
-            box = BBox(*(min(1.0, max(0.0, x)) for x in (x1/width,y1/height,x2/width,y2/height)))
-            if box.is_valid():
-                evidence.append(Evidence(ingredient, "student", score, box))
-        return evidence
+            box = BBox(*(min(1.0, max(0.0, x)) for x in (x1,y1,x2,y2)))
+            if box.is_valid() and (ingredient not in best or score>best[ingredient].score):
+                best[ingredient]=Evidence(ingredient,"student",score,box)
+        return sorted(best.values(),key=lambda entry:(-entry.score,entry.ingredient_id))[:self.max_ingredients]

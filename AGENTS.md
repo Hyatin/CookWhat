@@ -963,10 +963,17 @@ fully verified examples for complete-scene evaluation. Prioritize a confirmed
 ingredient-list workflow on the Pi, including correction and manual entry.
 The Vision 300 Beta production pipeline targets 300 actual learned categories.
 100 and 200 are internal checkpoints. The owner authorizes earlier optional
-Beta deployment once real whole-photo utility, unknown rejection, explicit
+Beta deployment once real whole-photo utility, bounded low-confidence output, explicit
 confirmation, correction, privacy, independent disable, rollback, and existing
 site regression gates pass. Report actual candidate, trained, and validated
 coverage separately. Keep deterministic restart, provenance and batch logs.
+For Vision 300 Beta, traceable weak labels, pseudo-labels and partial targets
+can enter weighted experimental training without manual signoff per class or
+source. Keep Gold and independent evaluation distinct. Do not generate batches
+requiring user review. The historical eight-class fixed-detector gates apply
+only to that historical pipeline. Use the master's basic product acceptance
+for the authorized Beta release.
+
 
 # 19. Vision Architecture
 

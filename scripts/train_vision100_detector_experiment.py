@@ -90,7 +90,7 @@ def train(args):
         order = (torch.multinomial(weights, len(weights), replacement=True, generator=rng)
                  if args.balanced else torch.randperm(len(weights), generator=rng))
         total = 0.0
-        for index in order:
+        for step,index in enumerate(order,1):
             row = splits["train"][int(index)]
             optimizer.zero_grad(set_to_none=True)
             logits, boxes, target, classes = example(model, processor, args.manifest.parent, row, labels, args.device)
@@ -115,6 +115,9 @@ def train(args):
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             optimizer.step()
             total += loss.item()
+            if step % 250 == 0:
+                print(json.dumps({"epoch":epoch+1,"step":step,"steps":len(order),
+                                  "mean_loss":total/step}),flush=True)
         temporary = checkpoint.with_suffix(".tmp")
         torch.save({"epoch": epoch+1, "model": model.state_dict(), "optimizer": optimizer.state_dict()}, temporary)
         temporary.replace(checkpoint)

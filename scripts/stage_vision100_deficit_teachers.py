@@ -18,7 +18,7 @@ def stage(sources, exclude, targets, output, cap, group_cap=1, resize=False):
     grouped=defaultdict(list)
     for source in sources:
         for record in rows(source/"assets.jsonl"):
-            label=record["ingredient_hint"]
+            label=record.get("ingredient_hint") or record.get("ingredient_id")
             if label in lexicon and record["sha256"] not in excluded:
                 grouped[label].append((source,record))
     output.mkdir(parents=True,exist_ok=True)

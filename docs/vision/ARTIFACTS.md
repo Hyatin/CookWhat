@@ -64,3 +64,5 @@ Pi 用户服务 cookwhat-vision-supervisor.service 已启用，用户已设置 l
 
 检查运行服务使用 `systemctl --user status cookwhat-vision-supervisor`，日志使用 `journalctl --user -u cookwhat-vision-supervisor`。计划任务处于运行状态时，重启 Pi Supervisor 后仍从远端持久化记录接管。恢复单个失败任务优先保留其 .log、.result.json 及检查点，由自动退避重试。连续五次异常才转入阻塞。生产发布路径独立。
 - Windows 重启审计存于 data/staging/vision-100/supervisor/reboot-audit.json。2026-12-09 起，新注册 Windows GPU 任务启用启动及用户登录触发器；Pi 仍会重连并补调度。调度器根据持久化退出结果、输入哈希和任务锁恢复，勿删除活动锁文件。
+- 弱监督批次及收据由 scripts/build_vision300_weak_fixture.py 生成，清单位于 supervisor/training-inputs/weak-*/。Pi 任务覆盖见 supervisor/state.json，单批模型产物落于 supervisor/student-<清单 SHA 前缀>/。
+- Open Images 弱出现证据位于 oi-presence/。分批下载由 resume-oi-presence.sh 及 supervisor 的 presence-acquisition 接管；同一批共享锁。来源清单及审计地图见 data/vision/hybrid/vision300-source-profiles-v1.json。

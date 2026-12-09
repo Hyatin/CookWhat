@@ -63,6 +63,7 @@ def worker(name):
 def graph(state):
     jobs = {"adopt": (), "coverage": ("adopt",), "calibrate": ("adopt",),
             "student02-private": ("adopt",), "acquisition": ("coverage",),
+            "presence-acquisition": ("coverage",),
             "teacher-004": ("coverage", "calibrate")}
     jobs["training-input"] = ("calibrate",)
     for path in sorted((STATE/"approved-training").glob("*.json")):
