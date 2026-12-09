@@ -309,6 +309,10 @@ def teacher(name, report):
         # Reuse a completed remote job if a reboot interrupted collection.
         terminal=wsl(f"cd {remote}\ncat exit-code 2>/dev/null || true\n",capture_output=True).stdout.strip()
         if terminal!="0":
+            jobs=json.loads((S/"state.json").read_text())["jobs"]
+            if any(key.startswith("student-") and data.get("status") in {"dispatching","running"}
+                   for key,data in jobs.items()):
+                return 2, {"reason":"Training owns or is queued for the GPU; teacher input is frozen"}
             wsl(f"cd {remote}\nif test -f exit-code; then cp exit-code exit-code.previous; rm exit-code; fi\n")
             schedule(task,f"{remote}/run.sh")
             time.sleep(8)
