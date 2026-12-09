@@ -19,6 +19,10 @@ def run(args):
                  if counts[en.casefold()]==1 and names[en.casefold()]!="date"}
     for key in ["uncooked_rice","rice","chicken","pork","fish"]:
         mapping={mid:label for mid,label in mapping.items() if label!=key}
+    if args.coverage:
+        coverage={r["ingredient_id"]:r["source_candidate_images"]
+                  for r in json.loads(args.coverage.read_text())["per_target"]}
+        mapping={mid:label for mid,label in mapping.items() if coverage.get(label,0)<150}
     args.output.mkdir(parents=True,exist_ok=True)
     (args.output/"images").mkdir(exist_ok=True)
     assets=args.output/"assets.jsonl"
@@ -80,6 +84,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for name in ("targets","classes","labels","metadata","output"):
         p.add_argument(name,type=Path)
+    p.add_argument("--coverage",type=Path)
     p.add_argument("--exclude",type=Path,action="append",default=[])
     p.add_argument("--per-class",type=int,default=80)
     run(p.parse_args())

@@ -66,6 +66,7 @@ def graph(state):
             "presence-acquisition": ("coverage",),
             "teacher-004": ("coverage", "calibrate")}
     jobs["training-input"] = ("calibrate",)
+    jobs["absence-scale"] = ("calibrate",)
     for path in sorted((STATE/"approved-training").glob("*.json")):
         if len(path.stem)==16 and all(c in "0123456789abcdef" for c in path.stem):
             jobs[f"student-{path.stem}"] = ("calibrate",)
