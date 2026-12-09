@@ -39,7 +39,7 @@ def lock(path):
 
 
 def worker(name):
-    from scripts.vision_supervisor_jobs import execute
+    from scripts.vision_supervisor_jobs import WindowsUnavailable, execute
     with lock(STATE / f"{name}.lock") or open(os.devnull) as guard:
         if guard.name == os.devnull:
             return
@@ -52,6 +52,8 @@ def worker(name):
         try:
             report(phase="starting")
             code, details = execute(name, report)
+        except WindowsUnavailable as error:
+            code, details = 2, {"reason":str(error),"phase":"waiting_windows_reconnect"}
         except Exception as error:
             traceback.print_exc()
             code, details = 1, {"error": str(error)}
@@ -81,6 +83,9 @@ def supervise():
         raise SystemExit("Supervisor already active")
     state_path = STATE / "state.json"
     known = load(state_path).get("jobs", {})
+    for entry in known.values():
+        if entry.get("status") in {"dispatching", "running", "stalled"}:
+            entry["status"] = "resume_pending"
     while True:
         now = time.time()
         jobs = graph(known)

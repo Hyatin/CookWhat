@@ -118,18 +118,45 @@ def parse(text):
     return []
 
 
+def recover_journal(path, expected):
+    """Retry a torn final append, preserving and validating committed results."""
+    done = set()
+    if not path.exists():
+        return done
+    with path.open("rb+") as stream:
+        while True:
+            offset = stream.tell()
+            line = stream.readline()
+            if not line:
+                break
+            if not line.endswith(b"\n"):
+                stream.truncate(offset)
+                stream.flush()
+                os.fsync(stream.fileno())
+                break
+            row = json.loads(line)
+            if expected.get(row["id"]) != row["sha256"] or row["id"] in done:
+                raise ValueError(f"{path}: inconsistent persisted image {row['id']}")
+            done.add(row["id"])
+    return done
+
+
 def run(args):
+    with args.roster.open() as stream:
+        roster = list(map(json.loads, stream))
+    expected = {r["id"]:r["sha256"] for r in roster}
+    if len(expected)!=len(roster) or len(set(expected.values()))!=len(roster):
+        raise ValueError("Duplicate image identity in teacher roster")
+    done = recover_journal(args.output, expected)
+    if len(done)==len(roster):
+        return
     start = perf_counter()
     model = provider(args)
     load_seconds = perf_counter() - start
-    done = set()
-    if args.output.exists():
-        with args.output.open() as stream:
-            done = {row["sha256"] for row in map(json.loads, stream)}
     torch = sys.modules.get("torch")
-    with args.roster.open() as stream, args.output.open("a", buffering=1) as output:
-        for record in map(json.loads, stream):
-            if record["sha256"] in done:
+    with args.output.open("a", buffering=1) as output:
+        for record in roster:
+            if record["id"] in done:
                 continue
             path = args.roster.parent / record["path"]
             if hashlib.sha256(path.read_bytes()).hexdigest() != record["sha256"]:

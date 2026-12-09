@@ -63,3 +63,4 @@ Pi 用户服务 cookwhat-vision-supervisor.service 已启用，用户已设置 l
 已校准的新训练输入放入 supervisor/training-inputs/ 的独立目录，保留图片、manifest.json 和 quality-receipt.json。质量收据使用 cookwhat-source-calibrated-partial-v1，绑定 manifest_sha256 和 audit_sha256。仅源范围吻合的 Gold/Silver 可写入收据。教师输出和待审核分层队列保留在对应批次目录，未校准结果不得转作收据。
 
 检查运行服务使用 `systemctl --user status cookwhat-vision-supervisor`，日志使用 `journalctl --user -u cookwhat-vision-supervisor`。计划任务处于运行状态时，重启 Pi Supervisor 后仍从远端持久化记录接管。恢复单个失败任务优先保留其 .log、.result.json 及检查点，由自动退避重试。连续五次异常才转入阻塞。生产发布路径独立。
+- Windows 重启审计存于 data/staging/vision-100/supervisor/reboot-audit.json。2026-12-09 起，新注册 Windows GPU 任务启用启动及用户登录触发器；Pi 仍会重连并补调度。调度器根据持久化退出结果、输入哈希和任务锁恢复，勿删除活动锁文件。

@@ -28,8 +28,19 @@ def python(module, *args, **kwargs):
     return subprocess.run([sys.executable, "-u", "-m", module, *map(str,args)], check=True, **kwargs)
 
 
+class WindowsUnavailable(RuntimeError):
+    pass
+
+
 def ssh(command, **kwargs):
-    return subprocess.run([*SSH, command], check=True, timeout=kwargs.pop("timeout", 40), **kwargs)
+    try:
+        return subprocess.run([*SSH, command], check=True, timeout=kwargs.pop("timeout", 40), **kwargs)
+    except subprocess.CalledProcessError as error:
+        if error.returncode == 255:
+            raise WindowsUnavailable("Windows SSH unavailable; retaining remote checkpoint") from error
+        raise
+    except subprocess.TimeoutExpired as error:
+        raise WindowsUnavailable("Windows request timed out; retaining remote checkpoint") from error
 
 
 def wsl(script, **kwargs):
@@ -53,8 +64,10 @@ def schedule(name, runner):
     powershell(fr"""
     $ErrorActionPreference='Stop';
     $a=New-ScheduledTaskAction -Execute 'C:\Windows\System32\wsl.exe' -Argument '-d Ubuntu-24.04 -- bash {runner}';
-    $s=New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Hours 12);
-    Register-ScheduledTask -TaskName '{name}' -Action $a -Settings $s -User ([System.Security.Principal.WindowsIdentity]::GetCurrent().Name) -RunLevel Limited -Force | Out-Null;
+    $owner=[System.Security.Principal.WindowsIdentity]::GetCurrent().Name;
+    $triggers=@((New-ScheduledTaskTrigger -AtStartup),(New-ScheduledTaskTrigger -AtLogOn -User $owner));
+    $s=New-ScheduledTaskSettingsSet -StartWhenAvailable -MultipleInstances IgnoreNew -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Hours 12);
+    Register-ScheduledTask -TaskName '{name}' -Action $a -Trigger $triggers -Settings $s -User $owner -RunLevel Limited -Force | Out-Null;
     Start-ScheduledTask -TaskName '{name}'
     """)
 
@@ -131,13 +144,23 @@ def acquisition(report):
     output=P/"deficits-supervised"
     output.mkdir(exist_ok=True)
     index=output/"deficit-roster.json"
-    if not index.exists():
-        temporary=index.with_suffix(".tmp")
-        temporary.write_text(json.dumps(pending[:20],ensure_ascii=False,indent=2))
-        temporary.replace(index)
     cutoff=S/"acquisition-next.json"
-    if cutoff.exists() and time.time() < json.loads(cutoff.read_text())["time"]:
+    previous_run=json.loads(cutoff.read_text()) if cutoff.exists() else {}
+    if previous_run.get("rotated") and time.time()<previous_run["time"]:
         return 2, {"reason":"Next public acquisition run is in rate backoff"}
+    if index.exists() and previous_run:
+        archive=output/f"deficit-roster-completed-{int(previous_run['time'])}.json"
+        index.replace(archive)
+        cutoff.unlink()
+    if not index.exists():
+        searched={entry["id"] for archive in output.glob("deficit-roster-completed-*.json")
+                  for entry in json.loads(archive.read_text())}
+        cohort=[entry for entry in pending if entry["id"] not in searched][:20]
+        if not cohort:
+            return 2, {"reason":"Existing discovery profiles exhausted; awaiting additional sources"}
+        temporary=index.with_suffix(".tmp")
+        temporary.write_text(json.dumps(cohort,ensure_ascii=False,indent=2))
+        temporary.replace(index)
     exclusions=[P/name/"assets.jsonl" for name in
                 ("deficits-beta-expanded","deficits-v1","commons-v2","commons","grocery","grocery-beta","openimages-v2","openimages-v3")]
     exclusions=[path for path in exclusions if path.exists()]
@@ -156,7 +179,7 @@ def acquisition(report):
             time.sleep(20)
         if process.returncode:
             raise RuntimeError(f"Acquisition failed: {process.returncode}")
-    cutoff.write_text(json.dumps({"time":time.time()+6*3600}))
+    cutoff.write_text(json.dumps({"time":time.time()+6*3600,"rotated":True}))
     return 2,{"new_source_manifest":str(output/"assets.jsonl"),"open_class_quotas":len(pending)}
 
 
@@ -224,7 +247,7 @@ def teacher(name, report):
                  if (P/name/"assets.jsonl").exists()]
         old={r.get("original_sha256",r["sha256"]) for p in all_prior for r in rows(p)}
         novel={r["sha256"] for source in sources for r in rows(source/"assets.jsonl")} - old
-        if len(novel)<200:
+        if not novel:
             return 2,{"new_source_candidates":len(novel)}
         for source in sources:
             if not (source/"assets.jsonl").exists():
@@ -244,7 +267,7 @@ def teacher(name, report):
         sha_marker=wave/"transferred.sha256"
         reference_hash=digest(reference)
         if not sha_marker.exists() or sha_marker.read_text().strip()!=reference_hash:
-            worker=(P/"teacher-wave-003/run.sh").read_text().replace('trap ', 'rm -f exit-code\ntrap ',1)
+            worker=(P/"teacher-wave-003/run.sh").read_text().replace('trap ', 'if grep -qx 0 exit-code 2>/dev/null; then exit 0; fi\nrm -f exit-code\ntrap ',1)
             (wave/"run.sh").write_text(worker)
             (wave/"benchmark.py").write_bytes(Path("scripts/benchmark_ingredient_lists.py").read_bytes())
             with subprocess.Popen(["tar","-cf","-","-C",str(P),wave.name],stdout=subprocess.PIPE) as archive:
@@ -381,7 +404,8 @@ def student(name, report):
         remote_exit=wsl(f"cat {remote}/results/exit-code 2>/dev/null || true\n",capture_output=True).stdout.strip()
         if remote_exit!="0":
             wsl(f"mkdir -p {remote}\nrm -f {remote}/results/exit-code\n")
-            run=(P/"beta-fixture-v1/run.sh").read_text()
+            run=(P/"beta-fixture-v1/run.sh").read_text().replace(
+                'trap ', 'if grep -qx 0 results/exit-code 2>/dev/null; then exit 0; fi\nrm -f results/exit-code\ntrap ',1)
             (folder/"run.sh").write_text(run)
             names=[str(manifest.relative_to(manifest.parent)),*sorted({r["path"] for r in cohort})]
             with subprocess.Popen(["tar","-cf","-","-C",str(manifest.parent),*names,
