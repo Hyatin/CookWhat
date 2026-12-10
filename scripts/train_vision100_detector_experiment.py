@@ -53,8 +53,8 @@ def train(args):
     for row in splits["train"]:
         if (row.get("exhaustive_for_experiment_vocabulary") or row.get("verified_absent")) and not row.get("absence_review_evidence"):
             raise ValueError(f"{row['id']}: background supervision requires an evidence reference")
-        if not row["boxes"] and not row.get("exhaustive_for_experiment_vocabulary"):
-            raise ValueError(f"{row['id']}: empty positives without verified exhaustive absence")
+        if not row["boxes"] and not (row.get("exhaustive_for_experiment_vocabulary") or row.get("verified_absent")):
+            raise ValueError(f"{row['id']}: empty positives without verified absence")
     labels = {key: i for i, key in enumerate(sorted({a["ingredient_id"] for r in splits["train"] for a in r["boxes"]}))}
     args.output.mkdir(parents=True, exist_ok=True)
     metadata = {"classes": labels, "manifest_sha256": hashlib.sha256(args.manifest.read_bytes()).hexdigest(),
@@ -79,7 +79,7 @@ def train(args):
     image_classes = [{a["ingredient_id"] for a in row["boxes"]} for row in splits["train"]]
     frequencies = Counter(label for group in image_classes for label in group)
     negative_count = sum(not group for group in image_classes)
-    negative_weight = 1 / max(1, negative_count)
+    negative_weight = (len(frequencies) / 8) / max(1, negative_count)
     weights = torch.tensor([
         max((1 / frequencies[label] for label in group), default=negative_weight)
         for group in image_classes

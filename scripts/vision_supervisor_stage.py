@@ -9,7 +9,7 @@ from scripts.stage_vision100_deficit_teachers import stage
 
 wave, targets = map(Path, sys.argv[1:])
 root = wave.parent
-sources = [root/name for name in ("oi-presence-next","oi-presence","grocery-beta","deficits-supervised","deficits-beta-expanded","deficits-v1","commons-v2")
+sources = [root/name for name in ("oi-presence-tail","oi-presence-next","oi-presence","grocery-beta","deficits-supervised","deficits-beta-expanded","deficits-v1","commons-v2")
            if (root/name/"assets.jsonl").exists()]
 excluded = [p for p in root.glob("teacher-wave-*/reference.jsonl") if p.parent != wave]
 excluded += list(root.glob("teacher-wave-*/rejected-decode.jsonl"))

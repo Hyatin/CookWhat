@@ -183,12 +183,12 @@ def acquisition(report):
     return 2,{"new_source_manifest":str(output/"assets.jsonl"),"open_class_quotas":len(pending)}
 
 
-def presence_acquisition(report):
+def presence_acquisition(report, tail=False):
     """Adopt or resume the licensed presence download without a duplicate worker."""
     import fcntl
-    destination=P/"oi-presence-next"
+    destination=P/("oi-presence-tail" if tail else "oi-presence-next")
     assets=destination/"assets.jsonl"
-    with (P/"oi-presence-next.lock").open("a") as guard:
+    with (P/(destination.name+".lock")).open("a") as guard:
         try:
             fcntl.flock(guard,fcntl.LOCK_EX|fcntl.LOCK_NB)
         except BlockingIOError:
@@ -201,6 +201,9 @@ def presence_acquisition(report):
               str(TARGETS),*map(str,cfg),str(legacy/"sources/oid-train-images.csv"),str(destination),"--coverage",str(S/"coverage.json")]
         for source in (legacy/"openimages/assets.jsonl",P/"openimages-v2/assets.jsonl",P/"openimages-v3/assets.jsonl",P/"oi-presence/assets.jsonl",P/"oi-presence/selection.jsonl"):
             argv.extend(("--exclude",str(source)))
+        if tail:
+            for file in ("assets.jsonl","selection.jsonl"):
+                argv.extend(("--exclude",str(P/"oi-presence-next"/file)))
         with subprocess.Popen(argv) as process:
             while process.poll() is None:
                 report(phase="downloading_presence",saved=sum(1 for _ in rows(assets)))
@@ -270,7 +273,7 @@ def teacher(name, report):
     if not reference.exists():
         report(phase="freezing_candidates")
         all_prior=[p for p in sorted(P.glob("teacher-wave-*/reference.jsonl")) if p.parent!=wave]
-        sources=[P/name for name in ("oi-presence-next","oi-presence","grocery-beta","deficits-supervised","deficits-beta-expanded","deficits-v1","commons-v2")
+        sources=[P/name for name in ("oi-presence-tail","oi-presence-next","oi-presence","grocery-beta","deficits-supervised","deficits-beta-expanded","deficits-v1","commons-v2")
                  if (P/name/"assets.jsonl").exists()]
         old={r.get("original_sha256",r["sha256"]) for p in all_prior for r in rows(p)}
         old.update(r["sha256"] for path in P.glob("teacher-wave-*/rejected-decode.jsonl") for r in rows(path))
@@ -369,7 +372,8 @@ def private(report):
 
 def execute(name, report):
     actions={"adopt":adopt,"coverage":coverage,"acquisition":acquisition,"calibrate":calibration,
-             "student02-private":private,"training-input":training_input,"presence-acquisition":presence_acquisition,"absence-scale":absence_scale}
+             "student02-private":private,"training-input":training_input,"presence-acquisition":presence_acquisition,"absence-scale":absence_scale,"background-scale":background_scale,
+             "presence-tail":lambda cb:presence_acquisition(cb,tail=True)}
     if name.startswith("teacher-"):
         return teacher(name,report)
     if name.startswith("student-"):
@@ -445,6 +449,24 @@ def absence_scale(report):
     return 0,{**details,"student_job":f"student-{name}"}
 
 
+def background_scale(report):
+    from scripts.build_vision300_background_fixture import build, WARM
+    approved=json.loads((S/"approved-training"/(WARM+".json")).read_text())
+    base=Path(approved["manifest"])
+    if digest(base)!=approved["sha256"]:
+        raise ValueError("Base training cohort changed")
+    target=S/"training-inputs"/"background-scale"
+    report(phase="acquiring_verified_background")
+    details=build(P,base,TARGETS,REEVAL/"roster.jsonl",target)
+    receipt=json.loads((target/"quality-receipt.json").read_text())
+    name=receipt["manifest_sha256"][:16]
+    temporary=S/"approved-training"/(name+".tmp")
+    temporary.write_text(json.dumps({"manifest":str(target/"manifest.json"),
+        "sha256":receipt["manifest_sha256"],"warm_start":WARM}))
+    temporary.replace(S/"approved-training"/(name+".json"))
+    return 0,{**details,"student_job":f"student-{name}"}
+
+
 def student(name, report):
     from PIL import Image, ImageOps
     from scripts.build_vision300_beta_fixture import perceptual, safe_box
@@ -472,8 +494,20 @@ def student(name, report):
         def stable(row):
             return {key:value for key,value in row.items()
                     if key not in {"verified_absent","absence_review_evidence"}}
-        if list(map(stable,cohort))!=list(map(stable,original)):
+        if list(map(stable,cohort[:len(original)]))!=list(map(stable,original)):
             return 3,{"reason":"Warm-start fixture changed visual inputs or splits"}
+        holdouts=[perceptual(manifest.parent/r["path"])[0] for r in dev]
+        holdouts.extend(perceptual(REEVAL/r["path"])[0] for r in rows(REEVAL/"roster.jsonl"))
+        for row in cohort[len(original):]:
+            asset=manifest.parent/row["path"]
+            if (row["split"]!="train" or row["boxes"] or not row.get("verified_absent")
+                    or not row.get("license") or not row.get("source_url")
+                    or not asset.resolve().is_relative_to(manifest.parent.resolve())
+                    or digest(asset)!=row["sha256"]):
+                return 3,{"reason":f"Invalid background sample: {row['id']}"}
+            fingerprint,size=perceptual(asset)
+            if tuple(row["size"])!=size or any((fingerprint^h).bit_count()<=6 for h in holdouts):
+                return 3,{"reason":f"Background sample geometry or evaluation overlap: {row['id']}"}
         for row in train:
             absent=set(row.get("verified_absent",[]))
             if absent and (not row.get("absence_review_evidence") or
@@ -512,7 +546,7 @@ def student(name, report):
                 run=run.replace("--epochs 8","--epochs 5")
             warm=record.get("warm_start")
             if warm:
-                if warm!="f967b73d6c77ffe7":
+                if warm not in {"f967b73d6c77ffe7","637a66cb35f7ab68"}:
                     raise ValueError("Unknown warm-start model")
                 predecessor=f"{WINDOWS}/student-{warm}/results/dfine-beta-v1/model"
                 expected=digest(S/f"student-{warm}"/"model/model.safetensors")
@@ -528,8 +562,7 @@ def student(name, report):
                 prior_manifest=Path(prior["manifest"])
                 copied={(r["path"],r["sha256"]) for r in json.loads(prior_manifest.read_text())}
                 # The cohort only adds class-absence metadata. Reuse immutable remote pixels.
-                if any((r["path"],r["sha256"]) not in copied for r in cohort):
-                    raise ValueError("Warm-start fixture contains a changed image")
+                names.extend(sorted({r["path"] for r in cohort if (r["path"],r["sha256"]) not in copied}))
                 source=f"{WINDOWS}/student-{warm}"
                 remote_manifest=ssh(f"{WSL} -- sha256sum {source}/manifest.json",capture_output=True,text=True).stdout.split()[0]
                 if digest(prior_manifest)!=remote_manifest:
