@@ -71,3 +71,4 @@ Pi 用户服务 cookwhat-vision-supervisor.service 已启用，用户已设置 l
 
 - `scripts/audit_vision300_student.py` 可复核实际模型映射、训练监督和原始候选输出。`data/staging/vision-100/retrieval-v1/student-implementation-audit.json` 保存背景版审计。
 - `scripts/benchmark_vision300_retrieval.py` 使用现有 SigLIP 2 ONNX、300 个标准 ID 的文本原型和经训练划分校验的图片原型。实际运行参数及回收入口见 `data/staging/vision-100/retrieval-v1/{run.sh,heldout.sh}`。该目录保存原型、逐图结果、汇总指标和进程退出状态。
+- 匹配 query 修订版位于 `data/staging/vision-100/supervisor/student-62be2e7fc2eba101/`。权重 SHA256 为 `be3518b295d148d1671e340be129e6a7038f5adcf8b979c1dcd3b6bef914eb34`。同目录保留原始输出、私有上传回归和开发结果。
