@@ -6,6 +6,7 @@ import json
 from statistics import median
 
 from scripts.report_vision100_coverage import rows
+from scripts.score_vision100_detector_experiment import overlap
 from scripts.vision_supervisor import save
 
 
@@ -57,6 +58,17 @@ def confidence_report(path, truth):
             "false_at_least_0_90": sum(confidence >= .90 for confidence in incorrect)}
 
 
+def dev_geometry_report(path):
+    counts = Counter()
+    for row in json.loads(path.read_text()):
+        predictions = list(zip(row["labels"], row["boxes_cxcywh"], strict=True))
+        for label, box in zip(row["target_classes"], row["target_boxes_cxcywh"], strict=True):
+            overlapping = {candidate for candidate, location in predictions if overlap(box, location) >= .5}
+            counts.update(verified_targets=1, region_in_top_10=bool(overlapping),
+                          region_and_identity_in_top_10=label in overlapping)
+    return dict(counts)
+
+
 def run(state, reevaluation, report):
     destination = state / "loss-repair-comparison.json"
     frozen = state / "approved-training" / f"{CONTROL}.json"
@@ -78,6 +90,7 @@ def run(state, reevaluation, report):
                "control_sha256": digest(control_report), "siglip2_beta": baseline,
                "unfixed_dfine": measure(truth, private_predictions(control_report), labels),
                "unfixed_dfine_raw": confidence_report(control / "pi-diagnostic.json", truth),
+               "unfixed_dfine_dev_geometry": dev_geometry_report(control / "dev.json"),
                "experiments": []}
 
     for policy in POLICIES:
@@ -115,7 +128,8 @@ def run(state, reevaluation, report):
         metrics = measure(truth, private_predictions(evaluated), labels)
         entry.update(phase="evaluated", metrics=metrics, weights_sha256=digest(weights),
                      evaluation_sha256=digest(evaluated), p95_seconds=json.loads(evaluated.read_text())["p95"],
-                     raw_confidence=confidence_report(artifacts / "pi-diagnostic.json", truth))
+                     raw_confidence=confidence_report(artifacts / "pi-diagnostic.json", truth),
+                     dev_geometry=dev_geometry_report(artifacts / "dev.json"))
         if (metrics["precision"] >= baseline["precision"] and metrics["recall"] >= baseline["recall"]
                 and metrics["rejected_nonfood"] >= baseline["rejected_nonfood"]
                 and metrics["multi_exact"] >= baseline["multi_exact"]):
@@ -123,8 +137,11 @@ def run(state, reevaluation, report):
             summary["accepted_training_policy"] = policy
             break
         if policy == POLICIES[0] and metrics["fp"] <= metrics["tp"]:
-            summary["stop"] = "False candidates do not dominate; weak-label categorical supervision ablation not indicated"
-            break
+            raw = entry["raw_confidence"]
+            if not (raw["false_median"] is not None and raw["true_median"] is not None
+                    and raw["false_median"] >= raw["true_median"]):
+                summary["stop"] = "Misses dominate without raw class-score inversion; inspect matching and abstention"
+                break
     else:
         summary["stop"] = "Two distinct objectives exhausted the GPU budget"
     save(destination, summary)
