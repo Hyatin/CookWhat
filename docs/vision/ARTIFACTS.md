@@ -66,3 +66,8 @@ Pi 用户服务 cookwhat-vision-supervisor.service 已启用，用户已设置 l
 - Windows 重启审计存于 data/staging/vision-100/supervisor/reboot-audit.json。2026-12-09 起，新注册 Windows GPU 任务启用启动及用户登录触发器；Pi 仍会重连并补调度。调度器根据持久化退出结果、输入哈希和任务锁恢复，勿删除活动锁文件。
 - 弱监督批次及收据由 scripts/build_vision300_weak_fixture.py 生成，清单位于 supervisor/training-inputs/weak-*/。Pi 任务覆盖见 supervisor/state.json，单批模型产物落于 supervisor/student-<清单 SHA 前缀>/。
 - Open Images 弱出现证据位于 oi-presence/。分批下载由 resume-oi-presence.sh 及 supervisor 的 presence-acquisition 接管；同一批共享锁。来源清单及审计地图见 data/vision/hybrid/vision300-source-profiles-v1.json。
+
+## 300 类特征检索诊断
+
+- `scripts/audit_vision300_student.py` 可复核实际模型映射、训练监督和原始候选输出。`data/staging/vision-100/retrieval-v1/student-implementation-audit.json` 保存背景版审计。
+- `scripts/benchmark_vision300_retrieval.py` 使用现有 SigLIP 2 ONNX、300 个标准 ID 的文本原型和经训练划分校验的图片原型。实际运行参数及回收入口见 `data/staging/vision-100/retrieval-v1/{run.sh,heldout.sh}`。该目录保存原型、逐图结果、汇总指标和进程退出状态。
