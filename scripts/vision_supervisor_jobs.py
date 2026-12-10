@@ -183,10 +183,10 @@ def acquisition(report):
     return 2,{"new_source_manifest":str(output/"assets.jsonl"),"open_class_quotas":len(pending)}
 
 
-def presence_acquisition(report, tail=False):
+def presence_acquisition(report, tail=False, aliases=False):
     """Adopt or resume the licensed presence download without a duplicate worker."""
     import fcntl
-    destination=P/("oi-presence-tail" if tail else "oi-presence-next")
+    destination=P/("oi-presence-alias" if aliases else "oi-presence-tail" if tail else "oi-presence-next")
     assets=destination/"assets.jsonl"
     with (P/(destination.name+".lock")).open("a") as guard:
         try:
@@ -204,6 +204,10 @@ def presence_acquisition(report, tail=False):
         if tail:
             for file in ("assets.jsonl","selection.jsonl"):
                 argv.extend(("--exclude",str(P/"oi-presence-next"/file)))
+        if aliases:
+            argv.extend(("--inventory",str(REEVAL/"capability-inventory.jsonl")))
+            for file in ("assets.jsonl","selection.jsonl"):
+                argv.extend(("--exclude",str(P/"oi-presence-tail"/file)))
         with subprocess.Popen(argv) as process:
             while process.poll() is None:
                 report(phase="downloading_presence",saved=sum(1 for _ in rows(assets)))
@@ -273,7 +277,7 @@ def teacher(name, report):
     if not reference.exists():
         report(phase="freezing_candidates")
         all_prior=[p for p in sorted(P.glob("teacher-wave-*/reference.jsonl")) if p.parent!=wave]
-        sources=[P/name for name in ("oi-presence-tail","oi-presence-next","oi-presence","grocery-beta","deficits-supervised","deficits-beta-expanded","deficits-v1","commons-v2")
+        sources=[P/name for name in ("oi-presence-alias","oi-presence-tail","oi-presence-next","oi-presence","grocery-beta","deficits-supervised","deficits-beta-expanded","deficits-v1","commons-v2")
                  if (P/name/"assets.jsonl").exists()]
         old={r.get("original_sha256",r["sha256"]) for p in all_prior for r in rows(p)}
         old.update(r["sha256"] for path in P.glob("teacher-wave-*/rejected-decode.jsonl") for r in rows(path))
@@ -373,7 +377,9 @@ def private(report):
 def execute(name, report):
     actions={"adopt":adopt,"coverage":coverage,"acquisition":acquisition,"calibrate":calibration,
              "student02-private":private,"training-input":training_input,"presence-acquisition":presence_acquisition,"absence-scale":absence_scale,"background-scale":background_scale,
-             "presence-tail":lambda cb:presence_acquisition(cb,tail=True)}
+             "presence-tail":lambda cb:presence_acquisition(cb,tail=True),
+             "presence-alias":lambda cb:presence_acquisition(cb,tail=True,aliases=True),
+             "calibrated-scale":calibrated_scale}
     if name.startswith("teacher-"):
         return teacher(name,report)
     if name.startswith("student-"):
@@ -424,7 +430,7 @@ def training_input(report):
             continue
         name=sha[:16]
         with (approved/f"{name}.json").open("w") as stream:
-            json.dump({"manifest":str(manifest),"sha256":sha,"warm_start":data.get("warm_start")},stream)
+            json.dump({"manifest":str(manifest),"sha256":sha,"warm_start":data.get("warm_start"),"matched_negatives":data.get("matched_negatives",False)},stream)
         fixtures.append(name)
     return 2,{"approved_manifests":fixtures,
               "reason":"Weak cohorts are generated automatically; waiting for a changed input cohort."}
@@ -465,6 +471,43 @@ def background_scale(report):
         "sha256":receipt["manifest_sha256"],"warm_start":WARM}))
     temporary.replace(S/"approved-training"/(name+".json"))
     return 0,{**details,"student_job":f"student-{name}"}
+
+
+def calibrated_scale(report):
+    """Reuse the completed visual cohort for a distinct object-query objective."""
+    base=S/"training-inputs"/"background-scale"
+    receipt=json.loads((base/"quality-receipt.json").read_text())
+    manifest=base/"manifest.json"
+    if digest(manifest)!=receipt["manifest_sha256"] or digest(base/"weak-audit.json")!=receipt["audit_sha256"]:
+        raise ValueError("Background cohort receipt mismatch")
+    output=S/"training-inputs"/"calibrated-scale"
+    output.mkdir(exist_ok=True)
+    (output/"images").mkdir(exist_ok=True)
+    rows_=json.loads(manifest.read_text())
+    for row in rows_:
+        dest=output/row["path"]
+        if not dest.exists():
+            __import__("os").link(base/row["path"],dest)
+    payload=json.dumps(rows_,ensure_ascii=False,separators=(",",":")).encode()
+    audit=(base/"weak-audit.json").read_bytes()
+    checksum=hashlib.sha256(payload).hexdigest()
+    for filename,data in (
+        ("manifest.json",payload),("weak-audit.json",audit),
+        ("quality-receipt.json",json.dumps({**receipt,"manifest_sha256":checksum,
+                                          "matched_negatives":True}).encode()),
+    ):
+        path=output/filename
+        tmp=path.with_suffix(".tmp")
+        tmp.write_bytes(data)
+        tmp.replace(path)
+    approved=S/"approved-training"
+    approved.mkdir(exist_ok=True)
+    job=approved/(checksum[:16]+".json")
+    temporary=job.with_suffix(".tmp")
+    temporary.write_text(json.dumps({"manifest":str(output/"manifest.json"),"sha256":checksum,
+                                     "warm_start":receipt["warm_start"],"matched_negatives":True}))
+    temporary.replace(job)
+    return 0,{"manifest":str(output/"manifest.json"),"next_student":"student-"+checksum[:16]}
 
 
 def student(name, report):
@@ -555,6 +598,8 @@ def student(name, report):
                 if actual!=expected:
                     raise ValueError("Warm-start model hash mismatch")
                 run=run.replace('"$d/dfine"',f'"{predecessor}"').replace("--epochs 5","--epochs 2")
+            if record.get("matched_negatives"):
+                run=run.replace("--balanced","--balanced --matched-negatives")
             (folder/"run.sh").write_text(run)
             names=[manifest.name]
             if warm:

@@ -17,6 +17,19 @@ def run(args):
     with args.classes.open() as stream:
         mapping={mid:names[en.casefold()] for mid,en in csv.reader(stream)
                  if counts[en.casefold()]==1 and names[en.casefold()]!="date"}
+    if args.inventory:
+        aliases={}
+        for entity in rows(args.inventory):
+            for synonym in entity.get("names",{}).get("en",[]):
+                aliases.setdefault(synonym["name"].casefold(),set()).add(entity["ingredient_id"])
+        queue={r["ingredient_id"] for r in targets}
+        with args.classes.open() as stream:
+            for mid,label in csv.reader(stream):
+                matches=aliases.get(label.casefold(),set())
+                if mid not in mapping and len(matches)==1:
+                    target=next(iter(matches))
+                    if target in queue:
+                        mapping[mid]=target
     for key in ["uncooked_rice","rice","chicken","pork","fish"]:
         mapping={mid:label for mid,label in mapping.items() if label!=key}
     if args.coverage:
@@ -85,6 +98,7 @@ if __name__=="__main__":
     for name in ("targets","classes","labels","metadata","output"):
         p.add_argument(name,type=Path)
     p.add_argument("--coverage",type=Path)
+    p.add_argument("--inventory",type=Path)
     p.add_argument("--exclude",type=Path,action="append",default=[])
     p.add_argument("--per-class",type=int,default=80)
     run(p.parse_args())

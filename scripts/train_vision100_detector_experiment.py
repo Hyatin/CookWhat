@@ -45,6 +45,13 @@ def example(model, processor, root, row, labels, device):
     return logits, boxes, target, classes
 
 
+def matched_hard_negatives(logits, labels):
+    """Suppress wrong identities on assigned object queries, leaving unknown queries alone."""
+    valid = torch.arange(logits.shape[1], device=logits.device)[None, :] != labels[:, None]
+    alternatives = logits.masked_fill(~valid, -torch.inf)
+    return F.softplus(alternatives.topk(min(5, logits.shape[1]-1), dim=1).values).mean()
+
+
 def train(args):
     torch.manual_seed(20261208)
     splits = fixture(args.manifest)
@@ -60,6 +67,8 @@ def train(args):
     metadata = {"classes": labels, "manifest_sha256": hashlib.sha256(args.manifest.read_bytes()).hexdigest(),
                 "weights": str(args.weights), "gold_only": args.gold_only, "epochs": args.epochs,
                 "balanced": args.balanced, "supervision_policy": "explicit-absence-v1"}
+    if args.matched_negatives:
+        metadata["supervision_policy"] = "explicit-absence-and-matched-negatives-v2"
     metadata_path = args.output / "experiment.json"
     if metadata_path.exists() and json.loads(metadata_path.read_text()) != metadata:
         raise ValueError("Existing checkpoint belongs to a different experiment")
@@ -108,6 +117,9 @@ def train(args):
             loss = partial_query_classification(logits, assignment, absent, complete)
             if q.numel():
                 loss = loss + F.cross_entropy(logits[0, q], classes[m]) + 5*F.l1_loss(boxes[q], target[m])
+                if args.matched_negatives and len(labels)>1:
+                    weight=.6 if row["grade"] in {"Gold","Silver"} else .2
+                    loss = loss + weight * matched_hard_negatives(logits[0,q],classes[m])
             loss = loss * float(row.get("weight", 1.0))
             if not torch.isfinite(loss):
                 raise ValueError("Nonfinite training loss")
@@ -146,4 +158,5 @@ if __name__ == "__main__":
     parser.add_argument("--epochs", type=int, default=3)
     parser.add_argument("--gold-only", action="store_true")
     parser.add_argument("--balanced", action="store_true")
+    parser.add_argument("--matched-negatives", action="store_true")
     train(parser.parse_args())
