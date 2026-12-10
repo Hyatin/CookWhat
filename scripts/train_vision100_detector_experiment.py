@@ -54,6 +54,20 @@ def matched_hard_negatives(logits, labels):
     return F.softplus(alternatives.topk(min(5, logits.shape[1]-1), dim=1).values).mean()
 
 
+def pairwise_generalized_iou(predicted, target):
+    """Compare normalized cxcywh boxes in matching and aligned-box loss."""
+    first_min = predicted[:, None, :2] - predicted[:, None, 2:] / 2
+    first_max = predicted[:, None, :2] + predicted[:, None, 2:] / 2
+    second_min = target[None, :, :2] - target[None, :, 2:] / 2
+    second_max = target[None, :, :2] + target[None, :, 2:] / 2
+    intersection = (torch.minimum(first_max, second_max) -
+                    torch.maximum(first_min, second_min)).clamp_min(0).prod(-1)
+    union = predicted[:, None, 2:].prod(-1) + target[None, :, 2:].prod(-1) - intersection
+    enclosure = (torch.maximum(first_max, second_max) -
+                 torch.minimum(first_min, second_min)).prod(-1).clamp_min(1e-8)
+    return intersection / union.clamp_min(1e-8) - (enclosure - union) / enclosure
+
+
 def train(args):
     torch.manual_seed(20261208)
     splits = fixture(args.manifest)
@@ -117,6 +131,8 @@ def train(args):
             optimizer.zero_grad(set_to_none=True)
             logits, boxes, target, classes = example(model, processor, args.manifest.parent, row, labels, args.device)
             cost = 5 * torch.cdist(boxes.detach(), target, p=1) - logits[0].detach().sigmoid()[:, classes]
+            if repair_loss == "geometry-matches" and target.numel():
+                cost = cost - 2 * pairwise_generalized_iou(boxes.detach(), target)
             query, matched = linear_sum_assignment(cost.cpu().numpy())
             q = torch.as_tensor(query, device=args.device)
             m = torch.as_tensor(matched, device=args.device)
@@ -132,6 +148,8 @@ def train(args):
             )
             if q.numel():
                 loss = loss + 5*F.l1_loss(boxes[q], target[m])
+                if repair_loss == "geometry-matches":
+                    loss = loss + 2 * (1 - pairwise_generalized_iou(boxes[q], target[m]).diagonal()).mean()
                 trusted = row["grade"] in {"Gold", "Silver"}
                 if repair_loss != "trusted-matches" or trusted:
                     loss = loss + F.cross_entropy(logits[0, q], classes[m])
@@ -176,5 +194,5 @@ if __name__ == "__main__":
     parser.add_argument("--gold-only", action="store_true")
     parser.add_argument("--balanced", action="store_true")
     parser.add_argument("--matched-negatives", action="store_true")
-    parser.add_argument("--repair-loss", choices=("all-matches", "trusted-matches", "legacy"))
+    parser.add_argument("--repair-loss", choices=("all-matches", "trusted-matches", "geometry-matches", "legacy"))
     train(parser.parse_args())

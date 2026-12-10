@@ -618,7 +618,7 @@ def student(name, report):
             if record.get("matched_negatives"):
                 run=run.replace("--balanced","--balanced --matched-negatives")
             repair_loss=record.get("repair_loss","legacy")
-            if repair_loss not in {"all-matches", "trusted-matches", "legacy"}:
+            if repair_loss not in {"all-matches", "trusted-matches", "geometry-matches", "legacy"}:
                 raise ValueError("Unregistered normalization experiment")
             run=run.replace("--balanced", f"--balanced --repair-loss {repair_loss}")
             (folder/"run.sh").write_text(run)

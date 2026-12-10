@@ -11,7 +11,7 @@ from scripts.vision_supervisor import save
 
 
 CONTROL = "62be2e7fc2eba101"
-POLICIES = ("all-matches", "trusted-matches")
+MAX_EXPERIMENTS = 2
 
 
 def digest(path):
@@ -85,7 +85,7 @@ def run(state, reevaluation, report):
     labels = set(json.loads((control / "experiment.json").read_text())["classes"])
     control_report = control / "private-e2e.json"
     baseline = measure(truth, {row["id"]: {p["id"] for p in row["predictions"]} for row in siglip}, labels)
-    summary = {"budget": {"maximum_experiments": len(POLICIES), "epochs_each": 2},
+    summary = {"budget": {"maximum_experiments": MAX_EXPERIMENTS, "epochs_each": 2},
                "roster_sha256": digest(roster_path), "siglip_sha256": digest(baseline_path),
                "control_sha256": digest(control_report), "siglip2_beta": baseline,
                "unfixed_dfine": measure(truth, private_predictions(control_report), labels),
@@ -93,7 +93,8 @@ def run(state, reevaluation, report):
                "unfixed_dfine_dev_geometry": dev_geometry_report(control / "dev.json"),
                "experiments": []}
 
-    for policy in POLICIES:
+    policy = "all-matches"
+    for experiment in range(MAX_EXPERIMENTS):
         # Distinguish the objective in the job ID while preserving the original pixels,
         # warm start, seed and schedule used by the control.
         plan = {**receipt, "repair_loss": policy, "pixel_source": CONTROL}
@@ -136,11 +137,17 @@ def run(state, reevaluation, report):
             summary["stop"] = "Matched SigLIP 2 diagnostic guardrails; independent release evaluation required"
             summary["accepted_training_policy"] = policy
             break
-        if policy == POLICIES[0] and metrics["fp"] <= metrics["tp"]:
+        if experiment == 0:
             raw = entry["raw_confidence"]
-            if not (raw["false_median"] is not None and raw["true_median"] is not None
-                    and raw["false_median"] >= raw["true_median"]):
-                summary["stop"] = "Misses dominate without raw class-score inversion; inspect matching and abstention"
+            score_inversion = (raw["false_median"] is not None and raw["true_median"] is not None
+                               and raw["false_median"] >= raw["true_median"])
+            geometry = entry["dev_geometry"]
+            if metrics["fp"] > metrics["tp"] or score_inversion:
+                policy = "trusted-matches"
+            elif geometry["region_in_top_10"] * 2 < geometry["verified_targets"]:
+                policy = "geometry-matches"
+            else:
+                summary["stop"] = "Misses dominate without evidence for either follow-up objective"
                 break
     else:
         summary["stop"] = "Two distinct objectives exhausted the GPU budget"
