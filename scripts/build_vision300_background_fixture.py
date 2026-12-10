@@ -43,7 +43,7 @@ def build(root, base, targets, diagnostic, output):
                 if image in ids or not any(mid=="/m/02wbm" and confidence in {"0","0.0"}
                                            for _,_,mid,confidence in entries):
                     continue
-                absent={mapping[mid] for _,method,mid,c in entries 
+                absent={mapping[mid] for _,method,mid,c in entries
                         if mid in mapping and c in {"0","0.0"} and method in {"verification","crowdsource-verification"}}
                 positive={mapping[mid] for _,_,mid,c in entries if mid in mapping and c in {"1","1.0"}}
                 absent-=positive
