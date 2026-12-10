@@ -36,6 +36,8 @@ def example(model, processor, root, row, labels, device):
         raise ValueError(f"Annotation orientation/dimensions mismatch: {row['id']}")
     inputs = processor(images=image, return_tensors="pt").to(device)
     prediction = model(**inputs)
+    if model.config.model_type == "dfine" and prediction.logits.shape[-1] != len(labels):
+        raise ValueError("D-FINE classifier width differs from the canonical training vocabulary")
     logits = prediction.logits[..., :len(labels)]
     boxes = prediction.pred_boxes[0].float()
     w, h = image.size
@@ -69,6 +71,9 @@ def train(args):
                 "balanced": args.balanced, "supervision_policy": "explicit-absence-v1"}
     if args.matched_negatives:
         metadata["supervision_policy"] = "explicit-absence-and-matched-negatives-v2"
+    if args.repair_loss:
+        metadata["normalization_policy"] = "imagewise-positive-and-negative-v1"
+        metadata["categorical_supervision"] = args.repair_loss
     metadata_path = args.output / "experiment.json"
     if metadata_path.exists() and json.loads(metadata_path.read_text()) != metadata:
         raise ValueError("Existing checkpoint belongs to a different experiment")
@@ -114,12 +119,16 @@ def train(args):
                 if label in labels:
                     absent[0, labels[label]] = True
             complete = torch.tensor([row.get("exhaustive_for_experiment_vocabulary") is True], device=args.device)
-            loss = partial_query_classification(logits, assignment, absent, complete)
+            loss = partial_query_classification(
+                logits, assignment, absent, complete, separate_normalization=bool(args.repair_loss)
+            )
             if q.numel():
-                loss = loss + F.cross_entropy(logits[0, q], classes[m]) + 5*F.l1_loss(boxes[q], target[m])
-                if args.matched_negatives and len(labels)>1:
-                    weight=.6 if row["grade"] in {"Gold","Silver"} else .2
-                    loss = loss + weight * matched_hard_negatives(logits[0,q],classes[m])
+                loss = loss + 5*F.l1_loss(boxes[q], target[m])
+                trusted = row["grade"] in {"Gold", "Silver"}
+                if args.repair_loss != "trusted-matches" or trusted:
+                    loss = loss + F.cross_entropy(logits[0, q], classes[m])
+                    if args.matched_negatives and len(labels)>1:
+                        loss = loss + (.6 if trusted else .2) * matched_hard_negatives(logits[0,q],classes[m])
             loss = loss * float(row.get("weight", 1.0))
             if not torch.isfinite(loss):
                 raise ValueError("Nonfinite training loss")
@@ -159,4 +168,5 @@ if __name__ == "__main__":
     parser.add_argument("--gold-only", action="store_true")
     parser.add_argument("--balanced", action="store_true")
     parser.add_argument("--matched-negatives", action="store_true")
+    parser.add_argument("--repair-loss", choices=("all-matches", "trusted-matches"))
     train(parser.parse_args())

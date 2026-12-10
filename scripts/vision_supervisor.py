@@ -65,11 +65,13 @@ def graph(state):
             "student02-private": ("adopt",), "acquisition": ("coverage",),
             "presence-acquisition": ("coverage",), "presence-tail": ("presence-acquisition",),
             "presence-alias": ("presence-tail",),
+            "presence-repair-tail": ("presence-alias",),
             "teacher-004": ("coverage", "calibrate")}
     jobs["training-input"] = ("calibrate",)
     jobs["absence-scale"] = ("calibrate",)
     jobs["background-scale"] = ("absence-scale",)
     jobs["calibrated-scale"] = ("background-scale",)
+    jobs["loss-repair-cycle"] = ("student-62be2e7fc2eba101",)
     for path in sorted((STATE/"approved-training").glob("*.json")):
         if len(path.stem)==16 and all(c in "0123456789abcdef" for c in path.stem):
             jobs[f"student-{path.stem}"] = ("calibrate",)

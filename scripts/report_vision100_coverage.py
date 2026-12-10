@@ -38,6 +38,7 @@ def report(targets, root, hybrid, prior, profiles=None):
         ("openimages_presence_next",root/"oi-presence-next/assets.jsonl"),
         ("openimages_presence_tail",root/"oi-presence-tail/assets.jsonl"),
         ("openimages_presence_alias",root/"oi-presence-alias/assets.jsonl"),
+        ("openimages_presence_repair_tail",root/"oi-presence-repair-tail/assets.jsonl"),
         ("openimages_third",root/"openimages-v3/assets.jsonl"),
         ("grocery_existing_1",prior/"acquisition-gap-v1/assets-audited.jsonl"),
         ("grocery_existing_2",prior/"acquisition-gap-v2/assets.jsonl"),
@@ -93,7 +94,9 @@ def report(targets, root, hybrid, prior, profiles=None):
     return {"target_count":len(scope),"targets_with_configured_sources":sum(bool(mapped[k]) for k in scope),"unique_candidate_ingredient_images":len(asset_classes),
             "candidate_images_containing_target":sum(bool(v & scope.keys()) for v in asset_classes.values()),
             "unique_prepared_context_images":len(context_hashes-asset_classes.keys()),
-            "new_unique_candidate_images":sources["openimages_new"]+sources["openimages_presence"]+sources["openimages_presence_next"]+sources["openimages_presence_tail"]+sources["openimages_presence_alias"]+sources["openimages_third"]+sources["grocery_new"]+sources["grocery_beta"]+sources["commons_new"]+sources["commons_search_new"]+sources["commons_deficit"]+sources["commons_beta_expanded"]+sources["commons_supervisor"],
+            "new_unique_candidate_images":sum(sources.values())-sum(
+                sources[name] for name in ("openimages_existing","grocery_existing_1",
+                                           "grocery_existing_2","grocery_existing_3")),
             "counts_by_first_manifest":sources,
             "classes_with_any_source_proposal":len(coverage),
             "classes_without_source_proposals":sorted(scope.keys()-coverage.keys()),

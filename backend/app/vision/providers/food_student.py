@@ -25,6 +25,8 @@ class FoodStudent:
         self.processor = AutoImageProcessor.from_pretrained(model_dir, local_files_only=True)
         self.model = AutoModelForObjectDetection.from_pretrained(model_dir, local_files_only=True).eval()
         self.labels = self.model.config.id2label
+        if sorted(self.labels) != list(range(len(self.labels))) or len(set(self.labels.values())) != len(self.labels):
+            raise ValueError("Student class IDs must be contiguous and canonical IDs unique")
         if not set(thresholds) <= set(self.labels.values()):
             raise ValueError("Thresholds reference untrained labels")
         if not math.isfinite(margin) or not 0 <= margin <= 1 or not 1 <= max_ingredients <= 12:
@@ -40,6 +42,8 @@ class FoodStudent:
             # A large sigmoid score alone is weak for partially labeled training.
             # Compare the strongest two labels for the same query before emitting it.
             scores = prediction.logits[0].sigmoid()
+            if self.model.config.model_type == "dfine" and scores.shape[-1] != len(self.labels):
+                raise ValueError("D-FINE output width differs from configured class IDs")
             values, labels = scores.topk(min(2, scores.shape[1]), dim=1)
             raw = prediction.pred_boxes[0]
         best = {}

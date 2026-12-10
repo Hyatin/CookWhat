@@ -22,6 +22,9 @@ SSH = ["ssh", "-F", "/dev/null", "-i", str(Path.home()/".ssh/cookwhat_windows"),
 WSL = "wsl.exe -d Ubuntu-24.04"
 MODEL_ENV = {"PYTHONPATH": f"{Path.cwd()}/{P}/pi-detector-deps:{Path.cwd()}",
              "HF_HUB_OFFLINE": "1", "TRANSFORMERS_OFFLINE": "1"}
+TEACHER_SOURCES = ("oi-presence-repair-tail","oi-presence-alias","oi-presence-tail",
+                   "oi-presence-next","oi-presence","grocery-beta","deficits-supervised",
+                   "deficits-beta-expanded","deficits-v1","commons-v2")
 
 
 def python(module, *args, **kwargs):
@@ -183,10 +186,11 @@ def acquisition(report):
     return 2,{"new_source_manifest":str(output/"assets.jsonl"),"open_class_quotas":len(pending)}
 
 
-def presence_acquisition(report, tail=False, aliases=False):
+def presence_acquisition(report, tail=False, aliases=False, repair_tail=False):
     """Adopt or resume the licensed presence download without a duplicate worker."""
     import fcntl
-    destination=P/("oi-presence-alias" if aliases else "oi-presence-tail" if tail else "oi-presence-next")
+    destination=P/("oi-presence-repair-tail" if repair_tail else "oi-presence-alias" if aliases
+                  else "oi-presence-tail" if tail else "oi-presence-next")
     assets=destination/"assets.jsonl"
     with (P/(destination.name+".lock")).open("a") as guard:
         try:
@@ -208,6 +212,10 @@ def presence_acquisition(report, tail=False, aliases=False):
             argv.extend(("--inventory",str(REEVAL/"capability-inventory.jsonl")))
             for file in ("assets.jsonl","selection.jsonl"):
                 argv.extend(("--exclude",str(P/"oi-presence-tail"/file)))
+        if repair_tail:
+            argv.extend(("--per-class","40"))
+            for file in ("assets.jsonl","selection.jsonl"):
+                argv.extend(("--exclude",str(P/"oi-presence-alias"/file)))
         with subprocess.Popen(argv) as process:
             while process.poll() is None:
                 report(phase="downloading_presence",saved=sum(1 for _ in rows(assets)))
@@ -238,7 +246,10 @@ def watch(name, remote, logs, report, exit_file="exit-code", pattern="benchmark.
         output=wsl(f"""cd {remote} || exit 1
         if test -f {exit_file}; then printf 'EXIT='; cat {exit_file}; fi
         if flock -n ../../bench.lock true; then echo LOCK=free; else echo LOCK=busy; fi
-        ps -eo pid,stat,comm,args | awk '$3 ~ /^python/ {{print}}' | grep -F -- {shlex.quote(pattern)} || true
+        ps -eo pid,stat,comm,args | awk '$3 ~ /^python/ {{print}}' | grep -F -- {shlex.quote(pattern)} |
+          while read -r pid rest; do
+            test "$(readlink "/proc/$pid/cwd")" != "$PWD" || printf '%s %s\n' "$pid" "$rest"
+          done
         nvidia-smi --query-gpu=memory.used,utilization.gpu --format=csv,noheader 2>/dev/null | sed 's/^/GPU=/' || true
         for f in {quoted}; do if test -f "$f"; then stat -c '%n %s %Y' "$f"; fi; done
         """,capture_output=True).stdout.splitlines()
@@ -249,9 +260,7 @@ def watch(name, remote, logs, report, exit_file="exit-code", pattern="benchmark.
                 return {"scheduler":status,"persisted":output}
         signature=tuple(line for line in output if not line.startswith(("LOCK=","GPU=")))
         own_process=any(pattern in line for line in signature)
-        waiting_for_gpu=not own_process and "LOCK=busy" in output and not any(
-            line.startswith(("dino.jsonl ","internvl.jsonl ","results/job.log ")) for line in signature
-        )
+        waiting_for_gpu=not own_process and "LOCK=busy" in output
         if signature!=last or waiting_for_gpu:
             last,changed=signature,time.monotonic()
         stalled=time.monotonic()-changed>1800 and status.get("State")=="Running"
@@ -277,7 +286,7 @@ def teacher(name, report):
     if not reference.exists():
         report(phase="freezing_candidates")
         all_prior=[p for p in sorted(P.glob("teacher-wave-*/reference.jsonl")) if p.parent!=wave]
-        sources=[P/name for name in ("oi-presence-alias","oi-presence-tail","oi-presence-next","oi-presence","grocery-beta","deficits-supervised","deficits-beta-expanded","deficits-v1","commons-v2")
+        sources=[P/name for name in TEACHER_SOURCES
                  if (P/name/"assets.jsonl").exists()]
         old={r.get("original_sha256",r["sha256"]) for p in all_prior for r in rows(p)}
         old.update(r["sha256"] for path in P.glob("teacher-wave-*/rejected-decode.jsonl") for r in rows(path))
@@ -375,10 +384,14 @@ def private(report):
 
 
 def execute(name, report):
+    if name == "loss-repair-cycle":
+        from scripts.vision_loss_repair_cycle import run
+        return run(S, REEVAL, report)
     actions={"adopt":adopt,"coverage":coverage,"acquisition":acquisition,"calibrate":calibration,
              "student02-private":private,"training-input":training_input,"presence-acquisition":presence_acquisition,"absence-scale":absence_scale,"background-scale":background_scale,
              "presence-tail":lambda cb:presence_acquisition(cb,tail=True),
              "presence-alias":lambda cb:presence_acquisition(cb,tail=True,aliases=True),
+             "presence-repair-tail":lambda cb:presence_acquisition(cb,tail=True,aliases=True,repair_tail=True),
              "calibrated-scale":calibrated_scale}
     if name.startswith("teacher-"):
         return teacher(name,report)
@@ -400,11 +413,8 @@ def training_input(report):
     signature.update(TARGETS.read_bytes())
     signature.update(Path("scripts/build_vision300_weak_fixture.py").read_bytes())
     frozen=inbox/("weak-"+signature.hexdigest()[:16])
-    active=any(entry.get("status") in {"dispatching","running","retry_backoff","resume_pending"}
-               for key,entry in json.loads((S/"state.json").read_text())["jobs"].items()
-               if key.startswith("student-"))
     existing=[p for p in inbox.glob("weak-*/quality-receipt.json") if p.parent!=frozen]
-    if not (frozen/"quality-receipt.json").exists() and not active:
+    if not (frozen/"quality-receipt.json").exists():
         # Keep a versioned cohort and avoid retraining for tiny changes after the first run.
         if not existing or sum(1 for _ in P.glob("teacher-wave-*/evidence.final.summary.json")) >= (
                 max(json.loads(p.read_text()).get("wave_count",0) for p in existing)+5):
@@ -417,6 +427,8 @@ def training_input(report):
             temporary.write_text(json.dumps(data))
             temporary.replace(quality)
     fixtures=[]
+    comparison=S/"loss-repair-comparison.json"
+    accepted_policy=json.loads(comparison.read_text()).get("accepted_training_policy") if comparison.exists() else None
     for source in sorted(inbox.glob("*/quality-receipt.json")):
         data=json.loads(source.read_text())
         folder=source.parent
@@ -429,11 +441,16 @@ def training_input(report):
         if data.get("policy")==POLICY and digest(folder/"weak-audit.json")!=data["audit_sha256"]:
             continue
         name=sha[:16]
-        with (approved/f"{name}.json").open("w") as stream:
-            json.dump({"manifest":str(manifest),"sha256":sha,"warm_start":data.get("warm_start"),"matched_negatives":data.get("matched_negatives",False)},stream)
-        fixtures.append(name)
+        approval=approved/f"{name}.json"
+        if not approval.exists() and accepted_policy:
+            from scripts.vision_supervisor import save
+            save(approval, {"manifest":str(manifest),"sha256":sha,"warm_start":data.get("warm_start"),
+                            "matched_negatives":True,"repair_loss":accepted_policy})
+        if approval.exists():
+            fixtures.append(name)
     return 2,{"approved_manifests":fixtures,
-              "reason":"Weak cohorts are generated automatically; waiting for a changed input cohort."}
+              "reason":("Waiting for a changed input cohort" if accepted_policy
+                        else "Weak cohorts can be built while the corrected objective is evaluated")}
 
 
 def absence_scale(report):
@@ -600,15 +617,23 @@ def student(name, report):
                 run=run.replace('"$d/dfine"',f'"{predecessor}"').replace("--epochs 5","--epochs 2")
             if record.get("matched_negatives"):
                 run=run.replace("--balanced","--balanced --matched-negatives")
+            repair_loss=record.get("repair_loss")
+            if repair_loss:
+                if repair_loss not in {"all-matches", "trusted-matches"}:
+                    raise ValueError("Unregistered normalization experiment")
+                run=run.replace("--balanced", f"--balanced --repair-loss {repair_loss}")
             (folder/"run.sh").write_text(run)
             names=[manifest.name]
             if warm:
-                prior=json.loads((S/"approved-training"/(warm+".json")).read_text())
+                pixel_source=record.get("pixel_source",warm)
+                if pixel_source not in {warm,"62be2e7fc2eba101"}:
+                    raise ValueError("Unknown frozen pixel source")
+                prior=json.loads((S/"approved-training"/(pixel_source+".json")).read_text())
                 prior_manifest=Path(prior["manifest"])
                 copied={(r["path"],r["sha256"]) for r in json.loads(prior_manifest.read_text())}
                 # The cohort only adds class-absence metadata. Reuse immutable remote pixels.
                 names.extend(sorted({r["path"] for r in cohort if (r["path"],r["sha256"]) not in copied}))
-                source=f"{WINDOWS}/student-{warm}"
+                source=f"{WINDOWS}/student-{pixel_source}"
                 remote_manifest=ssh(f"{WSL} -- sha256sum {source}/manifest.json",capture_output=True,text=True).stdout.split()[0]
                 if digest(prior_manifest)!=remote_manifest:
                     raise ValueError("Remote source manifest hash mismatch")
@@ -632,13 +657,32 @@ def student(name, report):
     report(phase="collecting_model",**terminal)
     model=folder/"model"
     model.mkdir(exist_ok=True)
-    for entry in ("model.safetensors","config.json","preprocessor_config.json"):
-        pull(f"{remote}/results/dfine-beta-v1/model/{entry}",model/entry)
-    for entry in ("experiment.json","dev.json"):
-        pull(f"{remote}/results/dfine-beta-v1/{entry}",folder/entry)
+    from scripts.vision_supervisor import load, save
+    collection=folder/"collection.json"
+    collected=load(collection)
+    files=("model/model.safetensors","model/config.json","model/preprocessor_config.json",
+           "experiment.json","dev.json")
+    for entry in files:
+        target=folder/entry
+        if not (target.is_file() and collected.get(entry)==digest(target)):
+            collected[entry]=pull(f"{remote}/results/dfine-beta-v1/{entry}",target)
+            save(collection,collected)
     env={**__import__("os").environ,**MODEL_ENV}
-    python("scripts.probe_vision100_backbone",model,REEVAL/"roster.jsonl",folder/"pi-diagnostic.json",
-           "--device","cpu",env=env,timeout=300)
+    roster=REEVAL/"roster.jsonl"
+    evaluation=folder/"evaluation.json"
+    saved=load(evaluation)
+    identity={"weights_sha256":collected["model/model.safetensors"],"roster_sha256":digest(roster),
+              "provider_sha256":digest(Path("backend/app/vision/providers/food_student.py")),
+              "raw_probe_sha256":digest(Path("scripts/probe_vision100_backbone.py")),
+              "private_runner_sha256":digest(B/"private-acceptance.sh")}
+    if saved.get("inputs")!=identity:
+        saved={"inputs":identity}
+    diagnostic=folder/"pi-diagnostic.json"
+    if not (diagnostic.is_file() and saved.get(diagnostic.name)==digest(diagnostic)):
+        report(phase="whole_photo_diagnostics",**identity)
+        python("scripts.probe_vision100_backbone",model,roster,diagnostic,"--device","cpu",env=env,timeout=300)
+        saved[diagnostic.name]=digest(diagnostic)
+        save(evaluation,saved)
     # The same bounded private queue and score gate is also applied to the new student.
     script=(B/"private-acceptance.sh").read_text()
     script=script.replace('cd "$(dirname "$0")/../../../.."','cd '+shlex.quote(str(Path.cwd())))
@@ -646,8 +690,13 @@ def student(name, report):
     script=script.replace('d'+'irectory=p/\'results/dfine-beta-v1\'','directory=p')
     script=script.replace("results/dfine-beta-v1/model","model")
     script=script.replace("'thresholds':{label:0.35", "'margin':0.10,'max_ingredients':6,'thresholds':{label:0.55")
-    (folder/"collect-student.exit").write_text("0\n")
-    subprocess.run(["bash","-s"],input=script,text=True,check=True,timeout=450)
+    private_output=folder/"private-e2e.json"
+    if not (private_output.is_file() and saved.get(private_output.name)==digest(private_output)):
+        report(phase="private_whole_photo_upload",**identity)
+        (folder/"collect-student.exit").write_text("0\n")
+        subprocess.run(["bash","-s"],input=script,text=True,check=True,timeout=450)
+        saved[private_output.name]=digest(private_output)
+        save(evaluation,saved)
     python("pytest","-q","tests/vision/test_hybrid.py","tests/vision/test_schemas.py","tests/vision/test_preprocessing.py",timeout=120)
     return 0,{"weights_sha256":digest(model/"model.safetensors"),
               "private_report":str(folder/"private-e2e.json"),"promotion":"private validation only"}
