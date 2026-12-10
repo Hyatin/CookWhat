@@ -443,6 +443,11 @@ def training_input(report):
         name=sha[:16]
         approval=approved/f"{name}.json"
         if not approval.exists() and accepted_policy:
+            from scripts.vision_loss_repair_cycle import VERIFIED_INCLUSIONS, repair_hierarchical_absence
+            manifest,sha,_=repair_hierarchical_absence(manifest,S,VERIFIED_INCLUSIONS)
+            name=sha[:16]
+            approval=approved/f"{name}.json"
+        if not approval.exists() and accepted_policy:
             from scripts.vision_supervisor import save
             save(approval, {"manifest":str(manifest),"sha256":sha,"warm_start":data.get("warm_start"),
                             "matched_negatives":True,"repair_loss":accepted_policy})

@@ -12,6 +12,11 @@ from scripts.vision_supervisor import save
 
 CONTROL = "62be2e7fc2eba101"
 MAX_EXPERIMENTS = 2
+VERIFIED_INCLUSIONS = {
+    "pork_chop": "pork", "pork_ribs": "pork", "mozzarella": "cheese", "paneer": "cheese",
+    "ricotta": "cheese", "gorgonzola": "cheese", "cherry_tomato": "tomato",
+    "red_cabbage": "cabbage", "red_bell_pepper": "bell_pepper",
+}
 
 
 def digest(path):
@@ -69,6 +74,36 @@ def dev_geometry_report(path):
     return dict(counts)
 
 
+def repair_hierarchical_absence(manifest, state, parents):
+    """Keep provenance while withholding confirmed contradictory negatives."""
+    data = json.loads(manifest.read_text())
+    edits = []
+    for row in data:
+        if row["split"] != "train":
+            continue
+        explicit = set(row.get("verified_absent", ()))
+        parents_present = {parents[b["ingredient_id"]] for b in row["boxes"]
+                           if b["ingredient_id"] in parents}
+        conflicting = explicit & parents_present
+        if conflicting:
+            row["verified_absent"] = sorted(explicit - conflicting)
+            edits.append({"id": row["id"], "withheld": sorted(conflicting)})
+    if not edits:
+        return manifest, digest(manifest), 0
+    source_hash = digest(manifest)
+    map_hash = hashlib.sha256(json.dumps(parents, sort_keys=True).encode()).hexdigest()
+    destination = manifest.parent / f"hierarchy-v1-{source_hash[:16]}-{map_hash[:16]}.json"
+    if destination.exists():
+        if json.loads(destination.read_text()) != data:
+            raise ValueError(f"{destination}: corrected training manifest changed")
+    else:
+        save(destination, data)
+    repaired_hash = digest(destination)
+    summary = state / f"hierarchy-audit-{source_hash[:16]}-{map_hash[:16]}.json"
+    save(summary, {"source_sha256": source_hash, "output_sha256": repaired_hash, "rows": edits})
+    return destination, repaired_hash, len(edits)
+
+
 def run(state, reevaluation, report):
     destination = state / "loss-repair-comparison.json"
     frozen = state / "approved-training" / f"{CONTROL}.json"
@@ -98,6 +133,15 @@ def run(state, reevaluation, report):
         # Distinguish the objective in the job ID while preserving the original pixels,
         # warm start, seed and schedule used by the control.
         plan = {**receipt, "repair_loss": policy, "pixel_source": CONTROL}
+        corrected_rows = 0
+        if experiment:
+            catalog = json.loads((reevaluation / "catalog-parents.json").read_text())
+            if any(catalog.get(child) != parent for child, parent in VERIFIED_INCLUSIONS.items()):
+                raise ValueError("Verified inclusion differs from the frozen catalog")
+            corrected, sha, corrected_rows = repair_hierarchical_absence(
+                Path(receipt["manifest"]), state, VERIFIED_INCLUSIONS
+            )
+            plan.update(manifest=str(corrected), sha256=sha)
         key = hashlib.sha256(json.dumps(plan, sort_keys=True).encode()).hexdigest()[:16]
         job = f"student-{key}"
         approval = state / "approved-training" / f"{key}.json"
@@ -108,7 +152,8 @@ def run(state, reevaluation, report):
             save(approval, plan)
         result = state / f"{job}.result.json"
         status = json.loads(result.read_text()) if result.exists() else {}
-        entry = {"job": job, "policy": policy, "manifest_sha256": manifest_sha}
+        entry = {"job": job, "policy": policy, "manifest_sha256": plan["sha256"],
+                 "contradictory_absence_rows_withheld": corrected_rows}
         summary["experiments"].append(entry)
         if status.get("code") != 0:
             runtime = json.loads((state / "state.json").read_text())["jobs"].get(job, {})
