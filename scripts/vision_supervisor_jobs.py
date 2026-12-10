@@ -617,11 +617,10 @@ def student(name, report):
                 run=run.replace('"$d/dfine"',f'"{predecessor}"').replace("--epochs 5","--epochs 2")
             if record.get("matched_negatives"):
                 run=run.replace("--balanced","--balanced --matched-negatives")
-            repair_loss=record.get("repair_loss")
-            if repair_loss:
-                if repair_loss not in {"all-matches", "trusted-matches"}:
-                    raise ValueError("Unregistered normalization experiment")
-                run=run.replace("--balanced", f"--balanced --repair-loss {repair_loss}")
+            repair_loss=record.get("repair_loss","legacy")
+            if repair_loss not in {"all-matches", "trusted-matches", "legacy"}:
+                raise ValueError("Unregistered normalization experiment")
+            run=run.replace("--balanced", f"--balanced --repair-loss {repair_loss}")
             (folder/"run.sh").write_text(run)
             names=[manifest.name]
             if warm:

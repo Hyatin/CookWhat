@@ -66,16 +66,24 @@ def train(args):
             raise ValueError(f"{row['id']}: empty positives without verified absence")
     labels = {key: i for i, key in enumerate(sorted({a["ingredient_id"] for r in splits["train"] for a in r["boxes"]}))}
     args.output.mkdir(parents=True, exist_ok=True)
+    metadata_path = args.output / "experiment.json"
+    saved_metadata = json.loads(metadata_path.read_text()) if metadata_path.exists() else None
+    repair_loss = args.repair_loss
+    if repair_loss is None:
+        # A legacy checkpoint keeps its original objective. A new experiment
+        # uses the corrected loss unless the frozen control explicitly asks otherwise.
+        repair_loss = saved_metadata.get("categorical_supervision") if saved_metadata is not None else "all-matches"
+    elif repair_loss == "legacy":
+        repair_loss = None
     metadata = {"classes": labels, "manifest_sha256": hashlib.sha256(args.manifest.read_bytes()).hexdigest(),
                 "weights": str(args.weights), "gold_only": args.gold_only, "epochs": args.epochs,
                 "balanced": args.balanced, "supervision_policy": "explicit-absence-v1"}
     if args.matched_negatives:
         metadata["supervision_policy"] = "explicit-absence-and-matched-negatives-v2"
-    if args.repair_loss:
+    if repair_loss:
         metadata["normalization_policy"] = "imagewise-positive-and-negative-v1"
-        metadata["categorical_supervision"] = args.repair_loss
-    metadata_path = args.output / "experiment.json"
-    if metadata_path.exists() and json.loads(metadata_path.read_text()) != metadata:
+        metadata["categorical_supervision"] = repair_loss
+    if saved_metadata is not None and saved_metadata != metadata:
         raise ValueError("Existing checkpoint belongs to a different experiment")
     metadata_path.write_text(json.dumps(metadata, ensure_ascii=False, indent=2))
     processor = AutoImageProcessor.from_pretrained(args.weights, local_files_only=True)
@@ -120,12 +128,12 @@ def train(args):
                     absent[0, labels[label]] = True
             complete = torch.tensor([row.get("exhaustive_for_experiment_vocabulary") is True], device=args.device)
             loss = partial_query_classification(
-                logits, assignment, absent, complete, separate_normalization=bool(args.repair_loss)
+                logits, assignment, absent, complete, separate_normalization=bool(repair_loss)
             )
             if q.numel():
                 loss = loss + 5*F.l1_loss(boxes[q], target[m])
                 trusted = row["grade"] in {"Gold", "Silver"}
-                if args.repair_loss != "trusted-matches" or trusted:
+                if repair_loss != "trusted-matches" or trusted:
                     loss = loss + F.cross_entropy(logits[0, q], classes[m])
                     if args.matched_negatives and len(labels)>1:
                         loss = loss + (.6 if trusted else .2) * matched_hard_negatives(logits[0,q],classes[m])
@@ -168,5 +176,5 @@ if __name__ == "__main__":
     parser.add_argument("--gold-only", action="store_true")
     parser.add_argument("--balanced", action="store_true")
     parser.add_argument("--matched-negatives", action="store_true")
-    parser.add_argument("--repair-loss", choices=("all-matches", "trusted-matches"))
+    parser.add_argument("--repair-loss", choices=("all-matches", "trusted-matches", "legacy"))
     train(parser.parse_args())
