@@ -128,6 +128,11 @@ def supervise():
                     entry["status"] = "blocked"
                     continue
                 delay = min(3600, 60 * 2 ** entry["attempts"]) if result["code"] != 2 else 300
+                if name == "loss-repair-cycle" and result["code"] == 2:
+                    child = result["details"].get("job")
+                    if child and (load(STATE / f"{child}.result.json").get("code") in {0, 3}
+                                  or known.get(child, {}).get("status") == "blocked"):
+                        delay = 0
                 if now-result["time"] < delay:
                     entry["status"] = "waiting_inputs" if result["code"] == 2 else "retry_backoff"
                     continue
