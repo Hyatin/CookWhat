@@ -701,6 +701,7 @@ def student(name, report):
         subprocess.run(["bash","-s"],input=script,text=True,check=True,timeout=450)
         saved[private_output.name]=digest(private_output)
         save(evaluation,saved)
-    python("pytest","-q","tests/vision/test_hybrid.py","tests/vision/test_schemas.py","tests/vision/test_preprocessing.py",timeout=120)
+    python("pytest","-q","tests/vision/test_hybrid.py","tests/vision/test_schemas.py","tests/vision/test_preprocessing.py",
+           "tests/vision/test_loss_repair_cycle.py",timeout=120)
     return 0,{"weights_sha256":digest(model/"model.safetensors"),
               "private_report":str(folder/"private-e2e.json"),"promotion":"private validation only"}

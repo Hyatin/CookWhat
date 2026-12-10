@@ -3,6 +3,7 @@
 from collections import Counter
 import hashlib
 import json
+from pathlib import Path
 from statistics import median
 
 from scripts.report_vision100_coverage import rows
@@ -108,7 +109,9 @@ def run(state, reevaluation, report):
     destination = state / "loss-repair-comparison.json"
     frozen = state / "approved-training" / f"{CONTROL}.json"
     receipt = json.loads(frozen.read_text())
-    manifest_sha = receipt["sha256"]
+    manifest = Path(receipt["manifest"])
+    if digest(manifest) != receipt["sha256"]:
+        raise ValueError("Frozen experiment manifest changed")
     roster_path = reevaluation / "roster.jsonl"
     baseline_path = reevaluation / "pi-siglip.jsonl"
     roster = {row["id"]: row for row in rows(roster_path)}
@@ -139,7 +142,7 @@ def run(state, reevaluation, report):
             if any(catalog.get(child) != parent for child, parent in VERIFIED_INCLUSIONS.items()):
                 raise ValueError("Verified inclusion differs from the frozen catalog")
             corrected, sha, corrected_rows = repair_hierarchical_absence(
-                Path(receipt["manifest"]), state, VERIFIED_INCLUSIONS
+                manifest, state, VERIFIED_INCLUSIONS
             )
             plan.update(manifest=str(corrected), sha256=sha)
         key = hashlib.sha256(json.dumps(plan, sort_keys=True).encode()).hexdigest()[:16]
