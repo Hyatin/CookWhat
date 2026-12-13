@@ -22,9 +22,13 @@ from pathlib import Path
 import sys
 p = Path(sys.argv[1])
 tokens = p.read_text().split()
+if not any(v.startswith("root=") for v in tokens):
+    raise SystemExit("Boot command line has no root device")
 options = {"cgroup_enable=memory", "cgroup_memory=1"}
 tokens = [v for v in tokens if v not in options | {"cgroup_disable=memory"}]
-p.write_text(" ".join([*tokens, *sorted(options)]) + "\n")
+temporary = p.with_name(p.name + ".cookwhat-new")
+temporary.write_text(" ".join([*tokens, *sorted(options)]) + "\n")
+temporary.replace(p)
 PY
     sync "$boot"
     echo "Boot settings saved. Reboot the Pi in an approved maintenance window."
