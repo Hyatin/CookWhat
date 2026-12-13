@@ -39,7 +39,8 @@ def problem(code, status):
 
 
 def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=None, base_path="", public=False, vision_model=None,
-               user_database: Path | None = None, account_origin: str | None = None, site_key: str | None = None):
+               user_database: Path | None = None, account_origin: str | None = None, site_key: str | None = None,
+               vision_socket: str | None = None):
     base = normalize_base(base_path)
     if site_key is not None and (len(site_key) < 32 or not user_database):
         raise ValueError("Site authentication requires a user database and a strong bridge key")
@@ -87,7 +88,17 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
             app.state.identity = IdentityStore(user_database, accounts.KITCHEN_SCHEMA, local_auth=not site_key) if user_database else None
             app.state.photo_lock = asyncio.Lock()
             app.state.photo_runner = photos.PhotoRunner(factory)
-            yield
+            if vision_socket:
+                import httpx
+
+                transport = httpx.AsyncHTTPTransport(uds=vision_socket,
+                    limits=httpx.Limits(max_connections=12, max_keepalive_connections=4))
+                async with httpx.AsyncClient(base_url="http://vision", transport=transport,
+                                             timeout=24, trust_env=False) as client:
+                    app.state.vision_client = client
+                    yield
+            else:
+                yield
         finally:
             engine.dispose()
 
@@ -299,12 +310,22 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                     source=dict(name=v.source.name if v.source else "CookWhat", attribution=attribution,
                                 license=v.source.license if v.source else None, url=v.source_url, revision=v.source_revision))
 
-    @app.get("/api/v1/vision/status")
     def vision_status() -> api.VisionStatus:
         available = vision_available()
         service = app.state.photo_runner.service
         provider = service.model_id if service else ("yolo-world-v2-s" if vision_model and available else ("owlvit" if vision and available else None))
         return dict(available=available, provider=provider, experimental=True)
+
+    if not vision_socket:
+        app.get("/api/v1/vision/status")(vision_status)
+    else:
+        from .vision_gateway import gateway
+
+        def vision_ingredient(request, identifier, locale):
+            if identifier in request.app.state.catalog.names:
+                return ingredient(identifier, locale)
+
+        app.include_router(gateway(base, account_origin, vision_ingredient))
 
     @app.post("/api/v1/vision/recognize")
     async def photo(request: Request, locale: api.Locale = "zh-CN") -> api.Photo:
@@ -328,7 +349,8 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         return dict(provider=result.model_id, experimental=True, detections=detections)
 
     app.mount("/static", StaticFiles(directory=STATIC), name="static")
-    app.add_middleware(PublicBoundary, base=base, public=public, account_routes=bool(user_database))
+    app.add_middleware(PublicBoundary, base=base, public=public, account_routes=bool(user_database),
+                       vision_routes=bool(vision_socket))
     return app
 
 
@@ -338,4 +360,5 @@ app = create_app(Path(os.getenv("COOKWHAT_RECIPE_DB", CANDIDATE)), os.getenv("CO
                  user_database=Path(os.environ["COOKWHAT_USER_DB"]) if os.getenv("COOKWHAT_USER_DB") else None,
                  account_origin=os.getenv("COOKWHAT_ACCOUNT_ORIGIN"),
                  site_key=os.getenv("COOKWHAT_SITE_KEY"),
+                 vision_socket=os.getenv("COOKWHAT_VISION_SOCKET"),
                  vision_model=os.getenv("COOKWHAT_YOLO_WORLD_ONNX") if os.getenv("COOKWHAT_VISION") == "yolo-world" else None)

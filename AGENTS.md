@@ -961,12 +961,15 @@ and coverage separately. Preserve verified positive boxes from partial labels.
 Treat unreviewed classes and regions as unknown during training, and reserve
 fully verified examples for complete-scene evaluation. Prioritize a confirmed
 ingredient-list workflow on the Pi, including correction and manual entry.
-The Vision 300 Beta production pipeline targets 300 actual learned categories.
-100 and 200 are internal checkpoints. The owner authorizes earlier optional
-Beta deployment once real whole-photo utility, bounded low-confidence output, explicit
-confirmation, correction, privacy, independent disable, rollback, and existing
-site regression gates pass. Report actual candidate, trained, and validated
-coverage separately. Keep deterministic restart, provenance and batch logs.
+The current release is the CookWhat 1.3.0 Vision MVP. Reuse an existing model
+and verify the whole-photo correction and recommendation flow before public
+release. Show Beta status, actual supported ingredients and limits. Collect
+only explicitly authorized structured feedback. Preserve privacy, independent
+disable, rollback and existing business regression gates. Let active jobs
+finish and retain the supervisor with new experiments paused. The 300-class
+target and distillation are follow-up maintenance work. Keep deterministic
+restart, provenance and batch logs.
+
 For Vision 300 Beta, traceable weak labels, pseudo-labels and partial targets
 can enter weighted experimental training without manual signoff per class or
 source. Keep Gold and independent evaluation distinct. Do not generate batches

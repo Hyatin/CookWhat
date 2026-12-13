@@ -1,0 +1,139 @@
+--- a/hyatin-home/src/app/cook/[[...path]]/route.ts
++++ b/hyatin-home/src/app/cook/[[...path]]/route.ts
+@@ -8 +8 @@
+- * Vision endpoints, OpenAPI, docs, and anything else stay private.
++ * Vision uses its own opt-in route allowlist. OpenAPI and docs stay private.
+@@ -167,0 +168,127 @@
++const VISION_PREFIX = "/api/v1/vision/";
++const VISION_COOKIE = "cw_vision";
++const OWNER_TOKEN = /^[a-f0-9]{64}$/;
++let visionUploads = 0;
++const visionTimes: number[] = [];
++function visionBudget() {
++  const now = Date.now();
++  while (visionTimes.length && visionTimes[0] <= now - 60_000) visionTimes.shift();
++  if (visionTimes.length >= 360) return false;
++  visionTimes.push(now);
++  return true;
++}
++
++function visionMethods(path: string): readonly Method[] | undefined {
++  if (process.env.COOKWHAT_VISUAL_PROXY !== "1") return;
++  if (path === VISION_PREFIX + "status") return ["GET"];
++  if (path === VISION_PREFIX + "jobs") return ["POST"];
++  if (path === VISION_PREFIX + "feedback") return ["POST"];
++  if (/^\/api\/v1\/vision\/jobs\/[a-f0-9]{32}(\/cancel)?$/.test(path)) {
++    return path.endsWith("/cancel") ? ["POST"] : ["GET"];
++  }
++}
++
++async function proxyVision(req: NextRequest, path: string, method: Method): Promise<Response> {
++  const requestSite = req.headers.get("sec-fetch-site");
++  if ((requestSite && requestSite !== "same-origin" && requestSite !== "none")
++      || (method === "POST" && !sameOrigin(req))) return jsonError(403, "csrf_rejected");
++  if (!visionBudget()) return jsonError(429, "rate_limited");
++
++  const headers = new Headers();
++  const owner = req.cookies.get(VISION_COOKIE)?.value;
++  if (owner && OWNER_TOKEN.test(owner)) headers.set("cookie", `${VISION_COOKIE}=${owner}`);
++  const origin = req.headers.get("origin");
++  if (origin) headers.set("origin", origin);
++  if (method === "POST") headers.set("x-cookwhat-csrf", "1");
++  if (requestSite) headers.set("sec-fetch-site", requestSite);
++
++  let body: ReadableStream<Uint8Array> | undefined;
++  const feedback = path === VISION_PREFIX + "feedback";
++  let framingError = false;
++  const upload = path === VISION_PREFIX + "jobs";
++  if (upload) {
++    if (!owner || !OWNER_TOKEN.test(owner)) return jsonError(403, "vision_session_required");
++    if (visionUploads >= 4) return jsonError(429, "vision_busy");
++    if (req.headers.get("content-type") !== "application/octet-stream") return jsonError(415, "invalid_image");
++    const sizes = req.headers.get("x-photo-sizes") ?? "";
++    if (!/^[1-9]\d{0,7}(,[1-9]\d{0,7}){0,3}$/.test(sizes)) return jsonError(400, "invalid_photo_sizes");
++    const lengths = sizes.split(",").map(Number);
++    const total = lengths.reduce((sum, size) => sum + size, 0);
++    if (total > 16 * 1024 * 1024 || lengths.some(size => size > 8 * 1024 * 1024)) {
++      return jsonError(413, "body_too_large");
++    }
++    const declared = req.headers.get("content-length");
++    if (!req.body || (declared !== null && declared !== String(total))) return jsonError(400, "invalid_photo_sizes");
++    headers.set("content-type", "application/octet-stream");
++    headers.set("x-photo-sizes", sizes);
++    let remaining = total;
++    body = req.body.pipeThrough(new TransformStream<Uint8Array, Uint8Array>({
++      transform(chunk, controller) {
++        remaining -= chunk.byteLength;
++        if (remaining < 0) {
++          framingError = true;
++          controller.error(new Error("invalid_photo_sizes"));
++        } else {
++          controller.enqueue(chunk);
++        }
++      },
++      flush(controller) {
++        if (remaining !== 0) {
++          framingError = true;
++          controller.error(new Error("invalid_photo_sizes"));
++        }
++      },
++    }));
++    visionUploads++;
++  }
++
++  if (feedback) {
++    if (!owner || !OWNER_TOKEN.test(owner)) return jsonError(403, "vision_session_required");
++    if (req.headers.get("content-type") !== "application/json") return jsonError(415, "invalid_feedback");
++    const declared = req.headers.get("content-length") ?? "";
++    if (!req.body || !/^[1-9]\d{0,2}$/.test(declared) || Number(declared) > 512) {
++      return jsonError(413, "body_too_large");
++    }
++    let remaining = Number(declared);
++    headers.set("content-type", "application/json");
++    body = req.body.pipeThrough(new TransformStream<Uint8Array>({
++      transform(chunk, controller) {
++        remaining -= chunk.byteLength;
++        if (remaining < 0) { framingError = true; controller.error(new Error("invalid_feedback")); }
++        else controller.enqueue(chunk);
++      },
++      flush(controller) {
++        if (remaining !== 0) { framingError = true; controller.error(new Error("invalid_feedback")); }
++      },
++    }));
++  }
++
++  const timeout = AbortSignal.timeout(upload ? 26_000 : 4_000);
++  try {
++    const streamOptions = body ? { body, duplex: "half" as const } : {};
++    const upstream = await fetch(new URL(path + req.nextUrl.search, UPSTREAM_ORIGIN), {
++      method, headers, ...streamOptions, redirect: "error", cache: "no-store",
++      signal: AbortSignal.any([req.signal, timeout]),
++    });
++    const output = new Headers({ "cache-control": "no-store", "x-content-type-options": "nosniff" });
++    for (const name of ["content-type", "retry-after", "referrer-policy"]) {
++      const value = upstream.headers.get(name);
++      if (value) output.set(name, value);
++    }
++    const response = new NextResponse(upstream.body, { status: upstream.status, headers: output });
++    if (path === VISION_PREFIX + "status") {
++      const token = upstream.headers.getSetCookie().map(value => /^cw_vision=([a-f0-9]{64});/.exec(value)?.[1]).find(Boolean);
++      if (token) response.cookies.set(VISION_COOKIE, token, {
++        httpOnly: true, secure: true, sameSite: "strict", path: PUBLIC_BASE + VISION_PREFIX.slice(0, -1), maxAge: 86400,
++      });
++    }
++    return response;
++  } catch {
++    if (framingError) return jsonError(400, "invalid_photo_sizes");
++    if (timeout.aborted) return jsonError(504, "upstream_timeout");
++    return jsonError(503, "vision_unavailable");
++  } finally {
++    if (upload) visionUploads--;
++  }
++}
++
+@@ -180,0 +308,2 @@
++    const vision = visionMethods(path);
++    if (vision) return { path, methods: vision };
+@@ -258,0 +388,2 @@
++
++  if (route.path.startsWith(VISION_PREFIX)) return proxyVision(req, route.path, method);

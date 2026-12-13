@@ -76,3 +76,8 @@ Pi 用户服务 cookwhat-vision-supervisor.service 已启用，用户已设置 l
 - 旧模型定位和固定采样审计见 `data/staging/vision-100/supervisor/loss-repair-{dev-geometry-control,sampling-audit}.json`。覆盖快照为同目录 `coverage.loss-repair.json`。
 - 第一轮独立诊断见 `data/staging/vision-100/supervisor/student-5e1cbdacdbdec55a/epoch-1/comparison.json`。优化器检查点 SHA256 为 `bbd3b0198af77650ba1993eee415201a46c463fc2ff7bc73ec262ed3fc34a942`，私有推理权重 SHA256 为 `a18341437c8fa61564a76b3335c18a0ddded62174b5d8e7020e77ae16b4aac59`。上位类修订保留同目录上级的 `hierarchy-audit-62be2e7fc2eba101-1c3b071670e320c6.json`，候选清单 SHA256 为 `dcb79455d36d9716ce1ef7579bc4954dc4a46cfbc44419a36277bcefb977e09b`。
 - 两轮归一化对照权重 `student-5e1cbdacdbdec55a/model/model.safetensors` 的 SHA256 为 `3ba4de4ac71d9504f8780293bbe5c05fba04d53e6819ee1d7964acff3e714204`。自动选择的后续任务为 `student-9b5c23f09d2e5e50`，进度和基线对比仍由 `loss-repair-comparison.json` 维护。
+
+## 1.3.0 MVP
+
+- 隔离构建、发布包、逐步验收结果位于 `data/staging/vision-mvp/`。浏览器回归入口 `scripts/verify_vision_mvp_browser.mjs`。`deploy/vision_beta/install_mvp.sh` 对已验收包校验哈希、安装版本、探测服务并支持 `rollback`。
+- 单独关闭视觉可执行 `sudo systemctl disable --now cookwhat-vision-mvp.service`。模型随版本目录管理。恢复上线则启用相同单元。工作目录、应用与代理的旧生产配置保留。

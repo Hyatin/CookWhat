@@ -112,6 +112,13 @@ def supervise():
             if result.get("code") == 3:
                 entry.update(status="blocked", result=result)
                 continue
+            if (STATE / "maintenance-mode").exists() and (
+                name.startswith(("teacher-", "student-", "presence-"))
+                or name in {"acquisition", "training-input", "absence-scale", "background-scale",
+                            "calibrated-scale", "loss-repair-cycle"}
+            ) and entry.get("status") not in {"resume_pending", "running", "stalled"}:
+                entry.update(status="maintenance_paused")
+                continue
             if any(known.get(d, {}).get("status") != "complete" for d in dependencies):
                 entry.update(status="dependency_wait", dependencies=dependencies)
                 continue

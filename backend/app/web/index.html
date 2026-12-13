@@ -49,13 +49,24 @@
 <div class="layout"><section class="panel"><h2 data-zh="手边的食材" data-en="Your ingredients">手边的食材</h2>
 <section id="photo-panel" hidden>
 <p id="vision-state" role="status"></p>
+<details id="photo-supported" hidden>
+<summary data-zh="支持识别的食材" data-en="Supported ingredients">支持识别的食材</summary>
+<p id="photo-supported-list"></p>
+</details>
 <div id="photo-inputs" hidden>
 <label for="photo-files" data-zh="上传照片（可多选）" data-en="Upload photos">上传照片（可多选）</label>
 <input id="photo-files" type="file" accept="image/jpeg,image/png,image/webp" multiple>
 <label for="camera" data-zh="拍一张照片" data-en="Take a photo">拍一张照片</label>
 <input id="camera" type="file" accept="image/*" capture="environment">
 </div>
+<div id="photo-queue" hidden>
+<ul id="photo-previews"></ul>
+<button id="photo-start" type="button" class="primary" data-zh="识别照片" data-en="Recognize photos">识别照片</button>
+<button id="photo-cancel" type="button" hidden data-zh="取消识别" data-en="Cancel recognition">取消识别</button>
+<progress id="photo-progress" hidden aria-labelledby="photo-status"></progress>
+</div>
 <p id="photo-status" role="status"></p><div id="photo-candidates"></div>
+<label id="photo-feedback" hidden><input type="checkbox" id="photo-feedback-consent"><span data-zh="自愿分享本次候选的确认或纠错记录。仅发送食材和操作，不发送照片。" data-en="Share confirmation or correction feedback for these suggestions. Sends ingredient IDs and actions only, without photos.">自愿分享本次候选的确认或纠错记录。仅发送食材和操作，不发送照片。</span></label>
 </section>
 <form id="search"><label for="food" data-zh="搜索食材" data-en="Search ingredients">搜索食材</label><div class="search"><input id="food" maxlength="128" autocomplete="off" placeholder="番茄、鸡蛋…"><button data-zh="添加" data-en="Add">添加</button></div></form>
 <div id="suggestions" aria-live="polite"></div><div id="chips"></div>
@@ -75,5 +86,5 @@
 <input id="dietary-food" type="search" autocomplete="off"><p data-zh="设置排除后，会隐藏含未核实复合配料的菜谱。其他商品的标签和交叉接触仍需自行确认。" data-en="Setting an exclusion hides recipes with unverified compound ingredients. Check actual labels and cross-contact for the remaining ingredients.">设置排除后，会隐藏含未核实复合配料的菜谱。其他商品的标签和交叉接触仍需自行确认。</p><div id="dietary-options"></div><div id="dietary-chips"></div></div>
 <button id="apply-filters" type="button" data-zh="应用筛选" data-en="Apply filters">应用筛选</button></details>
 <p id="status" role="status"></p><h2 data-zh="现在就能做" data-en="Ready to cook">现在就能做</h2><div id="now"></div><div id="near-group"><h2 data-zh="补一点就能做" data-en="A few things missing">补一点就能做</h2><div id="near"></div></div><div id="related-group" hidden><h2 data-zh="相关菜谱，需要补齐用料" data-en="Related recipes requiring more ingredients">相关菜谱，需要补齐用料</h2><div id="related"></div></div></section></div></div></main>
-<dialog id="recipe"><form method="dialog"><button data-zh="关闭" data-en="Close">关闭</button></form><article id="detail"></article></dialog>
+<dialog id="recipe"><form method="dialog"><button data-zh="关闭" data-en="Close">关闭</button></form><article id="detail" aria-live="polite"></article></dialog>
 </html>

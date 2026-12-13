@@ -18,10 +18,11 @@ def normalize_base(value):
 
 
 class PublicBoundary:
-    def __init__(self, app, base="", public=False, rate=600, concurrent=8, timeout=12, account_routes=False):
+    def __init__(self, app, base="", public=False, rate=600, concurrent=8, timeout=12, account_routes=False, vision_routes=False):
         self.app = app
         self.base = base
         self.account_routes = account_routes
+        self.vision_routes = vision_routes
         self.public = public
         self.rate = rate
         self.concurrent = concurrent
@@ -46,6 +47,10 @@ class PublicBoundary:
         if self.public:
             if path == "/api/v1/recommendations":
                 methods = {"POST"}
+            elif self.vision_routes and path in {"/api/v1/vision/status", "/api/v1/vision/jobs", "/api/v1/vision/feedback"}:
+                methods = {"GET"} if path.endswith("/status") else {"POST"}
+            elif self.vision_routes and re.fullmatch(r"/api/v1/vision/jobs/[a-f0-9]{32}(/cancel)?", path):
+                methods = {"POST"} if path.endswith("/cancel") else {"GET"}
             elif self.account_routes and path.startswith(PREFIX + "/"):
                 action = path.removeprefix(PREFIX + "/")
                 methods = ({"GET"} if action in READ else set()) | ({"POST"} if action in WRITE else set())

@@ -378,6 +378,14 @@ settings(true).catch(failure);
 
 const photoCandidates = new Map();
 let photoBusy = false;
+let visionLimits;
+let pendingPhotos = [];
+let photoTask;
+let uploadRequest;
+let photoCancelled = false;
+let photoPollStop;
+let photoGeneration = 0;
+const reviewedCandidates = new Set();
 function showPhotoCandidates() {
   const panel = el('photo-candidates');
   panel.replaceChildren();
@@ -385,30 +393,237 @@ function showPhotoCandidates() {
   for (const [id, item] of photoCandidates) {
     const row = document.createElement('div');
     row.className = 'photo-candidate';
-    const confidence = item.status === 'CONFIDENT' ? tr('高置信度', 'High confidence') : tr('待确认', 'Review');
-    paragraph(item.name + ' · ' + confidence + ' · ' + Math.round(item.confidence * 100) + '%', row);
-    function remove() { photoCandidates.delete(id); showPhotoCandidates(); }
-    row.append(button(tr('确认', 'Confirm'), () => { add(item); remove(); }),
+    paragraph(item.name, row);
+    if (item.tier) {
+      paragraph(item.tier === 'high' ? tr('较有把握', 'Likely') : tr('可能的食材', 'Possible ingredient'), row);
+    }
+    function remove(action) {
+      if (visionLimits?.feedback && el('photo-feedback-consent').checked) {
+        fetch(base + '/api/v1/vision/feedback', {
+          method: 'POST', headers: {'Content-Type': 'application/json', 'X-CookWhat-CSRF': '1'},
+          body: JSON.stringify({consent: true, action, ingredient_id: id}),
+        }).catch(() => {});
+      }
+      reviewedCandidates.add(id);
+      photoCandidates.delete(id);
+      showPhotoCandidates();
+    }
+    row.append(button(tr('确认', 'Confirm'), () => { add(item); remove('confirm'); }),
       button(tr('修改', 'Change'), () => {
-        remove();
+        remove('change');
         el('food').value = item.name;
         el('food').focus();
         el('food').select();
         search();
       }),
-      button(tr('删除', 'Remove'), remove));
+      button(tr('删除', 'Remove'), () => remove('remove')));
     panel.append(row);
   }
 }
 async function loadVisionStatus() {
-  let available = false;
-  try { available = (await api('vision/status')).available; } catch {}
-  el('photo-panel').hidden = !available;
+  let capabilities;
+  try { capabilities = await api('vision/status', {signal: AbortSignal.timeout(2500)}); } catch {}
+  if (capabilities?.asynchronous) visionLimits = capabilities;
+  const available = Boolean(capabilities?.available);
+  el('photo-panel').hidden = !available && !visionLimits;
   el('photo-inputs').hidden = !available;
+  el('photo-feedback').hidden = !(available && capabilities.feedback);
   el('vision-state').textContent = available
-    ? tr('本地照片识别 · 实验功能', 'Local photo recognition · Experimental')
+    ? capabilities.asynchronous
+      ? tr('拍照识别 1.3.0 Beta。请确认候选并补充遗漏。识别结果不能判断过敏原或食品安全。',
+           'Photo recognition Beta (1.3.0). Review suggestions and add missed ingredients. Vision cannot verify allergens or food safety.')
+      : tr('本地照片识别 · 实验功能', 'Local photo recognition · Experimental')
     : tr('照片识别暂不可用，可继续手动添加。', 'Photo recognition is unavailable. You can still add ingredients.');
+  const supported = available ? capabilities.supported_ingredients || [] : [];
+  el('photo-supported').hidden = !supported.length;
+  el('photo-supported-list').textContent = supported.map(item => item.name).join(tr('、', ', '));
 }
+
+function renderPhotos() {
+  const panel = el('photo-previews');
+  panel.replaceChildren();
+  for (const [index, item] of pendingPhotos.entries()) {
+    const row = document.createElement('li');
+    const preview = document.createElement('img');
+    preview.src = item.url;
+    preview.alt = item.file.name;
+    const remove = button(tr('删除照片', 'Remove photo'), () => {
+      URL.revokeObjectURL(item.url);
+      pendingPhotos.splice(index, 1);
+      renderPhotos();
+    });
+    remove.setAttribute('aria-label', tr('删除照片 ', 'Remove photo ') + (index + 1));
+    remove.disabled = photoBusy;
+    row.append(preview, remove);
+    panel.append(row);
+  }
+  el('photo-queue').hidden = !pendingPhotos.length;
+  el('photo-start').disabled = photoBusy;
+  el('photo-files').disabled = el('camera').disabled = photoBusy;
+  el('photo-cancel').hidden = !photoBusy;
+}
+
+function stagePhotos(input) {
+  const files = [...input.files];
+  input.value = '';
+  let rejected = false;
+  let bytes = pendingPhotos.reduce((sum, item) => sum + item.file.size, 0);
+  for (const file of files) {
+    if (!file.size || file.size > visionLimits.max_photo_bytes ||
+        bytes + file.size > visionLimits.max_batch_bytes || pendingPhotos.length >= visionLimits.max_files) {
+      rejected = true;
+      continue;
+    }
+    bytes += file.size;
+    pendingPhotos.push({file, url: URL.createObjectURL(file)});
+  }
+  el('photo-status').textContent = rejected
+    ? tr('最多 4 张，每张 8 MB，总计 16 MB。', 'Choose up to 4 photos, 8 MB each and 16 MB total.') : '';
+  renderPhotos();
+}
+
+function createPhotoJob() {
+  const files = pendingPhotos.map(item => item.file);
+  return new Promise((resolve, reject) => {
+    const xhr = uploadRequest = new XMLHttpRequest();
+    const progress = el('photo-progress');
+    xhr.open('POST', base + '/api/v1/vision/jobs');
+    xhr.timeout = 27000;
+    xhr.responseType = 'json';
+    xhr.setRequestHeader('Content-Type', 'application/octet-stream');
+    xhr.setRequestHeader('X-CookWhat-CSRF', '1');
+    xhr.setRequestHeader('X-Photo-Sizes', files.map(file => file.size).join(','));
+    progress.hidden = false;
+    progress.max = files.reduce((total, file) => total + file.size, 0);
+    progress.value = 0;
+    el('photo-status').textContent = tr('正在上传照片…', 'Uploading photos…');
+    xhr.upload.onprogress = event => {
+      progress.value = event.loaded;
+      if (event.loaded === progress.max) {
+        progress.removeAttribute('value');
+        el('photo-status').textContent = tr('服务器正在接收照片…', 'Server is receiving photos…');
+      }
+    };
+    xhr.onload = () => xhr.status === 202 ? resolve(xhr.response) : reject(Error(xhr.response?.error?.code));
+    xhr.onerror = xhr.onabort = xhr.ontimeout = () => reject(Error('upload_interrupted'));
+    xhr.send(new Blob(files));
+  }).finally(() => { uploadRequest = null; });
+}
+
+function updatePhotoJob(job) {
+  const phases = {
+    queued: tr('排队中', 'Queued'),
+    preprocessing: tr('正在处理照片', 'Preparing photo'),
+    inference: tr('正在识别食材', 'Recognizing ingredients'),
+    regional: tr('正在检查照片局部', 'Checking photo regions'),
+    organizing: tr('正在整理候选', 'Organizing candidates'),
+    complete: tr('识别完成', 'Recognition complete'),
+  };
+  if (!phases[job.status]) return;
+  let message = phases[job.status] + ' · ' + job.completed + '/' + job.total;
+  if (job.queue_position) message += tr(' · 队列位置 ', ' · Queue position ') + job.queue_position;
+  if (job.estimated_wait_seconds != null) {
+    const estimate = Math.max(5, Math.ceil(job.estimated_wait_seconds / 5) * 5);
+    message += tr(' · 预计约 ', ' · About ') + estimate + tr(' 秒', ' s');
+  }
+  if (el('photo-status').textContent !== message) el('photo-status').textContent = message;
+  const progress = el('photo-progress');
+  progress.removeAttribute('value');
+  if (job.completed) {
+    progress.max = job.total;
+    progress.value = job.completed;
+  }
+  let changed = false;
+  for (const photo of job.photos) {
+    for (const item of photo.candidates || []) {
+      if (selected.has(item.id) || reviewedCandidates.has(item.id)) continue;
+      const existing = photoCandidates.get(item.id);
+      if (!existing || existing.name !== item.name || (existing.tier === 'review' && item.tier === 'high')) {
+        photoCandidates.set(item.id, item);
+        changed = true;
+      }
+    }
+  }
+  if (changed) showPhotoCandidates();
+}
+
+async function startPhotoJob() {
+  if (photoBusy || !pendingPhotos.length) return;
+  el('photo-feedback-consent').checked = false;
+  const generation = ++photoGeneration;
+  photoBusy = true;
+  photoCancelled = false;
+  photoPollStop = new AbortController();
+  reviewedCandidates.clear();
+  renderPhotos();
+  try {
+    let job = await createPhotoJob();
+    if (generation !== photoGeneration) return;
+    photoTask = job.id;
+    while (!['complete', 'cancelled', 'timeout'].includes(job.status) && !photoCancelled) {
+      updatePhotoJob(job);
+      await new Promise(resolve => setTimeout(resolve, 750));
+      if (photoCancelled || generation !== photoGeneration) break;
+      job = await api('vision/jobs/' + job.id, {
+        signal: AbortSignal.any([photoPollStop.signal, AbortSignal.timeout(4000)]),
+      });
+    }
+    if (!photoCancelled && generation === photoGeneration) {
+      updatePhotoJob(job);
+      if (job.status === 'timeout') throw Error('vision_timeout');
+      if (job.status === 'complete') {
+        pendingPhotos = pendingPhotos.filter((item, index) => {
+          if (job.photos[index].error) return true;
+          URL.revokeObjectURL(item.url);
+          return false;
+        });
+        if (pendingPhotos.length) el('photo-status').textContent = tr(
+          '部分照片识别失败，可删除、重试或手动添加。', 'Some photos failed. Remove them, retry, or add ingredients manually.');
+        else if (!photoCandidates.size) el('photo-status').textContent = tr(
+          '没有新的候选食材。', 'No new ingredient candidates.');
+      }
+    }
+  } catch (error) {
+    if (!photoCancelled && generation === photoGeneration) {
+      const messages = {
+        vision_timeout: tr('识别超时，可重试或手动添加。', 'Recognition timed out. Retry or add ingredients manually.'),
+        vision_owner_busy: tr('上一次识别正在结束，请稍后重试。', 'The previous job is finishing. Retry in a moment.'),
+        vision_busy: tr('识别暂时繁忙，请稍后重试。', 'Photo recognition is busy. Retry in a moment.'),
+      };
+      el('photo-status').textContent = messages[error.message] ||
+        tr('照片识别暂无法完成，可重试或手动添加。', 'Recognition could not finish. Retry or add ingredients manually.');
+    }
+  } finally {
+    if (!photoCancelled && generation === photoGeneration) finishPhotoJob();
+  }
+}
+
+function finishPhotoJob() {
+  photoTask = null;
+  photoBusy = false;
+  el('photo-progress').hidden = true;
+  el('photo-cancel').disabled = false;
+  renderPhotos();
+}
+
+el('photo-start').onclick = startPhotoJob;
+el('photo-cancel').onclick = async () => {
+  photoCancelled = true;
+  photoGeneration++;
+  el('photo-cancel').disabled = true;
+  const id = photoTask;
+  uploadRequest?.abort();
+  photoPollStop?.abort();
+  try {
+    if (id) await api('vision/jobs/' + id + '/cancel', {method: 'POST', headers: {'X-CookWhat-CSRF': '1'}, signal: AbortSignal.timeout(4000)});
+    el('photo-status').textContent = tr('已取消识别。', 'Recognition cancelled.');
+  } catch {
+    el('photo-status').textContent = tr('未能确认服务器已取消。', 'Server cancellation could not be confirmed.');
+  } finally {
+    finishPhotoJob();
+  }
+};
+
 async function uploadPhotos(input) {
   if (photoBusy) return;
   const files = [...input.files];
@@ -440,6 +655,6 @@ async function uploadPhotos(input) {
       : photoCandidates.size ? '' : tr('没有新的候选食材。', 'No new ingredient candidates.');
   }
 }
-for (const id of ['photo-files','camera']) el(id).onchange = event => uploadPhotos(event.target);
+for (const id of ['photo-files','camera']) el(id).onchange = event => visionLimits ? stagePhotos(event.target) : uploadPhotos(event.target);
 el('locale').addEventListener('change', () => { loadVisionStatus(); showPhotoCandidates(); });
 loadVisionStatus();
