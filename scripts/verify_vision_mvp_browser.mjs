@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
-const [port, url, output, photo] = process.argv.slice(2);
+const [port, url, output, photo, mode] = process.argv.slice(2);
 let target;
 for (let i=0;i<60&&!target;i++) {
   try { target=(await (await fetch('http://127.0.0.1:'+port+'/json/list')).json()).find(x=>x.type==='page'); }
@@ -55,7 +55,7 @@ try {
     return [await submit(valid,false), await submit({...valid,consent:false},true)];
   })()`);
   assert.deepEqual(feedback,[403,400]);
-  await val("document.querySelector('#photo-feedback-consent').click()");
+  if (mode !== 'public') await val("document.querySelector('#photo-feedback-consent').click()");
   await val("[...document.querySelectorAll('#photo-candidates button')].find(x=>x.textContent==='Confirm').click()");
   await wait("document.querySelector('#chips').textContent.toLowerCase().includes('tomato')");
   await val("document.querySelector('#food').value='egg';document.querySelector('#food').dispatchEvent(new Event('input',{bubbles:true}))");

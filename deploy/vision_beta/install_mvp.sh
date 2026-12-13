@@ -109,7 +109,22 @@ systemctl restart cookwhat-v1.service mainweb.service cloudflared.service
 for i in {1..35}; do
     if curl --silent --fail --max-time 2 http://127.0.0.1:8000/cook/api/v1/health >/dev/null &&
        curl --silent --fail --max-time 2 http://127.0.0.1:8000/cook/api/v1/vision/status | grep -q '"available":true'; then
-        printf 'CookWhat %s ready for public acceptance\n' "$version"
+        # Verify the real HTTPS origin before keeping the cutover. No test
+        # feedback is submitted to the production log.
+        browser="$(mktemp -d /tmp/cookwhat-mvp-acceptance.XXXXXXXX)"
+        chown hyatin:hyatin "$browser"
+        runuser -u hyatin -- timeout 60 chromium --headless=new --disable-gpu \
+            --remote-debugging-port=18301 --user-data-dir="$browser" about:blank >"$browser/chromium.log" 2>&1 &
+        browser_pid=$!
+        if timeout 55 node "$bundle/acceptance/verify_vision_mvp_browser.mjs" 18301 https://hyatin.com/cook/ \
+            "$(dirname "$bundle")/public-browser.json" "$bundle/acceptance/tomato.jpg" public; then
+            kill "$browser_pid" 2>/dev/null || true
+        else
+            kill "$browser_pid" 2>/dev/null || true
+            rollback
+            exit 1
+        fi
+        printf 'CookWhat %s passed public Chromium acceptance\n' "$version"
         exit 0
     fi
     sleep 1
