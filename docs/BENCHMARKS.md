@@ -1,0 +1,33 @@
+# Evaluation and performance
+
+[Back to overview](../README.md)
+
+The values below are taken from project release and diagnostic reports provided by the maintainer. The full raw logs are privately archived and are not available in this repository. These are historical measured snapshots, not fresh benchmarks.
+
+## Production vision
+
+| Snapshot | Vocabulary | Measurement |
+| --- | ---: | --- |
+| 1.3.2 | 12 | Two original refrigerator photos took roughly 15–16 s |
+| 1.3.7 | 59 | One difficult drawer scene took 14.8 s; 2/6 user-confirmed ingredients returned |
+| 1.3.9 isolated Pi acceptance | 237 | 17 photos; P95 16.21 s; peak recognition-process memory ~1.07 GiB |
+| 1.3.9 public acceptance | 237 | 17 photos; P95 15.86 s |
+
+The 1.3.7 candidate crop experiment improved that one drawer scene from 2/6 to 4/6 with experimental recognition enabled, taking 17.5 s. This illustrates the recall/latency trade-off; it is not an all-class accuracy measurement.
+
+Public 1.3.9 acceptance included the original refrigerator photos, multi-ingredient scenes, negative examples, candidate modification, user confirmation, manual additions, recipe recommendation and consent controls. It did not establish reliable per-class accuracy across all 237 heads.
+
+## Recipe recommendation (historical 1.2.1 release)
+
+| Metric | Reported result |
+| --- | --- |
+| Household ingredient combination regressions | 11,851 |
+| Human-labeled benchmark cases | 39/39 hit |
+| Pi 5 request latency P95, serial | 91 ms |
+| Pi 5 request latency P95, four concurrent requests | 470 ms |
+
+These are recommendation measurements, not image processing latency. The benchmark cases are limited and do not imply universal recommendation correctness.
+
+## Interpreting results
+
+The final recognizer expands the number of active heads by sharing the encoder. It does not claim an equivalent increase in precision or recall. The available 17-photo acceptance is primarily functional and latency validation, not a statistically representative accuracy study. Detailed class-level positive and negative group counts, hardware configuration and timing traces belong to the separate archive. A future reproducible benchmark should freeze image hashes, versioned weights, source-isolated truth labels and end-to-end timing definitions.

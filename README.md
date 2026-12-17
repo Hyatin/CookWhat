@@ -1,123 +1,93 @@
 # CookWhat
 
-用现有食材发现能做什么菜。
+**Edge AI-powered ingredient recognition & recipe recommendation**
 
-## 当前阶段
+[Live demo](https://hyatin.com/cook/) · [简体中文](README.zh-CN.md) · [Architecture](docs/ARCHITECTURE.md) · [Model card](docs/MODEL_CARD.md)
 
-**M1** — 菜谱导入管线 + HowToCook 数据接入（101 道已发布菜谱）
+CookWhat answers a practical question: **What can I cook with the ingredients I already have?** It connects a bilingual recipe knowledge base and ingredient-aware recommendation engine to an on-device computer vision pipeline running on a Raspberry Pi 5.
 
-## 技术栈
+Select ingredients manually, or upload a photograph, review the suggested ingredients, and discover recipes ranked by what you have, what is missing and what kitchen equipment is available.
 
-- Python 3.11+
-- SQLAlchemy 2.x + SQLite
-- Pydantic 2.x
-- pytest
+## Release snapshot — 17 December 2026
 
-## 快速开始
+| Measure | Reported production result |
+| --- | --- |
+| Deployed release | 1.3.9 Beta |
+| Recognition vocabulary | 237 active classifier heads |
+| Recognition tiers | 52 standard + 185 optional Beta (enabled by default) |
+| Recipe catalogue | 2,855 active recipes / 2,703 distinct dishes at the verified 1.2.1 baseline |
+| Ingredient ontology | 1,181 canonical ingredients at the 1.2.1 baseline |
+| Public photo processing | P95 15.86 s in a 17-photo browser acceptance run |
+| Production inference | Raspberry Pi 5, local CPU |
+| Development compute | RTX 3070 Ti laptop GPU (8 GB), Windows/WSL2 |
+| Project phase | Deployed; concentrated training paused |
 
-### 安装
+The numbers are release-report measurements, not independently reproduced from this repository. In particular, 237 is the number of active classes, **not an accuracy score**. Beta suggestions may contain false positives and omissions. Every candidate requires human confirmation.
 
-```bash
-python3 -m venv .venv
-.venv/bin/pip install sqlalchemy pydantic pytest
+> **Repository scope:** the source tree currently checked into GitHub is the historical M1 recipe-ingestion/recommendation implementation (August 2026). The newer production code, model weights, training corpus and deployment manifests were retained in a separate private archive. This README documents the deployed project while preserving that earlier code; cloning this repository does **not** recreate the 1.3.9 service.
+
+## Product features
+
+- Ingredient-first recipe discovery, including missing main ingredients, seasonings and equipment.
+- Chinese/English recipe descriptions and cooking steps; Dutch ingredient search.
+- Photo-based suggestions with manual confirmation, correction, deletion and addition.
+- Cuisine and cooking-time filters, favorites and persistent kitchen settings.
+- User-controlled ingredient exclusions and explicit uncertainty around allergen evidence.
+- Manual recommendation remains usable if vision is disabled.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A[User photo] --> B[Local image decoding and bounded crops]
+    B --> C[Frozen SigLIP 2 encoder]
+    C --> D[237 specialist classification heads]
+    D --> E[Thresholds and candidate aggregation]
+    E --> F[User confirmation and edits]
+    G[Manual ingredient search] --> F
+    F --> H[Canonical ingredient ontology]
+    H --> I[Recipe retrieval and ranking]
+    J[(Bilingual recipe catalogue)] --> I
+    K[Kitchen equipment and preferences] --> I
+    I --> L[Recipe detail and missing ingredients]
 ```
 
-### 运行测试
+The deployed inference path does not require a cloud vision-language model per request. Offline training used pretrained visual features and specialist heads, supported by multiple teacher models and quality controls.
 
-```bash
-.venv/bin/python -m pytest -v
-```
+## Engineering milestones
 
-### 运行 Demo
+| Release | Active visual classes |
+| --- | ---: |
+| 1.3.0 | 12 |
+| 1.3.3 | 24 |
+| 1.3.4 | 44 |
+| 1.3.5 | 49 |
+| 1.3.7 | 59 |
+| 1.3.9 | 237 |
 
-```bash
-# 中文（默认）
-.venv/bin/python scripts/demo_recommend.py 番茄 鸡蛋
+## Technical documentation
 
-# 使用 WELL_STOCKED 调味料
-.venv/bin/python scripts/demo_recommend.py --profile WELL_STOCKED 鸡胸肉 花生 干辣椒
+| Document | Scope |
+| --- | --- |
+| [Architecture](docs/ARCHITECTURE.md) | Data, recommendation, inference and deployment boundaries |
+| [Dataset](docs/DATASET.md) | Provenance, ontology, annotation and leakage controls |
+| [Training & experiments](docs/TRAINING.md) | Model selection, teacher-assisted labels, specialist heads and lessons learned |
+| [Model card](docs/MODEL_CARD.md) | Intended use, limitations and inference behavior |
+| [Benchmarks](docs/BENCHMARKS.md) | Measured latency and evaluation scope |
+| [Deployment & reproducibility](docs/DEPLOYMENT.md) | Historical quickstart, production deployment and archive boundaries |
+| [Privacy & security](SECURITY.md) | Data handling and responsible reporting |
+| [Changelog](CHANGELOG.md) | Release milestones |
+| [Roadmap](ROADMAP.md) | Future research, not shipped capabilities |
+| [Historical M1 README](docs/M1-README.md) | Original quickstart and baseline documentation |
 
-# 英文
-.venv/bin/python scripts/demo_recommend.py --locale en tomato egg
+## Project status
 
-# 优先少调味料
-.venv/bin/python scripts/demo_recommend.py --prefer-fewer 番茄 鸡蛋
-```
+The first development phase concluded on 17 December 2026. Production remains online; research schedulers have been disabled and historical artifacts archived. Maintenance is driven by observed defects and user feedback rather than continuous background training.
 
-### 菜谱导入
+## Code and data availability
 
-```bash
-# 同步 HowToCook 源仓库
-.venv/bin/python scripts/source_sync.py
+The checked-in Python baseline includes SQLAlchemy, SQLite, Pydantic, an ingestion pipeline, recommendation modules and pytest tests. See [the historical setup](docs/DEPLOYMENT.md) for running that baseline. Full production reproducibility requires the separately archived code, manifests and authorized weights and data.
 
-# 干跑（不写入数据库）
-.venv/bin/python scripts/recipe_ingest.py --dry-run
+No blanket open-source or redistribution license is asserted for the project, third-party weights, or datasets. See [data provenance](docs/DATASET.md) and [security](SECURITY.md).
 
-# 实际导入
-.venv/bin/python scripts/recipe_ingest.py
-```
-
-## 项目结构
-
-```
-CookWhat/
-├── backend/app/
-│   ├── domain/          # 领域模型、枚举、Schema
-│   ├── database/        # 数据库引擎、种子数据加载
-│   ├── recommendation/  # 推荐引擎（分类器 + 排序）
-│   └── ingestion/       # 菜谱导入管线
-│       ├── sources/     # 数据源适配器（HowToCook 等）
-│       ├── mapping.py   # 食材映射
-│       ├── validation.py
-│       └── pipeline.py  # 编排：discover → parse → normalize → validate → publish
-├── data/
-│   ├── seed/            # 种子数据 JSON
-│   ├── raw/howtocook/   # 外部源（git clone，不提交）
-│   └── mappings/        # 食材别名、角色提示
-├── scripts/
-│   ├── recipe_ingest.py # 导入 CLI
-│   └── source_sync.py   # 源仓库同步
-└── tests/               # pytest 测试
-```
-
-## M0 覆盖范围
-
-- Schema v1（17 张表）
-- 82 个食材（含层级关系）
-- 10 个菜系
-- 10 种厨房设备
-- 12 组替代关系
-- 2 个调味料 profile（BASIC / WELL_STOCKED）
-- 20 道种子菜谱（16 中餐 + 4 国际菜）
-- 确定性推荐引擎
-- 完整测试套件（60 个测试）
-
-## M1 覆盖范围
-
-- 菜谱导入管线（Raw → Parsed → Normalized → Validated → Published）
-- HowToCook 数据源适配器
-- 食材映射（266 个别名键，583 条目，覆盖海鲜、蛋白质、蔬菜、香料、调味品等）
-- 食材角色提示
-- 餐饮匹配（Dish Matching）
-- 校验与隔离（ERROR 阻止发布，WARNING 允许）
-- 未解析 SEASONING 占位符（`_unresolved:<name>`）
-- 幂等发布（重复发布 0 增量）
-- 来源/许可证/内容哈希溯源
-- 113 个测试全通过
-- 101 道 HowToCook 菜谱已发布（覆盖家常菜、海鲜、微波炉、蒸箱等类别）
-
-## 国际化
-
-默认语言：简体中文（zh-CN）
-
-所有实体名称通过 localized names table 存储，支持多语言扩展。
-
-代码内部使用英文 canonical ID（如 `tomato`、`light_soy_sauce`）。
-
-## M1 不包含
-
-- Web 界面 / FastAPI
-- 用户认证
-- 图像识别
-- LLM / AI API
-- 生产部署
+**Creator / maintainer:** Hyatin (Weiyan Jiang)

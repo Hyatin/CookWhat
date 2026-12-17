@@ -1,0 +1,19 @@
+# Project milestones
+
+The entries below describe reported product releases, not Git tags or source commits available in this repository.
+
+| Release | Highlights |
+| --- | --- |
+| M0 / M1 (August 2026) | Canonical ingredient schema, deterministic recommendation, recipe ingestion and HowToCook adapter; historical repository baseline |
+| 1.2.0 | Expanded catalogue to 2,855 active recipes and 1,181 ingredients; production release with preserved IDs and user storage |
+| 1.2.1 | Recommendation recall/ranking, household ingredient combinations, ingredient roles and uncertain allergen handling |
+| 1.3.0 | First public local SigLIP 2 Beta, 12 classes |
+| 1.3.1 | Improved large-image handling and overlapping crops |
+| 1.3.2 | Finer overlapping views to improve refrigerator-scene recall |
+| 1.3.3 | 24-class release, incremental classifier expansion |
+| 1.3.4 | 44 classes |
+| 1.3.5 | 49 classes |
+| 1.3.7 | 59 classes, standard and optional experimental tiers |
+| 1.3.9 (17 December 2026) | 237 participating classes (52 standard + 185 Beta); default-on Beta, confirmation-first interaction, production acceptance, research paused |
+
+1.3.6 and 1.3.8 were candidate packages in the reported development history; they are not counted as public deployment milestones here. The first development phase ended after archive verification and storage maintenance.
