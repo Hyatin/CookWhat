@@ -9,7 +9,7 @@ CookWhat 1.3.9 Beta is deployed. Concentrated research is paused and compute is 
 | Direction | Intended outcome |
 | --- | --- |
 | User-driven maintenance | Diagnose high-impact false positives, missed ingredients and ranking errors using consented feedback |
-| Broader vocabulary | Explore 300, 600 and ultimately 1,000+ semantic ingredient classes; separate visually distinguishable classes from text/barcode-assisted identities |
+| Broader vocabulary | Explore 300 and 600+ classes, with the longer-term aim of covering the complete 1,181-entity ingredient ontology through visual recognition, OCR, barcode evidence and user confirmation. Not all entities can be distinguished from images alone. |
 | Fine-grained recognition | Improve small, occluded and visually similar ingredients; evaluate detection or localized classification |
 | Multimodal identity | Integrate OCR, barcode/product evidence and ontology hierarchy; explicitly request confirmation for ambiguous identities |
 | Active learning | Prioritize real-world errors and diverse source groups; version ground truth and hold out test sets |

@@ -1,6 +1,6 @@
 # Security and privacy
 
-CookWhat is an ingredient suggestion and recipe discovery tool. Production photo recognition runs on the local Raspberry Pi worker rather than requiring a cloud VLM per request. The final release reports describe bounded uploads, user/task isolation, swap/core-dump protections on the photo processing path, user confirmation and opt-in feedback. These are documented acceptance findings, not an independent security audit or an absolute guarantee.
+CookWhat is an ingredient suggestion and recipe discovery tool. Production photo recognition runs on the maintainer's self-hosted Raspberry Pi worker rather than requiring a cloud VLM per request. Images travel over HTTPS to the server through the public web ingress; this is server-side edge inference, not on-client inference. The system does not intentionally forward photos to an external AI inference API. The final release reports describe bounded uploads, user/task isolation, swap/core-dump protections on the photo processing path, user confirmation and opt-in feedback. These are documented acceptance findings, not an independent security audit or an absolute guarantee.
 
 ## Users
 

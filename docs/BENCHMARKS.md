@@ -15,7 +15,9 @@ The values below are taken from project release and diagnostic reports provided 
 
 The 1.3.7 candidate crop experiment improved that one drawer scene from 2/6 to 4/6 with experimental recognition enabled, taking 17.5 s. This illustrates the recall/latency trade-off; it is not an all-class accuracy measurement.
 
-Public 1.3.9 acceptance included the original refrigerator photos, multi-ingredient scenes, negative examples, candidate modification, user confirmation, manual additions, recipe recommendation and consent controls. It did not establish reliable per-class accuracy across all 237 heads.
+The 1.3.9 measurements characterize an interactive still-photo workflow on a resource-constrained, self-hosted Raspberry Pi 5 CPU, not real-time video detection. The GPU workstation is not used for production inference. The two P95 measurements refer to different acceptance environments and must not be interpreted as a server hardware comparison.
+
+Public 1.3.9 acceptance included the original refrigerator photos, multi-ingredient scenes, negative examples, candidate modification, user confirmation, manual additions, recipe recommendation and consent controls. It did not establish reliable per-class accuracy across all 237 supported classes.
 
 ## Recipe recommendation (historical 1.2.1 release)
 
@@ -30,4 +32,4 @@ These are recommendation measurements, not image processing latency. The benchma
 
 ## Interpreting results
 
-The final recognizer expands the number of active heads by sharing the encoder. It does not claim an equivalent increase in precision or recall. The available 17-photo acceptance is primarily functional and latency validation, not a statistically representative accuracy study. Detailed class-level positive and negative group counts, hardware configuration and timing traces belong to the separate archive. A future reproducible benchmark should freeze image hashes, versioned weights, source-isolated truth labels and end-to-end timing definitions.
+The final recognizer expands the number of supported classes by sharing the encoder and fitting lightweight incremental prototype rows. It does not claim an equivalent increase in precision or recall. The available 17-photo acceptance is primarily functional and latency validation, not a statistically representative accuracy study. Detailed class-level positive and negative group counts, hardware configuration and timing traces belong to the separate archive. A future reproducible benchmark should freeze image hashes, versioned weights, source-isolated truth labels and end-to-end timing definitions.

@@ -17,7 +17,7 @@ flowchart TD
     I --> J[Public service with rollback]
 ```
 
-Offline teachers assist the creation and review of training evidence. They are not dependencies on the production request path. Training tasks were paused at the final release; the deployed service is designed to operate independently of the Windows GPU workstation.
+Offline teachers assist the creation and review of training evidence. They are not dependencies on the production request path. The production backend, website, database and vision worker are hosted on the maintainer's Raspberry Pi 5; the visitor's device only captures/uploads the image and interacts with the application. Training tasks were paused at the final release; the deployed service is designed to operate independently of the Windows GPU workstation.
 
 ## Online service
 
@@ -31,7 +31,7 @@ Offline teachers assist the creation and review of training evidence. They are n
 | Recipe and account storage | SQLite-backed catalogues; stable recipe IDs, favorites and kitchen preferences |
 | Public boundary | Reverse proxy / tunnel and service supervision; private deployment configuration withheld |
 
-The core recognition design shares a frozen encoder across all heads. The added heads are inexpensive relative to repeated image encoding, so class expansion does not imply 237 independent backbone invocations. Crop scheduling balances detection coverage against the request budget.
+The core recognition design uses a shared frozen SigLIP 2 encoder. The standard tier supports fused prototype/text similarity, linear and MLP scoring; the incremental Beta tier uses a 185 × 768 prototype matrix with calibrated per-class floors. Thus 237 describes supported ingredient classes, not 237 independently executed networks. New prototype rows do not require retraining the shared encoder, but candidate competition and aggregation can affect the final output. Crop scheduling balances recognition coverage against the request budget. The Pi CPU is the production inference device; the GPU development workstation is not part of the serving path.
 
 ## Recommendation quality
 

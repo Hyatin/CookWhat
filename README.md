@@ -2,9 +2,9 @@
 
 **Edge AI-powered ingredient recognition & recipe recommendation**
 
-[Live demo](https://hyatin.com/cook/) · [简体中文](README.zh-CN.md) · [Architecture](docs/ARCHITECTURE.md) · [Model card](docs/MODEL_CARD.md)
+[Project showcase](https://hyatin.com/projects/cookwhat) · [Live demo](https://hyatin.com/cook/) · [简体中文](README.zh-CN.md) · [Architecture](docs/ARCHITECTURE.md) · [Model card](docs/MODEL_CARD.md)
 
-CookWhat answers a practical question: **What can I cook with the ingredients I already have?** It connects a bilingual recipe knowledge base and ingredient-aware recommendation engine to an on-device computer vision pipeline running on a Raspberry Pi 5.
+CookWhat answers a practical question: **What can I cook with the ingredients I already have?** It connects a bilingual recipe knowledge base and ingredient-aware recommendation engine to a self-hosted computer vision pipeline running on a Raspberry Pi 5 edge server.
 
 Select ingredients manually, or upload a photograph, review the suggested ingredients, and discover recipes ranked by what you have, what is missing and what kitchen equipment is available.
 
@@ -13,18 +13,26 @@ Select ingredients manually, or upload a photograph, review the suggested ingred
 | Measure | Reported production result |
 | --- | --- |
 | Deployed release | 1.3.9 Beta |
-| Recognition vocabulary | 237 active classifier heads |
+| Recognition vocabulary | 237 active ingredient classes |
 | Recognition tiers | 52 standard + 185 optional Beta (enabled by default) |
-| Recipe catalogue | 2,855 active recipes / 2,703 distinct dishes at the verified 1.2.1 baseline |
-| Ingredient ontology | 1,181 canonical ingredients at the 1.2.1 baseline |
+| Recipe catalogue | 2,855 active recipes (production data rechecked on 17 Dec 2026); 2,703 distinct dishes at the 1.2.1 baseline |
+| Ingredient ontology | 1,181 canonical ingredients (production data rechecked on 17 Dec 2026) |
 | Public photo processing | P95 15.86 s in a 17-photo browser acceptance run |
-| Production inference | Raspberry Pi 5, local CPU |
+| Production backend / inference | Self-hosted Raspberry Pi 5, CPU-only inference |
 | Development compute | RTX 3070 Ti laptop GPU (8 GB), Windows/WSL2 |
-| Project phase | Deployed; concentrated training paused |
+| Project phase | Deployed · maintenance phase |
 
-The numbers are release-report measurements, not independently reproduced from this repository. In particular, 237 is the number of active classes, **not an accuracy score**. Beta suggestions may contain false positives and omissions. Every candidate requires human confirmation.
+The figures are documented production acceptance measurements and a 17 December 2026 read-only catalogue recheck, not independently reproduced from this repository. In particular, 237 is the number of active classes, **not an accuracy score**. Beta suggestions may contain false positives and omissions. Every candidate requires human confirmation.
 
 > **Repository scope:** this repository contains a selected 1.3.9-era source snapshot from the maintainer's Pi working tree, including web/API code, recommendation logic, vision inference, incremental fitting, release assembly and tests. The production catalogue, model weights, complete training evidence, generated bundles and some host-specific deployment inputs remain in the private archive. Cloning the repository does **not** recreate the exact deployed service.
+
+## Built for resource-constrained edge computing
+
+Unlike applications that require a dedicated GPU inference server or cloud AI API for each prediction, CookWhat's production website, backend, database and vision worker are hosted on a Raspberry Pi 5. Production image inference uses ONNX Runtime on the Pi CPU; the Windows RTX 3070 Ti was used for offline development and fitting, not for online serving.
+
+This hardware constraint shaped the system: a frozen shared SigLIP 2 encoder, lightweight incremental prototype scoring, bounded multiscale crops, asynchronous upload handling and isolated service operation. The goal is practical single-photo recognition and independent, low-cost hosting rather than real-time video inference. The public end-to-end single-photo P95 of **15.86 seconds** (17-photo acceptance batch; isolated P95 16.21 seconds) captures this trade-off, not a claim of superiority over a large server. Users can continue with manual ingredient selection if they prefer not to wait for vision.
+
+Photos are uploaded over HTTPS to the self-hosted server; inference runs there, not on the visitor's phone or browser, and does not require sending images to an external AI inference API.
 
 ## Product features
 
@@ -41,7 +49,7 @@ The numbers are release-report measurements, not independently reproduced from t
 flowchart TD
     A[User photo] --> B[Local image decoding and bounded crops]
     B --> C[Frozen SigLIP 2 encoder]
-    C --> D[237 specialist classification heads]
+    C --> D[52 standard classes + 185 Beta prototypes]
     D --> E[Thresholds and candidate aggregation]
     E --> F[User confirmation and edits]
     G[Manual ingredient search] --> F
@@ -53,6 +61,15 @@ flowchart TD
 ```
 
 The deployed inference path does not require a cloud vision-language model per request. Offline training used pretrained visual features and specialist heads, supported by multiple teacher models and quality controls. In the uploaded source, incremental classes are fitted as normalized, weighted prototypes of 768-dimensional visual embeddings with class-specific calibrated similarity floors, rather than end-to-end retraining of the backbone. See [training](docs/TRAINING.md) for the actual implementation.
+
+## Engineering contributions
+
+- **System integration:** ingredient ontology, bilingual catalogue, deterministic retrieval/ranking, authentication and responsive web interaction.
+- **Experimental model selection:** evaluated VLM teachers and specialist detectors before selecting the frozen-feature architecture.
+- **Incremental fitting:** independently fitted class prototypes and calibrated similarity thresholds on source-separated evidence, with shared visual features.
+- **Edge deployment:** isolated CPU inference and request limits, behind the self-hosted public application, without a continuously running GPU workstation.
+- **MLOps:** cross-host GPU scheduling, checkpoint recovery, feature/score reuse, versioned artifacts, checksum checks and release rollback.
+- **Product delivery:** grew the production vocabulary from 12 to 237 classes; retained user control, monitored real-photo regressions and archived the R&D environment for maintenance.
 
 ## Engineering milestones
 
@@ -83,7 +100,7 @@ The deployed inference path does not require a cloud vision-language model per r
 
 ## Project status
 
-The first development phase concluded on 17 December 2026. Production remains online; research schedulers have been disabled and historical artifacts archived. Maintenance is driven by observed defects and user feedback rather than continuous background training.
+The first concentrated development phase concluded on 17 December 2026. Production remains online on the Raspberry Pi 5; research schedulers have been disabled and historical artifacts archived. The project is in maintenance, with improvements driven by observed defects and user feedback rather than continuous background training. See the [public project showcase](https://hyatin.com/projects/cookwhat) for screenshots, bilingual presentation and the development timeline.
 
 ## Code and data availability
 

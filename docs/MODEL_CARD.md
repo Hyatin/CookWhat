@@ -5,10 +5,10 @@
 | Field | Description |
 | --- | --- |
 | Model design | Frozen pretrained SigLIP 2 encoder; 768-dimensional visual embeddings, baseline scoring and incremental weighted prototype heads |
-| Production vocabulary | 237 participating heads; 52 standard and 185 Beta |
+| Production vocabulary | 237 supported ingredient classes: 52 standard and 185 Beta prototypes |
 | Input | User-supplied ingredient photo; bounded multiscale image views |
 | Output | Ranked ingredient candidates mapped to canonical IDs, awaiting confirmation |
-| Deployment | Raspberry Pi 5 CPU, local worker |
+| Deployment | Self-hosted Raspberry Pi 5 server, ONNX Runtime CPU worker |
 | Training environment | Windows / WSL2, RTX 3070 Ti laptop GPU |
 | Release date | 17 December 2026 |
 | Weights | Private archived release artifacts; not provided in this repository |
@@ -37,6 +37,6 @@ The final public acceptance reported 17 photos and P95 end-to-end single-photo p
 
 ## Human control and privacy
 
-No candidate is silently accepted as a confirmed ingredient. The final architecture uses the local production worker without a per-request cloud VLM call. User feedback is opt-in. The final archive reported no file at the configured authorized feedback path, so no accumulated feedback corpus is claimed.
+No candidate is silently accepted as a confirmed ingredient. The final architecture processes HTTPS uploads on the maintainer's Raspberry Pi 5 server, not on the visitor's device, without a per-request cloud VLM call. User feedback is opt-in. The final archive reported no file at the configured authorized feedback path, so no accumulated feedback corpus is claimed.
 
 See [benchmarks](BENCHMARKS.md), [training](TRAINING.md) and [privacy/security](../SECURITY.md).
