@@ -24,7 +24,7 @@ Select ingredients manually, or upload a photograph, review the suggested ingred
 
 The numbers are release-report measurements, not independently reproduced from this repository. In particular, 237 is the number of active classes, **not an accuracy score**. Beta suggestions may contain false positives and omissions. Every candidate requires human confirmation.
 
-> **Repository scope:** the source tree currently checked into GitHub is the historical M1 recipe-ingestion/recommendation implementation (August 2026). The newer production code, model weights, training corpus and deployment manifests were retained in a separate private archive. This README documents the deployed project while preserving that earlier code; cloning this repository does **not** recreate the 1.3.9 service.
+> **Repository scope:** this repository contains a selected 1.3.9-era source snapshot from the maintainer's Pi working tree, including web/API code, recommendation logic, vision inference, incremental fitting, release assembly and tests. The production catalogue, model weights, complete training evidence, generated bundles and some host-specific deployment inputs remain in the private archive. Cloning the repository does **not** recreate the exact deployed service.
 
 ## Product features
 
@@ -52,7 +52,7 @@ flowchart TD
     I --> L[Recipe detail and missing ingredients]
 ```
 
-The deployed inference path does not require a cloud vision-language model per request. Offline training used pretrained visual features and specialist heads, supported by multiple teacher models and quality controls.
+The deployed inference path does not require a cloud vision-language model per request. Offline training used pretrained visual features and specialist heads, supported by multiple teacher models and quality controls. In the uploaded source, incremental classes are fitted as normalized, weighted prototypes of 768-dimensional visual embeddings with class-specific calibrated similarity floors, rather than end-to-end retraining of the backbone. See [training](docs/TRAINING.md) for the actual implementation.
 
 ## Engineering milestones
 
@@ -79,6 +79,7 @@ The deployed inference path does not require a cloud vision-language model per r
 | [Changelog](CHANGELOG.md) | Release milestones |
 | [Roadmap](ROADMAP.md) | Future research, not shipped capabilities |
 | [Historical M1 README](docs/M1-README.md) | Original quickstart and baseline documentation |
+| [Source snapshot verification](docs/SOURCE_SNAPSHOT.md) | Source integration, static checks and focused synthetic tests |
 
 ## Project status
 
@@ -86,7 +87,7 @@ The first development phase concluded on 17 December 2026. Production remains on
 
 ## Code and data availability
 
-The checked-in Python baseline includes SQLAlchemy, SQLite, Pydantic, an ingestion pipeline, recommendation modules and pytest tests. See [the historical setup](docs/DEPLOYMENT.md) for running that baseline. Full production reproducibility requires the separately archived code, manifests and authorized weights and data.
+The checked-in Python source includes SQLAlchemy/SQLite, Pydantic, FastAPI web/API modules, ONNX Runtime-based vision inference, incremental prototype fitting, deployment scripts and tests. See [deployment and reproducibility](docs/DEPLOYMENT.md). Full production reproduction requires the separately archived release inputs, manifests, authorized weights and data. A static audit and focused candidate-policy tests were performed; see [verification](docs/SOURCE_SNAPSHOT.md).
 
 No blanket open-source or redistribution license is asserted for the project, third-party weights, or datasets. See [data provenance](docs/DATASET.md) and [security](SECURITY.md).
 

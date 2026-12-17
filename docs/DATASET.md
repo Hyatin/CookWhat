@@ -6,7 +6,7 @@
 
 The production 1.2.1 release reported 2,855 active recipes, 2,703 independent dishes and 1,181 canonical ingredients. Recipe names, ingredients and steps were maintained in Chinese and English. Standardized IDs, alias mappings, ingredient roles, recipe variant relationships and equipment were reviewed separately. Four unresolved recipes remained isolated at that release.
 
-The historical GitHub baseline has a HowToCook source manifest at [data/manifests/howtocook.json](../data/manifests/howtocook.json), including a pinned revision and recorded source license. It also contains small seed fixtures. This is not the later complete production catalogue.
+The GitHub source snapshot retains a historical HowToCook source manifest at [data/manifests/howtocook.json](../data/manifests/howtocook.json), including a pinned revision and recorded source license. It also contains small seed fixtures and selected mappings, including ingredient aliases, kitchen equipment and allergen evidence. This is not the later complete production catalogue. Selected vision class definitions and an identity/hash manifest are included; they do not contain the full training image corpus or all 237 fitted vectors.
 
 ## Vision corpus
 

@@ -39,4 +39,4 @@ The system distinguishes a dish's main ingredients from seasonings and equipment
 
 ## Evidence scope
 
-The historical GitHub M1 tree includes the Python domain, database, ingestion and recommendation modules. The web service and vision pipeline described above are from later production release reports and are not yet checked into this source tree. No internal network topology, credentials or private deployment paths are published here.
+The selected 1.3.9-era source snapshot includes the Python domain, database, ingestion, recommendation, auth, web and vision modules. Key implementations are [recommendation engine](../backend/app/recommendation/engine.py), [vision runtime](../backend/app/vision/runtime.py), [candidate policy](../backend/app/vision/providers/presence_policy.py), [SigLIP encoder](../backend/app/vision/providers/siglip2.py) and [release builder](../scripts/build_vision237_release.py). The archived production bundle and weights are not included. The repository retains host-oriented scripts, therefore it should remain private until a separate public-disclosure audit.

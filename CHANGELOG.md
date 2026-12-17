@@ -1,6 +1,6 @@
 # Project milestones
 
-The entries below describe reported product releases, not Git tags or source commits available in this repository.
+The entries below describe reported product releases; they are not a complete list of Git tags. A selected 1.3.9-era source snapshot has been integrated with these technical documents.
 
 | Release | Highlights |
 | --- | --- |

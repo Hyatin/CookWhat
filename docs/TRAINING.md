@@ -31,7 +31,13 @@ A 31-image D-FINE / RF-DETR Pi diagnostic recorded P95 inference times of 1.57 s
 6. Replay independent complete photos with per-class positive, negative and uncertain labels; calibrate and inspect confusions.
 7. Package a selected head set, run Pi/browser regression and deploy with rollback.
 
-The exact loss functions, feature dimensions, class thresholds and hyperparameters of the final production bundle are not present in the historical GitHub source tree; consult the private training manifests and checkpoints rather than inferring them from this summary.
+## Source-confirmed incremental prototype fitting
+
+The uploaded [bulk fitting implementation](../scripts/vision_siglip_bulk.py) uses a frozen ONNX SigLIP encoder, RGB 224×224 crops and 768-dimensional L2-normalized embeddings. Image crops are keyed by image SHA-256 and box coordinates in a feature cache associated with the encoder fingerprint. Fit and calibration groups are separated; explicit negative labels are distinguished from unlabeled items.
+
+For an incremental class c, the fitted vector is the normalized weighted mean of its positive fitting embeddings: p_c = normalize(sum_i w_i z_i / sum_i w_i). For normalized embedding z, its similarity score is z · p_c. The initial class floor is the 25th percentile of positive calibration scores; when explicit negatives exist it is raised to at least their maximum score plus 0.01. Later held-out calibration can adjust floors and required view votes. Gold/Silver and weaker evidence have separate default weights in the cohort builder.
+
+The [1.3.9 release builder](../scripts/build_vision237_release.py) retains 52 standard classes, verifies encoder/bank/calibration hashes and requires exactly 185 additional fitted prototypes. For the Beta bank it writes vectors/floors and enables ranked candidate scoring with a minimum similarity of 0.77; the [runtime](../backend/app/vision/runtime.py) also checks the top-score neighborhood and distractor similarity. The baseline runtime supports prototype, linear and MLP score fusion. This is a lightweight supervised feature/prototype method, not end-to-end backbone training or completed large-model distillation. Exact archived per-class weights, calibration results and run inputs are still required to reproduce the deployed bundle.
 
 ## Engineering at scale
 

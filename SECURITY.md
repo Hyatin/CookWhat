@@ -11,7 +11,7 @@ CookWhat is an ingredient suggestion and recipe discovery tool. Production photo
 
 ## Public repository boundary
 
-This project does not intentionally publish production credentials, private network addresses, user records, unrestricted raw datasets, or proprietary/restricted third-party weights. Third-party license obligations and data-source permissions must be reviewed before redistribution. The historical M1 source and history have not been exhaustively audited for public release; do not make the entire repository public solely on the basis of these new documents.
+This project does not intentionally publish production credentials, private network addresses, user records, unrestricted raw datasets, or proprietary/restricted third-party weights. Third-party license obligations and data-source permissions must be reviewed before redistribution. The imported source snapshot and repository history have not undergone an exhaustive public-disclosure or dependency audit. A limited common key-format scan found no matches in the uploaded source files, but this cannot prove absence of secrets. Host-specific scripts and third-party material remain subject to review. Keep the repository private unless a separate sanitized disclosure review approves publication.
 
 ## Reporting
 

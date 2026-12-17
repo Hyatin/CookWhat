@@ -4,7 +4,7 @@
 
 | Field | Description |
 | --- | --- |
-| Model design | Frozen pretrained SigLIP 2 encoder with specialist ingredient classification heads |
+| Model design | Frozen pretrained SigLIP 2 encoder; 768-dimensional visual embeddings, baseline scoring and incremental weighted prototype heads |
 | Production vocabulary | 237 participating heads; 52 standard and 185 Beta |
 | Input | User-supplied ingredient photo; bounded multiscale image views |
 | Output | Ranked ingredient candidates mapped to canonical IDs, awaiting confirmation |
@@ -12,6 +12,7 @@
 | Training environment | Windows / WSL2, RTX 3070 Ti laptop GPU |
 | Release date | 17 December 2026 |
 | Weights | Private archived release artifacts; not provided in this repository |
+| Implementation | [Encoder](../backend/app/vision/providers/siglip2.py), [runtime](../backend/app/vision/runtime.py), [release assembler](../scripts/build_vision237_release.py) |
 
 ## Intended use
 
