@@ -1,0 +1,9 @@
+[Unit]
+Description=Archive CookWhat Vision acceptance logs and clean stale temporary profiles
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/CookWhat
+ExecStart=%h/CookWhat/.venv/bin/python -m scripts.vision_pi_storage_maintenance
+UMask=0077
+NoNewPrivileges=true

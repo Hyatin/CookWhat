@@ -1,6 +1,6 @@
 [project]
 name = "cookwhat"
-version = "0.1.0"
+version = "1.3.0"
 description = "CookWhat — 用现有食材发现能做什么菜"
 requires-python = ">=3.11"
 dependencies = [
@@ -9,10 +9,23 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+web = ["fastapi==0.165.1", "uvicorn==0.55.0", "argon2-cffi>=23.1,<26"]
+vision-gateway = ["httpx==0.28.1"]
+vision-worker = ["Pillow>=10.0", "numpy>=1.26,<3", "onnxruntime==1.23.2"]
 dev = [
     "pytest>=8.0",
+]
+vision = [
+    "Pillow>=10.0",
+    "torch>=2.0",
+    "torchvision>=0.15",
+    "transformers>=4.30",
+    "groundingdino>=0.1.0",
 ]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["backend"]
+markers = [
+    "slow: marks tests as slow (require real model loading/inference)",
+]

@@ -1,0 +1,9 @@
+[Unit]
+Description=Daily CookWhat Vision temporary storage maintenance
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+
+[Install]
+WantedBy=timers.target

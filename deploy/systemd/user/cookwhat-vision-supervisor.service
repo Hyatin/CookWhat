@@ -1,0 +1,17 @@
+[Unit]
+Description=CookWhat Vision private data and GPU supervisor
+
+[Service]
+Type=simple
+WorkingDirectory=%h/CookWhat
+ExecStart=%h/CookWhat/.venv/bin/python -u -m scripts.vision_supervisor
+Restart=always
+RestartSec=10
+Nice=10
+CPUWeight=30
+IOWeight=25
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

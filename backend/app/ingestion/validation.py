@@ -65,6 +65,14 @@ def validate_recipe(recipe: NormalizedRecipe) -> None:
                 severity=ValidationSeverity.WARNING,
             ))
 
+    for ingredient in recipe.ingredients:
+        if ingredient.canonical_ingredient_id is None and ingredient.role in {"OPTIONAL", "GARNISH"}:
+            issues.append(ValidationIssue(
+                code="UNRESOLVED_OPTIONAL_INGREDIENT",
+                message=f"{ingredient.source_name} omitted from published ingredients.",
+                severity=ValidationSeverity.WARNING,
+            ))
+
     if recipe.dish_candidate_id is None:
         issues.append(ValidationIssue(
             code="NO_DISH_MATCH",

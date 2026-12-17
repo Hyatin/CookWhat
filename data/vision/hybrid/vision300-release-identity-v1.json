@@ -1,0 +1,334 @@
+{
+  "scope": "Assistant spot-check of public, licensed independent photos; product ingredient state only. It is not complete-scene or Gold annotation.",
+  "images": {
+    "47efca82ee7fd54a": {
+      "sha256": "ac33900a9957ae6e3ece95703da5d0949061c1c9c84f251d2641b25c17cd8af1",
+      "labels": {
+        "pumpkin": {
+          "decision": "ingredient_positive",
+          "reason": "Whole uncarved orange pumpkins visible in farm or produce-market context."
+        }
+      },
+      "fixture_ok": false
+    },
+    "f00024c417a63f10": {
+      "sha256": "5ba0de713056eb5f846e132627588323548956d4b40687658a8ee14bfde19124",
+      "labels": {
+        "pumpkin": {
+          "decision": "ingredient_positive",
+          "reason": "Whole uncarved orange pumpkins visible in farm or produce-market context."
+        }
+      }
+    },
+    "03457334cfcf9fbe": {
+      "sha256": "e96cab25545551c961a6bdddbdc6ec0355b28a689c3439d1526d588784450d32",
+      "labels": {
+        "fish": {
+          "decision": "ingredient_positive",
+          "reason": "Whole fish offered as food in a fish market."
+        }
+      }
+    },
+    "a0ef4305c8db5f29": {
+      "sha256": "0b3a57de545c30a69f4616d1bff3b122e6cbf521b44de76efd2c38f5cf260b03",
+      "labels": {
+        "fish": {
+          "decision": "ingredient_positive",
+          "reason": "Whole fish offered as food in a fish market."
+        }
+      }
+    },
+    "1c3d0185f75bf67e": {
+      "sha256": "3e79d454c5a940948a4774b84c3efd2a3db484d193905ac8fe931ea37f4256d8",
+      "labels": {
+        "fish": {
+          "decision": "ingredient_positive",
+          "reason": "Whole fish offered as food in a fish market."
+        }
+      }
+    },
+    "2fdc1c8c98245725": {
+      "sha256": "8d0616e850d69f838e7f7d04bd74f1bf982fb46eda07fdcdf6c5b340046162a8",
+      "labels": {
+        "fish": {
+          "decision": "ingredient_positive",
+          "reason": "Whole fish offered as food in a fish market."
+        }
+      }
+    },
+    "3c02f16f6567141c": {
+      "sha256": "154795e9dac760f72a8baea0e917c9bb3cc4bb27d85942ca6bc31e3910058712",
+      "labels": {
+        "pumpkin": {
+          "decision": "ingredient_absent",
+          "reason": "Illustration of pumpkins; no corresponding food ingredient visible."
+        }
+      }
+    },
+    "80a7d9f11e4cb8d1": {
+      "sha256": "01b13eb2b2e25ff2eee47dfd6f28bfbaf9d808a0f743be2333e79fe491535b9e",
+      "labels": {
+        "duck": {
+          "decision": "ingredient_absent",
+          "reason": "Wild living birds; duck meat is absent."
+        }
+      }
+    },
+    "6034e211672e5380": {
+      "sha256": "623f0d767eac0d9ff84fc2079310be6d69772ad27a522b00ae9c465ed691bc8f",
+      "labels": {
+        "duck": {
+          "decision": "ingredient_absent",
+          "reason": "Wild living birds; duck meat is absent."
+        }
+      }
+    },
+    "21086afedd53661f": {
+      "sha256": "63bdfbeefe8832c7329ebd1f305ab906a6710ac1984fad1e0a891e3773ae5dd0",
+      "labels": {
+        "duck": {
+          "decision": "ingredient_absent",
+          "reason": "Wild living birds; duck meat is absent."
+        }
+      }
+    },
+    "884821b7de7e5689": {
+      "sha256": "35c5bdca0672f04129e55cf4fa663439919874a63008525868c13a880da2afd9",
+      "labels": {
+        "duck": {
+          "decision": "ingredient_absent",
+          "reason": "Wild living birds; duck meat is absent."
+        }
+      }
+    },
+    "aca6645d590aa23f": {
+      "sha256": "25f8963b46867d0f794c1e37a06d66bb55f88ccb7c00a13501ea931b9cafdfc0",
+      "labels": {
+        "duck": {
+          "decision": "ingredient_absent",
+          "reason": "Wild living birds; duck meat is absent."
+        }
+      }
+    },
+    "bfdd3df591001b36": {
+      "sha256": "0354a270c9f1603ae876fc0559e74e2bab23101c6997f875789044e98b19fd1a",
+      "labels": {
+        "duck": {
+          "decision": "ingredient_absent",
+          "reason": "Wild living birds; duck meat is absent."
+        }
+      }
+    },
+    "3ed17afe543150c4": {
+      "sha256": "ea94f707033eb90ab12bfc125d0e7396d1c4886096fb968d8bbdf3b4bf428c95",
+      "labels": {
+        "duck": {
+          "decision": "ingredient_absent",
+          "reason": "Wild living birds; duck meat is absent."
+        }
+      }
+    },
+    "ca7a6afb3ab1c97d": {
+      "sha256": "3712ba9367c3b16758eb8bd57cfecf3eaa99432a6a2343ebf93cd833a06a2cf7",
+      "labels": {
+        "duck": {
+          "decision": "ingredient_absent",
+          "reason": "Wild living birds; duck meat is absent."
+        }
+      }
+    },
+    "9e3dc05382077c60": {
+      "sha256": "958873f1f38d9a2ba17dce8584a207dbc4ecf7bc7b0abbfa281140217e215df7",
+      "labels": {
+        "fish": {
+          "decision": "ingredient_absent",
+          "reason": "Aquatic animal scene or ornamental fish; no fish offered as an ingredient."
+        }
+      }
+    },
+    "2abcbb6969dd27df": {
+      "sha256": "e398b60f0b8ca20e328ce207b6b90f360427b3514503b816d30db348ef679127",
+      "labels": {
+        "fish": {
+          "decision": "ingredient_absent",
+          "reason": "Aquatic animal scene or ornamental fish; no fish offered as an ingredient."
+        }
+      }
+    },
+    "3301c1afad9cfcaa": {
+      "sha256": "16d00dc369182ebdc4de7aa79c833305a9af932a56cfac49768a19addc0789b9",
+      "labels": {
+        "fish": {
+          "decision": "ingredient_absent",
+          "reason": "Aquatic animal scene or ornamental fish; no fish offered as an ingredient."
+        }
+      }
+    },
+    "1283ba33c0cdfa6e": {
+      "sha256": "f2dd3aaa711d543f8403a16efb3e77f03b293bfd9fa220c9d3a625faf0d8393e",
+      "labels": {
+        "fish": {
+          "decision": "ingredient_absent",
+          "reason": "Aquatic animal scene or ornamental fish; no fish offered as an ingredient."
+        }
+      }
+    },
+    "6d5da3b6e235bd4c": {
+      "sha256": "f18009cd47ab0ac8f6ab8d4352f0acbf2bf35d2fbeb02a5d9cde3ef967386487",
+      "labels": {
+        "squid": {
+          "decision": "ingredient_absent",
+          "reason": "Underwater or live-animal scene; not squid offered as food."
+        }
+      }
+    },
+    "f8b003d5fefa50de": {
+      "sha256": "f58e45876f3b907272ba0dc7eee0502d823ed7818b63442cc1d1ed4487b5943d",
+      "labels": {
+        "squid": {
+          "decision": "ingredient_absent",
+          "reason": "Underwater or live-animal scene; not squid offered as food."
+        }
+      }
+    },
+    "efcf2085392d16d8": {
+      "sha256": "d103a4cdfddecf7f04b6731e4eb421cea40613bc365b813999fbbc176b3c0ef3",
+      "labels": {
+        "squid": {
+          "decision": "ingredient_absent",
+          "reason": "Underwater or live-animal scene; not squid offered as food."
+        }
+      }
+    },
+    "149303ebe1cdbc15": {
+      "sha256": "2c3eaee541e3d475e3a29fab57b681ce92d0d65f08ed8173682a1983b001ec0e",
+      "labels": {
+        "squid": {
+          "decision": "ingredient_absent",
+          "reason": "Underwater or live-animal scene; not squid offered as food."
+        }
+      }
+    },
+    "070bd95cc3aea0a4": {
+      "sha256": "f3a0c1c57106af6df525757e066339ef44a89a1da629377835d1c57ab5447d1f",
+      "labels": {
+        "squid": {
+          "decision": "ingredient_absent",
+          "reason": "Underwater or live-animal scene; not squid offered as food."
+        }
+      }
+    },
+    "ab23131795842dcb": {
+      "sha256": "35b06575118c532aa4fec7640f38e2dca6e86973ca6b63967ee3846d86a9493c",
+      "labels": {
+        "clam": {
+          "decision": "ingredient_absent",
+          "reason": "Empty or fossil shells; no usable clam ingredient visible."
+        }
+      }
+    },
+    "f0df6be22bc1ec8d": {
+      "sha256": "7ba185f90a580a8110bdc5497737d15c698670b1472f55c306ec1c3acbe68d80",
+      "labels": {
+        "clam": {
+          "decision": "ingredient_absent",
+          "reason": "Empty or fossil shells; no usable clam ingredient visible."
+        }
+      }
+    },
+    "fc8b1a37c4a94618": {
+      "sha256": "99137828bc0c78acb09d97b7e24e87655cc6519cb3714fb24e2e4cbb4c91de7b",
+      "labels": {
+        "clam": {
+          "decision": "ingredient_absent",
+          "reason": "Empty or fossil shells; no usable clam ingredient visible."
+        }
+      }
+    },
+    "40851ad56d39de8e": {
+      "sha256": "200c9630f32b8168aa6efea50a03330e50eebc90185f364c382436ceda6395e2",
+      "labels": {
+        "clam": {
+          "decision": "ingredient_absent",
+          "reason": "Empty or fossil shells; no usable clam ingredient visible."
+        }
+      }
+    },
+    "27a6329f12cadac0": {
+      "sha256": "3b0e3763333e2aaa869be1d3dc82eec877a3530faf381a4ef34076f00e52c2b4",
+      "labels": {
+        "shallot": {
+          "decision": "ingredient_absent",
+          "reason": "Purple garlic identified by whole bulb morphology and source title."
+        }
+      }
+    },
+    "f8a9890ff7ed72a6": {
+      "sha256": "ee454f71345097d3e0da38a476b9baa9d373c4b10b4c1cca49ce623eb71d8523",
+      "labels": {
+        "winter_melon": {
+          "decision": "ingredient_absent",
+          "reason": "Clearly identifiable pickled cucumbers; no winter melon visible."
+        },
+        "pickled_cucumber": {
+          "decision": "ingredient_positive",
+          "reason": "Two loose pickled cucumbers beside a jar of whole brined cucumbers."
+        }
+      }
+    },
+    "commons-40915923": {
+      "sha256": "3d545469b2cd6e7245cdb0db38e3b700110c36ab43f73761a654bef298216e51",
+      "labels": {
+        "paneer": {
+          "decision": "ingredient_positive",
+          "reason": "Viewed ingredient in raw or ready-to-use food state; source caption confirms identity."
+        }
+      }
+    },
+    "commons-29694630": {
+      "sha256": "d04fe9741bf756fb02eb42612ef6ad4d97d2e5a714f18d6f2ca3c834ed2770c1",
+      "labels": {
+        "paneer": {
+          "decision": "ingredient_positive",
+          "reason": "Viewed ingredient in raw or ready-to-use food state; source caption confirms identity."
+        }
+      }
+    },
+    "1905219d2d995158": {
+      "sha256": "08fffcc297938d016098795c33f5ca4f5a9a9cdb47b2bb1b0d18721de995baa4",
+      "labels": {
+        "green_bell_pepper": {
+          "decision": "ingredient_positive",
+          "reason": "Multiple intact green bell peppers visible in the lower-left produce tray."
+        }
+      }
+    },
+    "48d76e6f9d949d1f": {
+      "sha256": "df1cc690a9ce292239c5a1c0d2f97cd147d49a2bd36478c6bddc75e10922a2b4",
+      "labels": {
+        "green_bell_pepper": {
+          "decision": "ingredient_positive",
+          "reason": "Chopped raw green bell pepper with broad hollow wall segments and skin."
+        }
+      }
+    },
+    "07a3510f16522f0e": {
+      "sha256": "813e1201c500cd3449c85b13e5f9578e5d16e3ba032bf5f2fda723ea2ec8d217",
+      "labels": {
+        "pickled_cucumber": {
+          "decision": "ingredient_positive",
+          "reason": "Whole brined cucumbers removed from their container and visible on the plate."
+        }
+      }
+    },
+    "28ba1a3819fc7149": {
+      "sha256": "acbdf04ff21841bcc3fefd911b84859f3af27dee52adb8088a33260fbf12596d",
+      "labels": {
+        "pickled_cucumber": {
+          "decision": "ingredient_positive",
+          "reason": "Whole pickling cucumbers clearly visible in brine in two glass jars."
+        }
+      }
+    }
+  }
+}

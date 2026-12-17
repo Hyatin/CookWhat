@@ -1,0 +1,462 @@
+{
+  "scallion": {
+    "group": "aromatics",
+    "active_variants": 103,
+    "core_required_variants": 86,
+    "frequency_ids": [
+      "scallion",
+      "葱",
+      "葱结"
+    ],
+    "prompt": "a photo of fresh scallion"
+  },
+  "ginger": {
+    "group": "aromatics",
+    "active_variants": 92,
+    "core_required_variants": 69,
+    "frequency_ids": [
+      "ginger",
+      "姜"
+    ],
+    "prompt": "a photo of fresh ginger"
+  },
+  "garlic": {
+    "group": "aromatics",
+    "active_variants": 110,
+    "core_required_variants": 42,
+    "frequency_ids": [
+      "garlic",
+      "蒜"
+    ],
+    "prompt": "a photo of fresh garlic"
+  },
+  "cilantro": {
+    "group": "aromatics",
+    "active_variants": 16,
+    "core_required_variants": 12,
+    "frequency_ids": [
+      "cilantro",
+      "香菜"
+    ],
+    "prompt": "a photo of fresh cilantro"
+  },
+  "leek": {
+    "group": "aromatics",
+    "active_variants": 6,
+    "core_required_variants": 6,
+    "frequency_ids": [
+      "leek"
+    ],
+    "prompt": "a photo of fresh leek"
+  },
+  "shallot": {
+    "group": "aromatics",
+    "active_variants": 1,
+    "core_required_variants": 0,
+    "frequency_ids": [
+      "shallot"
+    ],
+    "prompt": "a photo of fresh shallot"
+  },
+  "garlic_scape": {
+    "group": "aromatics",
+    "active_variants": 2,
+    "core_required_variants": 2,
+    "frequency_ids": [
+      "garlic_scape"
+    ],
+    "prompt": "a photo of fresh garlic scape"
+  },
+  "green_pepper": {
+    "group": "produce",
+    "active_variants": 26,
+    "core_required_variants": 25,
+    "frequency_ids": [
+      "green_pepper"
+    ],
+    "prompt": "a photo of a long raw green cooking pepper"
+  },
+  "bell_pepper": {
+    "group": "produce",
+    "active_variants": 3,
+    "core_required_variants": 3,
+    "frequency_ids": [
+      "bell_pepper"
+    ],
+    "prompt": "a photo of a raw block-shaped sweet bell pepper"
+  },
+  "bird_eye_chili": {
+    "group": "produce",
+    "active_variants": 30,
+    "core_required_variants": 0,
+    "frequency_ids": [
+      "bird_eye_chili"
+    ],
+    "prompt": "a photo of fresh bird eye chili"
+  },
+  "onion": {
+    "group": "produce",
+    "active_variants": 26,
+    "core_required_variants": 1,
+    "frequency_ids": [
+      "onion"
+    ],
+    "prompt": "a photo of fresh onion"
+  },
+  "potato": {
+    "group": "produce",
+    "active_variants": 18,
+    "core_required_variants": 17,
+    "frequency_ids": [
+      "potato"
+    ],
+    "prompt": "a photo of fresh potato"
+  },
+  "carrot": {
+    "group": "produce",
+    "active_variants": 17,
+    "core_required_variants": 14,
+    "frequency_ids": [
+      "carrot"
+    ],
+    "prompt": "a photo of fresh carrot"
+  },
+  "tomato": {
+    "group": "produce",
+    "active_variants": 15,
+    "core_required_variants": 14,
+    "frequency_ids": [
+      "tomato"
+    ],
+    "prompt": "a photo of fresh tomato"
+  },
+  "lemon": {
+    "group": "produce",
+    "active_variants": 9,
+    "core_required_variants": 8,
+    "frequency_ids": [
+      "lemon"
+    ],
+    "prompt": "a photo of fresh lemon"
+  },
+  "黄瓜": {
+    "group": "produce",
+    "active_variants": 6,
+    "core_required_variants": 6,
+    "frequency_ids": [
+      "黄瓜"
+    ],
+    "prompt": "a photo of a fresh cucumber"
+  },
+  "lettuce": {
+    "group": "produce",
+    "active_variants": 7,
+    "core_required_variants": 6,
+    "frequency_ids": [
+      "lettuce"
+    ],
+    "prompt": "a photo of fresh lettuce"
+  },
+  "eggplant": {
+    "group": "produce",
+    "active_variants": 6,
+    "core_required_variants": 6,
+    "frequency_ids": [
+      "eggplant"
+    ],
+    "prompt": "a photo of fresh eggplant"
+  },
+  "bean_sprout": {
+    "group": "produce",
+    "active_variants": 5,
+    "core_required_variants": 5,
+    "frequency_ids": [
+      "bean_sprout"
+    ],
+    "prompt": "a photo of fresh bean sprout"
+  },
+  "green_bean": {
+    "group": "produce",
+    "active_variants": 5,
+    "core_required_variants": 5,
+    "frequency_ids": [
+      "green_bean"
+    ],
+    "prompt": "a photo of fresh green bean"
+  },
+  "cabbage": {
+    "group": "produce",
+    "active_variants": 5,
+    "core_required_variants": 5,
+    "frequency_ids": [
+      "cabbage"
+    ],
+    "prompt": "a photo of fresh cabbage"
+  },
+  "corn": {
+    "group": "produce",
+    "active_variants": 4,
+    "core_required_variants": 3,
+    "frequency_ids": [
+      "corn"
+    ],
+    "prompt": "a photo of fresh corn"
+  },
+  "celery": {
+    "group": "produce",
+    "active_variants": 4,
+    "core_required_variants": 4,
+    "frequency_ids": [
+      "celery"
+    ],
+    "prompt": "a photo of fresh celery"
+  },
+  "bok_choy": {
+    "group": "produce",
+    "active_variants": 4,
+    "core_required_variants": 3,
+    "frequency_ids": [
+      "bok_choy"
+    ],
+    "prompt": "a photo of fresh bok choy"
+  },
+  "winter_melon": {
+    "group": "produce",
+    "active_variants": 3,
+    "core_required_variants": 3,
+    "frequency_ids": [
+      "winter_melon"
+    ],
+    "prompt": "a photo of fresh winter melon"
+  },
+  "white_radish": {
+    "group": "produce",
+    "active_variants": 3,
+    "core_required_variants": 3,
+    "frequency_ids": [
+      "white_radish"
+    ],
+    "prompt": "a photo of fresh white radish"
+  },
+  "cauliflower": {
+    "group": "produce",
+    "active_variants": 3,
+    "core_required_variants": 3,
+    "frequency_ids": [
+      "cauliflower"
+    ],
+    "prompt": "a photo of fresh cauliflower"
+  },
+  "broccoli": {
+    "group": "produce",
+    "active_variants": 2,
+    "core_required_variants": 2,
+    "frequency_ids": [
+      "broccoli"
+    ],
+    "prompt": "a photo of fresh broccoli"
+  },
+  "zucchini": {
+    "group": "produce",
+    "active_variants": 2,
+    "core_required_variants": 2,
+    "frequency_ids": [
+      "zucchini"
+    ],
+    "prompt": "a photo of fresh zucchini"
+  },
+  "pumpkin": {
+    "group": "produce",
+    "active_variants": 1,
+    "core_required_variants": 1,
+    "frequency_ids": [
+      "pumpkin"
+    ],
+    "prompt": "a photo of fresh pumpkin"
+  },
+  "lotus_root": {
+    "group": "produce",
+    "active_variants": 1,
+    "core_required_variants": 1,
+    "frequency_ids": [
+      "lotus_root"
+    ],
+    "prompt": "a photo of fresh lotus root"
+  },
+  "spinach": {
+    "group": "produce",
+    "active_variants": 1,
+    "core_required_variants": 1,
+    "frequency_ids": [
+      "spinach"
+    ],
+    "prompt": "a photo of fresh spinach"
+  },
+  "bitter_gourd": {
+    "group": "produce",
+    "active_variants": 1,
+    "core_required_variants": 1,
+    "frequency_ids": [
+      "bitter_gourd"
+    ],
+    "prompt": "a photo of fresh bitter gourd"
+  },
+  "egg": {
+    "group": "protein",
+    "active_variants": 80,
+    "core_required_variants": 73,
+    "frequency_ids": [
+      "egg"
+    ],
+    "prompt": "a photo of a whole chicken egg in its shell"
+  },
+  "pork_belly": {
+    "group": "protein",
+    "active_variants": 18,
+    "core_required_variants": 17,
+    "frequency_ids": [
+      "pork_belly",
+      "带皮猪五花肉",
+      "五花肉条",
+      "五花肉薄片"
+    ],
+    "prompt": "a photo of raw pork belly with layered fat"
+  },
+  "beef": {
+    "group": "protein",
+    "active_variants": 11,
+    "core_required_variants": 10,
+    "frequency_ids": [
+      "beef"
+    ],
+    "prompt": "a photo of raw beef meat"
+  },
+  "shrimp": {
+    "group": "protein",
+    "active_variants": 9,
+    "core_required_variants": 7,
+    "frequency_ids": [
+      "shrimp"
+    ],
+    "prompt": "a photo of whole or peeled uncooked shrimp"
+  },
+  "pork_ribs": {
+    "group": "protein",
+    "active_variants": 9,
+    "core_required_variants": 9,
+    "frequency_ids": [
+      "pork_ribs"
+    ],
+    "prompt": "a photo of raw pork ribs"
+  },
+  "chicken_thigh": {
+    "group": "protein",
+    "active_variants": 10,
+    "core_required_variants": 10,
+    "frequency_ids": [
+      "chicken_thigh",
+      "大鸡腿"
+    ],
+    "prompt": "a photo of raw chicken thighs"
+  },
+  "tofu": {
+    "group": "protein",
+    "active_variants": 6,
+    "core_required_variants": 6,
+    "frequency_ids": [
+      "tofu"
+    ],
+    "prompt": "a photo of a block of plain fresh tofu"
+  },
+  "pork_loin": {
+    "group": "protein",
+    "active_variants": 6,
+    "core_required_variants": 6,
+    "frequency_ids": [
+      "pork_loin"
+    ],
+    "prompt": "a photo of raw pork loin"
+  },
+  "ground_pork": {
+    "group": "protein",
+    "active_variants": 6,
+    "core_required_variants": 5,
+    "frequency_ids": [
+      "ground_pork"
+    ],
+    "prompt": "a photo of fresh ground pork"
+  },
+  "鸡翅中": {
+    "group": "protein",
+    "active_variants": 4,
+    "core_required_variants": 4,
+    "frequency_ids": [
+      "鸡翅中"
+    ],
+    "prompt": "a photo of raw chicken mid-joint wings"
+  },
+  "century_egg": {
+    "group": "protein",
+    "active_variants": 4,
+    "core_required_variants": 4,
+    "frequency_ids": [
+      "century_egg"
+    ],
+    "prompt": "a photo of a preserved century egg showing dark translucent flesh"
+  },
+  "crab": {
+    "group": "protein",
+    "active_variants": 3,
+    "core_required_variants": 3,
+    "frequency_ids": [
+      "crab"
+    ],
+    "prompt": "a photo of uncooked crab sold as food"
+  },
+  "duck": {
+    "group": "protein",
+    "active_variants": 2,
+    "core_required_variants": 2,
+    "frequency_ids": [
+      "duck"
+    ],
+    "prompt": "a photo of raw butchered duck meat"
+  },
+  "shiitake": {
+    "group": "fungi",
+    "active_variants": 3,
+    "core_required_variants": 3,
+    "frequency_ids": [
+      "shiitake"
+    ],
+    "prompt": "a photo of fresh shiitake"
+  },
+  "enoki": {
+    "group": "fungi",
+    "active_variants": 3,
+    "core_required_variants": 3,
+    "frequency_ids": [
+      "enoki"
+    ],
+    "prompt": "a photo of fresh enoki"
+  },
+  "wood_ear": {
+    "group": "fungi",
+    "active_variants": 5,
+    "core_required_variants": 4,
+    "frequency_ids": [
+      "wood_ear",
+      "木耳"
+    ],
+    "prompt": "a photo of wood ear mushrooms used as food"
+  },
+  "mushroom": {
+    "group": "fungi",
+    "active_variants": 1,
+    "core_required_variants": 1,
+    "frequency_ids": [
+      "mushroom"
+    ],
+    "prompt": "a photo of plain fresh button mushrooms"
+  }
+}

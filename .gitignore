@@ -19,3 +19,36 @@ data/raw/
 # M1: runtime staging/reports output (generated, not committed)
 data/staging/
 data/reports/
+
+# M2: model weights (too large for git, tracked via manifest checksums)
+models/
+
+# M2: benchmark images (user photos, not committed)
+data/vision/benchmark/images/
+data/vision/network_benchmark/images/
+data/vision/open_vocab/local-assets/
+
+# M2: Open Images cache (large CSV files, not committed)
+data/vision/fixed_detector/cache/
+
+# M2.5F: V2 dataset generated images (copied binaries, not committed)
+data/vision/fixed_detector_v2/candidates/
+data/vision/fixed_detector_v2/images/
+
+# M2.5F: V2 dataset large annotation files (generated, not committed)
+data/vision/fixed_detector_v2/candidate_manifest.json
+data/vision/fixed_detector_v2/manifest.json
+data/vision/fixed_detector_v2/annotations/
+data/vision/fixed_detector_v2/splits/
+data/vision/fixed_detector_v2/quality/
+
+# Local frozen image assets and generated label/bundle copies
+data/vision/fixed_detector/images/
+data/vision/fixed_detector/**/images/
+data/vision/fixed_detector/**/labels/
+data/vision/fixed_detector/**/weights/
+data/vision/fixed_detector/**/coco_format/
+data/vision/fixed_detector_v2/releases/
+data/vision/fixed_detector_v2/review-output/
+data/candidates/
+data/handoff/

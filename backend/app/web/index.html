@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="cookwhat-base" content="{{base_path}}">
+<title>CookWhat · 今天做什么</title>
+<link rel="stylesheet" href="{{base_path}}/static/style.css"><script defer src="{{base_path}}/static/app.js"></script><script defer src="{{base_path}}/static/account.js"></script>
+<header><nav aria-label="Hyatin"><a href="{{home_url}}" data-zh="返回个人主页" data-en="Hyatin Home">返回个人主页</a><strong>CookWhat</strong></nav><div class="controls"><button id="theme" type="button" aria-pressed="false" data-zh="深色模式" data-en="Dark mode">深色模式</button><select id="locale" aria-label="语言" data-aria-zh="语言" data-aria-en="Language"><option value="zh-CN">简体中文</option><option value="en">English</option></select></div></header>
+<nav id="account-nav" class="account-nav" hidden aria-label="CookWhat">
+<a href="#cook" data-zh="找菜谱" data-en="Find recipes">找菜谱</a>
+<a id="signin-link" href="#sign-in" data-zh="登录" data-en="Sign in">登录</a>
+<a id="register-link" href="#register" data-zh="注册" data-en="Register">注册</a>
+<a id="kitchen-link" href="#kitchen" data-zh="我的厨房" data-en="My kitchen" hidden>我的厨房</a>
+<a id="favorites-link" href="#favorites" data-zh="收藏" data-en="Favorites" hidden>收藏</a>
+<button id="logout" type="button" data-zh="退出" data-en="Sign out" hidden>退出</button>
+<span id="signed-in-user"></span>
+</nav>
+<main><p id="account-feedback" role="status"></p>
+<section id="auth-view" class="panel secondary-view" hidden>
+<h1 id="auth-title" tabindex="-1"></h1>
+<form id="auth-form">
+<label id="username-label" for="username" data-zh="用户名" data-en="Username">用户名</label>
+<input id="username" required minlength="3" maxlength="48" pattern="[a-zA-Z0-9_.\-]+" autocomplete="username">
+<label for="password" data-zh="密码" data-en="Password">密码</label>
+<input id="password" required type="password" minlength="12" maxlength="128" autocomplete="current-password">
+<p id="password-hint" data-zh="用户名可用英文字母、数字、点、下划线和连字符。密码至少 12 个字符。" data-en="Usernames accept letters, digits, periods, underscores and hyphens. Use at least 12 characters for your password." hidden></p>
+<button class="primary" id="auth-submit"></button>
+</form>
+</section>
+<section id="kitchen-view" class="panel secondary-view" hidden>
+<h1 tabindex="-1" data-zh="我的厨房" data-en="My kitchen">我的厨房</h1>
+<form id="kitchen-form">
+<div id="kitchen-foods"></div>
+<fieldset><legend data-zh="调料配置" data-en="Seasoning profile">调料配置</legend>
+<select id="kitchen-profile" aria-label="Seasoning profile" data-aria-zh="调料配置" data-aria-en="Seasoning profile"><option value="BASIC" data-zh="基础调味" data-en="Basic">基础调味</option><option value="WELL_STOCKED" data-zh="常用调味齐全" data-en="Well-stocked">常用调味齐全</option><option value="CUSTOM" data-zh="自选调料" data-en="Custom">自选调料</option></select>
+<label><input id="kitchen-fewer" type="checkbox"><span data-zh="优先少调料" data-en="Prefer fewer seasonings">优先少调料</span></label></fieldset>
+<fieldset><legend data-zh="厨具" data-en="Equipment">厨具</legend><div id="kitchen-equipment"></div></fieldset>
+<fieldset><legend data-zh="菜系偏好" data-en="Preferred cuisines">菜系偏好</legend><div id="kitchen-cuisines"></div></fieldset>
+<div class="account-grid">
+<label><span data-zh="默认人数" data-en="Default servings">默认人数</span><input id="kitchen-servings" type="number" min="1" max="24" required></label>
+<label><span data-zh="难度偏好" data-en="Preferred difficulty">难度偏好</span><select id="kitchen-difficulty"><option value="ANY" data-zh="不限" data-en="Any">不限</option><option value="EASY" data-zh="简单" data-en="Easy">简单</option><option value="NORMAL" data-zh="普通" data-en="Normal">普通</option><option value="ADVANCED" data-zh="进阶" data-en="Advanced">进阶</option></select></label>
+<label><span data-zh="偏好时长上限（分钟，可留空）" data-en="Preferred maximum minutes (optional)">偏好时长上限（分钟，可留空）</span><input id="kitchen-minutes" type="number" min="5" max="480"></label>
+<label><span data-zh="语言" data-en="Language">语言</span><select id="kitchen-locale"><option value="zh-CN">简体中文</option><option value="en">English</option></select></label>
+<label><span data-zh="主题" data-en="Theme">主题</span><select id="kitchen-theme"><option value="system" data-zh="跟随系统" data-en="System">跟随系统</option><option value="light" data-zh="浅色" data-en="Light">浅色</option><option value="dark" data-zh="深色" data-en="Dark">深色</option></select></label>
+</div>
+<button id="save-kitchen" class="primary" data-zh="保存厨房设置" data-en="Save kitchen settings">保存厨房设置</button>
+</form></section>
+<section id="favorites-view" class="panel secondary-view" hidden>
+<h1 tabindex="-1" data-zh="我的收藏" data-en="Favorites">我的收藏</h1><div id="favorites-list"></div></section>
+<div id="cook-view"><section class="hero"><h1 data-zh="今天做什么？" data-en="What can I cook?">今天做什么？</h1><p data-zh="选一选手边的食材，看看今晚能做什么。" data-en="Pick the ingredients you have and find something to cook.">选一选手边的食材，看看今晚能做什么。</p></section>
+<div class="layout"><section class="panel"><h2 data-zh="手边的食材" data-en="Your ingredients">手边的食材</h2>
+<section id="photo-panel" hidden>
+<p id="vision-state" role="status"></p>
+<details id="photo-supported" hidden>
+<summary data-zh="支持识别的食材" data-en="Supported ingredients">支持识别的食材</summary>
+<p id="photo-supported-list"></p>
+</details>
+<div id="photo-inputs" hidden>
+<label for="photo-files" data-zh="上传照片（可多选）" data-en="Upload photos">上传照片（可多选）</label>
+<input id="photo-files" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+<label for="camera" data-zh="拍一张照片" data-en="Take a photo">拍一张照片</label>
+<input id="camera" type="file" accept="image/*" capture="environment">
+</div>
+<div id="photo-queue" hidden>
+<ul id="photo-previews"></ul>
+<button id="photo-start" type="button" class="primary" data-zh="识别照片" data-en="Recognize photos">识别照片</button>
+<button id="photo-cancel" type="button" hidden data-zh="取消识别" data-en="Cancel recognition">取消识别</button>
+<progress id="photo-progress" hidden aria-labelledby="photo-status"></progress>
+</div>
+<label id="photo-experimental" hidden><input type="checkbox" id="photo-experimental-opt-in" autocomplete="off"><span id="photo-experimental-label"></span></label>
+<p id="photo-status" role="status"></p><div id="photo-candidates"></div>
+<label id="photo-feedback" hidden><input type="checkbox" id="photo-feedback-consent"><span data-zh="自愿分享本次候选的确认或纠错记录。仅发送食材和操作，不发送照片。" data-en="Share confirmation or correction feedback for these suggestions. Sends ingredient IDs and actions only, without photos.">自愿分享本次候选的确认或纠错记录。仅发送食材和操作，不发送照片。</span></label>
+</section>
+<form id="search"><label for="food" data-zh="搜索食材" data-en="Search ingredients">搜索食材</label><div class="search"><input id="food" maxlength="128" autocomplete="off" placeholder="番茄、鸡蛋…"><button data-zh="添加" data-en="Add">添加</button></div></form>
+<div id="suggestions" aria-live="polite"></div><div id="chips"></div>
+<section id="saved-staples" hidden><h3 data-zh="本次常备项" data-en="Staples for this session">本次常备项</h3><div id="session-staples"></div></section>
+<details id="anonymous-kitchen"><summary data-zh="调整常备食材、调料和厨具" data-en="Staples, seasonings and equipment">调整常备食材、调料和厨具</summary>
+<fieldset><legend data-zh="常备食材" data-en="Staples">常备食材</legend><div id="staples"></div></fieldset>
+<fieldset><legend data-zh="调料" data-en="Seasonings">调料</legend><select id="profile"><option value="BASIC" data-zh="基础调味" data-en="Basic">基础调味</option><option value="WELL_STOCKED" data-zh="常用调味齐全" data-en="Well-stocked">常用调味齐全</option><option value="CUSTOM" data-zh="自选调料" data-en="Custom">自选调料</option></select><div id="seasonings"></div><label><input id="fewer" type="checkbox"><span data-zh="优先少调料" data-en="Prefer fewer seasonings">优先少调料</span></label></fieldset>
+<fieldset><legend data-zh="厨具" data-en="Equipment">厨具</legend><div id="equipment"></div></fieldset></details>
+<button id="recommend" class="primary" data-zh="查找菜谱" data-en="Find recipes">查找菜谱</button></section>
+<section class="results">
+<details id="filters"><summary data-zh="筛选结果" data-en="Filter results">筛选结果</summary>
+<div class="account-grid"><label><span data-zh="最长耗时（分钟）" data-en="Maximum minutes">最长耗时（分钟）</span><input id="filter-minutes" type="number" min="5" max="480"></label>
+<label><span data-zh="烹饪难度" data-en="Difficulty">烹饪难度</span><select id="filter-difficulty"><option value="" data-zh="不限" data-en="Any">不限</option><option value="EASY" data-zh="简单" data-en="Easy">简单</option><option value="NORMAL" data-zh="普通" data-en="Normal">普通</option><option value="ADVANCED" data-zh="进阶" data-en="Advanced">进阶</option></select></label>
+<label><span data-zh="菜系" data-en="Cuisine">菜系</span><select id="filter-cuisine"><option value="" data-zh="不限" data-en="Any">不限</option>{{cuisine_options}}</select></label>
+<label><input id="filter-ready" type="checkbox"><span data-zh="仅显示现在就能做" data-en="Ready to cook only">仅显示现在就能做</span></label></div>
+<div><label for="dietary-food" data-zh="排除指定食材" data-en="Exclude specific ingredients">排除指定食材</label>
+<input id="dietary-food" type="search" autocomplete="off"><p data-zh="设置排除后，会隐藏含未核实复合配料的菜谱。其他商品的标签和交叉接触仍需自行确认。" data-en="Setting an exclusion hides recipes with unverified compound ingredients. Check actual labels and cross-contact for the remaining ingredients.">设置排除后，会隐藏含未核实复合配料的菜谱。其他商品的标签和交叉接触仍需自行确认。</p><div id="dietary-options"></div><div id="dietary-chips"></div></div>
+<button id="apply-filters" type="button" data-zh="应用筛选" data-en="Apply filters">应用筛选</button></details>
+<p id="status" role="status"></p><h2 data-zh="现在就能做" data-en="Ready to cook">现在就能做</h2><div id="now"></div><div id="near-group"><h2 data-zh="补一点就能做" data-en="A few things missing">补一点就能做</h2><div id="near"></div></div><div id="related-group" hidden><h2 data-zh="相关菜谱，需要补齐用料" data-en="Related recipes requiring more ingredients">相关菜谱，需要补齐用料</h2><div id="related"></div></div></section></div></div></main>
+<dialog id="recipe"><form method="dialog"><button data-zh="关闭" data-en="Close">关闭</button></form><article id="detail" aria-live="polite"></article></dialog>
+</html>

@@ -1,0 +1,16 @@
+[Unit]
+Description=CookWhat SQLite user database backup
+ConditionPathExists=/var/lib/cookwhat/users.sqlite
+
+[Service]
+Type=oneshot
+User=cookwhat
+Group=cookwhat
+StateDirectory=cookwhat
+StateDirectoryMode=0700
+UMask=0077
+ExecStart=/opt/cookwhat/venv/bin/python /opt/cookwhat/current/scripts/user_database.py backup /var/lib/cookwhat/users.sqlite /var/lib/cookwhat/backups
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true

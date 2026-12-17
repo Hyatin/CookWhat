@@ -1,0 +1,35 @@
+[Unit]
+Description=CookWhat private image inference
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=exec
+User=cookwhat
+Group=cookwhat
+WorkingDirectory=/opt/cookwhat/current
+RuntimeDirectory=cookwhat-vision
+RuntimeDirectoryMode=0700
+UMask=0077
+EnvironmentFile=/etc/cookwhat/vision.env
+Environment=HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OPENBLAS_NUM_THREADS=1
+ExecStart=/opt/cookwhat/vision-venv/bin/python -m uvicorn backend.app.vision.jobs:service_from_environment --factory --uds /run/cookwhat-vision/vision.sock --workers 1 --no-access-log --no-proxy-headers --timeout-graceful-shutdown 15
+CPUQuota=200%
+MemoryHigh=640M
+MemoryMax=768M
+MemorySwapMax=0
+LimitCORE=0
+TasksMax=32
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=20
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+PrivateNetwork=true
+ProtectSystem=strict
+ProtectHome=true
+RestrictAddressFamilies=AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

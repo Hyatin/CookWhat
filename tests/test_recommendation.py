@@ -592,3 +592,105 @@ class TestEdgeCases:
         assert "sichuan_peppercorn" in all_missing, (
             f"sichuan_peppercorn not in missing: {all_missing}"
         )
+
+
+def test_pantry_items_do_not_anchor_recommendations(engine):
+    result = engine.recommend(RecommendationRequest(["salt", "cooking_oil"]), include_unavailable=False)
+    assert not result.can_cook_now
+    assert not result.add_few_ingredients
+
+
+def test_seasoning_shortfall_keeps_relevant_stew_visible(engine):
+    result = engine.recommend(RecommendationRequest(
+        ["potato", "beef"], seasoning_availability="CUSTOM", user_equipment=["pot"],
+    ), include_unavailable=False)
+    dish = _find_dish(result, "potato_beef_stew")
+    assert dish.availability == AvailabilityStatus.ADD_FEW_INGREDIENTS
+    assert dish.selected_variant.primary_matches == 2
+    assert not dish.selected_variant.missing_ingredients
+    assert dish.selected_variant.missing_seasonings
+
+
+def test_raw_cuts_match_generic_meat_but_not_siblings_or_cured_products():
+    from backend.app.domain.models import Ingredient
+    from backend.app.recommendation.classifier import build_ancestor_map
+    from backend.app.recommendation.relevance import selected_matches
+
+    parents = {"pork": None, "pork_loin": None, "pork_belly": "pork", "pancetta": "pork"}
+    ingredients = {key: Ingredient(id=key, parent_id=parent) for key, parent in parents.items()}
+    ancestors = build_ancestor_map(ingredients)
+    assert ancestors["pork_loin"] == ["pork"]
+    assert not ancestors["pancetta"]
+    matches, near = selected_matches({"pork"}, ancestors)
+    assert matches["pork_belly"] == {"pork"} and "pork_belly" in near
+    assert "pancetta" not in matches
+    matches, _ = selected_matches({"pork_loin"}, ancestors)
+    assert matches["pork"] == {"pork_loin"}
+    assert "pork_belly" not in matches
+
+
+def test_explicit_dietary_constraint_precedes_availability_and_ranking(session):
+    indexed = RecommendationEngine.from_readonly_catalog(session)
+    trace = {1: {}}
+    request = RecommendationRequest(["tomato", "egg"], user_equipment=["wok"],
+                                    dietary_exclusions=["egg"])
+    response = indexed.recommend(request, include_unavailable=False, include_related=True, explain=trace)
+    cards = response.can_cook_now + response.add_few_ingredients + response.related
+    assert all(card.dish_id != "tomato_scrambled_eggs" for card in cards)
+    assert trace[1]["reason"] == "dietary_exclusion"
+
+
+def test_related_results_expose_missing_requirements(session):
+    indexed = RecommendationEngine.from_readonly_catalog(session)
+    result = indexed.recommend(RecommendationRequest(["egg"]), include_related=True,
+                               include_unavailable=False)
+    cards = result.can_cook_now + result.add_few_ingredients + result.related
+    assert cards
+    for card in cards:
+        variant = card.selected_variant
+        assert variant.used_selected_ids == ("egg",)
+        assert all(m.ingredient_id != "egg" for m in variant.missing_ingredients)
+
+
+def test_catalog_snapshot_refreshes_at_lifespan_boundary(session):
+    from backend.app.domain.models import RecipeVariant
+
+    before = RecommendationEngine.from_readonly_catalog(session)
+    recipe = session.get(RecipeVariant, 1)
+    original_status = recipe.status
+    request = RecommendationRequest(["tomato", "egg"], user_equipment=["wok"])
+    try:
+        recipe.status = "archived"
+        session.flush()
+        after = RecommendationEngine.from_readonly_catalog(session)
+        assert _find_dish(before.recommend(request), "tomato_scrambled_eggs")
+        assert not _find_dish(after.recommend(request), "tomato_scrambled_eggs")
+    finally:
+        recipe.status = original_status
+        session.flush()
+
+
+def test_selected_seasoning_is_reported_without_becoming_a_main_food(session):
+    indexed = RecommendationEngine.from_readonly_catalog(session)
+    result = indexed.recommend(RecommendationRequest(["tomato", "egg", "salt"], user_equipment=["wok"]),
+                               include_unavailable=False, include_related=True)
+    dish = _find_dish(result, "tomato_scrambled_eggs")
+    assert dish is not None
+    assert set(dish.selected_variant.used_selected_ids) == {"tomato", "egg"}
+    assert "salt" in dish.selected_variant.supporting_selected_ids
+    assert dish.selected_variant.required_supporting_matches == 0
+    pantry = indexed.recommend(RecommendationRequest(["salt"]), include_unavailable=False, include_related=True)
+    assert not (pantry.can_cook_now or pantry.add_few_ingredients or pantry.related)
+
+
+def test_unverified_compound_is_withheld_with_an_unrelated_dietary_exclusion(session):
+    indexed = RecommendationEngine.from_readonly_catalog(session)
+    request = RecommendationRequest(["tomato", "egg"], user_equipment=["wok"])
+    ordinary = indexed.recommend(request, include_unavailable=False, include_related=True)
+    assert _find_dish(ordinary, "tomato_scrambled_eggs")
+    request.dietary_exclusions = ["potato"]
+    trace = {1: {}}
+    restricted = indexed.recommend(request, include_unavailable=False, include_related=True, explain=trace)
+    assert not _find_dish(restricted, "tomato_scrambled_eggs")
+    assert all(d.dish_id != "tomato_scrambled_eggs" for d in restricted.related)
+    assert trace[1]["reason"] == "unverified_product_composition"

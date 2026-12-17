@@ -22,6 +22,9 @@ from backend.app.domain.schemas import (
 from backend.app.recommendation.config import CAN_COOK_SUBSTITUTIONS, ADD_FEW_THRESHOLD
 
 
+from backend.app.recommendation.relevance import INCOMPATIBLE_PARENT_EDGES, PARENT_OVERRIDES, effective_role, is_auxiliary
+
+
 # -----------------------------------------------------------------------
 # Ingredient hierarchy
 # -----------------------------------------------------------------------
@@ -33,12 +36,12 @@ def get_ancestor_ids(ingredient_id: str, ingredient_map: dict[str, Ingredient]) 
     ancestors = []
     visited = {ingredient_id}
     current = ingredient_map.get(ingredient_id)
-    while current and current.parent_id:
-        if current.parent_id in visited:
+    while current and (parent := PARENT_OVERRIDES.get(current.id) or current.parent_id):
+        if parent in visited or (current.id, parent) in INCOMPATIBLE_PARENT_EDGES:
             break  # cycle protection
-        ancestors.append(current.parent_id)
-        visited.add(current.parent_id)
-        current = ingredient_map.get(current.parent_id)
+        ancestors.append(parent)
+        visited.add(parent)
+        current = ingredient_map.get(parent)
     return ancestors
 
 
@@ -94,14 +97,21 @@ def find_substitution(
     ingredient_id: str,
     available_ids: set[str],
     substitution_map: dict[tuple[str, str], Substitution],
+    contexts: frozenset[str] = frozenset(),
 ) -> tuple[str, SubstitutionQuality, str | None] | None:
     """Find a substitution: recipe wants ingredient_id, user has to_ingredient.
     Returns (to_ingredient_id, quality, notes) or None."""
-    for avail_id in available_ids:
-        key = (ingredient_id, avail_id)
-        if key in substitution_map:
-            sub = substitution_map[key]
-            return (avail_id, SubstitutionQuality(sub.quality), sub.notes)
+    quality_order = {quality: index for index, quality in enumerate(SubstitutionQuality)}
+    candidates = []
+    for available in sorted(available_ids):
+        sub = substitution_map.get((ingredient_id, available))
+        if sub is None or (sub.context and sub.context not in contexts):
+            continue
+        quality = SubstitutionQuality(sub.quality)
+        candidates.append((quality_order[quality], not bool(sub.context), available, quality, sub.notes))
+    if candidates:
+        _, _, available, quality, notes = min(candidates)
+        return available, quality, notes
     return None
 
 
@@ -116,6 +126,7 @@ def resolve_ingredient(
     ingredient_map: dict[str, Ingredient],
     ancestor_map: dict[str, list[str]],
     substitution_map: dict[tuple[str, str], Substitution],
+    contexts: frozenset[str] = frozenset(),
 ) -> IngredientMatch:
     """Resolve a single recipe ingredient against user's available ingredients.
 
@@ -123,13 +134,16 @@ def resolve_ingredient(
     """
     req_id = recipe_ingredient.ingredient_id
 
+    if req_id.startswith("_unresolved:"):
+        return IngredientMatch(ingredient_id=req_id, match_type=MatchType.MISSING)
+
     # 1. Exact match
     if req_id in user_ingredient_ids:
         return IngredientMatch(ingredient_id=req_id, match_type=MatchType.EXACT)
 
     # 2. Hierarchy: user has a child of req_id
     # Check if any user ingredient has req_id as ancestor
-    for avail_id in user_ingredient_ids:
+    for avail_id in sorted(user_ingredient_ids):
         if req_id in ancestor_map.get(avail_id, []):
             return IngredientMatch(
                 ingredient_id=avail_id,
@@ -138,7 +152,7 @@ def resolve_ingredient(
             )
 
     # 3. Substitution
-    sub_result = find_substitution(req_id, user_ingredient_ids, substitution_map)
+    sub_result = find_substitution(req_id, user_ingredient_ids, substitution_map, contexts)
     if sub_result:
         to_id, quality, notes = sub_result
         return IngredientMatch(
@@ -165,9 +179,13 @@ def resolve_seasoning(
     ingredient_map: dict[str, Ingredient],
     ancestor_map: dict[str, list[str]],
     substitution_map: dict[tuple[str, str], Substitution],
+    contexts: frozenset[str] = frozenset(),
 ) -> ResolvedSeasoning:
     """Resolve a SEASONING role ingredient."""
     req_id = recipe_ingredient.ingredient_id
+
+    if req_id.startswith("_unresolved:"):
+        return ResolvedSeasoning(ingredient_id=req_id, matched=False)
 
     # 1. User has it
     if req_id in user_ingredient_ids:
@@ -183,7 +201,7 @@ def resolve_seasoning(
         )
 
     # 3. Hierarchy: user has child
-    for avail_id in user_ingredient_ids | profile_ingredient_ids:
+    for avail_id in sorted(user_ingredient_ids | profile_ingredient_ids):
         if req_id in ancestor_map.get(avail_id, []):
             return ResolvedSeasoning(
                 ingredient_id=req_id, matched=True, match_type=MatchType.HIERARCHY,
@@ -192,7 +210,7 @@ def resolve_seasoning(
 
     # 4. Substitution
     all_available = user_ingredient_ids | profile_ingredient_ids
-    sub_result = find_substitution(req_id, all_available, substitution_map)
+    sub_result = find_substitution(req_id, all_available, substitution_map, contexts)
     if sub_result:
         to_id, quality, notes = sub_result
         return ResolvedSeasoning(
@@ -239,7 +257,7 @@ def resolve_equipment(
             available = [eid for eid in required_ids if eid in user_equipment_ids]
             satisfied = len(available) > 0
             # For PREFERRED, don't block
-            if items[0].relation == EquipmentRelation.PREFERRED.value:
+            if all(item.relation == EquipmentRelation.PREFERRED.value for item in items):
                 satisfied = True
             results.append(EquipmentGroupResult(
                 group=group_key,
@@ -272,6 +290,14 @@ def get_profile_ingredient_ids(
 # -----------------------------------------------------------------------
 
 
+def ingredient_shortfall(requirement, ancestors, related_ids=()):
+    if requirement.ingredient_id in related_ids:
+        return 0
+    if requirement.role == IngredientRole.REQUIRED and is_auxiliary(requirement.ingredient_id, ancestors):
+        return min(requirement.importance, 1)
+    return requirement.importance
+
+
 def classify_variant(
     recipe_ingredients: list[RecipeIngredient],
     recipe_equipment: list[RecipeEquipment],
@@ -281,6 +307,11 @@ def classify_variant(
     ingredient_map: dict[str, Ingredient],
     ancestor_map: dict[str, list[str]],
     substitution_map: dict[tuple[str, str], Substitution],
+    contexts: frozenset[str] = frozenset(),
+    excluded_ids: frozenset[str] = frozenset(),
+    related_ids: frozenset[str] = frozenset(),
+    resolutions: dict | None = None,
+    contextual: frozenset[str] = frozenset(),
 ) -> tuple[
     AvailabilityStatus,
     list[IngredientMatch],
@@ -302,16 +333,30 @@ def classify_variant(
     substitutions: list[IngredientMatch] = []
     missing_weight = 0
     missing_seasonings: list[ResolvedSeasoning] = []
-    seasoning_count = 0
+    exclusion_conflict = False
+    food_cost = 0
+
+    if resolutions is None:
+        resolutions = {}
+        contextual = {required for (required, _), item in substitution_map.items() if item.context}
 
     for ri in recipe_ingredients:
-        role = IngredientRole(ri.role)
+        role = IngredientRole(effective_role(ri))
 
+        if role not in (IngredientRole.OPTIONAL, IngredientRole.GARNISH) and ri.ingredient_id in excluded_ids:
+            exclusion_conflict = True
+        match_contexts = (contexts | {role.value, f"role:{role.value}"}
+                          if ri.ingredient_id in contextual else frozenset())
+        cache_key = (ri.ingredient_id, role, match_contexts)
         if role in (IngredientRole.CORE, IngredientRole.REQUIRED):
-            match = resolve_ingredient(
-                ri, user_ingredient_ids, ingredient_map, ancestor_map, substitution_map,
-            )
+            match = resolutions.get(cache_key)
+            if match is None:
+                match = resolve_ingredient(
+                    ri, user_ingredient_ids, ingredient_map, ancestor_map, substitution_map, match_contexts,
+                )
+                resolutions[cache_key] = match
             if match.match_type == MatchType.MISSING:
+                food_cost += ingredient_shortfall(ri, ancestor_map, related_ids)
                 missing_ingredients.append(ResolvedIngredient(
                     recipe_ingredient_id=ri.id,
                     ingredient_id=ri.ingredient_id,
@@ -334,28 +379,31 @@ def classify_variant(
                             importance=ri.importance,
                             match=match,
                         ))
+                        food_cost += ingredient_shortfall(ri, ancestor_map, related_ids)
                         missing_weight += ri.importance
 
         elif role == IngredientRole.SEASONING:
-            seasoning_count += 1
-            resolved = resolve_seasoning(
-                ri, user_ingredient_ids, profile_ingredient_ids,
-                ingredient_map, ancestor_map, substitution_map,
-            )
+            resolved = resolutions.get(cache_key)
+            if resolved is None:
+                resolved = resolve_seasoning(
+                    ri, user_ingredient_ids, profile_ingredient_ids,
+                    ingredient_map, ancestor_map, substitution_map, match_contexts,
+                )
+                resolutions[cache_key] = resolved
             if resolved.matched:
                 if resolved.match_type == MatchType.SUBSTITUTION:
                     subs = find_substitution(
                         ri.ingredient_id,
                         user_ingredient_ids | profile_ingredient_ids,
-                        substitution_map,
+                        substitution_map, match_contexts,
                     )
                     if subs:
                         _, quality, notes = subs
                         if quality in CAN_COOK_SUBSTITUTIONS:
                             substitutions.append(IngredientMatch(
-                                ingredient_id=ri.ingredient_id,
+                                ingredient_id=subs[0],
                                 match_type=MatchType.SUBSTITUTION,
-                                matched_by=subs[0],
+                                matched_by=ri.ingredient_id,
                                 substitution_quality=quality,
                                 substitution_notes=notes,
                             ))
@@ -401,9 +449,11 @@ def classify_variant(
         for m in substitutions
     )
 
-    if not has_core_required_missing and not has_sub_quality_issue and not missing_equipment and not missing_seasonings:
+    if exclusion_conflict:
+        availability = AvailabilityStatus.NOT_AVAILABLE
+    elif not has_core_required_missing and not has_sub_quality_issue and not missing_equipment and not missing_seasonings:
         availability = AvailabilityStatus.CAN_COOK_NOW
-    elif missing_weight <= ADD_FEW_THRESHOLD and not has_sub_quality_issue:
+    elif food_cost <= ADD_FEW_THRESHOLD and not has_sub_quality_issue:
         availability = AvailabilityStatus.ADD_FEW_INGREDIENTS
     else:
         availability = AvailabilityStatus.NOT_AVAILABLE

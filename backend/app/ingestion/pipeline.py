@@ -83,7 +83,7 @@ def _map_recipe_ingredients(recipe: NormalizedRecipe, mapper: IngredientMapper) 
 
         if canonical_id:
             role_hint = mapper.get_role_hint(canonical_id)
-            if role_hint:
+            if not ing.role_evidence and role_hint == "SEASONING":
                 ing.role = role_hint
 
 
@@ -95,6 +95,8 @@ def run_pipeline(
     limit: Optional[int] = None,
     include: Optional[list[str]] = None,
     exclude: Optional[list[str]] = None,
+    revision: str = "local",
+    refresh: bool = False,
 ) -> PipelineResult:
     """Run the ingestion pipeline.
 
@@ -109,9 +111,11 @@ def run_pipeline(
     """
     result = PipelineResult()
     mapper = _build_mapper(importer.source_id)
+    override_path = _MAPPINGS_DIR / importer.source_id / "recipe_overrides.json"
+    corrections = json.loads(override_path.read_text()).get("ingredient_overrides", {}) if override_path.exists() else {}
 
     # 1. Discover
-    raw_recipes = importer.discover(source_path)
+    raw_recipes = importer.discover(source_path, revision=revision)
     if include:
         raw_recipes = [r for r in raw_recipes if r.source_path in include]
     if exclude:
@@ -134,6 +138,19 @@ def run_pipeline(
 
         _map_recipe_ingredients(norm, mapper)
 
+        correction = corrections.get(norm.source_path)
+        if correction:
+            from backend.app.ingestion.models import NormalizedIngredient
+            for identifier, name in correction.get("add", {}).items():
+                if not any(i.canonical_ingredient_id == identifier for i in norm.ingredients):
+                    norm.ingredients.append(NormalizedIngredient(
+                        source_name=name, canonical_ingredient_id=identifier,
+                        status=NormalizedIngredientStatus.MANUAL_OVERRIDE))
+            for ingredient in norm.ingredients:
+                role = correction["roles"].get(ingredient.canonical_ingredient_id)
+                if role:
+                    ingredient.role = role
+                    ingredient.role_evidence = correction["evidence"]
         # Try dish matching
         _match_dish(norm, importer.source_id, session)
 
@@ -149,7 +166,7 @@ def run_pipeline(
 
     # 3. Publish (unless dry-run)
     if not dry_run:
-        pub_result = _publish_recipes(result.recipes, session)
+        pub_result = _publish_recipes(result.recipes, session, refresh=refresh)
         result.published = pub_result["published"]
         result.created = pub_result["created"]
         result.updated = pub_result["updated"]
@@ -176,7 +193,7 @@ def _match_dish(recipe: NormalizedRecipe, source_id: str, session: Session) -> N
 
 
 def _publish_recipes(
-    recipes: list[NormalizedRecipe], session: Session
+    recipes: list[NormalizedRecipe], session: Session, *, refresh: bool = False
 ) -> dict[str, int]:
     """Write validated recipes to the database with full provenance.
 
@@ -204,19 +221,26 @@ def _publish_recipes(
     source = _ensure_recipe_source(session, "howtocook")
 
     for recipe in recipes:
-        if recipe.status != RecipeStatus.PARSED:
-            continue
 
         # Idempotency: check if this exact content already exists
         existing_variant = (
             session.query(RecipeVariant)
             .filter(
-                RecipeVariant.source_content_hash == recipe.content_hash,
+                RecipeVariant.source_id == source.id,
+                True if refresh else RecipeVariant.source_content_hash == recipe.content_hash,
                 RecipeVariant.source_path == recipe.source_path,
             )
             .first()
         )
-        if existing_variant:
+        if recipe.status != RecipeStatus.PARSED:
+            if refresh and existing_variant:
+                existing_variant.status = "quarantined"
+            continue
+        if existing_variant and (not refresh or (
+            existing_variant.source_revision == recipe.source_revision
+            and existing_variant.source_content_hash == recipe.content_hash
+            and existing_variant.status == "active"
+        )):
             stats["unchanged"] += 1
             stats["published"] += 1
             continue
@@ -239,12 +263,20 @@ def _publish_recipes(
             difficulty=recipe.difficulty,    # NULL if unknown
             source_id=source.id,
             source_recipe_id=recipe.source_path,
-            source_url=f"https://github.com/Anduin2017/HowToCook/blob/master/{recipe.source_path}",
+            source_url=f"https://github.com/Anduin2017/HowToCook/blob/{recipe.source_revision if recipe.source_revision != 'local' else 'master'}/{recipe.source_path}",
             source_revision=recipe.source_revision,
             source_path=recipe.source_path,
             source_content_hash=recipe.content_hash,
             status="active",
         )
+        if existing_variant:
+            for collection in ("names", "steps", "recipe_ingredients", "recipe_equipment"):
+                getattr(existing_variant, collection).clear()
+            session.flush()
+            for column in RecipeVariant.__table__.columns:
+                if column.name != "id":
+                    setattr(existing_variant, column.name, getattr(variant, column.name))
+            variant = existing_variant
         session.add(variant)
         session.flush()
 
@@ -305,16 +337,20 @@ def _publish_recipes(
             ))
 
         # Equipment
-        for equip_id in recipe.equipment:
-            _ensure_equipment(session, equip_id)
+        from backend.app.ingestion.models import EquipmentRequirement
+        requirements = recipe.equipment_requirements or [EquipmentRequirement(i, i) for i in recipe.equipment]
+        for requirement in requirements:
+            equip_id = requirement.equipment_id
+            _ensure_equipment(session, equip_id, requirement.name_zh)
             session.add(RecipeEquipment(
                 recipe_id=variant.id,
                 equipment_id=equip_id,
-                relation="REQUIRED",
+                relation=requirement.relation,
+                requirement_group=requirement.group,
             ))
 
         session.flush()
-        stats["created"] += 1
+        stats["updated" if existing_variant else "created"] += 1
         stats["published"] += 1
 
     session.flush()
@@ -401,7 +437,7 @@ def _ensure_placeholder_ingredient(
     session.flush()
 
 
-def _ensure_equipment(session: Session, equip_id: str) -> None:
+def _ensure_equipment(session: Session, equip_id: str, name: str) -> None:
     """Ensure equipment exists."""
     from backend.app.domain.models import Equipment, EquipmentName
 
@@ -414,7 +450,7 @@ def _ensure_equipment(session: Session, equip_id: str) -> None:
     session.add(EquipmentName(
         equipment_id=equip_id,
         locale="zh-CN",
-        name=equip_id,
+        name=name,
         is_primary=True,
     ))
     session.flush()
@@ -508,6 +544,10 @@ def generate_json_report(result: PipelineResult) -> dict:
                 "title": r.title,
                 "source_path": r.source_path,
                 "status": r.status.value,
+                "source_revision": r.source_revision,
+                "source_hash": r.content_hash,
+                "dish_id": r.dish_candidate_id,
+                "role_evidence": {i.source_name: i.role_evidence for i in r.ingredients if i.role_evidence},
                 "ingredient_count": len(r.ingredients),
                 "step_count": len(r.steps),
                 "issues": [

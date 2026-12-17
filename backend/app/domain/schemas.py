@@ -59,9 +59,25 @@ class VariantResult:
     equipment_results: list[EquipmentGroupResult] = field(default_factory=list)
     missing_equipment: list[str] = field(default_factory=list)
     quantity_warnings: list[str] = field(default_factory=list)
-    total_minutes: int = 0
-    difficulty: str = ""
+    total_minutes: int | None = None
+    estimated_minutes: tuple[int, int] | None = None
+    prep_minutes: int | None = None
+    cook_minutes: int | None = None
+    difficulty: str | None = None
     score: float = 0.0
+    used_selected_ids: tuple[str, ...] = ()
+    supporting_selected_ids: tuple[str, ...] = ()
+    required_supporting_matches: int = 0
+    confirm_ingredient_ids: tuple[str, ...] = ()
+    utilization: float = 0.0
+    core_coverage: float = 0.0
+    required_coverage: float = 0.0
+    primary_matches: int = 0
+    exact_primary_matches: int = 0
+    component: bool = False
+    primary_missing: int = 0
+    missing_primary_ids: frozenset[str] = frozenset()
+    ordinary_missing: int = 0
 
 
 @dataclass
@@ -78,6 +94,7 @@ class RecommendationResult:
     can_cook_now: list[DishRecommendation] = field(default_factory=list)
     add_few_ingredients: list[DishRecommendation] = field(default_factory=list)
     not_available: list[DishRecommendation] = field(default_factory=list)
+    related: list[DishRecommendation] = field(default_factory=list)
 
 
 @dataclass
@@ -89,3 +106,8 @@ class RecommendationRequest:
     user_equipment: list[str] = field(default_factory=list)
     seasoning_preference: SeasoningPreference = SeasoningPreference.NEUTRAL
     locale: str = "zh-CN"
+    excluded_ingredients: list[str] = field(default_factory=list)
+    dietary_exclusions: list[str] = field(default_factory=list)
+    max_minutes: int | None = None
+    filter_difficulty: str | None = None
+    filter_cuisines: frozenset[str] = frozenset()
