@@ -47,24 +47,40 @@ Browser ──▶ Mainweb (Next.js, hyatin.com)
 
 1. `POST /cook/api/v1/account/register` with
    `{username: email, password, password_confirm}` (password ≥ 12 chars).
-2. The server validates input, enforces rate limits and email quotas, then
-   creates the Supabase user through the Auth admin API with
-   `email_confirm: false` (no Supabase email is sent; Supabase enforces that
-   an unconfirmed user cannot sign in).
-3. A 6-digit code is generated (`crypto.randomInt`), stored only as an
-   HMAC-SHA256 digest and emailed through Brevo. Reply is
-   `202 {confirmation_pending: true, resend_after: 60}`.
-4. An address that already has a confirmed account receives a uniform `202`
-   reply as well; the mailbox owner gets an "already registered" notice
-   instead of a code, and nothing is modified. This keeps the API from
-   revealing whether an email is registered.
-5. `POST .../verify-register` with `{username, code}` verifies and consumes
-   the code atomically, then activates the account
-   (`email_confirm: true`). The UI then returns to sign-in.
+2. The server validates input, enforces rate limits and email quotas, and
+   issues a 6-digit code (`crypto.randomInt`, stored only as an HMAC-SHA256
+   digest) emailed through Brevo. Reply is
+   `202 {confirmation_pending: true, resend_after: 60}`. **Register never
+   creates or modifies Supabase users or credentials** — the submitted
+   password is checked for the form confirmation only and is not persisted.
+3. An address that already has a confirmed account receives a uniform `202`
+   reply; the mailbox owner gets an "already registered" notice instead of a
+   code, and nothing is modified. This keeps the API from revealing whether
+   an email is registered.
+4. `POST .../verify-register` with
+   `{username, code, password, password_confirm}` consumes the code
+   atomically and, in the same verifying request, sets the account password:
+   it creates the confirmed Supabase user (`email_confirm: true`) or, for a
+   pre-existing unconfirmed account, updates password + confirmation
+   together. Concurrent verifications race on the single-use code
+   consumption, so exactly one request can set credentials. For an already
+   confirmed account the endpoint returns `409 already_verified` and never
+   touches the password. The UI collects/pre-fills the password on the
+   verify screen and then returns to sign-in.
+5. Resending a registration code only issues a new code (superseding the old
+   one); it never changes credentials.
 6. Unverified accounts cannot log in: sign-in returns
    `403 email_not_verified` (Supabase rejects unconfirmed credentials, and
    the API maps that to a distinct, actionable error only when the password
-   is already correct).
+   is already correct). Because a password is only ever attached to an
+   account in the request that successfully consumed the mailbox code, a
+   concurrent or repeated registration for the same address cannot overwrite
+   pending or confirmed credentials.
+7. While public registration is closed (`SITE_AUTH_ALLOW_SIGNUP=0`), the
+   register entry is hidden and `register`, `verify-register` and
+   registration-purpose `resend-code` return `403 registration_closed`;
+   existing-account login, logout, forgot/reset password and anonymous recipe
+   features keep working.
 
 ## Login, session, logout
 
@@ -107,11 +123,12 @@ The minimum 60-second gap and per-endpoint persistent counters also mean that
 refreshing the page, re-requesting a code, or restarting the service does not
 reset the attempt budget.
 
-Unconfirmed accounts left behind by an abandoned registration cannot sign in
-and are not counted as active users; registering the same address again reuses
-that unconfirmed account (password rotated, fresh code). Expired, superseded
-and locked verification records, together with old mail/rate events, are
-purged automatically without touching existing accounts.
+An abandoned registration leaves no Supabase account under the current flow
+(only an expiring local code record). Legacy unconfirmed accounts created by
+earlier builds cannot sign in; verifying such an address sets its password
+and confirmation together at the verify step. Expired, superseded and locked
+verification records, together with old mail/rate events, are purged
+automatically without touching existing accounts.
 
 ## Email delivery — Brevo SMTP Relay
 

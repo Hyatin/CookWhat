@@ -16,7 +16,11 @@ Mainweb site-auth bridge; CookWhat does not maintain a second account store.
 Registration and password reset use a 6-digit email code stored only as an
 HMAC-SHA256 digest, valid for 10 minutes, single-use within an atomic
 transaction, bound to email and purpose, with a 60-second resend interval
-and a five-attempt limit. Resend, verification, registration and login are
+and a five-attempt limit. Registration does not create or modify account
+credentials: the password is attached to the account only by the verifying
+request that atomically consumed the email code, so concurrent or repeated
+registration requests cannot overwrite pending or confirmed credentials
+(an already-confirmed account is never rewritten by verify-register). Resend, verification, registration and login are
 rate limited with persistent local counters (per email, per IP and per
 site) that survive service restarts.
 

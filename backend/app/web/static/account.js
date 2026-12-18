@@ -34,7 +34,8 @@ function accountError(error) {
     mail_unavailable: ['邮件服务暂时不可用，请稍后再试。','Email service is temporarily unavailable. Try again later.'],
     mail_failed: ['验证邮件发送失败，请稍后重试。','The verification email could not be sent. Try again.'],
     mail_rate_limited: ['邮件发送次数已达上限，请稍后再试。','Email sending limit reached. Try again later.'],
-    verification_unavailable: ['验证服务暂时不可用，请稍后再试。','Verification is temporarily unavailable. Try again later.']
+    verification_unavailable: ['验证服务暂时不可用，请稍后再试。','Verification is temporarily unavailable. Try again later.'],
+    already_verified: ['该邮箱已完成验证，请直接登录。','This email is already verified. Sign in instead.']
   };
   if (error.message === 'sign_in_required') {
     resetPrivateState();
@@ -379,7 +380,8 @@ el('auth-form').onsubmit = async event => {
   event.preventDefault();
   const register = location.hash === '#register' && registrationOpen;
   const email = el('username').value.trim();
-  if (register && siteAuthority && el('password').value !== el('password-confirm').value) {
+  const passwordValue = el('password').value;
+  if (register && siteAuthority && passwordValue !== el('password-confirm').value) {
     feedback('两次输入的密码不一致。','The passwords do not match.');
     return;
   }
@@ -398,6 +400,8 @@ el('auth-form').onsubmit = async event => {
         sessionStorage.setItem('cw_pending_email', pendingEmail);
         el('verify-email').value = pendingEmail;
         el('verify-code').value = '';
+        el('verify-password').value = passwordValue;
+        el('verify-password-confirm').value = passwordValue;
         location.hash = 'verify';
         showView();
         feedback('验证码已发送，请查收邮箱。','Verification code sent — check your email.');
@@ -419,6 +423,8 @@ el('auth-form').onsubmit = async event => {
       sessionStorage.setItem('cw_pending_email', pendingEmail);
       el('verify-email').value = pendingEmail;
       el('verify-code').value = '';
+      el('verify-password').value = passwordValue;
+      el('verify-password-confirm').value = passwordValue;
       location.hash = 'verify';
       showView();
       feedback('邮箱尚未完成验证，请查收验证码或重新发送。','Your email is not verified yet. Check the code or resend it.');
@@ -432,10 +438,18 @@ el('auth-form').onsubmit = async event => {
 el('verify-form').onsubmit = async event => {
   event.preventDefault();
   const email = el('verify-email').value.trim().toLowerCase();
+  const password = el('verify-password').value;
+  if (password !== el('verify-password-confirm').value) {
+    feedback('两次输入的密码不一致。','The passwords do not match.');
+    return;
+  }
   el('verify-submit').disabled = true;
   feedback('正在验证…','Verifying…');
   try {
-    await accountWrite('verify-register', {username: email, code: el('verify-code').value.trim()});
+    await accountWrite('verify-register', {
+      username: email, code: el('verify-code').value.trim(),
+      password, password_confirm: el('verify-password-confirm').value,
+    });
     el('verify-form').reset();
     pendingEmail = '';
     sessionStorage.removeItem('cw_pending_email');

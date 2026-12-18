@@ -69,3 +69,16 @@ and `app/cookwhat/[[...path]]/route.ts` (thin wrappers), `src-proxy.ts`
 app/data/locales, `app/api/site-auth/[action]/route.ts` (`/cookwhat#sign-in`).
 The proxy injects `<link rel="canonical" href="https://hyatin.com/cookwhat">`
 and a `Link` header on the app HTML page.
+
+## Registration credential-race fix (same 1.3.10 patch)
+
+`lib/site-auth.ts`: `register` no longer creates or modifies Supabase
+credentials (it only validates and issues the email code); `verify-register`
+now requires `{username, code, password, password_confirm}` and creates
+(confirmed) or updates (legacy unconfirmed) the account password only after
+the code was consumed atomically; an already-confirmed account returns
+`409 already_verified` and is never rewritten. With `SITE_AUTH_ALLOW_SIGNUP=0`,
+`register`, `verify-register` and registration-purpose `resend-code` return
+`403 registration_closed` while existing login/reset/anonymous features stay.
+CookWhat verify view gains password + confirmation fields (prefilled from the
+register/login flow).

@@ -48,6 +48,16 @@ kitchens and favorites continue to apply as usual).
   `.next` snapshot) and restart the service. Because no user database
   schema changed, rollback is a pure code/config switch; the local email
   store file can remain on disk unused.
+* Registration credential-race fix (same release): Mainweb
+  `src/lib/site-auth.ts` register now only validates and issues codes; the
+  password is set exclusively in `verify-register` after atomic code
+  consumption (already-confirmed accounts return `409 already_verified` and
+  are never rewritten). CookWhat verify view adds password + confirm fields.
+  During deployment/acceptance, keep `SITE_AUTH_ALLOW_SIGNUP=0` (register,
+  verify-register and registration resend return `403 registration_closed`;
+  existing login/reset and anonymous features stay up), then re-enable after
+  acceptance. The deferred in-app email-privacy note is included in the same
+  frontend release.
 * Route normalization (same release): canonical app entry `/cookwhat` is
   served by the Mainweb proxy; `/cook`, `/Cook`, `/CookWhat` and case
   variants 308-redirect to `/cookwhat` (query/sub-path kept); `/cook/api/v1`

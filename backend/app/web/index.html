@@ -32,12 +32,16 @@
 </section>
 <section id="verify-view" class="panel secondary-view" hidden>
 <h1 tabindex="-1" data-zh="验证邮箱" data-en="Verify email">验证邮箱</h1>
-<p id="verify-hint" class="auth-note" data-zh="请输入发送到你邮箱的 6 位验证码。验证码 10 分钟内有效，仅可使用一次。" data-en="Enter the 6-digit code sent to your email. The code is valid for 10 minutes and can be used once.">请输入发送到你邮箱的 6 位验证码。验证码 10 分钟内有效，仅可使用一次。</p>
+<p id="verify-hint" class="auth-note" data-zh="请输入发送到你邮箱的 6 位验证码并设置账户密码。验证码 10 分钟内有效，仅可使用一次。" data-en="Enter the 6-digit code sent to your email and set your account password. The code is valid for 10 minutes and can be used once.">请输入发送到你邮箱的 6 位验证码并设置账户密码。验证码 10 分钟内有效，仅可使用一次。</p>
 <form id="verify-form">
 <label for="verify-email" data-zh="电子邮件" data-en="Email">电子邮件</label>
 <input id="verify-email" type="email" required maxlength="254" autocomplete="email">
 <label for="verify-code" data-zh="验证码（6 位数字）" data-en="Verification code (6 digits)">验证码（6 位数字）</label>
 <input id="verify-code" required inputmode="numeric" pattern="\d{6}" maxlength="6" autocomplete="one-time-code" placeholder="123456">
+<label for="verify-password" data-zh="密码（至少 12 个字符）" data-en="Password (at least 12 characters)">密码（至少 12 个字符）</label>
+<input id="verify-password" required type="password" minlength="12" maxlength="128" autocomplete="new-password">
+<label for="verify-password-confirm" data-zh="确认密码" data-en="Confirm password">确认密码</label>
+<input id="verify-password-confirm" required type="password" minlength="12" maxlength="128" autocomplete="new-password">
 <button class="primary" id="verify-submit" data-zh="验证邮箱" data-en="Verify email">验证邮箱</button>
 </form>
 <div class="auth-actions"><button id="verify-resend" type="button" data-zh="重新发送验证码" data-en="Resend code">重新发送验证码</button><span id="verify-countdown" role="timer" aria-live="off"></span></div>

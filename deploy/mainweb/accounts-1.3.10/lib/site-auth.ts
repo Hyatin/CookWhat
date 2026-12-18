@@ -273,21 +273,12 @@ async function handleRegister(request: NextRequest): Promise<NextResponse> {
     await sendExistsNotice(email, locale);
     return reply({ ...profile(null), confirmation_pending: true, resend_after: 60 }, 202);
   }
-  if (existing) {
-    const { error } = await adminAuth().updateUserById(existing.id, { password, email_confirm: false });
-    if (error) {
-      if (error.status === 429) return failure(429, "account_rate_limited");
-      if (error.status && error.status < 500) return failure(422, "invalid_request");
-      return failure(503, "identity_unavailable");
-    }
-  } else {
-    const { error } = await adminAuth().createUser({ email, password, email_confirm: false });
-    if (error) {
-      if (error.status === 429) return failure(429, "account_rate_limited");
-      if (error.status && error.status < 500) return failure(422, "invalid_request");
-      return failure(503, "identity_unavailable");
-    }
-  }
+  // Registration never creates or modifies Supabase credentials. The password
+  // submitted here is validated for the client-side confirmation step only;
+  // the account and its password are created/updated exclusively by
+  // verify-register after the email code has been consumed atomically. This
+  // prevents concurrent registration requests from overwriting pending or
+  // confirmed credentials.
   const issued = issueCode("register", email);
   recordMailSend("register", email, ip);
   const outcome = await sendCodeMail("register", email, issued.code, issued.expiresAt, locale);
@@ -296,21 +287,37 @@ async function handleRegister(request: NextRequest): Promise<NextResponse> {
 }
 
 async function handleVerifyRegister(request: NextRequest): Promise<NextResponse> {
+  if (!signupOpen()) return failure(403, "registration_closed");
   if (!emailStoreReady()) return failure(503, "verification_unavailable");
   const body = await readBodyJson(request);
   const email = parseEmail(body?.username);
   const code = parseCode(body?.code);
-  if (!email || !code) return failure(422, "invalid_request");
+  const password = body?.password;
+  if (!email || !code || !validPassword(password) || body?.password_confirm !== password) {
+    return failure(422, "invalid_request");
+  }
   const ip = clientIp(request);
   if (!takeLimit(`verify:ip:${ip}`, 30, HOUR_MS).ok) return limited();
   if (!takeLimit(`verify:register:email:${email}`, 15, HOUR_MS).ok) return limited();
+  // Atomic single-use consumption: only the verifying request that wins this
+  // transaction may set the account password. Concurrent verifications with
+  // the same code fail with invalid_code/code_expired and never write
+  // credentials.
   const outcome = verifyAndConsume("register", email, code);
   if (outcome !== "ok") return verifyFailure(outcome);
   const existing = await findUserByEmail(email);
-  if (!existing) return failure(400, "invalid_code");
-  if (!existing.email_confirmed_at) {
-    const { error } = await adminAuth().updateUserById(existing.id, { email_confirm: true });
-    if (error) return failure(503, "identity_unavailable");
+  if (existing?.email_confirmed_at) {
+    // Never overwrite the credentials of an already confirmed account.
+    return failure(409, "already_verified");
+  }
+  const admin = adminAuth();
+  const { error } = existing
+    ? await admin.updateUserById(existing.id, { password, email_confirm: true })
+    : await admin.createUser({ email, password, email_confirm: true });
+  if (error) {
+    if (error.status === 429) return failure(429, "account_rate_limited");
+    if (error.status && error.status < 500) return failure(422, "invalid_request");
+    return failure(503, "identity_unavailable");
   }
   return reply({ verified: true });
 }
@@ -321,6 +328,7 @@ async function handleResend(request: NextRequest): Promise<NextResponse> {
   const email = parseEmail(body?.username);
   const purpose = body?.purpose;
   if (!email || (purpose !== "register" && purpose !== "reset")) return failure(422, "invalid_request");
+  if (purpose === "register" && !signupOpen()) return failure(403, "registration_closed");
   const ip = clientIp(request);
   if (!takeLimit(`resend:ip:${ip}`, 20, HOUR_MS).ok) return limited();
   if (!takeLimit(`resend:email:${email}`, 10, HOUR_MS).ok) return limited();
@@ -329,8 +337,11 @@ async function handleResend(request: NextRequest): Promise<NextResponse> {
   if (!mailQuota(email, ip).allowed) return limited("mail_rate_limited");
 
   const existing = await findUserByEmail(email);
+  // Registration codes may be resent while the email is not yet confirmed,
+  // including before any Supabase user exists (registration creates users
+  // only at verification time). Reset codes require a confirmed account.
   const eligible = purpose === "register"
-    ? Boolean(existing && !existing.email_confirmed_at)
+    ? !existing?.email_confirmed_at
     : Boolean(existing && existing.email_confirmed_at);
   if (eligible) {
     const issued = issueCode(purpose, email);

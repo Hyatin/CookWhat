@@ -58,7 +58,8 @@ grep -q "1.3.10" "$SRC/backend/app/web/static/app.js" \
     || fail "Source tree does not carry the 1.3.10 UI version"
 
 CURRENT="$(systemctl show -p WorkingDirectory --value cookwhat-v1.service)"
-[[ "$CURRENT" == "$RELEASE_ROOT"/1.3.9-* ]] || fail "Unexpected active release: $CURRENT"
+[[ "$CURRENT" == "$RELEASE_ROOT"/1.3.9-* || "$CURRENT" == "$RELEASE_ROOT"/1.3.10-* ]] \
+    || fail "Unexpected active release: $CURRENT"
 [[ -s "$DROP" ]] || fail "Missing drop-in $DROP"
 grep -q "$CURRENT" "$DROP" || fail "Drop-in does not reference the active release"
 
