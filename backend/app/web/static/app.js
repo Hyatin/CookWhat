@@ -38,7 +38,12 @@ const paragraph = (label, container, tag = 'p') => {
 async function api(path, options) {
   const response = await fetch(base + '/api/v1/' + path + (path.includes('?') ? '&' : '?') +
     'locale=' + encodeURIComponent(locale()), options);
-  if (!response.ok) throw new Error((await response.json()).error?.code || response.status);
+  if (!response.ok) {
+    const body = await response.json().catch(() => ({}));
+    const error = new Error(body.error?.code || response.status);
+    if (body.retry_after) error.retryAfter = body.retry_after;
+    throw error;
+  }
   return response.json();
 }
 function failure() { el('status').textContent = tr('请求失败，请重试。', 'Request failed. Please try again.'); }
@@ -446,8 +451,8 @@ async function loadVisionStatus() {
     (savedBeta == null ? capabilities.experimental_default : savedBeta === '1'));
   el('vision-state').textContent = available
     ? capabilities.asynchronous
-      ? tr('拍照识别 1.3.5 Beta。请确认候选并补充遗漏。识别结果不能判断过敏原或食品安全。',
-           'Photo recognition Beta (1.3.5). Review suggestions and add missed ingredients. Vision cannot verify allergens or food safety.')
+      ? tr('拍照识别 1.3.10 Beta。请确认候选并补充遗漏。识别结果不能判断过敏原或食品安全。',
+           'Photo recognition Beta (1.3.10). Review suggestions and add missed ingredients. Vision cannot verify allergens or food safety.')
       : tr('本地照片识别 · 实验功能', 'Local photo recognition · Experimental')
     : tr('照片识别暂不可用，可继续手动添加。', 'Photo recognition is unavailable. You can still add ingredients.');
   const supported = available ? capabilities.supported_ingredients || [] : [];

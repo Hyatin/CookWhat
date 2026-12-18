@@ -23,6 +23,30 @@ The production stack is a separately maintained Mainweb frontend and CookWhat AP
 
 The 1.3.9 package preserved the previous stable 1.3.7 rollback configuration. After release, research schedulers on Windows and Pi were disabled and the training workstation was no longer required for serving.
 
+## Production 1.3.10 (account maintenance)
+
+1.3.10 is a maintenance patch over the 1.3.9 production bundle. It changes
+only the CookWhat web frontend (account views/scripts) and the Mainweb
+account API; the vision model, recommendation engine and recipe database
+are untouched, and no `users.sqlite` migration is required.
+
+* CookWhat release: new directory `1.3.10-<sha7>-<digest12>` assembled from
+  the 1.3.9 release with the updated `backend/app/web/{index.html,static/*}`;
+  the `cookwhat-v1.service` drop-in is repointed and the previous drop-in is
+  saved in the release's `.previous-systemd/` for rollback.
+* Mainweb: add the email/verification modules (`src/lib/email-store.ts`,
+  `site-mail.ts`, `site-mail-templates.ts`), extend `site-auth.ts` and the
+  `/cook` proxy account routes, and configure the SMTP/site environment in
+  the server-side `.env.local`. See [ACCOUNTS.md](ACCOUNTS.md).
+* Before changing anything, take a fresh backup of
+  `/var/lib/cookwhat/users.sqlite` (the existing daily backup unit writes to
+  `/var/lib/cookwhat/backups`); the 1.3.10 code is applied only after that
+  snapshot succeeds.
+* Rollback: restore the saved systemd drop-in (or copy the pre-deploy
+  `.next` snapshot) and restart the service. Because no user database
+  schema changed, rollback is a pure code/config switch; the local email
+  store file can remain on disk unused.
+
 ## Restore / reproduce later
 
 The maintainer's private archive retains the exact production code, model weights, feature cache, training evidence, environment descriptions, task definitions, manifests and checksums. Archive packages passed SHA-256 readback and restoration sampling per the final storage report. Production backup restoration was tested on a separate temporary database.

@@ -21,9 +21,57 @@
 <input id="username" required minlength="3" maxlength="48" pattern="[a-zA-Z0-9_.\-]+" autocomplete="username">
 <label for="password" data-zh="密码" data-en="Password">密码</label>
 <input id="password" required type="password" minlength="12" maxlength="128" autocomplete="current-password">
+<label id="password-confirm-label" for="password-confirm" data-zh="确认密码" data-en="Confirm password" hidden>确认密码</label>
+<input id="password-confirm" type="password" minlength="12" maxlength="128" autocomplete="new-password" hidden>
 <p id="password-hint" data-zh="用户名可用英文字母、数字、点、下划线和连字符。密码至少 12 个字符。" data-en="Usernames accept letters, digits, periods, underscores and hyphens. Use at least 12 characters for your password." hidden></p>
 <button class="primary" id="auth-submit"></button>
 </form>
+<p id="auth-switch" class="auth-switch"><a id="auth-switch-link" href="#register"></a></p>
+<p id="forgot-row" class="auth-switch" hidden><a id="forgot-link" href="#forgot" data-zh="忘记密码？" data-en="Forgot password?">忘记密码？</a></p>
+<p class="auth-privacy" data-zh="邮箱验证与密码重置邮件由事务邮件服务商 Brevo 发送，仅用于发送验证码；账户凭据由 Supabase Auth 处理。" data-en="Verification and password reset emails are sent by our transactional email provider Brevo to deliver verification codes; account credentials are handled by Supabase Auth.">邮箱验证与密码重置邮件由事务邮件服务商 Brevo 发送，仅用于发送验证码；账户凭据由 Supabase Auth 处理。</p>
+</section>
+<section id="verify-view" class="panel secondary-view" hidden>
+<h1 tabindex="-1" data-zh="验证邮箱" data-en="Verify email">验证邮箱</h1>
+<p id="verify-hint" class="auth-note" data-zh="请输入发送到你邮箱的 6 位验证码。验证码 10 分钟内有效，仅可使用一次。" data-en="Enter the 6-digit code sent to your email. The code is valid for 10 minutes and can be used once.">请输入发送到你邮箱的 6 位验证码。验证码 10 分钟内有效，仅可使用一次。</p>
+<form id="verify-form">
+<label for="verify-email" data-zh="电子邮件" data-en="Email">电子邮件</label>
+<input id="verify-email" type="email" required maxlength="254" autocomplete="email">
+<label for="verify-code" data-zh="验证码（6 位数字）" data-en="Verification code (6 digits)">验证码（6 位数字）</label>
+<input id="verify-code" required inputmode="numeric" pattern="\d{6}" maxlength="6" autocomplete="one-time-code" placeholder="123456">
+<button class="primary" id="verify-submit" data-zh="验证邮箱" data-en="Verify email">验证邮箱</button>
+</form>
+<div class="auth-actions"><button id="verify-resend" type="button" data-zh="重新发送验证码" data-en="Resend code">重新发送验证码</button><span id="verify-countdown" role="timer" aria-live="off"></span></div>
+<p class="auth-switch"><a href="#sign-in" data-zh="返回登录" data-en="Back to sign in">返回登录</a></p>
+<p class="auth-privacy" data-zh="邮箱验证与密码重置邮件由事务邮件服务商 Brevo 发送，仅用于发送验证码；账户凭据由 Supabase Auth 处理。" data-en="Verification and password reset emails are sent by our transactional email provider Brevo to deliver verification codes; account credentials are handled by Supabase Auth.">邮箱验证与密码重置邮件由事务邮件服务商 Brevo 发送，仅用于发送验证码；账户凭据由 Supabase Auth 处理。</p>
+</section>
+<section id="forgot-view" class="panel secondary-view" hidden>
+<h1 tabindex="-1" data-zh="忘记密码" data-en="Forgot password">忘记密码</h1>
+<p class="auth-note" data-zh="输入注册邮箱，我们会向该邮箱发送 6 位重置验证码。" data-en="Enter your account email and we will send a 6-digit reset code.">输入注册邮箱，我们会向该邮箱发送 6 位重置验证码。</p>
+<form id="forgot-form">
+<label for="forgot-email" data-zh="电子邮件" data-en="Email">电子邮件</label>
+<input id="forgot-email" type="email" required maxlength="254" autocomplete="email">
+<button class="primary" id="forgot-submit" data-zh="发送重置验证码" data-en="Send reset code">发送重置验证码</button>
+</form>
+<p class="auth-switch"><a href="#sign-in" data-zh="返回登录" data-en="Back to sign in">返回登录</a></p>
+<p class="auth-privacy" data-zh="邮箱验证与密码重置邮件由事务邮件服务商 Brevo 发送，仅用于发送验证码；账户凭据由 Supabase Auth 处理。" data-en="Verification and password reset emails are sent by our transactional email provider Brevo to deliver verification codes; account credentials are handled by Supabase Auth.">邮箱验证与密码重置邮件由事务邮件服务商 Brevo 发送，仅用于发送验证码；账户凭据由 Supabase Auth 处理。</p>
+</section>
+<section id="reset-view" class="panel secondary-view" hidden>
+<h1 tabindex="-1" data-zh="重置密码" data-en="Reset password">重置密码</h1>
+<form id="reset-form">
+<label for="reset-email" data-zh="电子邮件" data-en="Email">电子邮件</label>
+<input id="reset-email" type="email" required maxlength="254" autocomplete="email">
+<label for="reset-code" data-zh="验证码（6 位数字）" data-en="Verification code (6 digits)">验证码（6 位数字）</label>
+<input id="reset-code" required inputmode="numeric" pattern="\d{6}" maxlength="6" autocomplete="one-time-code" placeholder="123456">
+<label for="reset-password" data-zh="新密码（至少 12 个字符）" data-en="New password (at least 12 characters)">新密码（至少 12 个字符）</label>
+<input id="reset-password" required type="password" minlength="12" maxlength="128" autocomplete="new-password">
+<label for="reset-password-confirm" data-zh="确认新密码" data-en="Confirm new password">确认新密码</label>
+<input id="reset-password-confirm" required type="password" minlength="12" maxlength="128" autocomplete="new-password">
+<button class="primary" id="reset-submit" data-zh="重置密码" data-en="Reset password">重置密码</button>
+</form>
+<p id="reset-hint" class="auth-note" data-zh="输入邮件中的 6 位验证码并设置新密码。重置成功后，旧的登录会话将失效。" data-en="Enter the 6-digit code from the email and set a new password. After a reset, existing sessions are signed out.">输入邮件中的 6 位验证码并设置新密码。重置成功后，旧的登录会话将失效。</p>
+<div class="auth-actions"><button id="reset-resend" type="button" data-zh="重新发送验证码" data-en="Resend code">重新发送验证码</button><span id="reset-countdown" role="timer" aria-live="off"></span></div>
+<p class="auth-switch"><a href="#sign-in" data-zh="返回登录" data-en="Back to sign in">返回登录</a></p>
+<p class="auth-privacy" data-zh="邮箱验证与密码重置邮件由事务邮件服务商 Brevo 发送，仅用于发送验证码；账户凭据由 Supabase Auth 处理。" data-en="Verification and password reset emails are sent by our transactional email provider Brevo to deliver verification codes; account credentials are handled by Supabase Auth.">邮箱验证与密码重置邮件由事务邮件服务商 Brevo 发送，仅用于发送验证码；账户凭据由 Supabase Auth 处理。</p>
 </section>
 <section id="kitchen-view" class="panel secondary-view" hidden>
 <h1 tabindex="-1" data-zh="我的厨房" data-en="My kitchen">我的厨房</h1>

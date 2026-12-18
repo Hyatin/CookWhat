@@ -9,6 +9,29 @@ CookWhat is an ingredient suggestion and recipe discovery tool. Production photo
 - Only share photos you are authorized to upload.
 - Feedback is optional; the archived project reports describe feedback recording ingredient IDs, actions and model version rather than retaining photos by default.
 
+## Accounts and transactional email (1.3.10)
+
+Account identity is the existing Supabase Auth project managed through the
+Mainweb site-auth bridge; CookWhat does not maintain a second account store.
+Registration and password reset use a 6-digit email code stored only as an
+HMAC-SHA256 digest, valid for 10 minutes, single-use within an atomic
+transaction, bound to email and purpose, with a 60-second resend interval
+and a five-attempt limit. Resend, verification, registration and login are
+rate limited with persistent local counters (per email, per IP and per
+site) that survive service restarts.
+
+Transactional verification and password-reset email is sent through Brevo
+SMTP Relay (`smtp-relay.brevo.com:587`) with mandatory STARTTLS and
+certificate verification; credentials live only in server-side environment
+configuration and are never exposed to the browser, logs or API responses.
+Emails contain only the code and necessary instructions — no passwords,
+photos, kitchen data or tracking. Brevo processes the recipient email
+address and message content solely to deliver these account emails. When
+the mail service is unavailable, registration does not bypass email
+verification, while existing-account sign-in and anonymous recipe features
+remain available. These are documented design and test findings, not an
+independent security audit or an absolute guarantee.
+
 ## Public repository boundary
 
 This project does not intentionally publish production credentials, private network addresses, user records, unrestricted raw datasets, or proprietary/restricted third-party weights. Third-party license obligations and data-source permissions must be reviewed before redistribution. The imported source snapshot and repository history have not undergone an exhaustive public-disclosure or dependency audit. A limited common key-format scan found no matches in the uploaded source files, but this cannot prove absence of secrets. Host-specific scripts and third-party material remain subject to review. Keep the repository private unless a separate sanitized disclosure review approves publication.

@@ -1,0 +1,221 @@
+# Account system and transactional email (CookWhat 1.3.10)
+
+[Back to overview](../README.md)
+
+The 1.3.10 maintenance release completes the account flows that were left
+unfinished at 1.3.9: public registration entry points, email-code account
+verification, forgotten-password reset with session revocation, and
+transactional email through Brevo SMTP Relay. It reuses the existing account
+system and does not introduce a second one.
+
+## Single account system
+
+```
+Browser ──▶ Mainweb (Next.js, hyatin.com)
+              │  src/lib/site-auth.ts  — Supabase Auth bridge, cookies, account API
+              │  src/lib/email-store.ts — verification codes + persistent limits (local SQLite)
+              │  src/lib/site-mail.ts   — Brevo SMTP client + bounded send queue
+              ▼
+           Supabase Auth (auth.users, sessions)   ← the only account identity store
+              ▲
+              │ HMAC identity assertion  x-cookwhat-site-identity
+           CookWhat API (FastAPI) — shadow account row (uuid = Supabase subject),
+              └ users.sqlite: accounts, sessions, cookwhat_kitchens, cookwhat_favorites
+```
+
+* `CookWhat`'s own username/password store (`IdentityStore` local mode) stays
+  disabled in production (`site_mode`); the production stack has always used
+  Supabase as the authority and bridged it into CookWhat with a signed,
+  short-lived identity assertion.
+* Kitchens, favorites and the shadow account rows keep the same account
+  UUIDs, so existing user data is fully compatible. **No `users.sqlite`
+  migration is needed** for 1.3.10; the database schema (`user_version = 1`
+  plus the idempotent application tables) is untouched.
+* Mainweb exposes the account actions under `/cook/api/v1/account/<action>`;
+  the Next.js proxy intercepts the local-auth actions
+  (`login`, `register`, `logout`, `session`, `verify-register`,
+  `resend-code`, `forgot-password`, `reset-password`) and routes them to
+  `siteAuth`, so there is one consistent account surface for both apps.
+
+## Registration and email verification
+
+1. `POST /cook/api/v1/account/register` with
+   `{username: email, password, password_confirm}` (password ≥ 12 chars).
+2. The server validates input, enforces rate limits and email quotas, then
+   creates the Supabase user through the Auth admin API with
+   `email_confirm: false` (no Supabase email is sent; Supabase enforces that
+   an unconfirmed user cannot sign in).
+3. A 6-digit code is generated (`crypto.randomInt`), stored only as an
+   HMAC-SHA256 digest and emailed through Brevo. Reply is
+   `202 {confirmation_pending: true, resend_after: 60}`.
+4. An address that already has a confirmed account receives a uniform `202`
+   reply as well; the mailbox owner gets an "already registered" notice
+   instead of a code, and nothing is modified. This keeps the API from
+   revealing whether an email is registered.
+5. `POST .../verify-register` with `{username, code}` verifies and consumes
+   the code atomically, then activates the account
+   (`email_confirm: true`). The UI then returns to sign-in.
+6. Unverified accounts cannot log in: sign-in returns
+   `403 email_not_verified` (Supabase rejects unconfirmed credentials, and
+   the API maps that to a distinct, actionable error only when the password
+   is already correct).
+
+## Login, session, logout
+
+Unchanged from the 1.3.9 stack: Supabase password sign-in sets the
+`__Host-hyatin_access` / `__Host-hyatin_refresh` cookies (HttpOnly, Secure,
+SameSite=Lax, path `/`, 7-day max age); the access token is validated on
+every request and bridged to CookWhat. Logout revokes the Supabase session
+and clears the cookies. Login now also records persistent per-IP and
+per-email rate limits (see below).
+
+## Password reset
+
+1. `POST .../forgot-password` with `{username}` always replies
+   `202 {sent: true, resend_after: 60}` — registered or not — so the
+   endpoint cannot be used to enumerate accounts. Only a confirmed account
+   receives a reset code by email.
+2. `POST .../reset-password` with
+   `{username, code, password, password_confirm}` consumes the reset code
+   atomically and updates the password through the Supabase admin API.
+   Changing the password there revokes the account's existing Supabase
+   sessions, so old sessions stop working immediately and the old password
+   is rejected; kitchen and favorites remain attached to the same account.
+
+## Verification code mechanics
+
+| Property | Implementation |
+|---|---|
+| Code | 6-digit decimal, `crypto.randomInt(0, 1_000_000)` (CSPRNG) |
+| Storage | HMAC-SHA256 digest only: `HMAC(SITE_EMAIL_SECRET, "cookwhat:email:v1:<purpose>:<email>:<code>")`; no plaintext code is stored |
+| Binding | `purpose` (`register` / `reset`) + normalised email; purposes never cross-verify |
+| Validity | 10 minutes (`expires_at`) |
+| Resend interval | 60 seconds (persistent gate per purpose+email) |
+| Attempts | 5 per code; after that the code is locked (`too_many_attempts`) and cannot be used even with the correct code |
+| One-time use | Consumed codes/superseded codes/expired codes are never accepted again |
+| Supersede | Issuing a new code marks the previous active code `superseded` in the same transaction, so an old code dies immediately on resend |
+| Atomicity | Verify + consume runs in one `BEGIN IMMEDIATE` SQLite transaction; concurrent requests can consume a code at most once |
+| Cleanup | Expired codes are invalidated on use and rows older than one day are purged; rate/mail events older than two days are pruned |
+
+The minimum 60-second gap and per-endpoint persistent counters also mean that
+refreshing the page, re-requesting a code, or restarting the service does not
+reset the attempt budget.
+
+Unconfirmed accounts left behind by an abandoned registration cannot sign in
+and are not counted as active users; registering the same address again reuses
+that unconfirmed account (password rotated, fresh code). Expired, superseded
+and locked verification records, together with old mail/rate events, are
+purged automatically without touching existing accounts.
+
+## Email delivery — Brevo SMTP Relay
+
+* Provider: Brevo Free SMTP Relay (`smtp-relay.brevo.com:587`), fixed for
+  this release. No self-hosted mail server and no paid tier.
+* Transport (`src/lib/site-mail.ts`): explicit `STARTTLS` upgrade with
+  certificate verification (`rejectUnauthorized: true`, TLS ≥ 1.2). If the
+  server does not advertise STARTTLS, or the certificate does not verify,
+  the send fails — there is no plaintext fallback and no downgrade.
+* Format: `multipart/alternative` with UTF-8 text/plain and a small styled
+  HTML part, RFC 2047 encoded headers, `Auto-Submitted: auto-generated`,
+  no tracking pixels and no marketing content. Emails only carry the code
+  and necessary instructions; they never include passwords, photos or
+  kitchen data.
+* Language: zh or en chosen from the user's current UI language (`?locale=`),
+  for both verification and reset emails.
+* Queue: one bounded in-process worker (concurrency 1, max 40 pending),
+  per-attempt timeout 12 s, one retry with a 1 s delay, and an expiry check
+  before every attempt so a code that has already expired is not sent. The
+  request returns after at most 1.5 s of waiting; an immediate failure
+  surfaces as `502 mail_failed`, otherwise the send continues in the
+  background without blocking the service.
+* Failure policy: when the mail service is unavailable, registration is
+  **not** bypassed (`503 mail_unavailable` / `502 mail_failed`); existing
+  accounts can still sign in and anonymous recipe features keep working.
+* Configuration (server-side environment only, never committed):
+
+| Variable | Purpose |
+|---|---|
+| `SMTP_HOST` | `smtp-relay.brevo.com` |
+| `SMTP_PORT` | `587` |
+| `SMTP_USERNAME` | Brevo SMTP login |
+| `SMTP_PASSWORD` | Brevo SMTP key |
+| `MAIL_FROM` | `noreply@hyatin.com` |
+| `MAIL_FROM_NAME` | `Hyatin · CookWhat` |
+| `SITE_EMAIL_SECRET` | independent server secret (≥ 32 chars) for code HMAC |
+| `SITE_AUTH_DATA_DIR` | local data directory for `site-email.sqlite` (default `/home/hyatin/Mainweb/data`) |
+| `MAIL_SITE_DAILY_LIMIT` | optional site daily cap, defaults to 250 (leave ≥ 50 below the Brevo plan quota) |
+| `SMTP_TLS_CA_FILE` | test-only extra CA file; unset in production |
+
+## Rate limits and abuse controls
+
+Email sending quotas (persistent counters in `mail_events`):
+
+| Subject | Limit |
+|---|---|
+| Single email | 5 / hour |
+| Single email | 10 / day |
+| Single IP | 20 / hour |
+| Whole site | 250 / day (default; keep ≥ 50 below the Brevo plan quota — lower `MAIL_SITE_DAILY_LIMIT` if the plan quota is lower) |
+
+Endpoint rate limits (persistent fixed-window buckets in `rate_events`):
+
+| Endpoint | Limits |
+|---|---|
+| `register` | 10 / hour / IP; 5 / hour / email |
+| `login` | 60 / 10 min / IP; 10 / 10 min / email |
+| `verify-register` | 30 / hour / IP; 15 / hour / email |
+| `reset-password` | 30 / hour / IP; 15 / hour / email |
+| `resend-code` | 20 / hour / IP; 10 / hour / email |
+| `forgot-password` | 20 / hour / IP; 10 / hour / email |
+| code resend/send | 1 / 60 s / email (shared gate for register and reset) |
+
+All buckets live in the local SQLite store, so they survive process
+restarts. Other controls: CSRF `Origin` + `X-CookWhat-CSRF` check on every
+write (existing), uniform responses for register/forgot to prevent account
+enumeration, wrong-attempt lockout per code, and one-time code consumption
+to prevent replay.
+
+### Trusted client IP
+
+The Mainweb server binds to loopback and is reached only through the
+Cloudflare Tunnel; the Cloudflare edge overwrites `CF-Connecting-IP`, which
+is the only client-IP header the API reads (validated with `net.isIP`).
+`X-Forwarded-For` / `X-Real-IP` are never trusted. Requests without the
+Cloudflare header (local development/tests) fall back to a single `local`
+bucket.
+
+## Local data stores
+
+New local file (created on first use, directory 0700, file 0600):
+`$SITE_AUTH_DATA_DIR/site-email.sqlite` with tables:
+
+* `email_codes` — purpose, email, HMAC digest, attempts, timestamps, status
+  (`active` / `consumed` / `superseded` / `expired` / `locked`);
+* `mail_events` — email-quota accounting;
+* `rate_events` — persistent rate-limit buckets.
+
+No existing database is modified. `users.sqlite` remains owned by the
+`cookwhat` service user and requires no schema change for 1.3.10.
+
+## UI
+
+New views in `backend/app/web/index.html` and `static/account.js`
+(reusing the existing look, dark mode, responsive layout and zh/en
+toggling): registration entry on the sign-in page and account nav, register
+page with email + password + confirm password, email-code verification with
+a resend countdown, forgot-password and reset-password pages, success and
+error messages (mail failure, wrong code, expired code, rate limits), and a
+short privacy note naming Brevo as the transactional email processor and
+Supabase Auth for credentials.
+
+## Rollback
+
+* Mainweb side: restore `.next` from the pre-deploy snapshot and remove the
+  added env variables; the SQLite email store may be left on disk (unused)
+  or removed.
+* CookWhat side: point `cookwhat-v1.service.d/98-vision-mvp.conf` back to
+  the previous release directory (saved by the deploy script in
+  `$release/.previous-systemd/web.conf`) and restart
+  `cookwhat-v1.service`. `users.sqlite` is untouched by 1.3.10; the
+  pre-change backup remains under `/var/lib/cookwhat/backups`.
+* No data migration has been applied, so rollback is purely a code switch.
