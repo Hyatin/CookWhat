@@ -28,10 +28,14 @@ Offline teachers assist the creation and review of training evidence. They are n
 | Confirmation layer | Exposes candidate suggestions and uncertainty; accepts user corrections |
 | Ingredient ontology | Canonical IDs, localized names, aliases, hierarchy and ingredient roles |
 | Recommendation engine | Recall based on selected ingredients; ranks relevance separately from feasibility, identifies missing components |
-| Recipe and account storage | SQLite-backed catalogues; stable recipe IDs, favorites and kitchen preferences |
+| Recipe and account storage | SQLite-backed recipe catalogues, stable IDs, favorites and kitchen preferences; Supabase Auth is the authoritative account identity store |
 | Public boundary | Reverse proxy / tunnel and service supervision; private deployment configuration withheld |
 
 The core recognition design uses a shared frozen SigLIP 2 encoder. The standard tier supports fused prototype/text similarity, linear and MLP scoring; the incremental Beta tier uses a 185 × 768 prototype matrix with calibrated per-class floors. Thus 237 describes supported ingredient classes, not 237 independently executed networks. New prototype rows do not require retraining the shared encoder, but candidate competition and aggregation can affect the final output. Crop scheduling balances recognition coverage against the request budget. The Pi CPU is the production inference device; the GPU development workstation is not part of the serving path.
+
+## Shared accounts and email (1.3.10)
+
+Mainweb bridges Supabase Auth identity to CookWhat and provides email verification and password recovery through Brevo SMTP Relay, backed by persistent local SQLite counters. These external services handle account identity and transactional email, not photo inference. The canonical app entry is `/cookwhat`; the existing `/cook/api/v1/` and `/cook/static/` contracts are retained. The model and recommendation engine are unchanged. See [account architecture](ACCOUNTS.md).
 
 ## Recommendation quality
 
