@@ -25,8 +25,14 @@ SMTP Relay (`smtp-relay.brevo.com:587`) with mandatory STARTTLS and
 certificate verification; credentials live only in server-side environment
 configuration and are never exposed to the browser, logs or API responses.
 Emails contain only the code and necessary instructions — no passwords,
-photos, kitchen data or tracking. Brevo processes the recipient email
-address and message content solely to deliver these account emails. When
+photos or kitchen data. The application adds no tracking pixels, tracking
+links or marketing content. Brevo, as the mail service provider, may
+perform anonymous email open/click statistics on HTML mail (the owner has
+enabled Brevo's anonymous email tracking setting; the free SMTP Relay
+scheme is kept) and may inject an anonymous tracking pixel into the HTML
+part, so messages are not claimed to be tracking-free at the provider
+level. Brevo processes the recipient email address and message content to
+deliver these account emails. When
 the mail service is unavailable, registration does not bypass email
 verification, while existing-account sign-in and anonymous recipe features
 remain available. These are documented design and test findings, not an

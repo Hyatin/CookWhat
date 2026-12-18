@@ -28,7 +28,9 @@ The 1.3.9 package preserved the previous stable 1.3.7 rollback configuration. Af
 1.3.10 is a maintenance patch over the 1.3.9 production bundle. It changes
 only the CookWhat web frontend (account views/scripts) and the Mainweb
 account API; the vision model, recommendation engine and recipe database
-are untouched, and no `users.sqlite` migration is required.
+are untouched, and no `users.sqlite` schema migration is required (the
+schema is unchanged; normal application writes such as shadow accounts,
+kitchens and favorites continue to apply as usual).
 
 * CookWhat release: new directory `1.3.10-<sha7>-<digest12>` assembled from
   the 1.3.9 release with the updated `backend/app/web/{index.html,static/*}`;

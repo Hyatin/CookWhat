@@ -125,10 +125,17 @@ purged automatically without touching existing accounts.
   server does not advertise STARTTLS, or the certificate does not verify,
   the send fails — there is no plaintext fallback and no downgrade.
 * Format: `multipart/alternative` with UTF-8 text/plain and a small styled
-  HTML part, RFC 2047 encoded headers, `Auto-Submitted: auto-generated`,
-  no tracking pixels and no marketing content. All messages use the Hyatin
-  brand (`From: Hyatin <noreply@hyatin.com>`); they only carry the code and
-  necessary instructions and never include passwords, photos or kitchen data.
+  HTML part, RFC 2047 encoded headers, `Auto-Submitted: auto-generated`.
+  All messages use the Hyatin brand (`From: Hyatin <noreply@hyatin.com>`);
+  they only carry the code and necessary instructions and never include
+  passwords, photos or kitchen data. The application adds no tracking
+  pixels, tracking links or marketing content of its own. **Brevo, as the
+  mail service provider, performs anonymous email open/click statistics**
+  (Brevo console setting "Anonymous email tracking = Yes", set by the
+  owner; the free SMTP Relay scheme is kept, no paid plan and no API
+  migration). Brevo injects an anonymous 1×1 tracking pixel into the HTML
+  part of delivered messages, so emails are not tracking-free at the
+  provider level and must not be described as completely untracked.
 * Language: zh or en chosen from the user's current UI language (`?locale=`),
   for both verification and reset emails.
 * Queue: one bounded in-process worker (concurrency 1, max 40 pending),
@@ -233,8 +240,18 @@ New local file (created on first use, directory 0700, file 0600):
 * `mail_events` — email-quota accounting;
 * `rate_events` — persistent rate-limit buckets.
 
-No existing database is modified. `users.sqlite` remains owned by the
-`cookwhat` service user and requires no schema change for 1.3.10.
+No schema migration is applied: the `users.sqlite` schema version stays
+unchanged and `users.sqlite` remains owned by the `cookwhat` service user.
+"Schema unchanged" is not "never written": during account acceptance the
+authenticated test account exercised the normal application paths, which
+wrote the usual data rows into `users.sqlite` — a shadow account row
+(`supabase:<uuid>`), kitchen settings and a favorite. The Supabase test
+identity was deleted afterwards; the exact test UUID could not be recovered
+from the test records, so per the "retain rather than guess" rule the
+orphan shadow rows remain in `users.sqlite`. Existing real user rows were
+not modified. A root-level `PRAGMA integrity_check` was not executed from
+this session because `/var/lib/cookwhat` is `0700 cookwhat`; it can be run
+as: `sudo runuser -u cookwhat -- python3 -c "import sqlite3; print(sqlite3.connect('/var/lib/cookwhat/users.sqlite').execute('PRAGMA integrity_check').fetchone())"`.
 
 ## UI
 
