@@ -22,6 +22,17 @@ default_src="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 
 fail() { echo "ERROR: $*" >&2; exit 1; }
 
+wait_healthy() {
+    # The web app loads the recipe catalog on startup (~3 s on the Pi), so
+    # poll instead of assuming it is ready right after restart.
+    local deadline=$((SECONDS + 30))
+    until curl -fsS http://127.0.0.1:8187/api/v1/health >/dev/null 2>&1; do
+        (( SECONDS < deadline )) || return 1
+        sleep 1
+    done
+    return 0
+}
+
 rollback_to() {
     local release="$1"
     local previous="$release/.previous-systemd/web.conf"
@@ -29,8 +40,7 @@ rollback_to() {
     install -m 0644 "$previous" "$DROP"
     systemctl daemon-reload
     systemctl restart cookwhat-v1.service
-    sleep 2
-    curl -fsS http://127.0.0.1:8187/api/v1/health >/dev/null || fail "Rollback health check failed"
+    wait_healthy || fail "Rollback health check failed"
     echo "Rolled back cookwhat-v1.service to $(systemctl show -p WorkingDirectory --value cookwhat-v1.service)"
 }
 
@@ -75,19 +85,33 @@ build="$(git -C "$SRC" rev-parse --short=7 HEAD 2>/dev/null || echo 0000000)"
 [[ "$build" =~ ^[0-9a-f]{7}$ ]] || build=0000000
 version="1.3.10-$build-$digest"
 release="$RELEASE_ROOT/$version"
-[[ ! -e "$release" ]] || fail "Release already exists: $release"
-
-install -d -m 0755 "$release"
-for item in backend check_vision_privacy.py data model runtime; do
-    [[ -e "$CURRENT/$item" ]] || fail "Base release missing $item"
-    cp -a --no-preserve=ownership "$CURRENT/$item" "$release/"
+reusable=""
+for candidate in "$RELEASE_ROOT"/1.3.10-*-"$digest"; do
+    [[ -d "$candidate" && -f "$candidate/RELEASE_VERSION" ]] || continue
+    [[ "$(cat "$candidate/RELEASE_VERSION")" == "1.3.10" ]] || continue
+    ok=1
+    for f in "${CHANGED_FILES[@]}"; do
+        cmp -s "$candidate/$f" "$SRC/$f" || { ok=0; break; }
+    done
+    if (( ok )); then reusable="$candidate"; break; fi
 done
-for f in "${CHANGED_FILES[@]}"; do
-    install -D -m 0644 -o root -g root "$SRC/$f" "$release/$f"
-done
-printf '%s\n' "1.3.10" > "$release/RELEASE_VERSION"
-chmod -R u=rwX,go=rX "$release"
-echo "Release assembled: $release"
+if [[ -n "$reusable" ]]; then
+    release="$reusable"
+    echo "Reusing prepared release: $release"
+else
+    [[ ! -e "$release" ]] || fail "Release already exists with different contents: $release"
+    install -d -m 0755 "$release"
+    for item in backend check_vision_privacy.py data model runtime; do
+        [[ -e "$CURRENT/$item" ]] || fail "Base release missing $item"
+        cp -a --no-preserve=ownership "$CURRENT/$item" "$release/"
+    done
+    for f in "${CHANGED_FILES[@]}"; do
+        install -D -m 0644 -o root -g root "$SRC/$f" "$release/$f"
+    done
+    printf '%s\n' "1.3.10" > "$release/RELEASE_VERSION"
+    chmod -R u=rwX,go=rX "$release"
+    echo "Release assembled: $release"
+fi
 
 # ---- 3. repoint drop-in (saved for rollback) ----
 previous="$release/.previous-systemd"
@@ -107,10 +131,9 @@ sed -i "s#$CURRENT#$release#g" "$DROP"
 grep -q "$release" "$DROP" || fail "Drop-in update failed"
 systemctl daemon-reload
 systemctl restart cookwhat-v1.service
-sleep 2
 
-# ---- 4. verify ----
-curl -fsS http://127.0.0.1:8187/api/v1/health >/dev/null
+# ---- 4. verify (poll until the app has loaded its catalog) ----
+wait_healthy || fail "New release did not become healthy"
 curl -fsS http://127.0.0.1:8187/ | grep -q 'id="verify-view"' || fail "New verification UI not served"
 trap - EXIT
 echo "OK: cookwhat-v1.service running from $release"

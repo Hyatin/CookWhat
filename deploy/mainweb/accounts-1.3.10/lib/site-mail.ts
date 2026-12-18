@@ -61,7 +61,7 @@ function config(): SmtpConfig {
     user,
     pass,
     from: process.env.MAIL_FROM || "noreply@hyatin.com",
-    fromName: process.env.MAIL_FROM_NAME || "Hyatin · CookWhat",
+    fromName: process.env.MAIL_FROM_NAME || "Hyatin",
   };
 }
 

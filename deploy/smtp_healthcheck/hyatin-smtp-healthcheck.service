@@ -1,0 +1,18 @@
+[Unit]
+Description=Hyatin monthly SMTP health check
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=hyatin
+Group=hyatin
+WorkingDirectory=/opt/mainweb/cookwhat-1.3.0-752085c-562cb6aa4082
+ExecStart=/usr/bin/node /opt/mainweb/cookwhat-1.3.0-752085c-562cb6aa4082/scripts/smtp-healthcheck.mjs
+TimeoutStartSec=60
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/home/hyatin/Mainweb/data
+StandardOutput=journal
+StandardError=journal

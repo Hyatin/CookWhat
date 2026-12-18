@@ -1,0 +1,10 @@
+[Unit]
+Description=Monthly Hyatin SMTP health check (1st of month 09:00 Europe/Amsterdam)
+
+[Timer]
+OnCalendar=*-*-01 09:00:00 Europe/Amsterdam
+Persistent=true
+Unit=hyatin-smtp-healthcheck.service
+
+[Install]
+WantedBy=timers.target

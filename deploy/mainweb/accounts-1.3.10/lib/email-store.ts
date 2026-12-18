@@ -21,7 +21,7 @@ import { DatabaseSync } from "node:sqlite";
 
 export type CodePurpose = "register" | "reset";
 export type VerifyOutcome = "ok" | "invalid_code" | "code_expired" | "too_many_attempts";
-export type MailKind = "register" | "reset" | "exists";
+export type MailKind = "register" | "reset" | "exists" | "health";
 export type QuotaResult = { allowed: boolean; reason?: "email_hour" | "email_day" | "ip_hour" | "site_day" };
 
 const CODE_TTL_MS = 10 * 60 * 1000;
@@ -246,6 +246,15 @@ export function mailQuota(email: string, ip: string, now = Date.now()): QuotaRes
     return { allowed: false, reason: "site_day" };
   }
   return { allowed: true };
+}
+
+/** Latest recorded mail event of a given kind (epoch ms), 0 if none. */
+export function lastMailEventAt(kind: MailKind): number {
+  const database = open();
+  const row = database.prepare("SELECT MAX(created_at) AS latest FROM mail_events WHERE kind = ?").get(kind) as
+    | { latest: number | null }
+    | undefined;
+  return row?.latest ?? 0;
 }
 
 /** Record a mail-send attempt against the per-email, per-IP and site quotas. */

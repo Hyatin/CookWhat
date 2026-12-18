@@ -8,6 +8,12 @@ verification, forgotten-password reset with session revocation, and
 transactional email through Brevo SMTP Relay. It reuses the existing account
 system and does not introduce a second one.
 
+Transactional email is **Mainweb-wide shared infrastructure**, not a
+CookWhat-only feature: it lives in the Mainweb tree (`src/lib/site-mail*.ts`,
+`src/lib/email-store.ts`), reads a single server-side mail configuration, and
+uses the **Hyatin** brand for every account verification and password reset
+message so other hyatin.com subprojects can reuse the same mail path.
+
 ## Single account system
 
 ```
@@ -110,16 +116,19 @@ purged automatically without touching existing accounts.
 ## Email delivery — Brevo SMTP Relay
 
 * Provider: Brevo Free SMTP Relay (`smtp-relay.brevo.com:587`), fixed for
-  this release. No self-hosted mail server and no paid tier.
+  this release. No self-hosted mail server and no paid tier. The Brevo SMTP
+  IP allowlist is deliberately **not** enabled unless the Pi is confirmed to
+  have a stable public egress IP (the Pi sits behind a home connection and
+  the Cloudflare Tunnel, so its egress IP is not guaranteed static).
 * Transport (`src/lib/site-mail.ts`): explicit `STARTTLS` upgrade with
   certificate verification (`rejectUnauthorized: true`, TLS ≥ 1.2). If the
   server does not advertise STARTTLS, or the certificate does not verify,
   the send fails — there is no plaintext fallback and no downgrade.
 * Format: `multipart/alternative` with UTF-8 text/plain and a small styled
   HTML part, RFC 2047 encoded headers, `Auto-Submitted: auto-generated`,
-  no tracking pixels and no marketing content. Emails only carry the code
-  and necessary instructions; they never include passwords, photos or
-  kitchen data.
+  no tracking pixels and no marketing content. All messages use the Hyatin
+  brand (`From: Hyatin <noreply@hyatin.com>`); they only carry the code and
+  necessary instructions and never include passwords, photos or kitchen data.
 * Language: zh or en chosen from the user's current UI language (`?locale=`),
   for both verification and reset emails.
 * Queue: one bounded in-process worker (concurrency 1, max 40 pending),
@@ -140,7 +149,7 @@ purged automatically without touching existing accounts.
 | `SMTP_USERNAME` | Brevo SMTP login |
 | `SMTP_PASSWORD` | Brevo SMTP key |
 | `MAIL_FROM` | `noreply@hyatin.com` |
-| `MAIL_FROM_NAME` | `Hyatin · CookWhat` |
+| `MAIL_FROM_NAME` | `Hyatin` (site-wide brand; future subprojects reuse it) |
 | `SITE_EMAIL_SECRET` | independent server secret (≥ 32 chars) for code HMAC |
 | `SITE_AUTH_DATA_DIR` | local data directory for `site-email.sqlite` (default `/home/hyatin/Mainweb/data`) |
 | `MAIL_SITE_DAILY_LIMIT` | optional site daily cap, defaults to 250 (leave ≥ 50 below the Brevo plan quota) |
@@ -183,6 +192,22 @@ is the only client-IP header the API reads (validated with `net.isIP`).
 `X-Forwarded-For` / `X-Real-IP` are never trusted. Requests without the
 Cloudflare header (local development/tests) fall back to a single `local`
 bucket.
+
+## Monthly SMTP health check
+
+`hyatin-smtp-healthcheck.service` (systemd `Type=oneshot`, User=hyatin) runs
+via `hyatin-smtp-healthcheck.timer` on the 1st of each month at 09:00
+Europe/Amsterdam (`Persistent=true`, so a run missed while the Pi is off is
+caught up at boot). It reuses the production Mainweb mail module and
+`/opt/mainweb/.../.env.local` credentials directly (no second copy of the
+key), sends a fixed message to `weiyanj.nl@gmail.com` with the subject
+`Hyatin — Monthly SMTP Health Check`, counts against the site daily mail
+quota, logs the SMTP acceptance result to the systemd journal, retries at
+most once with a 12 s per-attempt timeout, and refuses to send again within
+24 hours unless invoked with `--force`. Besides verifying the SMTP path, the
+monthly send keeps the Brevo SMTP key active (unused keys expire after 90
+days). See `OPERATIONS.md` for commands, log viewing, disabling and key
+rotation.
 
 ## Local data stores
 
