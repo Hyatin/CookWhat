@@ -249,9 +249,7 @@ wrote the usual data rows into `users.sqlite` — a shadow account row
 identity was deleted afterwards; the exact test UUID could not be recovered
 from the test records, so per the "retain rather than guess" rule the
 orphan shadow rows remain in `users.sqlite`. Existing real user rows were
-not modified. A root-level `PRAGMA integrity_check` was not executed from
-this session because `/var/lib/cookwhat` is `0700 cookwhat`; it can be run
-as: `sudo runuser -u cookwhat -- python3 -c "import sqlite3; print(sqlite3.connect('/var/lib/cookwhat/users.sqlite').execute('PRAGMA integrity_check').fetchone())"`.
+not modified. The owner then ran a read-only `PRAGMA integrity_check` and `PRAGMA foreign_key_check` as the CookWhat service user on 18 December 2026: `ok` and no foreign-key violations, respectively. No test-account rows were deleted without a confirmed UUID.
 
 ## UI
 
@@ -264,6 +262,8 @@ error messages (mail failure, wrong code, expired code, rate limits), and a
 short privacy note naming Brevo as the transactional email processor and
 Supabase Auth for credentials.
 
+The final source-only privacy-notice amendment in `9d8b40f` is not present in the accepted 1.3.10 production frontend. See [maintenance review](MAINTENANCE_1_3_10.md) for this difference and pending security review.
+
 ## Rollback
 
 * Mainweb side: restore `.next` from the pre-deploy snapshot and remove the
@@ -272,6 +272,6 @@ Supabase Auth for credentials.
 * CookWhat side: point `cookwhat-v1.service.d/98-vision-mvp.conf` back to
   the previous release directory (saved by the deploy script in
   `$release/.previous-systemd/web.conf`) and restart
-  `cookwhat-v1.service`. `users.sqlite` is untouched by 1.3.10; the
+  `cookwhat-v1.service`. `users.sqlite` has no 1.3.10 schema migration; normal business writes occurred during acceptance; the
   pre-change backup remains under `/var/lib/cookwhat/backups`.
 * No data migration has been applied, so rollback is purely a code switch.
