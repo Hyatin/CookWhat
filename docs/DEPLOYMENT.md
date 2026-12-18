@@ -4,7 +4,7 @@
 
 ## Local source inspection and core setup
 
-The selected 1.3.9-era snapshot contains the application, recommendation, vision and research code. The pyproject requires Python 3.11+ and defines core dependencies plus web, vision-gateway, vision-worker, vision research and dev extras. For the model-independent core source on a POSIX shell:
+The selected 1.3.9-era snapshot plus the 1.3.10 maintenance increment contain the application, recommendation, vision and research code. The pyproject requires Python 3.11+ and defines core dependencies plus web, vision-gateway, vision-worker, vision research and dev extras. For the model-independent core source on a POSIX shell:
 
 ```bash
 python3 -m venv .venv
@@ -19,7 +19,7 @@ For the original ingestion commands and structure, see [M1 README](M1-README.md)
 
 ## Production 1.3.9
 
-The production stack is a separately maintained Mainweb frontend and CookWhat API/vision service on a Raspberry Pi 5. The public route is [hyatin.com/cook/](https://hyatin.com/cook/). Releases use versioned bundles, checksum verification, isolated startup checks, privacy restrictions, browser acceptance and automatic rollback on failure.
+The production stack is a separately maintained Mainweb frontend and CookWhat API/vision service on a Raspberry Pi 5. The historical public route was `/cook`; since 1.3.10 the canonical entry is [hyatin.com/cookwhat](https://hyatin.com/cookwhat). Releases use versioned bundles, checksum verification, isolated startup checks, privacy restrictions, browser acceptance and automatic rollback on failure.
 
 The 1.3.9 package preserved the previous stable 1.3.7 rollback configuration. After release, research schedulers on Windows and Pi were disabled and the training workstation was no longer required for serving.
 
@@ -56,6 +56,8 @@ kitchens and favorites continue to apply as usual).
   `src/proxy.ts` middleware, canonical header injection, sitemap). No
   CookWhat backend change and no Cloudflare Tunnel change were required.
 
+The owner subsequently ran a read-only production user database check on 18 December 2026: `PRAGMA integrity_check` returned `ok`, and `PRAGMA foreign_key_check` returned no violations. The unidentifiable, inactive test-account shadow rows were deliberately retained rather than risk deleting real user data. See [maintenance review](MAINTENANCE_1_3_10.md).
+
 ## Restore / reproduce later
 
 The maintainer's private archive retains the exact production code, model weights, feature cache, training evidence, environment descriptions, task definitions, manifests and checksums. Archive packages passed SHA-256 readback and restoration sampling per the final storage report. Production backup restoration was tested on a separate temporary database.
@@ -67,4 +69,4 @@ To reproduce the full model:
 4. Validate in isolation, including input and output contracts, privacy limits, sample regressions and latency.
 5. Only then follow the archived version-specific deployment and rollback runbook.
 
-The current repository does not ship the exact frozen release package, model weights, production databases, full fixtures or every ingress configuration file. The source UI contains a 1.3.5 version string which the [release assembler](../scripts/build_vision237_release.py) replaces with 1.3.9 in the generated bundle; this is intentional build-time substitution, not evidence that the production release is 1.3.5. Deployment scripts reference host-specific resources and must not be blindly executed on a fresh machine. No production service was changed by the GitHub merge.
+The current repository does not ship the exact frozen release package, model weights, production databases, full fixtures or every ingress configuration file. The historical 1.3.9 release builder used build-time UI version substitution. The 1.3.10 patch updates the UI version, not the underlying vision worker. The final privacy-disclosure source amendment in commit `9d8b40f` was not deployed in the accepted production build, and is retained for a future maintenance patch. Deployment scripts reference host-specific resources and must not be blindly executed on a fresh machine. No production service was changed by the GitHub merge.
