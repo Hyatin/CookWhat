@@ -1,0 +1,560 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "cv": "CV",
+    "projects": "Projects",
+    "demos": "Demos",
+    "downloads": "Downloads",
+    "journal": "Journal",
+    "contact": "Contact"
+  },
+  "hero": {
+    "subtitle": "Applied AI developer with a software engineering background, focused on building practical AI systems, deployable tools and human-centered digital products.",
+    "viewProjects": "View Projects",
+    "downloadCV": "Download CV"
+  },
+  "about": {
+    "title": "About Me",
+    "intro1": "I am a developer with a foundation in software engineering, currently advancing my expertise in Applied AI. My journey started with backend development using C# and SQL, and has evolved to encompass Python-based AI systems and data engineering.",
+    "intro2": "I believe in building tools that are not just technically sound, but also practical and user-friendly. My focus is on bridging the gap between AI research and real-world deployment.",
+    "highlights": [
+      "Computer Science background",
+      "C# backend and SQL development experience",
+      "Python and AI application development",
+      "Currently pursuing MSc in Applied AI",
+      "Focused on AI deployment, data engineering and productization"
+    ]
+  },
+  "featuredProjects": {
+    "title": "Featured Projects",
+    "viewAll": "View all"
+  },
+  "skills": {
+    "title": "Technical Skills",
+    "categories": {
+      "languages": "Languages",
+      "backend": "Backend",
+      "aiData": "AI & Data",
+      "frontend": "Frontend",
+      "infrastructure": "Infrastructure",
+      "tools": "Tools"
+    }
+  },
+  "journalSection": {
+    "title": "Journal",
+    "viewAll": "View all"
+  },
+  "journal": {
+    "title": "Journal",
+    "noEntries": "No entries yet.",
+    "backToJournal": "Back to Journal",
+    "entryNotFound": "Entry not found."
+  },
+  "admin": {
+    "title": "Journal Admin",
+    "newEntry": "New Entry",
+    "editEntry": "Edit Entry",
+    "signOut": "Sign Out",
+    "signIn": "Sign In",
+    "signingIn": "Signing in...",
+    "adminLogin": "Admin Login",
+    "email": "Email",
+    "password": "Password",
+    "loading": "Loading...",
+    "noEntries": "No entries found.",
+    "deleteConfirm": "Delete this entry? This cannot be undone.",
+    "publish": "Publish",
+    "publishing": "Publishing...",
+    "archive": "Archive",
+    "republish": "Republish",
+    "edit": "Edit",
+    "delete": "Delete",
+    "notPublished": "Not published",
+    "featureOnHomepage": "Feature on homepage",
+    "unfeature": "Unfeature",
+    "saveDraft": "Save Draft",
+    "saving": "Saving...",
+    "content": "Content",
+    "contentPlaceholder": "What's on your mind?",
+    "location": "Location (optional)",
+    "locationPlaceholder": "e.g. Beijing, China",
+    "images": "Images",
+    "visibility": "Visibility",
+    "public": "Public",
+    "unlisted": "Unlisted (link only)",
+    "private": "Private",
+    "featuredOnHomepage": "Featured on homepage",
+    "order": "Order",
+    "entryNotFound": "Entry not found."
+  },
+  "contactSection": {
+    "title": "Get in Touch",
+    "description": "Open to opportunities in Applied AI, software engineering, and research collaborations. Feel free to reach out.",
+    "contactMe": "Contact Me"
+  },
+  "footer": {
+    "tagline": "Applied AI · Software Engineering · Product-Oriented Development",
+    "copyright": "© {year} Hyatin Jiang. All rights reserved."
+  },
+  "email": {
+    "label": "Email",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyTooltip": "Copy email",
+    "copiedTooltip": "Copied!"
+  },
+  "project": {
+    "status": {
+      "active": "Active",
+      "completed": "Completed",
+      "planned": "Planned"
+    },
+    "filter": {
+      "all": "All",
+      "appliedAi": "Applied AI",
+      "softwareEngineering": "Software Engineering",
+      "research": "Research",
+      "webApps": "Web Apps",
+      "gameDev": "Game Dev",
+      "creative": "Creative"
+    },
+    "empty": "No projects found in this category.",
+    "backToProjects": "Back to Projects",
+    "sourceCode": "Source Code",
+    "liveDemo": "Live Demo",
+    "download": "Download",
+    "screenshot": "Project Screenshot",
+    "overview": "Overview",
+    "background": "Background",
+    "architecture": "Technical Architecture",
+    "currentProgress": "Current Progress",
+    "statusLabel": "Status",
+    "startedLabel": "Started",
+    "updatedLabel": "Last updated",
+    "period": "Period",
+    "present": "Present",
+    "category": "Category",
+    "backgroundPlaceholder": "Detailed project background and motivation will be documented here.",
+    "architecturePlaceholder": "System architecture, data flow, and technical decisions will be documented here."
+  },
+  "projectsPage": {
+    "title": "Projects",
+    "description": "A collection of projects spanning Applied AI, software engineering, web applications, game development, and creative work."
+  },
+  "projectData": {
+    "aiDeployAssistant": {
+      "shortDesc": "An intelligent deployment assistant that automates AI model deployment and configuration.",
+      "desc": "AI Deploy Assistant streamlines the process of deploying machine learning models to production environments. It handles model packaging, environment configuration, API endpoint generation, and health monitoring."
+    },
+    "dushi": {
+      "shortDesc": "A full-stack gemstone trading simulation featuring blind auctions, stone processing, dynamic appraisal, and a data-driven game economy built with ASP.NET Core, Unity, and PostgreSQL.",
+      "desc": "Dushi is a full-stack gemstone trading simulation game that recreates the uncertainty, risk, and decision-making involved in the rough-stone market. Players acquire unidentified stones through blind bidding, choose how to process them, estimate their potential value, and sell them through different market channels.\n\nThe project focuses on building a game economy in which every decision has measurable consequences. A stone may be opened, cut, polished, or turned into a finished product, but each additional step introduces cost and risk. Players must balance incomplete information, processing expenses, market conditions, and expected returns before deciding whether to continue investing or sell.\n\nCore Gameplay:\n• Blind auctions for unidentified rough stones\n• Competitive bidding and purchase settlement\n• Stone processing, including window opening, cutting, polishing, and setting\n• Dynamic appraisal based on stone properties and processing results\n• Inventory and ownership management\n• Direct resale, consignment, auction, and market transactions\n• Wallet balances, transaction records, and operation history\n• Configurable probability, pricing, and economic rules\n\nStone results can be reconstructed from deterministic seeds, allowing the system to reproduce outcomes consistently while keeping the underlying attributes hidden from the player. Game rules are versioned separately so that balancing changes do not invalidate existing stones or saved data.\n\nSystem Design:\n• Backend-first architecture with dedicated domain layer\n• ASP.NET Core Minimal APIs with PostgreSQL and SQLite\n• Unity 6 client SDK for game-backend communication\n• Deterministic stone generation from seeds\n• Versioned game rules for safe balancing updates\n• Automated testing, economic simulation, and deployment scripts\n• Database migration, backup, and recovery scripts\n\nEngineering Highlights:\n• Automated tests, economic simulation tools, database integrity checks\n• Deployment scripts and backup workflows\n• Separate runtime libraries for Unity integration\n• Designed for future expansion: additional stone categories, advanced appraisal, player-to-player trading, market events, richer auction mechanics, data-driven balancing\n\nTechnology Stack:\n• C# and .NET\n• ASP.NET Core Minimal APIs\n• Unity 6\n• PostgreSQL and SQLite\n• HTML, CSS, and JavaScript\n• RESTful API architecture\n• xUnit automated testing\n• Linux deployment with systemd\n• Database migration, backup, and recovery scripts"
+    },
+    "castleIntrigue": {
+      "shortDesc": "A multiplayer social deduction game built with Unreal Engine 5, combining hidden motives, environmental murder systems, spatial evidence, AI simulation, and server-authoritative gameplay.",
+      "desc": "Castle Intrigue is a multiplayer social deduction and covert-action game set inside a stylised 3D castle. Designed for 4–8 players, the game combines hidden motives, environmental interactions, spatial reasoning, evidence collection, and social deduction.\n\nUnlike conventional deduction games built around fixed opposing teams, most players may have a motive to kill the castle lord, but they are not necessarily allies. Each player has an independent identity, objective, access route, and set of opportunities. Players must decide whether to execute a murder plan, interfere with another player, collect evidence, construct a believable timeline, or avoid suspicion until the final vote.\n\nCore Gameplay:\n• Each match is divided into three timed phases\n• Players move through connected castle rooms, collect limited resources, complete private tasks, interact with the castle lord, and observe the actions of others\n• Multiple murder methods: poisoning food, coffee, or books; constructing environmental traps; sabotaging floors, doors, and electrical systems; creating delayed or indirect causes of death; performing a restricted direct attack\n• Nine murder chains defined, six selected per match under balancing constraints\n• Completing a chain requires the correct items, location, timing, motive, and access conditions\n• Players without murderous intent can investigate, photograph evidence, remove traps, move resources, inspect guard records, disrupt suspicious activity, or unintentionally assist another player\n\nEvidence and Deduction:\n• The central mystery is reconstructing what actually happened, not simply identifying suspects\n• Evidence includes photographs, visible environmental changes, missing resources, guard inspection records, locked-door activity, room transitions, sound cues, completed tasks, and time-of-death discrepancies\n• The castle is designed as a readable spatial system with rooms, controlled entrances, servant passages, and circulation routes\n• Players build and challenge timelines based on physical movement\n• Final accusation may contain multiple players in event of tied vote\n• Outcome distinguishes between clean accusation, successful accusation implicating innocents, and complete investigative failure\n• Individual scoring accounts for killers, contributors, failed attempts, judges, hidden heirs, and ordinary players\n\nTechnical Design:\n• Unreal Engine 5 with C++, server-authoritative architecture\n• Specialised modules for match phases, role assignment, murder chains, inventory, evidence, voting, sound propagation, AI players, balance configuration, match snapshots, event logs, account progression, achievements, and tutorials\n• Core gameplay values centralised in balance subsystem\n• Each match records random seed, balance version, role distribution, available murder chains, door states, resource placement\n• Matches reproducible and support controlled balance experiments\n• Python reference implementation for rapid rule validation\n• 52 automated gameplay test cases covering role assignment, movement, inventory limits, murder-chain constraints, sound propagation, phase transitions, voting, scoring, and alternative match outcomes\n• Browser-based playable demo\n\nTechnology Stack:\n• Unreal Engine 5\n• C++\n• Unreal Gameplay Framework\n• Server-authoritative multiplayer architecture\n• Python simulation and testing\n• HTML, CSS, and JavaScript\n• Automated Unreal and Python tests\n• Data-driven balance configuration"
+    },
+    "mengyinYishu": {
+      "shortDesc": "A long-form Chinese urban mystery novel combining supernatural dreams, family secrets, historical puzzles, and a structured narrative system designed for consistent serialized storytelling.",
+      "desc": "《梦吟忆述》is a long-form Chinese mystery novel combining urban suspense, supernatural dreams, family secrets, historical puzzles, and the conflict between modern capital and an ancient secret.\n\nThe story follows Lin Yi, a recent graduate whose immediate goal is simple: find a programming job, earn a stable income, and live an ordinary life. That expectation begins to collapse when a technology company he has never contacted invites him to an unusual interview.\n\nThe company's owner appears to know about a recurring dream Lin Yi has never shared. Architectural drawings inside the office resemble places from that dream, and a journey to meet an old woodworking family reveals an unexpected connection to his deceased father.\n\nWhat initially appears to be a series of coincidences gradually becomes evidence of a much larger mystery involving inherited dream abilities, a secretive family with a history spanning centuries, and a black object that has repeatedly appeared at critical moments in Chinese history.\n\nStory and Atmosphere:\n• Urban mystery and reality distortion\n• Family history and inherited secrets\n• Historical investigation\n• Light supernatural horror\n• Character-driven humour\n• Gradually escalating psychological pressure\n\nDreams in this world are not always imaginary. A small number of people can witness fragments of the past or future, observe another person's dreams, guide someone into an existing dream, or even retrieve unstable objects from places that may not belong to physical reality.\n\nAt the centre of these events is a mysterious black box associated with historical rulers, lost families, unexplained disappearances, and rumours of longevity. Its true nature remains uncertain, allowing the mystery to develop through dreams, photographs, family records, architectural evidence, personal testimony, and real-world investigation.\n\nThe narrative uses a first-person perspective and remains closely aligned with Lin Yi's limited knowledge. He reacts as an ordinary person would: questioning improbable explanations, searching for rational alternatives, becoming frightened, and occasionally using humour to manage situations he does not understand.\n\nNarrative Structure:\n• First volume follows Lin Yi's transition from passive observer to active participant\n• Story develops from abnormal recruitment into broader investigation\n• Involves his father's past, the Zhuang family, historical district near Xi'an, and competing attempts to locate the black box\n• Information revealed through present-day consequences rather than exposition\n• Each historical discovery changes understanding of current characters, locations, and threats\n• 126-chapter first volume, approximately 500,000–600,000 Chinese characters\n• Concludes by opening an international investigation extending from China to Malaysia and Europe\n\nA Structured Writing Project:\n• Character and relationship canon\n• World rules and supernatural mechanics\n• Historical and modern timelines\n• Volume-level narrative arcs\n• Detailed chapter outlines\n• Mystery and revelation control\n• Unresolved clues and foreshadowing\n• Character-state tracking\n• Previous-chapter summaries\n• Manuscript production\n• Earlier drafts and reusable story material\n\nThe complete first-volume outline defines the purpose, conflict, information progression, emotional movement, and ending hook of every chapter. Dedicated continuity documents track what the protagonist knows, what the reader knows, which clues have been introduced, and which narrative promises still need to be resolved.\n\nThe project is being reconstructed from an earlier draft into a more coherent and scalable version. Markdown-based documentation and a rule-driven writing workflow help preserve narrative consistency across a story containing multiple time periods, families, locations, abilities, and layers of hidden information."
+    },
+    "cookwhat": {
+      "shortDesc": "Edge AI ingredient recognition and recipe recommendation — 237 classes of on-device vision on Raspberry Pi 5, paired with a deterministic recipe engine.",
+      "desc": "CookWhat answers a practical household question: what can I cook with the ingredients I already have?\n\nPhotos taken in a real kitchen are processed locally on a Raspberry Pi 5 — multi-scale overlapping crops feed a frozen SigLIP 2 visual encoder and 237 class-specific scoring heads (52 standard + 185 Beta), and every candidate is confirmed or corrected by the user before it enters the cooking session. Confirmed ingredients map onto a standardized ingredient ontology of 1,181 entities and match against 2,855 active bilingual recipe records with per-recipe provenance.\n\nCore features:\n• Photo ingredient recognition (1.3.9 Beta) running fully on-device\n• Mandatory user confirmation and correction of every visual candidate\n• Bilingual ingredient search with stable ingredient identity\n• Equipment and seasoning profiles (BASIC / WELL_STOCKED / CUSTOM)\n• Two recommendation groups: Can Cook Now and Add a Few Ingredients\n• Exclusion constraints and directed stable substitutions\n• Deterministic ranking; unknown cooking times stay unknown instead of being invented\n• Recipe detail with ingredients, steps, equipment groups, substitutions, difficulty and source licensing\n• Accounts with kitchen inventory and favorites; anonymous use also supported\n\nVision inference is entirely local — no cloud AI calls at runtime, and photos are never sent to third parties. The full engineering story is on the CookWhat project page."
+    },
+    "resumeAnalyzer": {
+      "shortDesc": "An AI-powered tool that analyzes resumes and provides improvement suggestions.",
+      "desc": "Resume Analyzer uses natural language processing to evaluate resumes against job descriptions, providing detailed feedback on content relevance, keyword optimization, and structural improvements."
+    }
+  },
+  "experience": {
+    "edu-masters": {
+      "title": "MSc in Applied Artificial Intelligence",
+      "org": "University (Netherlands)",
+      "desc": "Focus: applied artificial intelligence, business applications of AI, research methods, and technology-driven management. Research interests include AI deployment, computer vision, intelligent enterprise systems, and applied software engineering."
+    },
+    "edu-bachelors": {
+      "title": "Bachelor of Engineering in Computer Science and Technology",
+      "org": "University (China)",
+      "desc": "GPA: 3.73/5.00. Relevant areas: software engineering, databases, algorithms, computer networks, programming, mathematical modelling, and intelligent applications."
+    },
+    "work-inspur-fulltime": {
+      "title": "Software Development Engineer, Enterprise Business Division",
+      "org": "Inspur Group",
+      "desc": "Developed and maintained customised ERP and CRM systems for large enterprise clients, primarily using C# and SQL. Contributed to CRM system serving the first-tier distributors of Shanxi Fenjiu Group. Analysed business requirements and translated them into technical solutions within existing enterprise-system architectures.",
+      "highlights": [
+        "Developed and maintained customised ERP and CRM systems for large enterprise clients",
+        "Contributed to CRM system for Shanxi Fenjiu Group first-tier distributors",
+        "Analysed business requirements and translated them into technical solutions",
+        "Worked with product managers, implementation consultants, testers, and client-facing teams",
+        "Used Python for data-processing and automation tasks"
+      ]
+    },
+    "work-inspur-intern": {
+      "title": "Software Development Intern, iGIX CRM Team",
+      "org": "Inspur Group",
+      "desc": "Supported the development and maintenance of CRM modules on the iGIX enterprise platform. Assisted with feature implementation, debugging, testing, and database-related tasks. Transitioned into a full-time software development role after graduation."
+    }
+  },
+  "cv": {
+    "title": "Curriculum Vitae",
+    "subtitle": "Weiyan Jiang — Applied AI · Software Engineering",
+    "downloadPdf": "Download PDF",
+    "profile": "Professional Profile",
+    "profileText1": "Software developer with more than three years of professional experience in enterprise ERP and CRM development. Experienced in C#, SQL, backend business logic, relational databases, enterprise-system customisation, requirements analysis, testing, and software delivery for large corporate clients.",
+    "profileText2": "Currently pursuing a master's degree in Applied Artificial Intelligence, with interests in applied AI, software engineering, computer vision, AI deployment, intelligent systems, and enterprise digitalisation.",
+    "education": "Education",
+    "experience": "Professional Experience",
+    "selectedProjects": "Selected Projects",
+    "project": {
+      "aiDeploy": {
+        "title": "AI Deploy Assistant",
+        "tech": "Python · FastAPI · Uvicorn · YOLOv8 · Jinja2 · YAML · PowerShell",
+        "desc": "Developing an AI deployment assistant that converts a natural-language requirement into a recommended AI task, technology stack, and deployable inference-service template. Implemented task identification and recommendation logic for use cases such as object detection and optical character recognition. Built generated FastAPI inference services with health-check and prediction endpoints. Added support for image upload, inference parameters, annotated-output generation, and generated deployment scripts. Designed the project as an engineering portfolio project combining applied AI, software architecture, and model deployment."
+      },
+      "tuqian": {
+        "title": "Tuqian — Image-Matching-Based Attendance Software, Version 1.0",
+        "tech": "Co-developer, Four-Member Student Team · 2020 · Copyright Registration No.: 2020SR0878427",
+        "desc": "Co-developed an image-matching-based attendance application as part of a four-member student team. The software copyright was registered under the university for administrative purposes. Computer Software Copyright Registration No.: 2020SR0878427. Registration granted: August 2020."
+      },
+      "deicing": {
+        "title": "Modular De-icing Inspection Robot",
+        "tech": "Student Innovation Project · 2018 · First Prize",
+        "desc": "Developed as a multidisciplinary student project for the 4th university-level 'Internet+' Innovation and Entrepreneurship Competition. Received First Prize in the university competition."
+      },
+      "html5": {
+        "title": "HTML5 Creative Application",
+        "tech": "Student Software Development Project · 2019 · First Prize",
+        "desc": "Developed as a team project for the 17th Shandong Provincial Undergraduate Software Design Competition. Received First Prize in the provincial competition."
+      }
+    },
+    "certifications": "Certifications",
+    "cert": {
+      "softwareDesigner": "Software Designer — Intermediate Level",
+      "softwareDesignerOrg": "China Computer Technology and Software Professional Qualification Examination",
+      "softwareDesignerDesc": "National intermediate-level professional qualification in software design and software engineering. Covers areas including software engineering, system design, programming, databases, testing, and project development."
+    },
+    "technicalSkills": "Technical Skills",
+    "competencies": "Professional Competencies",
+    "competenciesList": [
+      "Enterprise software development",
+      "ERP and CRM system customisation",
+      "Business requirements analysis",
+      "Translation of client requirements into technical solutions",
+      "Cross-functional collaboration",
+      "Software testing and delivery",
+      "Technical troubleshooting",
+      "Client-oriented enterprise application development",
+      "Independent learning and rapid adoption of new technologies",
+      "Team leadership and project coordination"
+    ],
+    "researchInterests": "Research Interests",
+    "researchList": [
+      "Applied artificial intelligence",
+      "AI deployment and engineering",
+      "Computer vision and optical character recognition",
+      "Intelligent enterprise systems",
+      "Software engineering for AI applications",
+      "Human-centred AI applications",
+      "Enterprise digital transformation"
+    ],
+    "intellectualProperty": "Intellectual Property",
+    "ip": {
+      "tuqianTitle": "Tuqian — Image-Matching-Based Attendance Software, Version 1.0",
+      "type": "Computer software copyright",
+      "role": "Co-developer in a four-member student team",
+      "holder": "Registered copyright holder: University",
+      "regNumber": "Registration number: 2020SR0878427",
+      "regYear": "Registration year: 2020"
+    },
+    "honors": "Honors & Awards",
+    "award": {
+      "mathModeling": "First Prize, Shandong Division — China Undergraduate Mathematical Contest in Modeling, October 2019",
+      "softwareDesign": "First Prize — 17th Shandong Provincial Undergraduate Software Design Competition, December 2019 (HTML5 Creative Application)",
+      "internetPlus": "First Prize — 4th University-level 'Internet+' Innovation and Entrepreneurship Competition, September 2018 (Modular De-icing Inspection Robot)",
+      "softwareDesign18": "Third Prize — 16th Shandong Provincial Undergraduate Software Design Competition, November 2018 (HTML5 Creative Application)",
+      "socialPractice": "Outstanding Individual in Social Practice, October 2020",
+      "scholarship": "Third-Class Academic Scholarship, October 2019",
+      "studentLeader": "Outstanding Student Leader, October 2019"
+    },
+    "leadership": "Leadership & Campus Involvement",
+    "leadershipItems": {
+      "union": "Student Union, October 2017 – September 2020",
+      "director": "Director, Communications Center, October 2019 – September 2020",
+      "deputyDirector": "Deputy Director, News Department, October 2018 – September 2019",
+      "officer": "Student Officer, Digital Media Department, October 2017 – September 2018",
+      "desc": "Progressed through three consecutive roles from student officer to department-level leadership. Contributed to campus communications, news coverage, digital media, publicity activities, and student-event promotion. Produced and edited formal visual and video content using Adobe Photoshop and Adobe Premiere Pro."
+    },
+    "volunteering": "Volunteering & Community Engagement",
+    "volunteeringItems": {
+      "socialPractice": "Outstanding Volunteer — College Students' Summer Social Practice Programme ('Three Going to the Countryside'), July 2019",
+      "programming": "Outstanding Volunteer — Provincial Collegiate Programming Contest, May 2019",
+      "railway": "Youth Volunteer — Spring Festival Travel Rush, Railway Station, 2019 (48 hours of service. Assisted passengers with enquiries, directions, and station navigation during a high-traffic travel period.)"
+    },
+    "languages": "Languages",
+    "lang": {
+      "chinese": "Chinese",
+      "english": "English",
+      "native": "Native",
+      "professional": "Professional Working"
+    },
+    "references": "References",
+    "referencesText": "Available upon request.",
+    "present": "Present"
+  },
+  "aboutPage": {
+    "title": "About Me",
+    "intro": "I am a developer with a foundation in computer science and software engineering, currently advancing my expertise in Applied AI. My journey started with backend development using C# and SQL, and has evolved to encompass Python-based AI systems, data engineering, and product-oriented development.",
+    "background": "Background",
+    "backgroundText": "My technical journey began with a Bachelor's degree in Computer Science, where I developed strong foundations in algorithms, data structures, and software engineering principles. I gained practical experience in backend development, working with C#, .NET, SQL databases, and REST APIs.",
+    "currentFocus": "Current Focus",
+    "focusText": "I am currently pursuing a Master's degree in Applied AI, focusing on machine learning deployment, data engineering, and practical AI system architecture. My research interests include making AI systems more accessible and deployable in real-world environments.",
+    "philosophy": "Development Philosophy",
+    "philosophyText": "I believe in building tools and systems that are not just technically sound, but also practical and user-friendly. Every project I work on starts with understanding the problem space and the end user, before diving into implementation. I value clean code, clear documentation, and sustainable development practices.",
+    "beyondCode": "Beyond Code",
+    "beyondCodeText": "Outside of technical work, I have interests in creative projects including interactive narrative games and digital art. I believe that creative pursuits complement technical work by fostering innovative thinking and attention to user experience."
+  },
+  "contactPage": {
+    "title": "Contact",
+    "description": "Open to opportunities in Applied AI, software engineering, and research collaborations. Feel free to reach out through any of the channels below.",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "sendMessage": "Send a Message",
+    "formPlaceholder": "Contact form coming soon. For now, please use the channels above."
+  },
+  "demos": {
+    "title": "Web Demos",
+    "description": "Interactive demonstrations of projects and tools. Some demos run directly in the browser, while others connect to backend services.",
+    "comingSoon": "Coming soon",
+    "tryDemo": "Try Demo",
+    "launchApp": "Launch App",
+    "underDevelopment": "This demo is currently under development. Check back soon.",
+    "backToDemos": "Back to Demos",
+    "items": {
+      "aiDeploy": {
+        "title": "AI Deploy Assistant",
+        "desc": "Try the AI deployment assistant — configure and deploy models through an interactive interface.",
+        "type": "Interactive"
+      },
+      "cookwhat": {
+        "title": "CookWhat",
+        "desc": "Discover what you can cook with the ingredients you already have — photo recognition (237 classes, on-device), ranked recommendations, missing items and full recipe steps.",
+        "type": "Web App"
+      },
+      "resumeAnalyzer": {
+        "title": "Resume Analyzer",
+        "desc": "Upload your resume and get AI-powered feedback on content, structure, and keyword optimization.",
+        "type": "AI Tool"
+      }
+    }
+  },
+  "downloads": {
+    "title": "Downloads",
+    "description": "Publicly available files including CV, project reports, and documentation.",
+    "updated": "Updated ",
+    "download": "Download",
+    "empty": "No downloads available yet. Check back later.",
+    "items": {
+      "cvEn": {
+        "name": "Hyatin Jiang - CV (English)",
+        "desc": "Current curriculum vitae in English"
+      },
+      "cvZh": {
+        "name": "Hyatin Jiang - 简历 (中文)",
+        "desc": "中文版个人简历"
+      }
+    }
+  },
+  "notFound": {
+    "message": "The page you are looking for does not exist.",
+    "backHome": "Back to Home"
+  },
+  "cookwhatShowcase": {
+    "subtitleEn": "Edge AI-Powered Ingredient Recognition & Recipe Recommendation System",
+    "subtitleZh": "基于边缘人工智能的食材视觉识别与智能菜谱推荐系统",
+    "meta": {
+      "statusValue": "1.3.9 Beta · Live · Maintained",
+      "versionLabel": "Production version"
+    },
+    "overview": {
+      "title": "Project Overview",
+      "lead": "CookWhat is a household cooking assistant built under hard resource constraints: its entire production backend — visual inference, recipe recommendation, database and account services — runs on a single self-hosted Raspberry Pi 5, with CPU-only inference, no dedicated GPU server and no third-party AI inference API. The project is about model design, system optimization and product delivery that fit that machine.",
+      "body1": "The system pairs an edge ingredient-recognition path with a deterministic recipe engine. A photo taken in a real kitchen is uploaded to that self-hosted server — inference runs on its CPU, not on the user's phone. Multi-scale overlapping crops feed a frozen SigLIP 2 visual encoder and a shared class-scoring layer covering 237 ingredient classes: 52 standard recognition classes and 185 Beta recognition classes. Beta is enabled by default and can be switched off, and every recognition candidate must be confirmed or corrected by the user before it enters the cooking session.",
+      "body2": "Confirmed ingredients are mapped onto a standardized ingredient ontology, then matched against 2,855 active bilingual recipe records with per-recipe provenance. The product is live at hyatin.com/cookwhat with accounts, kitchen management, favorites and full recipe detail, and is in active maintenance after the 1.3.9 release."
+    },
+    "product": {
+      "title": "Product Showcase",
+      "lead": "Screenshots from the live product. Recognition covers 237 classes — 52 standard and 185 Beta. Beta is enabled by default and can be switched off; every visual candidate must be confirmed or corrected by the user and is not added to the ingredient list silently.",
+      "shot1Alt": "Photo-based ingredient recognition",
+      "shot1Caption": "Photo recognition (1.3.9 Beta) — upload or capture a photo and optionally enable the 185 Beta classes; inference runs on the self-hosted server and photos are not sent to any third-party AI inference service.",
+      "shot2Alt": "User confirmation and correction of candidates",
+      "shot2Caption": "User confirmation & correction — Beta recognition is on by default but can be disabled; every candidate must be accepted, corrected or removed by the user, and look-alike items stay as parallel candidates.",
+      "shot3Alt": "Ingredient search",
+      "shot3Caption": "Ingredient search — bilingual search with stable ingredient identity, plus adjustable staples, seasonings and equipment profiles.",
+      "shot4Alt": "Recipe recommendation results",
+      "shot4Caption": "Recipe recommendation — ranked groups for dishes you can cook now and dishes that need only a few more ingredients.",
+      "shot5Alt": "Recipe detail",
+      "shot5Caption": "Recipe detail — ingredients, steps, equipment groups, substitutions, difficulty and source licensing.",
+      "shot6Alt": "Kitchen management",
+      "shot6Caption": "Kitchen profile — manage staples, seasoning profiles and equipment; signed-in users also get a persistent My Kitchen and favorites."
+    },
+    "metrics": {
+      "title": "Key Metrics",
+      "lead": "Released product figures, re-checked against the current production data before publishing. Recipe counts are active bilingual recipe records, not counts of distinct dishes.",
+      "m1": "ingredient classes in self-hosted visual inference",
+      "m2": "standard recognition classes",
+      "m3": "Beta recognition classes (default-on, can be disabled)",
+      "m4": "active bilingual recipe records",
+      "m5": "standardized ingredient ontology entities",
+      "m6": "single-photo processing P95",
+      "m6Hint": "single-photo end-to-end P95 · 17-photo public HTTPS acceptance",
+      "m7": "local CPU inference hardware (self-hosted)",
+      "m8": "production release (Beta)",
+      "footnote": "Class counts describe the coverage of a shared scoring pipeline, not per-class accuracy: one frozen encoder produces one embedding per view, and the 237 classes are scored on top of it — not 237 separate models. P95 was measured end-to-end over a 17-photo public HTTPS acceptance batch; isolated acceptance measured 16.21 s. Figures reflect the released 1.3.9 build, which is in active maintenance."
+    },
+    "arch": {
+      "title": "System Architecture",
+      "lead": "The full path from a kitchen photo to a recipe recommendation, plus the public serving structure. Internal network details, secrets and credentials are intentionally omitted.",
+      "visionLabel": "Visual inference pipeline",
+      "deployLabel": "Public deployment structure",
+      "deployNote": "The web application, backend API and database are separated from the vision worker, which runs as a hardened local service on the same self-hosted server with hard memory and CPU limits. No third-party AI inference service is called at runtime.",
+      "nodes": {
+        "upload": "Photo upload",
+        "pi": "Raspberry Pi 5 inference",
+        "crop": "Multi-scale overlapping crops",
+        "siglip": "SigLIP 2 frozen encoder",
+        "head": "237-class scoring heads",
+        "confirm": "Candidate filter & user confirmation",
+        "ontology": "Ingredient ontology",
+        "recommend": "Recipe recommendation",
+        "browser": "Browser",
+        "mainweb": "Mainweb (hyatin.com)",
+        "api": "Backend API",
+        "db": "Database"
+      },
+      "inferenceTitle": "Self-hosted Edge Inference",
+      "inferenceBody": "Photos are uploaded to a self-hosted Raspberry Pi 5 server and processed with ONNX Runtime on CPU — the production vision encoder is FP32, because a ready-made visual INT8 graph could not be loaded by the Pi CPU provider. Per photo the released policy scores at most 23 overlapping views — the whole image plus 9 overlapping regions and 13 offset regions — within a region-strategy budget of 18 seconds and a hard per-image worker limit of 22 seconds. Whole-image candidates are preserved; extra regions only add confirmation candidates.",
+      "servingTitle": "Serving & isolation",
+      "servingBody": "The public entry is served under hyatin.com/cookwhat behind a path-whitelisting proxy that strips credentials and enforces body limits and timeouts. The vision worker is a separate locked-down service; recipe data is served independently of inference. Release directories are pinned by version so a rollback restores a tested code, dependency and data set together."
+    },
+    "dataset": {
+      "title": "Dataset Engineering",
+      "lead": "Training data was assembled with explicit provenance, de-duplication and a hard separation between machine pseudo-labels and human-checked truth.",
+      "sourceTitle": "Sources",
+      "sourceBody": "Open Images V7 official box annotations — 8,502 source images and 30,200 source boxes after review filtering, all processed by the teacher-review pipeline rather than individually human-verified — plus Grocery Store Dataset store photos, Wikimedia Commons images, LVIS v1.0 material held for re-review, Nutrition5k dish scenes, and an Open Food Facts GTIN index (676,933 distinct codes) for packaged goods. Synthetic or license-incompatible sets were excluded from released assets.",
+      "cleanTitle": "Cleaning & de-duplication",
+      "cleanBody": "Boxes whose category identity did not match fresh-ingredient state (packaging art, illustrations, finished dishes) were rejected. SHA-256 hashing removed exact duplicates; perceptual hashing plus author-group isolation kept near-duplicates out of evaluation splits — the minimum train-to-dev pHash distance reached 22. Human review of 84 flagged items confirmed 83 and corrected 1.",
+      "ontologyTitle": "Ingredient ontology mapping",
+      "ontologyBody": "All classes map onto a standardized ingredient ontology of 1,181 entities. Identity is taken as class-identical mapping with explicit normalization (for example leek → culinary_leek), mushroom identity resolved by ontology ancestry, and known parent/child conflicts repaired rather than guessed.",
+      "evalTitle": "Multi-teacher annotation & independent evaluation",
+      "evalBody": "Grounding DINO proposals, Qwen3-VL / InternVL semantic votes, SAM 2.1 Tiny mask quality and SigLIP 2 crop checks jointly produced evidence-graded pseudo-labels (Gold / Silver / Bronze) that are marked as model pseudo-labels and barred from evaluation sets. A frozen 31-photo diagnostic set (61 ground-truth items, 18 multi-ingredient, 3 negatives) and larger held-out sets are excluded from training by construction.",
+      "countsTitle": "Three different counts — kept separate",
+      "countsBody": "Teacher-review coverage, training input and independent evaluation are three distinct quantities and are not added together. Coverage snapshots record what the teacher pipeline has seen — on the order of 27,700 candidate images across 178 classes with candidates. Weakly supervised training input is much smaller — 5,477 images / 9,549 boxes / 144 classes in the largest student run — and is training material, not measured capability. Independent evaluation uses frozen held-out sets (151 → 544 → 808 → 8,570 photos across releases) that are excluded from training by construction."
+    },
+    "ai": {
+      "title": "AI Model Development",
+      "lead": "Architecture choices follow measured experiments, not aspiration. Explored routes are reported with their real outcomes; only the final line runs in production.",
+      "exploreTitle": "Explored and rejected or redirected",
+      "explore1": "Qwen3-VL / InternVL semantic recognition — on a frozen 31-photo diagnostic set, 2B–8B VLMs reached only F1 50–57% with multi-ingredient full hits of 1/18 and P50 latency of 3–25 s on an RTX 3070 Ti. Kept only as offline semantic teachers for annotation.",
+      "explore2": "Grounding DINO open-vocabulary detection — rejected as a recognizer (pilot raw recall 33%, confident recall 0%, ~28 s median on Pi 5), but retained as a localization teacher whose boxes feed the annotation pipeline.",
+      "explore3": "SAM 2.1 Tiny segmentation — used to produce mask-quality evidence for human review ordering in the annotation pipeline; it is not treated as ground truth.",
+      "explore4": "D-FINE / RF-DETR specialist detectors — trained as full-image student detectors across several rounds on the RTX 3070 Ti; multi-ingredient full hits stayed at 0/18 and out-of-vocabulary photos were heavily over-accepted. The student-detector route was stopped after the repair budget was exhausted.",
+      "finalTitle": "Final production architecture",
+      "final1": "SigLIP 2 Base 224 frozen visual encoder (FP32 on device), 768-dimension embeddings, deterministic preprocessing and L2 normalization.",
+      "final2": "Class-specific scoring heads on the frozen 768-dimension embedding share one scoring entry per view: standard classes use zero-shot text cosine, a linear head and a 128-unit MLP; the 185 Beta classes are one 185×768 scoring matrix applied to the same embeddings — 237 recognized classes in total, not 237 separate models. New heads cannot change the scores of existing heads.",
+      "final3": "Multi-scale overlapping crops — the whole image plus 9 overlapping regions and 13 offset regions, capped at 23 views per photo — added after real kitchen photos showed large regions missing small ingredients while tighter crops recovered them.",
+      "final4": "Feature caching keyed by model hash, deterministic preprocessing and photo/box geometry; cache hits are not re-encoded. Offline overnight research and evaluation batches reached 99.88% view-level cache reuse.",
+      "final5": "Deployment on Raspberry Pi 5 with ONNX Runtime CPU, a 22-second per-image worker limit, bounded in-memory image buffers and single-worker scheduling with explicit 429 back-pressure.",
+      "whyTitle": "Why this architecture",
+      "whyBody": "Of every route measured, only the frozen SigLIP 2 line met the Pi 5 latency budget (warm P95 about 0.65 s for a single crop view), produced matching outputs across Pi CPU, Windows CPU and RTX CUDA in the recorded tests, and already had a complete release chain from 12 classes. Freezing the shared encoder allows feature-cache reuse and incremental head expansion without re-scoring — which is how 1.3.0 grew to 237 classes by 1.3.9. Heavy VLMs were rejected for latency and for systematic errors on parts, processing states and look-alike names; end-to-end detectors were rejected for measured recall and over-acceptance."
+    },
+    "timeline": {
+      "title": "Development Timeline",
+      "lead": "Released visual classes per public production version.",
+      "chartTitle": "Released recognition classes by version",
+      "chartSubtitle": "Public production releases of the CookWhat vision line, 2026-12.",
+      "yLabel": "Classes",
+      "classesUnit": "classes",
+      "tableToggle": "View as table",
+      "versionCol": "Version",
+      "classesCol": "Classes"
+    },
+    "mlops": {
+      "title": "MLOps & Engineering",
+      "lead": "The research system was built to survive interruption: jobs are resumable, releases are traceable to a pinned source and manifest, and rollbacks are verified against recorded hashes.",
+      "i1": "Automated data acquisition with shared rate-limiting and back-off for Commons / Open Images queries; overnight batches ingest and reconcile thousands of images.",
+      "i2": "Windows GPU task scheduling through Task Scheduler and a hidden WSL launcher, with a shared GPU lock and exit codes passed back to the coordinator.",
+      "i3": "Checkpoint recovery — per-task heartbeats, results and logs; cross-host SHA-256 reconciliation; corrupted remote receipts are quarantined instead of overwriting valid compute evidence.",
+      "i4": "Feature caching in SQLite keyed by model hash and geometry, cutting repeat encoding to a fraction of a percent of views in large evaluation runs.",
+      "i5": "Model version management — release directories named by source commit and manifest digest, fitted-head receipts checked against frozen manifests.",
+      "i6": "Release acceptance — hash verification, service-user API preflight, real-photo public browser acceptance, and automatic rollback on failure (1.3.0 rolled back to 1.2.1 on first install; 1.3.6 trial was rolled back within four minutes).",
+      "i7": "Regression suites covering privacy, the full upload path and product flows, run before every public cut-over.",
+      "i8": "Research archival — Pi, Windows and record groups archived with SHA-256 and restore verification before any source cleanup."
+    },
+    "privacy": {
+      "title": "Privacy & Security",
+      "lead": "Household photos may contain sensitive personal information. Recognition is designed to run without handing the photo to an external AI service.",
+      "i1": "Inference on a self-hosted server — photos are held only in bounded in-memory buffers on the home Raspberry Pi 5, released after each image, with short task-metadata retention. No third-party AI inference service and no paid vision or LLM API is called at runtime.",
+      "i2": "User confirmation is mandatory — recognition candidates are not added to the ingredient list automatically. The 185 Beta classes are enabled by default but can be switched off, and every candidate is explicitly confirmed or corrected by the user, with a per-image cap.",
+      "i3": "Optional feedback records only model version, ingredient id and action — not the photo, user or task identity — and requires consent and CSRF protection.",
+      "i4": "Production data handling — user uploads are not used to expand training data; training reuse requires separate authorization. The vision worker runs with hard memory limits, no swap and no core dumps; accounts use HttpOnly/Secure/SameSite cookies and personalized responses are served no-store. These measures reduce exposure but no system can guarantee absolute security."
+    },
+    "limits": {
+      "title": "Current Limitations",
+      "lead": "Stated plainly, because an honest portfolio page has to say where the system stops.",
+      "i1": "Beta classes can produce both false positives and missed detections. Complex real-world photos (for example crowded fridge drawers) still have known recall gaps that offset crops only partly recover.",
+      "i2": "Visually equivalent ingredients cannot always be distinguished from pixels alone — salt vs sugar, some flours and starches, similar meat cuts, tofu vs cheese, crab vs shrimp. The system returns a validated parent category or parallel candidates instead of forcing a specific identity.",
+      "i3": "Class count is coverage, not accuracy. 237 classes share one release, but per-class reliability varies and is gated by class-specific thresholds; weakly calibrated heads are not equivalent to independently evaluated accuracy.",
+      "i4": "Candidate image counts in the research record are data-coverage snapshots, not effective training-sample counts. Evaluation figures come from frozen held-out sets, and some categories still lack strict independent positive examples."
+    },
+    "roadmap": {
+      "title": "Future Roadmap",
+      "lead": "Directions under consideration after the 1.3.9 seal. Everything on this list is future planning — none of it is implemented in the released product.",
+      "plannedBadge": "Planned",
+      "r1": "Scale ingredient coverage toward 300 and 600+ classes, and in the long run joint coverage of the full 1,181-entity ingredient ontology through visual recognition, OCR, barcode and semantic matching combined — not pure vision alone.",
+      "r2": "OCR and barcode fusion for packaged goods, building on the existing GTIN index and OCR prototypes.",
+      "r3": "Fine-grained visual discrimination for look-alike ingredients, with hierarchical evidence instead of forced single answers.",
+      "r4": "Active learning loops driven by user-confirmed corrections.",
+      "r5": "Knowledge distillation from multi-teacher ensembles, plus further edge inference optimization.",
+      "r6": "Personalized recipe recommendation on top of kitchen inventory and favorites.",
+      "r7": "A native mobile application.",
+      "r8": "Resource-Efficient AI — ARM CPU model quantization, knowledge distillation, adaptive region detection, dynamic compute budgets, and quantified trade-offs between recognition accuracy and resource usage."
+    },
+    "cta": {
+      "title": "Try CookWhat",
+      "body": "The application is live and free to use anonymously. Take a photo of your fridge, confirm what you actually have, and see what you can cook tonight.",
+      "try": "Open Live Demo"
+    },
+    "githubLabel": "GitHub Profile",
+    "githubNote": "The CookWhat source repository is private; this links to the author’s public GitHub profile.",
+    "edge": {
+      "title": "Resource-Constrained Edge Computing",
+      "lead": "The whole product runs on one self-hosted Raspberry Pi 5 — CPU only. This is the engineering ledger of what that constraint costs, and how 237-class recognition is made usable within it.",
+      "cpuTitle": "CPU-only inference, no GPU at serving time",
+      "cpuBody": "Production inference is ONNX Runtime on the Pi 5 CPU. The RTX 3070 Ti appears only offline, for fitting scoring heads and running teachers. A ready-made visual INT8 encoder graph could not be loaded by the Pi CPU provider, so the released encoder runs FP32 — and the latency and memory budget is planned around that fact rather than around a hoped-for quantization win.",
+      "tradeoffTitle": "Coverage versus latency",
+      "tradeoffBody": "Coverage is bought with views: each photo is scored as the whole image plus 9 overlapping regions and 13 offset regions, capped at 23 views, inside an 18-second region-strategy budget and a 22-second hard per-image limit. More views recover small ingredients in crowded fridge photos; they also cost seconds. The 15.86 s figure is the single-photo end-to-end P95 of a 17-photo public HTTPS acceptance run (16.21 s in isolated acceptance) — not pure model inference time and not a large-scale concurrency benchmark. The system targets non-real-time photo recognition: under Raspberry Pi 5 CPU constraints it deliberately accepts a reasonable wait in exchange for fuller ingredient coverage, while a warm single crop view still scores in about 0.65 s P95.",
+      "reuseTitle": "Feature reuse as the second lever",
+      "reuseBody": "Embeddings are cached by model hash, deterministic preprocessing and photo/box geometry, and cache hits are not re-encoded. In the offline research and evaluation phase, large runs reached 99.88% view-level feature-cache reuse — a development-stage figure, not a production user-request cache hit rate — which is what made repeated rounds of fitting and acceptance affordable on this hardware.",
+      "acceptTitle": "What the trade-off deliberately accepts",
+      "acceptBody": "Sub-second full-photo latency is not attempted. The budget is spent on class coverage and an honest confirmation step instead: the system is designed to reject uncertain or unknown ingredients, and look-alikes are offered as parallel candidates. The Beta layer is on by default but can be switched off. Memory is bounded (a hardened worker with a hard memory cap, no swap, no core dumps) so a burst of uploads degrades as back-pressure rather than as an outage."
+    },
+    "contrib": {
+      "title": "Engineering Contributions",
+      "lead": "What was designed, chosen and shipped across the stack — from system architecture to a product someone can use tonight.",
+      "c1Title": "System design",
+      "c1Body": "Two-layer architecture: an edge recognition path feeding a deterministic recipe engine, behind a path-whitelisting proxy with credential stripping, body limits and timeouts. Session-scoped photo handling, mandatory user confirmation, and accounts with kitchen inventory and favorites on top of an anonymous mode.",
+      "c2Title": "Model selection",
+      "c2Body": "Benchmarked Qwen3-VL / InternVL VLMs, OWL-ViT and Grounding DINO open-vocabulary detection, and D-FINE / RF-DETR student detectors against a frozen 31-photo diagnostic set, and documented why each was rejected for latency, recall or over-acceptance. Selected the frozen SigLIP 2 encoder line on measured evidence: usable Pi latency, consistent outputs across test devices, and an existing release chain.",
+      "c3Title": "Specialist training",
+      "c3Body": "Fitted class-specific scoring heads on frozen 768-dimension embeddings with an RTX 3070 Ti — three-head scoring for standard classes and a 185×768 Beta matrix — built on evidence-graded multi-teacher pseudo-labels (Grounding DINO localization, VLM semantics, SAM 2.1 mask quality) with human review, source-group isolation and a feature cache that cut repeat encoding to a fraction of a percent of views.",
+      "c4Title": "Edge deployment",
+      "c4Body": "ONNX Runtime CPU serving on Raspberry Pi 5 with the released 23-view crop policy, an 18-second region budget and a 22-second hard per-image limit, bounded in-memory buffers, single-worker scheduling with explicit back-pressure, and version-pinned release directories so a rollback restores a tested code, dependency and data set together.",
+      "c5Title": "MLOps",
+      "c5Body": "Resumable task scheduling across a Pi supervisor and Windows GPU workers, SHA-256 cross-host reconciliation, per-task heartbeats and receipts, quarantine of corrupted checkpoints instead of overwriting valid compute evidence, and release acceptance with real-photo public browser checks and automatic rollback on failure.",
+      "c6Title": "Product delivery",
+      "c6Body": "Shipped a bilingual product live at hyatin.com/cookwhat — photo recognition, confirmation and correction, ingredient search, ranked recommendations with missing-ingredient roles, full recipe detail with source licensing, kitchen profiles, accounts and favorites — verified in a 17-photo public HTTPS acceptance run and kept in maintenance since the 1.3.9 release."
+    }
+  }
+}

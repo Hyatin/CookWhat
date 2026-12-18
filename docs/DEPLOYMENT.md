@@ -46,6 +46,13 @@ are untouched, and no `users.sqlite` migration is required.
   `.next` snapshot) and restart the service. Because no user database
   schema changed, rollback is a pure code/config switch; the local email
   store file can remain on disk unused.
+* Route normalization (same release): canonical app entry `/cookwhat` is
+  served by the Mainweb proxy; `/cook`, `/Cook`, `/CookWhat` and case
+  variants 308-redirect to `/cookwhat` (query/sub-path kept); `/cook/api/v1`
+  and `/cook/static` stay untouched. Implemented in Mainweb
+  (`src/lib/cook-proxy.ts`, `src/app/cookwhat/[[...path]]/route.ts`,
+  `src/proxy.ts` middleware, canonical header injection, sitemap). No
+  CookWhat backend change and no Cloudflare Tunnel change were required.
 
 ## Restore / reproduce later
 

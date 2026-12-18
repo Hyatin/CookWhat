@@ -15,6 +15,6 @@ The entries below describe reported product releases; they are not a complete li
 | 1.3.5 | 49 classes |
 | 1.3.7 | 59 classes, standard and optional experimental tiers |
 | 1.3.9 (17 December 2026) | 237 participating classes (52 standard + 185 Beta); default-on Beta, confirmation-first interaction, production acceptance, research paused |
-| 1.3.10 (18 December 2026) | Account maintenance: public registration with 6-digit email verification, forgot-password reset with session revocation, persistent rate limits and email quotas, bilingual account UI; transactional mail is now shared Mainweb infrastructure with the Hyatin brand (Brevo SMTP Relay) plus a monthly SMTP health check |
+| 1.3.10 (18 December 2026) | Account maintenance: public registration with 6-digit email verification, forgot-password reset with session revocation, persistent rate limits and email quotas, bilingual account UI; transactional mail is now shared Mainweb infrastructure with the Hyatin brand (Brevo SMTP Relay) plus a monthly SMTP health check; canonical app entry moved to /cookwhat with 308 redirects from legacy /cook and case variants (API and static paths unchanged, canonical link + sitemap) |
 
 1.3.6 and 1.3.8 were candidate packages in the reported development history; they are not counted as public deployment milestones here. The first development phase ended after archive verification and storage maintenance.

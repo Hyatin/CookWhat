@@ -209,6 +209,20 @@ monthly send keeps the Brevo SMTP key active (unused keys expire after 90
 days). See `OPERATIONS.md` for commands, log viewing, disabling and key
 rotation.
 
+## Public entry, redirects and cookies (1.3.10)
+
+The canonical application page is `https://hyatin.com/cookwhat` (canonical
+`<link>` and `Link: rel=canonical` header are injected by the Mainweb proxy;
+`/sitemap.xml` lists `/cookwhat` and `/projects/cookwhat`). Legacy page
+entries `/cook`, `/Cook`, `/CookWhat` and other case variants return **308**
+to `/cookwhat` with query string and sub-path preserved. Backend API paths
+(`/cook/api/v1/...`) and static assets (`/cook/static/...`) are **not**
+redirected, so the app served at `/cookwhat` keeps loading its assets and
+calling the same account/vision endpoints; no backend migration was needed.
+Session cookies keep `Path=/` with the `__Host-` prefix and work identically
+under `/cookwhat`; the vision session cookie remains scoped to its existing
+`/cook/api/v1/vision` path. `/projects/cookwhat` is unchanged.
+
 ## Local data stores
 
 New local file (created on first use, directory 0700, file 0600):

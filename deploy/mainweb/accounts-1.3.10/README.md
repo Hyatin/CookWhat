@@ -57,3 +57,15 @@ unused; no existing database was migrated.
   `scripts/smtp-healthcheck.mjs` in the production Mainweb tree): monthly
   SMTP health check; systemd units and installer live under
   `deploy/smtp_healthcheck/` in the CookWhat repository.
+
+## Route normalization (same release)
+
+Canonical app entry: `/cookwhat`. Legacy `/cook`, `/Cook`, `/CookWhat` and
+other case variants 308-redirect to `/cookwhat` preserving query and
+sub-path; `/cook/api/v1/...` and `/cook/static/...` remain unredirected.
+Files: `lib/cook-proxy.ts` (shared proxy implementation), `app/cook/[[...path]]/route.ts`
+and `app/cookwhat/[[...path]]/route.ts` (thin wrappers), `src-proxy.ts`
+(Next middleware: redirects + admin auth), `app/sitemap.ts`, updated links in
+app/data/locales, `app/api/site-auth/[action]/route.ts` (`/cookwhat#sign-in`).
+The proxy injects `<link rel="canonical" href="https://hyatin.com/cookwhat">`
+and a `Link` header on the app HTML page.
