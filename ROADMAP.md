@@ -2,7 +2,7 @@
 
 ## Current status
 
-CookWhat 1.3.9 Beta is deployed. Concentrated research is paused and compute is not continuously running. Improvements should be driven by actual use, maintenance needs and evidence.
+CookWhat 1.3.10 is deployed, retaining the 1.3.9 Beta vision worker unchanged. Concentrated research is paused and compute is not continuously running. Improvements should be driven by actual use, maintenance needs and evidence.
 
 ## Potential next phases (not committed release dates)
 
