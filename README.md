@@ -12,24 +12,26 @@ Select ingredients manually, or upload a photograph, review the suggested ingred
 
 | Measure | Reported production result |
 | --- | --- |
-| Deployed application | Phase II (vision 1.3.9 Beta unchanged) |
+| Deployed application | 1.4.1 (Phase II; 237 vision classes unchanged) |
 | Recognition vocabulary | 237 active ingredient classes |
 | Recognition tiers | 52 standard + 185 optional Beta (enabled by default) |
-| Recipe catalogue | 26,195 total recipe records: 2,855 preserved + 23,340 added (owner-only expansion) |
+| Recipe catalogue | 26,195 total recipe records: 2,855 preserved + 23,340 added; publicly searchable and recommendable |
 | Ingredient ontology | 3,631 canonical ingredients |
 | Public photo processing | P95 15.86 s in the 1.3.9 17-photo browser acceptance run |
 | Production backend / inference | Self-hosted Raspberry Pi 5, CPU-only inference |
 | Development compute | RTX 3070 Ti laptop GPU (8 GB), Windows/WSL2 |
-| Image coverage (owner catalogue) | 45.64% real photos; 100% including category illustrations |
+| Catalogue image coverage | 45.64% real photos; 100% including category illustrations |
 | Bilingual recipe coverage | 10.90%; original-language fallback for the remaining recipes |
-| Phase II acceptance | 48 regression tests passed; focused API and mobile checks passed |
+| Phase II acceptance | 48 initial regression tests; 8 hotfix tests; focused API and browser checks passed |
 | Project phase | Phase II deployed; catalogue expansion paused |
 
-The figures are reported by the 19 December 2026 Phase II release and successful local production health check; they have not been independently reproduced from this repository. Historical vision latency remains from the 1.3.9 acceptance run. The expanded catalogue and unverified source photos are restricted to the owner's account by server-side access control, rather than advertised as publicly available. In particular, 237 is the number of active classes, **not an accuracy score**. Beta suggestions may contain false positives and omissions. Every candidate requires human confirmation.
+The figures are reported by the 19 December 2026 Phase II release and successful local production health check; they have not been independently reproduced from this repository. Historical vision latency remains from the 1.3.9 acceptance run. The 1.4.1 hotfix on the same day removed the owner-only restriction on catalogue discovery and recommendations. Source URLs and permission status remain recorded; public catalogue availability does not establish redistribution permission. In particular, 237 is the number of active classes, **not an accuracy score**. Beta suggestions may contain false positives and omissions. Every candidate requires human confirmation.
 
 > **Repository scope:** this repository contains a selected 1.3.9-era source snapshot with the 1.3.10 maintenance increment from the maintainer's Pi working tree, including web/API code, recommendation logic, vision inference, incremental fitting, release assembly and tests. The production catalogue, model weights, complete training evidence, generated bundles and some host-specific deployment inputs remain in the private archive. Phase II's deployed source, database and assets remain in the private production release archive; this documentation update does not claim to synchronize them. Cloning the repository does **not** recreate the exact deployed service.
 
 ## Phase II catalogue delivery — 19 December 2026
+
+The 1.4.1 hotfix enables full-catalogue guest and signed-in recommendations, cuisine filters (including unclassified), match and cooking-time ordering before pagination, and persistent guest kitchen/seasoning settings that participate in ranking. Eight targeted regression tests and isolated Chromium desktop/mobile and ordinary-account checks passed; the production hotfix passed its health check. Guest recommendations and the new UI controls were also checked on the live site.
 
 - Froze 23,343 ingredient-mapped candidates and imported 23,340 after deduplication, preserving all 2,855 original recipes, IDs, account data and 2,835 existing Qwen outputs.
 - Expanded the ingredient ontology from 1,181 to 3,631 entities with stable identities and localized names; preserved all 237 vision classes.
