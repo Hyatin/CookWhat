@@ -2,7 +2,7 @@
 
 ## Current status
 
-CookWhat Phase II was deployed on 19 December 2026, retaining the 1.3.9 Beta vision worker and its 237 classes unchanged. The catalogue is frozen at 26,195 records (expanded records owner-only), 3,631 ingredients and 10.90% bilingual recipe coverage. Concentrated research is paused and compute is not continuously running. Improvements should be driven by actual use, maintenance needs and evidence.
+CookWhat Phase II (1.4.1) was deployed on 19 December 2026, retaining the 1.3.9 Beta vision worker and its 237 classes unchanged. The catalogue is frozen at 26,195 publicly searchable and recommendable records, 3,631 ingredients and 10.90% bilingual recipe coverage. Concentrated research is paused and compute is not continuously running. Improvements should be driven by actual use, maintenance needs and evidence.
 
 ## Potential next phases (not committed release dates)
 
