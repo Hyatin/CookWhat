@@ -8,27 +8,37 @@ CookWhat answers a practical question: **What can I cook with the ingredients I 
 
 Select ingredients manually, or upload a photograph, review the suggested ingredients, and discover recipes ranked by what you have, what is missing and what kitchen equipment is available.
 
-## Release snapshot — 18 December 2026
+## Phase II release snapshot — 19 December 2026
 
 | Measure | Reported production result |
 | --- | --- |
-| Deployed application | 1.3.10 (vision 1.3.9 Beta) |
+| Deployed application | Phase II (vision 1.3.9 Beta unchanged) |
 | Recognition vocabulary | 237 active ingredient classes |
 | Recognition tiers | 52 standard + 185 optional Beta (enabled by default) |
-| Recipe catalogue | 2,855 active recipes (production data rechecked on 17 Dec 2026); 2,703 distinct dishes at the 1.2.1 baseline |
-| Ingredient ontology | 1,181 canonical ingredients (production data rechecked on 17 Dec 2026) |
+| Recipe catalogue | 26,195 total recipe records: 2,855 preserved + 23,340 added (owner-only expansion) |
+| Ingredient ontology | 3,631 canonical ingredients |
 | Public photo processing | P95 15.86 s in the 1.3.9 17-photo browser acceptance run |
 | Production backend / inference | Self-hosted Raspberry Pi 5, CPU-only inference |
 | Development compute | RTX 3070 Ti laptop GPU (8 GB), Windows/WSL2 |
-| Project phase | Deployed · maintenance phase |
+| Image coverage (owner catalogue) | 45.64% real photos; 100% including category illustrations |
+| Bilingual recipe coverage | 10.90%; original-language fallback for the remaining recipes |
+| Phase II acceptance | 48 regression tests passed; focused API and mobile checks passed |
+| Project phase | Phase II deployed; catalogue expansion paused |
 
-The figures are documented production acceptance measurements and a 17 December 2026 read-only catalogue recheck, not independently reproduced from this repository. In particular, 237 is the number of active classes, **not an accuracy score**. Beta suggestions may contain false positives and omissions. Every candidate requires human confirmation.
+The figures are reported by the 19 December 2026 Phase II release and successful local production health check; they have not been independently reproduced from this repository. Historical vision latency remains from the 1.3.9 acceptance run. The expanded catalogue and unverified source photos are restricted to the owner's account by server-side access control, rather than advertised as publicly available. In particular, 237 is the number of active classes, **not an accuracy score**. Beta suggestions may contain false positives and omissions. Every candidate requires human confirmation.
 
-> **Repository scope:** this repository contains a selected 1.3.9-era source snapshot with the 1.3.10 maintenance increment from the maintainer's Pi working tree, including web/API code, recommendation logic, vision inference, incremental fitting, release assembly and tests. The production catalogue, model weights, complete training evidence, generated bundles and some host-specific deployment inputs remain in the private archive. Cloning the repository does **not** recreate the exact deployed service.
+> **Repository scope:** this repository contains a selected 1.3.9-era source snapshot with the 1.3.10 maintenance increment from the maintainer's Pi working tree, including web/API code, recommendation logic, vision inference, incremental fitting, release assembly and tests. The production catalogue, model weights, complete training evidence, generated bundles and some host-specific deployment inputs remain in the private archive. Phase II's deployed source, database and assets remain in the private production release archive; this documentation update does not claim to synchronize them. Cloning the repository does **not** recreate the exact deployed service.
+
+## Phase II catalogue delivery — 19 December 2026
+
+- Froze 23,343 ingredient-mapped candidates and imported 23,340 after deduplication, preserving all 2,855 original recipes, IDs, account data and 2,835 existing Qwen outputs.
+- Expanded the ingredient ontology from 1,181 to 3,631 entities with stable identities and localized names; preserved all 237 vision classes.
+- Added category illustrations for recipes without source photos, and retained source links when available. Unknown quantities, cooking times and cuisines are not invented.
+- Next priority: Chinese–English recipe translation using MiMo once the quota renews in January 2027, subject to availability; no further catalogue expansion is scheduled.
 
 ## 1.3.10 maintenance release — 18 December 2026
 
-The public application now uses [hyatin.com/cookwhat](https://hyatin.com/cookwhat). Legacy page URLs redirect to the canonical route; existing `/cook/api/v1/` and `/cook/static/` paths remain compatible.
+The 1.3.10 release established [hyatin.com/cookwhat](https://hyatin.com/cookwhat). Legacy page URLs redirect to the canonical route; existing `/cook/api/v1/` and `/cook/static/` paths remain compatible.
 
 - Site-wide account identity is provided by Supabase Auth through Mainweb. Registration requires email ownership verification; password recovery uses email codes.
 - Hyatin-branded transactional email uses Brevo SMTP Relay with validated STARTTLS, persistent limits and a monthly systemd health check on the Pi. The application adds no tracking; Brevo may add anonymous provider-level tracking.
@@ -48,7 +58,7 @@ Photos are uploaded over HTTPS to the self-hosted server; inference runs there, 
 ## Product features
 
 - Ingredient-first recipe discovery, including missing main ingredients, seasonings and equipment.
-- Chinese/English recipe descriptions and cooking steps; Dutch ingredient search.
+- Chinese/English interface and ingredient search, Dutch ingredient search, and bilingual recipe content where available; untranslated recipes retain the source language.
 - Photo-based suggestions with manual confirmation, correction, deletion and addition.
 - Cuisine and cooking-time filters, favorites and persistent kitchen settings.
 - User-controlled ingredient exclusions and explicit uncertainty around allergen evidence.
@@ -66,7 +76,7 @@ flowchart TD
     G[Manual ingredient search] --> F
     F --> H[Canonical ingredient ontology]
     H --> I[Recipe retrieval and ranking]
-    J[(Bilingual recipe catalogue)] --> I
+    J[(Recipe catalogue)] --> I
     K[Kitchen equipment and preferences] --> I
     I --> L[Recipe detail and missing ingredients]
 ```
@@ -114,7 +124,7 @@ The deployed inference path does not require a cloud vision-language model per r
 
 ## Project status
 
-The first concentrated development phase concluded on 17 December 2026. The 18 December application maintenance release did not restart research. Production remains online on the Raspberry Pi 5; research schedulers have been disabled and historical artifacts archived. The project is in maintenance, with improvements driven by observed defects and user feedback rather than continuous background training. See the [public project showcase](https://hyatin.com/projects/cookwhat) for screenshots, bilingual presentation and the development timeline.
+Phase II was deployed on 19 December 2026 after the first vision phase and the 18 December account maintenance release. Production remains online on the Raspberry Pi 5. The catalogue is frozen at the reported 26,195 records; the next planned work is bilingual translation in January 2027 when the MiMo quota renews, with targeted fixes driven by real use. Continuous training and expansion remain paused. See the [public project showcase](https://hyatin.com/projects/cookwhat) for screenshots, bilingual presentation and the development timeline.
 
 ## Code and data availability
 
