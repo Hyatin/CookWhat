@@ -30,8 +30,12 @@ def test_deployment_paths(tmp_path, base):
             for path in {"/", base or "/", base + "/"}:
                 page = await client.get(path)
                 assert page.status_code == 200 and f'href="{base}/static/style.css"' in page.text
+                assert f'href="{base}/static/hyatin-design-tokens.css"' in page.text
+                assert '<html lang="zh-CN" class="hy-cookwhat">' in page.text
                 assert '<option value="chinese" data-zh=' in page.text
             assert (await client.get(base + "/static/app.js")).status_code == 200
+            for asset in ["hyatin-design-tokens.css", "fonts/geist-latin.woff2", "fonts/geist-mono-latin.woff2"]:
+                assert (await client.get(base + "/static/" + asset)).status_code == 200
             assert (await client.head(base + "/api/v1/health")).status_code == 200
             result = await client.post(base + "/api/v1/recommendations",
                 json={"user_ingredients":["tomato","egg"],"user_equipment":["wok"]})

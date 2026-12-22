@@ -1,0 +1,245 @@
+/* ==========================================================================
+   Hyatin Design System v1.0.0 — Design Tokens
+   Vendored into CookWhat from Mainweb commit 1a82a43
+   (hyatin-design-tokens.css; source repository /home/hyatin/Mainweb).
+   Build-time copy only — CookWhat has no runtime dependency on Mainweb.
+   Extracted from hyatin.com production (2026-12-22)
+   Sources: hyatin-home/src/app/globals.css, components, hooks/use-theme.ts;
+            CookWhat /cook/static/style.css; ChronoGestalt 0.7.3-preview.2.
+   Usage: import/copy into an app; light is default, dark = <html class="dark">.
+   No dependencies; no runtime service. Values are the production values.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Public site semantic tokens (Mainweb :root)
+   -------------------------------------------------------------------------- */
+:root,
+:host {
+  color-scheme: light;
+
+  /* Surfaces & text */
+  --background: oklch(1 0 0);                 /* #ffffff */
+  --foreground: oklch(0.145 0 0);             /* #0a0a0a */
+  --card: oklch(1 0 0);                       /* #ffffff */
+  --card-foreground: oklch(0.145 0 0);        /* #0a0a0a */
+  --popover: oklch(1 0 0);                    /* #ffffff */
+  --popover-foreground: oklch(0.145 0 0);     /* #0a0a0a */
+
+  /* Primary accent (blue) */
+  --primary: oklch(0.55 0.2 250);             /* #0071df */
+  --primary-foreground: oklch(0.985 0 0);     /* #fafafa */
+
+  /* Secondary / muted / accent surfaces */
+  --secondary: oklch(0.97 0 0);               /* #f5f5f5 */
+  --secondary-foreground: oklch(0.205 0 0);   /* #171717 */
+  --muted: oklch(0.97 0 0);                   /* #f5f5f5 */
+  --muted-foreground: oklch(0.556 0 0);       /* #737373 */
+  --accent: oklch(0.97 0 0);                  /* #f5f5f5 */
+  --accent-foreground: oklch(0.205 0 0);      /* #171717 */
+
+  /* Feedback & lines */
+  --destructive: oklch(0.577 0.245 27.325);   /* #e7000b */
+  --border: oklch(0.922 0 0);                 /* #e5e5e5 */
+  --input: oklch(0.922 0 0);                  /* #e5e5e5 */
+  --ring: oklch(0.55 0.2 250);                /* #0071df */
+
+  /* Charts (neutral sequence) */
+  --chart-1: oklch(0.87 0 0);                 /* #d4d4d4 */
+  --chart-2: oklch(0.556 0 0);                /* #737373 */
+  --chart-3: oklch(0.439 0 0);                /* #525252 */
+  --chart-4: oklch(0.371 0 0);                /* #404040 */
+  --chart-5: oklch(0.269 0 0);                /* #262626 */
+
+  /* Sidebar (site convention) */
+  --sidebar: oklch(0.985 0 0);                /* #fafafa */
+  --sidebar-foreground: oklch(0.145 0 0);     /* #0a0a0a */
+  --sidebar-primary: oklch(0.55 0.2 250);     /* #0071df */
+  --sidebar-primary-foreground: oklch(0.985 0 0); /* #fafafa */
+  --sidebar-accent: oklch(0.97 0 0);          /* #f5f5f5 */
+  --sidebar-accent-foreground: oklch(0.205 0 0);  /* #171717 */
+  --sidebar-border: oklch(0.922 0 0);         /* #e5e5e5 */
+  --sidebar-ring: oklch(0.55 0.2 250);        /* #0071df */
+
+  /* Status badge text (light) — backgrounds use *-bg tokens below */
+  --hy-status-active: #00a544;                /* green-600 */
+  --hy-status-info: #155dfc;                  /* blue-600 */
+  --hy-status-warning: #cd8900;               /* yellow-600 */
+  --hy-status-active-bg: rgb(0 199 88 / 0.1); /* green-500/10 */
+  --hy-status-info-bg: rgb(48 128 255 / 0.1); /* blue-500/10 */
+  --hy-status-warning-bg: rgb(237 178 0 / 0.1); /* yellow-500/10 */
+}
+
+.dark {
+  color-scheme: dark;
+
+  --background: oklch(0.13 0.01 260);         /* #05070b */
+  --foreground: oklch(0.95 0 0);              /* #eeeeee */
+  --card: oklch(0.18 0.01 260);               /* #0f1216 */
+  --card-foreground: oklch(0.95 0 0);         /* #eeeeee */
+  --popover: oklch(0.18 0.01 260);            /* #0f1216 */
+  --popover-foreground: oklch(0.95 0 0);      /* #eeeeee */
+
+  --primary: oklch(0.65 0.2 250);             /* #0091ff */
+  --primary-foreground: oklch(0.13 0.01 260); /* #05070b */
+
+  --secondary: oklch(0.22 0.01 260);          /* #181b1f */
+  --secondary-foreground: oklch(0.95 0 0);    /* #eeeeee */
+  --muted: oklch(0.22 0.01 260);              /* #181b1f */
+  --muted-foreground: oklch(0.65 0 0);        /* #8f8f8f */
+  --accent: oklch(0.22 0.01 260);             /* #181b1f */
+  --accent-foreground: oklch(0.95 0 0);       /* #eeeeee */
+
+  --destructive: oklch(0.704 0.191 22.216);   /* #ff6467 */
+  --border: oklch(1 0 0 / 10%);               /* #ffffff1a */
+  --input: oklch(1 0 0 / 15%);                /* #ffffff26 */
+  --ring: oklch(0.65 0.2 250);                /* #0091ff */
+
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+
+  --sidebar: oklch(0.18 0.01 260);
+  --sidebar-foreground: oklch(0.95 0 0);
+  --sidebar-primary: oklch(0.65 0.2 250);
+  --sidebar-primary-foreground: oklch(0.13 0.01 260);
+  --sidebar-accent: oklch(0.22 0.01 260);
+  --sidebar-accent-foreground: oklch(0.95 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.65 0.2 250);
+
+  --hy-status-active: #05df72;                /* green-400 */
+  --hy-status-info: #54a2ff;                  /* blue-400 */
+  --hy-status-warning: #fac800;               /* yellow-400 */
+}
+
+/* --------------------------------------------------------------------------
+   2. Shared scales, typography, layout, motion
+   -------------------------------------------------------------------------- */
+:root,
+:host {
+  /* Radius: base 0.625rem (10px); scale mirrors globals.css @theme inline */
+  --radius: 0.625rem;
+  --hy-radius-sm: calc(var(--radius) * 0.6);  /* 6px */
+  --hy-radius-md: calc(var(--radius) * 0.8);  /* 8px */
+  --hy-radius-lg: var(--radius);              /* 10px */
+  --hy-radius-xl: calc(var(--radius) * 1.4);  /* 14px */
+  --hy-radius-2xl: calc(var(--radius) * 1.8); /* 18px */
+  --hy-radius-3xl: calc(var(--radius) * 2.2); /* 22px */
+  --hy-radius-4xl: calc(var(--radius) * 2.6); /* 26px */
+
+  /* Fonts: mirrors fixed Mainweb globals.css (v1.0.0):
+     --font-sans: var(--font-geist-sans), "PingFang SC", "Microsoft YaHei",
+                  "Noto Sans CJK SC", ui-sans-serif, system-ui, sans-serif;
+     Dependency: the app must load Geist / Geist Mono (next/font or @font-face);
+     otherwise the CJK/system fallbacks apply. Tailwind v4 apps can set
+     --font-sans: var(--hy-font-sans); --font-mono: var(--hy-font-mono); */
+  --hy-font-sans: "Geist", "Geist Fallback", "PingFang SC", "Microsoft YaHei",
+    "Noto Sans CJK SC", ui-sans-serif, system-ui, sans-serif;
+  --hy-font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace,
+    SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New",
+    monospace;
+  --hy-font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  /* Type scale (Tailwind v4 actual sizes and line heights) */
+  --hy-text-xs: 0.75rem;    --hy-leading-xs: calc(1 / 0.75);
+  --hy-text-sm: 0.875rem;   --hy-leading-sm: calc(1.25 / 0.875);
+  --hy-text-base: 1rem;     --hy-leading-base: 1.5;
+  --hy-text-lg: 1.125rem;   --hy-leading-lg: calc(1.75 / 1.125);
+  --hy-text-xl: 1.25rem;    --hy-leading-xl: calc(1.75 / 1.25);
+  --hy-text-2xl: 1.5rem;    --hy-leading-2xl: calc(2 / 1.5);
+  --hy-text-3xl: 1.875rem;  --hy-leading-3xl: calc(2.25 / 1.875);
+  --hy-text-4xl: 2.25rem;   --hy-leading-4xl: calc(2.5 / 2.25);
+  --hy-text-5xl: 3rem;      --hy-leading-5xl: 1;
+  --hy-text-6xl: 3.75rem;   --hy-leading-6xl: 1;
+  --hy-tracking-tight: -0.025em;
+  --hy-tracking-wide: 0.025em;
+  --hy-tracking-widest: 0.1em;
+  --hy-leading-snug: 1.375;
+  --hy-leading-relaxed: 1.625;
+
+  /* Spacing & layout */
+  --hy-spacing: 0.25rem;
+  --hy-page-gutter: 1rem;          /* px-4 */
+  --hy-nav-height: 3.5rem;         /* h-14 (renders 57px incl. 1px border) */
+  --hy-section-padding-y: 4rem;    /* py-16 */
+  --hy-container-2xl: 42rem;       /* max-w-2xl: journal / narrow column */
+  --hy-container-lg: 32rem;        /* max-w-lg: paragraph limit */
+  --hy-container-sm: 24rem;        /* max-w-sm: login form */
+  --hy-container-4xl: 56rem;       /* max-w-4xl: detail / cv / contact */
+  --hy-container-6xl: 72rem;       /* max-w-6xl: home sections / lists */
+
+  /* Effects */
+  --hy-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1),
+    0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --hy-blur-nav: 16px;             /* backdrop-blur-lg */
+  --hy-focus-ring-width: 3px;      /* button focus-visible:ring-3 */
+  --hy-focus-ring-input: 2px;      /* input focus:ring-2 */
+
+  /* Motion (Tailwind v4 defaults) */
+  --hy-duration: 150ms;
+  --hy-duration-slow: 200ms;
+  --hy-ease: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Breakpoints (Tailwind defaults used by site: sm / md / lg) */
+  --hy-bp-sm: 40rem;   /* 640px */
+  --hy-bp-md: 48rem;   /* 768px */
+  --hy-bp-lg: 64rem;   /* 1024px */
+}
+
+/* --------------------------------------------------------------------------
+   3. CookWhat compatibility alias
+   The live /cookwhat stylesheet maps Mainweb tokens to its own names.
+   Apply class="hy-cookwhat" (or copy these aliases) inside the app root.
+   -------------------------------------------------------------------------- */
+.hy-cookwhat {
+  /* Mirrors the live /cook/static/style.css aliases. Apply only on the
+     CookWhat app root: --muted and --accent intentionally take CookWhat's
+     text/action meaning inside this scope; do not mix with public components
+     that expect the public --muted/--accent surface tokens. */
+  --surface: var(--background);
+  --ink: var(--foreground);
+  --muted: var(--muted-foreground);
+  --line: var(--border);
+  --accent: var(--primary);
+  --accent-ink: var(--primary-foreground);
+  --subtle: var(--secondary);
+  --card: var(--surface);
+  font-family: var(--hy-font-sans);
+}
+
+/* --------------------------------------------------------------------------
+   4. ChronoGestalt brand tokens (official app palette, 0.7.3-preview.2)
+   Independent from public tokens. Dark is the brand default; light is opt-in
+   via [data-theme="light"] exactly as in the ChronoGestalt stylesheet.
+   Use only for brand mark / app-internal accents; keep page shells on
+   public tokens above when embedded in hyatin.com.
+   -------------------------------------------------------------------------- */
+:root,
+:host {
+  --cg-bg: #10191e;
+  --cg-surface: #18252b;
+  --cg-surface2: #1d3035;
+  --cg-text: #edf5f0;
+  --cg-muted: #a6bcb9;
+  --cg-line: #35494d;
+  --cg-accent: #8de3c5;
+  --cg-ink: #132a29;
+  --cg-glow: #30594f;
+  --cg-shadow: 0 24px 80px #06101150;
+}
+
+:root[data-theme="light"],
+[data-theme="light"] {
+  --cg-bg: #f4f7f2;
+  --cg-surface: #ffffff;
+  --cg-surface2: #e8f1eb;
+  --cg-text: #152a2b;
+  --cg-muted: #49645f;
+  --cg-line: #bdcec7;
+  --cg-accent: #176e5b;
+  --cg-ink: #ffffff;
+  --cg-glow: #d7e9dd;
+  --cg-shadow: 0 24px 80px #29453a14;
+}
