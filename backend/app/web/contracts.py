@@ -23,11 +23,28 @@ class Query(BaseModel):
     use_saved_kitchen: bool = False
     max_minutes: Annotated[int, Field(ge=5, le=480)] | None = None
     filter_difficulty: Literal["EASY", "NORMAL", "ADVANCED"] | None = None
+    sort_by: Literal["match", "missing_count", "total_minutes", "total_minutes_desc", "active_minutes"] = "match"
+    offset: Annotated[int, Field(ge=0)] = 0
+    limit: Annotated[int, Field(ge=1, le=100)] | None = None
 
 
 class Item(BaseModel):
     id: str
     name: str
+
+
+class CuisineChoice(Item):
+    parent: str | None = None
+    names: dict[Locale, str]
+
+
+class DishImage(BaseModel):
+    thumbnail: str
+    detail: str
+    source_url: str
+    author: str
+    license: str
+    attribution: str
 
 
 class EquipmentChoice(Item):
@@ -61,7 +78,19 @@ class Swap(BaseModel):
     quality: str
 
 
+class DetailSubstitution(Swap):
+    ratio: str | None = None
+
+
+class ReviewedRecipeContent(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    description: dict[Locale, str] = Field(default_factory=dict)
+    food_safety_notes: dict[Locale, list[str]] = Field(default_factory=dict)
+    cooking_tips: dict[Locale, list[str]] = Field(default_factory=dict)
+
+
 class Card(BaseModel):
+    original_locale: str | None = None
     dish_id: str
     name: str
     recipe_id: int
@@ -69,6 +98,10 @@ class Card(BaseModel):
     difficulty: str | None
     estimated_minutes: tuple[int, int] | None = None
     total_minutes: int | None
+    active_minutes: int | None = None
+    cuisine_id: str | None = None
+    image: DishImage | None = None
+    functional_tags: list[Item] = Field(default_factory=list)
     seasoning_count: int
     missing: list[Missing]
     missing_weight: int
@@ -86,6 +119,10 @@ class Groups(BaseModel):
     related: list[Card] = Field(default_factory=list)
 
 
+class PagedGroups(Groups):
+    totals: dict[str, int]
+
+
 class Component(Item):
     role: str
     quantity: float | None
@@ -100,6 +137,8 @@ class Source(BaseModel):
     url: str | None
     license: str | None
     revision: str | None
+    source_path: str | None = None
+    content_hash: str | None = None
 
 
 class Tool(Item):
@@ -108,6 +147,7 @@ class Tool(Item):
 
 
 class Detail(BaseModel):
+    original_locale: str | None = None
     recipe_id: int
     name: str
     variant: str
@@ -119,9 +159,19 @@ class Detail(BaseModel):
     cook_minutes: int | None
     estimated_minutes: tuple[int, int] | None = None
     total_minutes: int | None
+    active_minutes: int | None = None
+    cuisine_id: str | None = None
+    image: DishImage | None = None
+    functional_tags: list[Item] = Field(default_factory=list)
     ingredients: list[Component]
     steps: list[str]
     step_tips: list[str | None] = []
+    description: str | None = None
+    food_safety_notes: list[str] = Field(default_factory=list)
+    allergen_status: Literal["unverified"] = "unverified"
+    known_allergen_groups: list[str] = Field(default_factory=list)
+    cooking_tips: list[str] = Field(default_factory=list)
+    substitutions: list[DetailSubstitution] = Field(default_factory=list)
     equipment: list[Tool]
     source: Source
 

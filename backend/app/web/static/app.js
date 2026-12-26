@@ -7,6 +7,7 @@ function applyTheme() {
   const value = savedKitchen?.theme || localStorage.getItem('theme');
   const dark = value === 'dark' || (value !== 'light' && sharedTheme.matches);
   document.documentElement.classList.toggle('dark', dark);
+  document.documentElement.classList.toggle('light', !dark);
   el('theme').setAttribute('aria-pressed', String(dark));
 }
 el('theme').onclick = () => {
@@ -164,9 +165,21 @@ function equipmentChecks(id, options, defaults) {
     panel.append(group);
   }
 }
+const guestKitchenKey = 'cookwhat-guest-kitchen-v1';
+function guestKitchen() {
+  try { return JSON.parse(localStorage.getItem(guestKitchenKey) || 'null'); } catch { return null; }
+}
+function saveGuestKitchen() {
+  if (savedKitchen || !el('equipment').querySelector('input')) return;
+  try { localStorage.setItem(guestKitchenKey, JSON.stringify({user_equipment:checked('equipment'),
+    staple_ingredients:checked('staples'),custom_seasonings:checked('seasonings'),
+    seasoning_availability:el('profile').value,seasoning_preference:el('fewer').checked ? 'PREFER_FEWER' : 'NEUTRAL'})); } catch {}
+}
 async function settings(initial) {
-  const defaults = initial ? ['wok','saucepan','frying_pan'] : checked('equipment');
-  const staples = checked('staples'), custom = checked('seasonings');
+  const guest = initial ? guestKitchen() : null;
+  const defaults = initial ? (guest?.user_equipment || ['wok','saucepan','frying_pan']) : checked('equipment');
+  const staples = guest?.staple_ingredients || checked('staples'), custom = guest?.custom_seasonings || checked('seasonings');
+  if (guest) { el('profile').value = guest.seasoning_availability; el('fewer').checked = guest.seasoning_preference === 'PREFER_FEWER'; }
   const stapleIds = ['rice','flour','egg','pasta'];
   const [tools, profiles, foods] = await Promise.all([api('equipment'), api('seasoning-profiles'),
     Promise.all(stapleIds.map(id => api('ingredients/search?ingredient_id=' + encodeURIComponent(id))))]);
@@ -218,6 +231,20 @@ function metadata(r) {
     difficulty[r.difficulty], r.cuisine].filter(Boolean).join(' · ');
 }
 const names = items => items.map(i => i.name).join(tr('、', ', '));
+function dishPhoto(image, container, detailView) {
+  const photo = document.createElement('img');
+  photo.src = detailView ? image.detail : image.thumbnail;
+  photo.alt = ''; photo.loading = 'lazy'; photo.decoding = 'async'; photo.className = 'dish-photo';
+  photo.onerror = () => { photo.onerror = null; photo.src = base + '/static/illustrations/plate.svg'; };  container.append(photo);
+  if (detailView) {
+    const credit = String(image.attribution || '').replace(/<[^>]*>/g, '');
+    paragraph([credit, image.license].filter(Boolean).join(' · '), container);
+    if (/^https?:\/\//.test(image.source_url || '')) {
+      const link=document.createElement('a'); link.href=image.source_url; link.rel='noreferrer';
+      link.textContent=tr('图片来源','Image source'); container.append(link);
+    }
+  }
+}
 function cards(id, entries) {
   const parent = el(id);
   parent.replaceChildren();
@@ -225,6 +252,7 @@ function cards(id, entries) {
   for (const entry of entries) {
     const card = document.createElement('article');
     card.className = 'card';
+    if (entry.image?.thumbnail) dishPhoto(entry.image, card, false);
     card.append(button(entry.name, () => detail(entry.recipe_id)));
     paragraph(metadata(entry), card);
     if (entry.allergen_status === "unverified") paragraph(tr("过敏原未核实", "Allergen status unverified"), card);
@@ -249,17 +277,19 @@ function cards(id, entries) {
   }
 }
 let recommendationGeneration = 0;
-async function recommend() {
+async function recommend(offset = 0) {
+  if (typeof offset !== "number") offset = 0;
   if (!el('filter-minutes').reportValidity()) return;
   const request = ++recommendationGeneration;
   el('recommend').disabled = true;
   el('status').textContent = tr('正在查找菜谱…','Finding recipes…');
   try {
+    saveGuestKitchen();
     const result = await api('recommendations', {method:'POST', headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({locale:locale(),user_ingredients:[...selected.keys()],
+      body:JSON.stringify({limit:24,offset,locale:locale(),user_ingredients:[...selected.keys()],
         use_saved_kitchen:Boolean(savedKitchen), staple_ingredients:savedKitchen ? [] : checked('staples'),
         excluded_ingredients:[...excluded], dietary_exclusions:[...dietary.keys()],
-        filter_cuisines:el('filter-cuisine').value ? [el('filter-cuisine').value] : [],
+        sort_by:el('sort-by').value, filter_cuisines:el('filter-cuisine').value ? [el('filter-cuisine').value] : [],
         max_minutes:el('filter-minutes').valueAsNumber || null, filter_difficulty:el('filter-difficulty').value || null,
         seasoning_availability:el('profile').value,custom_seasonings:checked('seasonings'),
         user_equipment:checked('equipment'),seasoning_preference:el('fewer').checked ? 'PREFER_FEWER' : 'NEUTRAL'})});
@@ -270,6 +300,9 @@ async function recommend() {
     el('related-group').hidden = el('filter-ready').checked || !result.related?.length;
     cards('related', result.related || []);
     el('status').textContent = '';
+    for (const [label, target, enabled] of [[tr('上一页','Previous'),offset-24,offset>0],[tr('下一页','Next'),offset+24,Object.values(result.totals || {}).some(n=>n>offset+24)]]) {
+      const button=document.createElement('button'); button.textContent=label; button.disabled=!enabled; button.onclick=()=>recommend(target); el('status').append(button);
+    }
   } catch (error) {
     if (request === recommendationGeneration) {
       if (error.message === 'sign_in_required') accountError(error);
@@ -287,6 +320,8 @@ async function detail(id) {
     const r = await api('recipes/' + id);
     node.replaceChildren();
     paragraph(r.name, node, 'h2');
+    if (r.original_locale && r.original_locale !== locale()) paragraph(tr('部分内容保留原文，翻译待补齐。','Original-language content; translation pending.'), node);
+    if (r.image?.detail) dishPhoto(r.image, node, true);
     if (r.variant && r.variant !== r.name) paragraph(r.variant, node);
     const originalServings = r.servings > 0 ? r.servings : null;
     const scaling = originalServings && r.requested_servings && r.requested_servings !== originalServings;
@@ -326,12 +361,12 @@ async function detail(id) {
     });
     node.append(ol);
     paragraph([r.source.attribution || r.source.name,r.source.license].filter(Boolean).join(' · '), node);
-    if (r.source.url && /^https:\/\//.test(r.source.url)) {
+    if (r.source.url && /^https?:\/\//.test(r.source.url)) {
       const link = document.createElement('a');
-      link.href = r.source.url;
+      link.href = r.source.url; link.rel = 'noreferrer';
       link.textContent = tr('查看菜谱来源','View recipe source');
       node.append(link);
-    }
+    } else if (r.original_locale) paragraph(tr('原始链接未随数据提供。','Original source URL was not supplied.'), node);
   } catch { node.replaceChildren(); paragraph(tr('详情载入失败。','Could not load recipe.'), node); }
 }
 function unitName(unit) {
@@ -354,7 +389,11 @@ el('food').oninput = () => { clearTimeout(timer); timer = setTimeout(search, 120
 el('search').onsubmit = event => { event.preventDefault(); clearTimeout(timer); search(true); };
 el('recommend').onclick = recommend;
 el('apply-filters').onclick = recommend;
+for (const id of ['filter-cuisine', 'sort-by']) {
+  el(id).addEventListener('change', () => { if (recommendationGeneration) recommend(0); });
+}
 el('profile').onchange = () => { el('seasonings').hidden = el('profile').value !== 'CUSTOM'; };
+el('anonymous-kitchen').addEventListener('change', saveGuestKitchen);
 el('locale').onchange = async () => {
   if (savedKitchen) await changeAppearance({locale: locale()});
   else localStorage.setItem('locale', locale() === 'en' ? 'en' : 'zh');

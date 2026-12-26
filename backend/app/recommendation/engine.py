@@ -86,17 +86,18 @@ class RecommendationEngine:
         """Preload the immutable, versioned web catalog once per app lifespan."""
         engine = cls(session)
         engine._ensure_cache()
-        variants, ingredients, equipment, dishes = engine._catalog_rows()
-        recipe_variants = [SimpleNamespace(
-            id=v.id, dish_id=v.dish_id, variant_type=v.variant_type, difficulty=v.difficulty,
-            prep_minutes=v.prep_minutes, cook_minutes=v.cook_minutes,
-        ) for v in variants]
-        recipe_ingredients = {key: tuple(SimpleNamespace(
-            id=i.id, ingredient_id=i.ingredient_id, role=i.role, importance=i.importance,
-        ) for i in rows) for key, rows in ingredients.items()}
-        recipe_equipment = {key: tuple(SimpleNamespace(
-            equipment_id=e.equipment_id, relation=e.relation, requirement_group=e.requirement_group,
-        ) for e in rows) for key, rows in equipment.items()}
+        recipe_variants = [SimpleNamespace(**row) for row in session.execute(text("SELECT id,dish_id,variant_type,difficulty,prep_minutes,cook_minutes FROM recipe_variants WHERE status='active' ORDER BY id")).mappings()]
+        recipe_ingredients = defaultdict(list)
+        for row in session.execute(text("SELECT i.recipe_id,i.id,i.ingredient_id,i.role,i.importance FROM recipe_ingredients i JOIN recipe_variants v ON v.id=i.recipe_id WHERE v.status='active' ORDER BY i.id")):
+            recipe_ingredients[row[0]].append(SimpleNamespace(id=row[1],ingredient_id=row[2],role=row[3],importance=row[4]))
+        recipe_equipment = defaultdict(list)
+        for row in session.execute(text("SELECT e.recipe_id,e.equipment_id,e.relation,e.requirement_group FROM recipe_equipment e JOIN recipe_variants v ON v.id=e.recipe_id WHERE v.status='active' ORDER BY e.id")):
+            recipe_equipment[row[0]].append(SimpleNamespace(equipment_id=row[1],relation=row[2],requirement_group=row[3]))
+        dish_records = {identifier: SimpleNamespace(id=identifier,names=[]) for identifier in {v.dish_id for v in recipe_variants}}
+        for row in session.execute(text("SELECT dish_id,locale,name,is_primary FROM dish_names ORDER BY id")):
+            if row[0] in dish_records:
+                dish_records[row[0]].names.append(SimpleNamespace(locale=row[1],name=row[2],is_primary=row[3]))
+        dishes = [dish_records[key] for key in sorted(dish_records)]
         engine._snapshot = recipe_variants, recipe_ingredients, recipe_equipment, dishes
         engine._variants_by_id = {v.id: v for v in recipe_variants}
         engine._dishes_by_id = {d.id: d for d in dishes}
@@ -116,6 +117,10 @@ class RecommendationEngine:
                                           if is_component(resolve_name(d.names, "en", d.id)))
         tips = engine._read_editorial_times()
         engine._editorial_times = {v.id: total_time(v, tips.get(v.id)) for v in recipe_variants}
+        if inspect(session.connection()).has_table("phase_ii_frozen_recipe"):
+            for recipe_id, minutes in session.execute(text("SELECT recipe_id,total_minutes FROM phase_ii_frozen_recipe")):
+                engine._editorial_times[recipe_id] = (minutes, None)
+            engine._unknown_composition = engine._unknown_composition | frozenset(identifier for identifier in engine._ingredient_map if identifier.startswith(("flash:", "phase2:")))
         engine.session = None
         return engine
 
@@ -150,7 +155,7 @@ class RecommendationEngine:
         )
         return variants, ri_by_variant, re_by_variant, dishes
 
-    def recommend(self, request: RecommendationRequest, *, include_unavailable=True, explain=None, include_related=False) -> RecommendationResult:
+    def recommend(self, request: RecommendationRequest, *, include_unavailable=True, explain=None, include_related=False, exclude_recipe_ids=frozenset()) -> RecommendationResult:
         self._ensure_cache()
 
         user_ingredient_ids = set(request.user_ingredients) | set(request.staple_ingredients) | PANTRY
@@ -221,6 +226,8 @@ class RecommendationEngine:
         resolutions = {}
         contextual = {required for (required, _), item in self._substitution_map.items() if item.context}
         for variant in variants:
+            if variant.id in exclude_recipe_ids:
+                continue
             trace = explain.get(variant.id) if explain is not None else None
             recipe_ingredients = ri_by_variant.get(variant.id, [])
             recipe_equipment = re_by_variant.get(variant.id, [])

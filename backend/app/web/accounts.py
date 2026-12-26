@@ -13,7 +13,7 @@ from .localized import label
 
 PREFIX = "/api/v1/account"
 READ = {"session", "kitchen", "favorites", "options"}
-WRITE = {"register", "login", "logout", "kitchen", "favorites"}
+WRITE = {"register", "login", "logout", "kitchen", "favorites", "kitchen/merge"}
 KITCHEN_SCHEMA = """
 CREATE TABLE IF NOT EXISTS cookwhat_kitchens (
     account_id TEXT PRIMARY KEY REFERENCES accounts(id) ON DELETE CASCADE, settings TEXT NOT NULL
@@ -153,7 +153,9 @@ def router(base, origin, site_mode=False):
         }
 
     @routes.post("/kitchen")
-    def save_kitchen(data: Kitchen, request: Request) -> Kitchen:
+    def save_kitchen(data: Kitchen, request: Request, merge: bool = False) -> Kitchen:
+        if merge:
+            return merge_kitchen(data, request)
         account_id = signed_write(request)
         state = request.app.state
         foods = set(data.staple_grains + data.staple_ingredients + data.custom_seasonings)
@@ -166,6 +168,27 @@ def router(base, origin, site_mode=False):
                        (account_id, data.model_dump_json()))
         return data
 
+    @routes.post("/kitchen/merge")
+    def merge_kitchen(data: Kitchen, request: Request) -> Kitchen:
+        account_id = signed_write(request)
+        state = request.app.state
+        foods = set(data.staple_grains + data.staple_ingredients + data.custom_seasonings)
+        if (foods.difference(state.catalog.names) or not state.tools.valid(data.user_equipment)
+                or set(data.cuisines).difference(state.cuisines)):
+            raise HTTPException(422, "unknown_identifier")
+        with state.identity.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            row = db.execute("SELECT settings FROM cookwhat_kitchens WHERE account_id = ?", (account_id,)).fetchone()
+            saved = Kitchen.model_validate_json(row["settings"]) if row else data.model_copy(deep=True)
+            for field in ("staple_grains", "staple_ingredients", "custom_seasonings", "user_equipment", "cuisines"):
+                combined = list(dict.fromkeys(getattr(saved, field) + getattr(data, field)))
+                if len(combined) > 128:
+                    raise HTTPException(422, "invalid_request")
+                setattr(saved, field, combined)
+            db.execute("INSERT INTO cookwhat_kitchens VALUES (?, ?) ON CONFLICT(account_id) DO UPDATE SET settings=excluded.settings",
+                       (account_id, saved.model_dump_json()))
+        return saved
+
     @routes.get("/favorites")
     def favorites(request: Request, locale: Locale = "zh-CN"):
         from backend.app.domain.localization import resolve_name
@@ -177,7 +200,7 @@ def router(base, origin, site_mode=False):
         with Session(request.app.state.engine) as recipes:
             variants = recipes.query(RecipeVariant).filter(
                 RecipeVariant.id.in_(ids), RecipeVariant.status == "active").order_by(RecipeVariant.id)
-            return [{"recipe_id": v.id, "name": label(resolve_name(v.dish.names, locale, v.dish_id), locale)} for v in variants]
+            return [{"recipe_id": v.id, "name": (resolve_name(v.dish.names, locale, v.dish_id) if v.id in request.app.state.frozen_ids else label(resolve_name(v.dish.names, locale, v.dish_id), locale))} for v in variants]
 
     @routes.post("/favorites")
     def favorite(data: Favorite, request: Request):

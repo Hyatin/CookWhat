@@ -147,6 +147,8 @@ function startResendCountdown(seconds) {
 function resetPrivateState() {
   accountSession = null;
   savedKitchen = null;
+  el('merge-guest-kitchen').hidden = true;
+  settings(true).catch(failure);
   kitchenLabels.clear();
   kitchenFoods = {};
   favoriteItems = [];
@@ -369,6 +371,7 @@ async function restoreAccount(info) {
   accountSession = info;
   if (info.username) {
     savedKitchen = await api('account/kitchen');
+    el('merge-guest-kitchen').hidden = !guestKitchen();
     applyAppearance();
     await Promise.all([loadKitchenOptions(), loadFavorites()]);
   }
@@ -559,3 +562,12 @@ async function initAccounts() {
   }
 }
 initAccounts();
+
+el('merge-guest-kitchen').onclick = async () => {
+  const guest = guestKitchen();
+  if (!savedKitchen || !guest) return;
+  try { savedKitchen = await accountWrite('kitchen?merge=1', {...savedKitchen, ...guest});
+    localStorage.removeItem(guestKitchenKey); el('merge-guest-kitchen').hidden = true;
+    await loadKitchenOptions();
+  } catch { failure(); }
+};

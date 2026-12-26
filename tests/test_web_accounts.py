@@ -193,3 +193,47 @@ def test_preferences_rank_available_dishes_without_changing_availability(databas
                                           json={**request, "filter_difficulty": "ADVANCED"}))
             assert "tomato_scrambled_eggs" not in filtered
     asyncio.run(verify())
+
+
+def test_phase_ii_guest_paging_and_explicit_merge(databases):
+    async def verify():
+        app = make_app(databases)
+        kitchen = PREFIX + '/account/kitchen'
+        recommend = PREFIX + '/recommendations'
+        async with app.router.lifespan_context(app), client(app) as web:
+            assert (await web.get(PREFIX + '/equipment')).status_code == 200
+            cuisines = (await web.get(PREFIX + '/cuisines')).json()
+            assert all('parent' in row and set(row['names']) == {'en', 'zh-CN'} for row in cuisines)
+            query = {'user_ingredients': ['egg', 'tomato'], 'user_equipment': ['wok'], 'sort_by': 'missing_count'}
+            full = (await web.post(recommend, json=query)).json()
+            assert set(full) == {'can_cook_now', 'add_few_ingredients', 'related'}
+            page = (await web.post(recommend, json={**query, 'limit': 1})).json()
+            next_page = (await web.post(recommend, json={**query, 'limit': 1, 'offset': 1})).json()
+            for group in full:
+                assert page[group] == full[group][:1]
+                assert next_page[group] == full[group][1:2]
+                assert page['totals'][group] >= len(full[group])
+            for sort_by in ('total_minutes', 'total_minutes_desc'):
+                request = {**query, 'sort_by': sort_by, 'limit': 100}
+                sorted_result = (await web.post(recommend, json=request)).json()
+                first_page = (await web.post(recommend, json={**request, 'limit': 1})).json()
+                second_page = (await web.post(recommend, json={**request, 'limit': 1, 'offset': 1})).json()
+                for group in full:
+                    times = [card['total_minutes'] for card in sorted_result[group]]
+                    assert times == sorted(times, key=lambda value: (value is None, -(value or 0) if sort_by.endswith('desc') else value or 0))
+                    assert first_page[group] == sorted_result[group][:1]
+                    assert second_page[group] == sorted_result[group][1:2]
+            assert (await web.post(kitchen + '/merge', json={}, headers=CSRF)).status_code == 401
+            login = await web.post(PREFIX + '/account/register', json=CREDS, headers=CSRF)
+            assert login.status_code == 201
+            headers = signed(login)
+            saved = {'staple_ingredients': ['egg'], 'servings': 4, 'theme': 'dark'}
+            assert (await web.post(kitchen, json=saved, headers=headers)).status_code == 200
+            guest = {'staple_ingredients': ['tomato'], 'servings': 2, 'theme': 'light'}
+            assert (await web.post(kitchen + '/merge', json=guest, headers=CSRF)).status_code == 403
+            merged = await web.post(kitchen + '/merge', json=guest, headers=headers)
+            assert merged.status_code == 200
+            assert merged.json()['staple_ingredients'] == ['egg', 'tomato']
+            assert merged.json()['servings'] == 4 and merged.json()['theme'] == 'dark'
+            assert (await web.post(kitchen + '/merge', json=guest, headers=headers)).json() == merged.json()
+    asyncio.run(verify())

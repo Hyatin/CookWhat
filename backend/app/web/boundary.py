@@ -58,7 +58,7 @@ class PublicBoundary:
                     return await reject(404, "not_found")
             elif (path in {"/", "/api/v1/health", "/api/v1/ingredients/search",
                            "/api/v1/equipment", "/api/v1/seasoning-profiles", "/api/v1/cuisines"}
-                  or path.startswith("/static/") or re.fullmatch(r"/api/v1/recipes/[0-9]+", path)):
+                  or path.startswith("/static/") or re.fullmatch(r"/api/v1/recipes/[0-9]+(?:/image/(?:480|960))?", path)):
                 methods = {"GET", "HEAD"}
             else:
                 return await reject(404, "not_found")

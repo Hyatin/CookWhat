@@ -48,6 +48,10 @@ class IngredientCatalog:
             for alias in aliases.get(item.id, []):
                 self.terms[normalized(alias)].add(canonical)
 
+        if inspect(session.connection()).has_table("phase_ii_ingredient_alias"):
+            for label, identifier in session.execute(text("SELECT label,ingredient_id FROM phase_ii_ingredient_alias")):
+                self.terms[normalized(label)].add(identifier)
+
     def label(self, identifier, locale):
         return self.names.get(identifier, {}).get(locale, identifier)
 
