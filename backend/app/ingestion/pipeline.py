@@ -11,6 +11,7 @@ from typing import Optional
 
 from sqlalchemy.orm import Session
 
+from backend.app.domain.models import RecipeSource
 from backend.app.ingestion.dish_matching import load_dish_overrides, match_dish
 from backend.app.ingestion.mapping import IngredientMapper
 from backend.app.ingestion.models import (
@@ -208,7 +209,6 @@ def _publish_recipes(
         RecipeEquipment,
         RecipeIngredient,
         RecipeIngredientText,
-        RecipeSource,
         RecipeStep,
         RecipeStepText,
         RecipeVariant,
@@ -359,7 +359,6 @@ def _publish_recipes(
 
 def _ensure_recipe_source(session: Session, source_id: str) -> RecipeSource:
     """Get or create RecipeSource for the importer."""
-    from backend.app.domain.models import RecipeSource
 
     source = session.query(RecipeSource).filter_by(name=source_id).first()
     if source is None:

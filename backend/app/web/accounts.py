@@ -64,8 +64,8 @@ def validate_origin(origin):
 
 
 def router(base, origin, site_mode=False):
-    from backend.app.domain.models import RecipeVariant
-    from sqlalchemy.orm import Session
+    from backend.app.domain.models import Dish, RecipeVariant
+    from sqlalchemy.orm import Session, selectinload
 
     secure = validate_origin(origin)
     routes = APIRouter(prefix=PREFIX)
@@ -198,7 +198,9 @@ def router(base, origin, site_mode=False):
             ids = [row[0] for row in db.execute("SELECT recipe_id FROM cookwhat_favorites WHERE account_id = ? ORDER BY recipe_id",
                                               (account["id"],))]
         with Session(request.app.state.engine) as recipes:
-            variants = recipes.query(RecipeVariant).filter(
+            variants = recipes.query(RecipeVariant).options(
+                selectinload(RecipeVariant.dish).selectinload(Dish.names)
+            ).filter(
                 RecipeVariant.id.in_(ids), RecipeVariant.status == "active").order_by(RecipeVariant.id)
             return [{"recipe_id": v.id, "name": (resolve_name(v.dish.names, locale, v.dish_id) if v.id in request.app.state.frozen_ids else label(resolve_name(v.dish.names, locale, v.dish_id), locale))} for v in variants]
 

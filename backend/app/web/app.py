@@ -1,6 +1,7 @@
 """CookWhat web application with a read-only recipe catalog and optional accounts."""
 import asyncio
 import json
+import logging
 import os
 from dataclasses import asdict
 from contextlib import asynccontextmanager
@@ -214,7 +215,12 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         response.headers["X-Content-Type-Options"] = "nosniff"
         response.headers["Referrer-Policy"] = "no-referrer"
         response.headers["Content-Security-Policy"] = "default-src 'self'; img-src 'self' blob: data:; object-src 'none'; frame-ancestors 'none'"
-        response.headers["Cache-Control"] = "no-store"
+        cache = "no-store"
+        if response.status_code in (200, 304) and request.url.path.startswith(
+            ("/static/dishes/", "/static/illustrations/", "/static/fonts/")
+        ):
+            cache = "public, max-age=86400"
+        response.headers["Cache-Control"] = cache
         return response
 
     @app.api_route("/", methods=["GET", "HEAD"], include_in_schema=False)
@@ -229,11 +235,11 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
     @app.api_route("/api/v1/health", methods=["GET", "HEAD"])
     def health(session: Session = Depends(db)) -> api.Health:
         session.execute(text("select 1 from recipe_variants limit 1")).one()
-        return {"status": "ok"}
+        return api.Health(status="ok")
 
-    @app.api_route("/api/v1/ingredients/search", methods=["GET", "HEAD"])
+    @app.api_route("/api/v1/ingredients/search", methods=["GET", "HEAD"], response_model=api.Search)
     def search(q: Annotated[str, Param(max_length=128)] = "", locale: api.Locale = "zh-CN",
-               ingredient_id: Annotated[str, Param(max_length=128)] | None = None) -> api.Search:
+               ingredient_id: Annotated[str, Param(max_length=128)] | None = None) -> dict:
         if ingredient_id is not None:
             if ingredient_id in app.state.catalog.names:
                 return {"status": "exact", "items": [ingredient(ingredient_id, locale)]}
@@ -241,8 +247,8 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         result = app.state.catalog.search(q, locale)
         return {**result, "items": [ingredient(item["id"], locale) for item in result["items"]]}
 
-    @app.api_route("/api/v1/cuisines", methods=["GET", "HEAD"])
-    def cuisines(locale: api.Locale = "zh-CN") -> list[api.CuisineChoice]:
+    @app.api_route("/api/v1/cuisines", methods=["GET", "HEAD"], response_model=list[api.CuisineChoice])
+    def cuisines(locale: api.Locale = "zh-CN") -> list[dict]:
         return [{"id": key, "name": labels[locale], "names": labels,
                  "parent": app.state.cuisine_parents[key]} for key, labels in app.state.cuisines.items()]
 
@@ -250,20 +256,22 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
     def equipment(locale: api.Locale = "zh-CN") -> list[api.EquipmentChoice]:
         return app.state.tools.choices(locale)
 
-    @app.api_route("/api/v1/seasoning-profiles", methods=["GET", "HEAD"])
-    def profiles(locale: api.Locale = "zh-CN", session: Session = Depends(db)) -> list[api.Profile]:
-        items = {"BASIC": [], "WELL_STOCKED": [], "CUSTOM": []}
+    @app.api_route("/api/v1/seasoning-profiles", methods=["GET", "HEAD"], response_model=list[api.Profile])
+    def profiles(locale: api.Locale = "zh-CN", session: Session = Depends(db)) -> list[dict]:
+        items: dict[str, list[dict]] = {"BASIC": [], "WELL_STOCKED": [], "CUSTOM": []}
         for row in session.query(SeasoningProfile).order_by(SeasoningProfile.ingredient_id):
             items[row.availability].append(ingredient(row.ingredient_id, locale))
         return [{"id": key, "ingredients": values} for key, values in items.items()]
 
-    @app.post("/api/v1/recommendations")
-    def recommend(query: api.Query, request: Request) -> api.PagedGroups | api.Groups:
+    @app.post("/api/v1/recommendations", response_model=api.PagedGroups | api.Groups)
+    def recommend(query: api.Query, request: Request) -> dict:
         requested = set(query.user_ingredients + query.staple_ingredients + query.custom_seasonings + query.excluded_ingredients + query.dietary_exclusions)
         if (requested.difference(app.state.catalog.names) or not app.state.tools.valid(query.user_equipment)
                 or set(query.filter_cuisines).difference(app.state.cuisines)):
             raise HTTPException(422, "unknown_identifier")
-        kitchen = saved_kitchen(request)
+        # Older clients omit the flag and expect their saved defaults.
+        use_saved = query.use_saved_kitchen or "use_saved_kitchen" not in query.model_fields_set
+        kitchen = saved_kitchen(request) if use_saved else None
         if query.use_saved_kitchen and not kitchen:
             raise HTTPException(401, "sign_in_required")
         params = query.model_dump(exclude={"use_saved_kitchen", "filter_cuisines", "sort_by", "offset", "limit"})
@@ -353,8 +361,8 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                 **({"totals": {key: len(getattr(result, key)) for key in ("can_cook_now", "add_few_ingredients", "related")}}
                    if query.limit is not None or query.offset else {})}
 
-    @app.api_route("/api/v1/recipes/{recipe_id}", methods=["GET", "HEAD"])
-    def detail(recipe_id: int, request: Request, locale: api.Locale = "zh-CN", image: int | None = None, session: Session = Depends(db)) -> api.Detail:
+    @app.api_route("/api/v1/recipes/{recipe_id}", methods=["GET", "HEAD"], response_model=api.Detail)
+    def detail(recipe_id: int, request: Request, locale: api.Locale = "zh-CN", image: int | None = None, session: Session = Depends(db)) -> dict | FileResponse:
         if image is not None:
             return private_image(recipe_id, image, request)
         v = session.get(RecipeVariant, recipe_id)
@@ -386,7 +394,7 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                 try:
                     content = api.ReviewedRecipeContent.model_validate_json(raw)
                 except ValidationError:
-                    pass
+                    logging.getLogger(__name__).warning("Invalid reviewed content for recipe %d", v.id)
         required_ids = {row.ingredient_id for row in v.recipe_ingredients}
         known_allergens = sorted(set().union(*(app.state.allergen_evidence.get(identifier, ()) for identifier in required_ids)))
         swaps = session.query(Substitution).filter(Substitution.from_ingredient_id.in_(required_ids),
@@ -415,7 +423,7 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
         available = vision_available()
         service = app.state.photo_runner.service
         provider = service.model_id if service else ("yolo-world-v2-s" if vision_model and available else ("owlvit" if vision and available else None))
-        return dict(available=available, provider=provider, experimental=True)
+        return api.VisionStatus(available=available, provider=provider, experimental=True)
 
     if not vision_socket:
         app.get("/api/v1/vision/status")(vision_status)
@@ -428,8 +436,8 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
 
         app.include_router(gateway(base, account_origin, vision_ingredient))
 
-    @app.post("/api/v1/vision/recognize")
-    async def photo(request: Request, locale: api.Locale = "zh-CN") -> api.Photo:
+    @app.post("/api/v1/vision/recognize", response_model=api.Photo)
+    async def photo(request: Request, locale: api.Locale = "zh-CN") -> dict:
         if not vision_available():
             raise HTTPException(503, "vision_unavailable")
         lock = app.state.photo_lock

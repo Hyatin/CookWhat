@@ -114,6 +114,10 @@ def test_settings_favorites_and_anonymous_recommendation(databases):
             dish = next(r for r in recipes if r["dish_id"] == "tomato_scrambled_eggs")
             recipe_id = dish["recipe_id"]
             assert all(r["recipe_id"] != recipe_id for r in missing.json()["can_cook_now"])
+            session_only = await alice.post(rec, json={"user_ingredients": ["tomato"],
+                                                       "user_equipment": ["wok"], "use_saved_kitchen": False})
+            assert session_only.status_code == 200
+            assert recipe_id not in {r["recipe_id"] for r in session_only.json()["can_cook_now"]}
             filtered = await alice.post(rec, json={"user_ingredients": ["tomato"], "max_minutes": 5})
             assert all(r["total_minutes"] <= 5 for group in filtered.json().values() for r in group)
             excluded = await alice.post(rec, json={"user_ingredients": ["egg", "tomato"], "excluded_ingredients": ["egg"]})

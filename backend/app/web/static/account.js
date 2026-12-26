@@ -160,7 +160,8 @@ function resetPrivateState() {
   el('suggestions').replaceChildren();
   el('kitchen-form').reset();
   for (const id of ['kitchen-foods','kitchen-equipment','kitchen-cuisines','session-staples',
-    'now','near','detail','favorites-list']) el(id).replaceChildren();
+    'now','near','related','status','detail','favorites-list']) el(id).replaceChildren();
+  el('related-group').hidden = true;
   if (el('recipe').open) el('recipe').close();
   recommendationGeneration++;
   el('recommend').disabled = false;

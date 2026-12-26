@@ -338,7 +338,7 @@ def classify_variant(
 
     if resolutions is None:
         resolutions = {}
-        contextual = {required for (required, _), item in substitution_map.items() if item.context}
+        contextual = frozenset(required for (required, _), item in substitution_map.items() if item.context)
 
     for ri in recipe_ingredients:
         role = IngredientRole(effective_role(ri))

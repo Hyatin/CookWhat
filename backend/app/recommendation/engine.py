@@ -41,23 +41,24 @@ from backend.app.recommendation.timing import total_time
 class RecommendationEngine:
     def __init__(self, session: Session):
         self.session = session
-        self._ingredient_map: dict[str, Ingredient] | None = None
-        self._ancestor_map: dict[str, list[str]] | None = None
-        self._substitution_map: dict[tuple[str, str], Substitution] | None = None
-        self._snapshot = None
-        self._primary_by_variant = None
-        self._requirement_index = None
-        self._variants_by_id = {}
-        self._dishes_by_id = {}
-        self._requirement_stats = {}
-        self._component_ids = frozenset()
-        self._equivalent = {}
-        self._editorial_times = None
-        self._profile_map: dict[str, list[str]] | None = None
+        self._cache_ready = False
+        self._ingredient_map: dict[str, Ingredient] = {}
+        self._ancestor_map: dict[str, list[str]] = {}
+        self._substitution_map: dict[tuple[str, str], Substitution] = {}
+        self._snapshot: tuple[list, dict, dict, list] | None = None
+        self._primary_by_variant: dict[int, tuple] | None = None
+        self._requirement_index: dict[str, set[int]] | None = None
+        self._variants_by_id: dict[int, SimpleNamespace] = {}
+        self._dishes_by_id: dict[str, SimpleNamespace] = {}
+        self._requirement_stats: dict[int, tuple[int, int]] = {}
+        self._component_ids: frozenset[str] = frozenset()
+        self._equivalent: dict[str, set[str]] = {}
+        self._editorial_times: dict[int, tuple[int | None, tuple[int, int] | None]] | None = None
+        self._profile_map: dict[str, list[str]] = {}
         self._known_allergens, self._unknown_composition = load_composition_evidence()
 
     def _ensure_cache(self) -> None:
-        if self._ingredient_map is not None:
+        if self._cache_ready:
             return
         ingredients = self.session.query(Ingredient).all()
         self._ingredient_map = {i.id: i for i in ingredients}
@@ -67,7 +68,7 @@ class RecommendationEngine:
         self._substitution_map = {(s.from_ingredient_id, s.to_ingredient_id): s for s in subs}
 
         if inspect(self.session.connection()).has_table("ingredient_canonical_compatibility"):
-            equivalent = defaultdict(set)
+            equivalent: dict[str, set[str]] = defaultdict(set)
             for legacy, canonical in self.session.execute(text(
                 "SELECT legacy_id, canonical_id FROM ingredient_canonical_compatibility"
             )):
@@ -80,6 +81,7 @@ class RecommendationEngine:
         for sp in profiles:
             profile_map.setdefault(sp.availability, []).append(sp.ingredient_id)
         self._profile_map = profile_map
+        self._cache_ready = True
 
     @classmethod
     def from_readonly_catalog(cls, session: Session) -> "RecommendationEngine":
@@ -223,8 +225,8 @@ class RecommendationEngine:
         excluded = frozenset(excluded)
         related_ids = frozenset(related_ids)
         by_dish = defaultdict(list)
-        resolutions = {}
-        contextual = {required for (required, _), item in self._substitution_map.items() if item.context}
+        resolutions: dict = {}
+        contextual = frozenset(required for (required, _), item in self._substitution_map.items() if item.context)
         for variant in variants:
             if variant.id in exclude_recipe_ids:
                 continue
@@ -363,7 +365,7 @@ class RecommendationEngine:
                              core_coverage=vr.core_coverage,
                              required_coverage=vr.required_coverage, reason="other_variant_or_group")
 
-        groups = {status: [] for status in AvailabilityStatus}
+        groups: dict[AvailabilityStatus, list[DishRecommendation]] = {status: [] for status in AvailabilityStatus}
         def rank(variant):
             return ranking_key(variant, request.seasoning_preference)
 

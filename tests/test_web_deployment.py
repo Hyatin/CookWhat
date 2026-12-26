@@ -33,7 +33,13 @@ def test_deployment_paths(tmp_path, base):
                 assert f'href="{base}/static/hyatin-design-tokens.css"' in page.text
                 assert '<html lang="zh-CN" class="hy-cookwhat">' in page.text
                 assert '<option value="chinese" data-zh=' in page.text
-            assert (await client.get(base + "/static/app.js")).status_code == 200
+            script = await client.get(base + "/static/app.js")
+            assert script.status_code == 200 and script.headers["cache-control"] == "no-store"
+            illustration = await client.get(base + "/static/illustrations/plate.svg")
+            assert illustration.status_code == 200
+            assert illustration.headers["cache-control"] == "public, max-age=86400"
+            private = await client.get(base + "/api/v1/recipes/1?image=480")
+            assert private.status_code == 404 and private.headers["cache-control"] == "no-store"
             for asset in ["hyatin-design-tokens.css", "fonts/geist-latin.woff2", "fonts/geist-mono-latin.woff2"]:
                 assert (await client.get(base + "/static/" + asset)).status_code == 200
             assert (await client.head(base + "/api/v1/health")).status_code == 200

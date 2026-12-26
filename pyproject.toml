@@ -1,6 +1,6 @@
 [project]
 name = "cookwhat"
-version = "1.3.9"
+version = "1.4.2"
 description = "CookWhat — 用现有食材发现能做什么菜"
 requires-python = ">=3.11"
 dependencies = [
@@ -14,6 +14,9 @@ vision-gateway = ["httpx==0.28.1"]
 vision-worker = ["Pillow>=10.0", "numpy>=1.26,<3", "onnxruntime==1.23.2"]
 dev = [
     "pytest>=8.0",
+    "httpx==0.28.1",
+    "Pillow>=10",
+    "numpy>=1.26,<3",
 ]
 vision = [
     "Pillow>=10.0",

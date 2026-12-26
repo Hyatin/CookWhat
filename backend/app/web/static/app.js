@@ -277,6 +277,9 @@ function cards(id, entries) {
   }
 }
 let recommendationGeneration = 0;
+el('filter-ready').addEventListener('change', () => {
+  if (el('status').querySelector('button')) recommend(0);
+});
 async function recommend(offset = 0) {
   if (typeof offset !== "number") offset = 0;
   if (!el('filter-minutes').reportValidity()) return;
@@ -300,7 +303,7 @@ async function recommend(offset = 0) {
     el('related-group').hidden = el('filter-ready').checked || !result.related?.length;
     cards('related', result.related || []);
     el('status').textContent = '';
-    for (const [label, target, enabled] of [[tr('上一页','Previous'),offset-24,offset>0],[tr('下一页','Next'),offset+24,Object.values(result.totals || {}).some(n=>n>offset+24)]]) {
+    for (const [label, target, enabled] of [[tr('上一页','Previous'),offset-24,offset>0],[tr('下一页','Next'),offset+24,(el('filter-ready').checked ? [result.totals.can_cook_now] : Object.values(result.totals)).some(n => n > offset + 24)]]) {
       const button=document.createElement('button'); button.textContent=label; button.disabled=!enabled; button.onclick=()=>recommend(target); el('status').append(button);
     }
   } catch (error) {
