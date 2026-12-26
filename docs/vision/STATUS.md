@@ -1,0 +1,5 @@
+# Vision · 1.4.3 Web 候选关联状态
+
+2026-12-26 只读核对。1.3.9 worker 活动，研发监督 inactive。运行状态模型 siglip2-presence-bulk-v10，标准 52、实验 185。没有训练、重算缓存、替换模型、启动研究任务或更改生产依赖。Windows 仍沿用封存记录，未联网复核。
+
+[安全分析与决策](DECISIONS.md) · [隔离实验](EXPERIMENTS.md) · [产物](ARTIFACTS.md)

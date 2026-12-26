@@ -1,5 +1,7 @@
 # Verification
 
+See [RC1 targeted tests and manual identity checks](RELEASE-1.4.3.md) for the 1.4.3 release. The previous benchmark uses the original frozen catalog.
+
 Run from the checkout with Python 3.13, Node.js, Bash and Git. Install the Web lock in an isolated test venv plus pytest, Pillow and NumPy for local image fixtures. Chromium checks use Playwright and /usr/bin/chromium. Run sequentially. Do not export service credentials.
 
 ```bash

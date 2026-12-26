@@ -1,5 +1,7 @@
 # Deployment and reproducibility
 
+For 1.4.3 RC1 use the [release checklist](RELEASE-1.4.3.md). The 1.4.2 instructions below are historical.
+
 ## 1.4.2 Web candidate
 
 Use Python 3.13 on the Pi. Build from the reviewed commit. Create the virtual environment outside the immutable release. The Web service uses HTTPX over a Unix socket. It does not need the legacy worker PYTHONPATH, Pillow, NumPy or model files.

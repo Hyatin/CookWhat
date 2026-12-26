@@ -1,5 +1,7 @@
 # CookWhat
 
+[1.4.3 RC1 maintenance audit](docs/AUDIT-1.4.3.md) · [Release gates](docs/RELEASE-1.4.3.md) · [Worker assessment](docs/vision/DECISIONS.md). Production remains on 1.4.2.
+
 **Edge AI-powered ingredient recognition & recipe recommendation**
 
 [Project showcase](https://hyatin.com/projects/cookwhat) · [Live demo](https://hyatin.com/cookwhat) · [简体中文](README.zh-CN.md) · [Architecture](docs/ARCHITECTURE.md) · [Model card](docs/MODEL_CARD.md)

@@ -1,5 +1,9 @@
 # Project milestones
 
+## 1.4.3 RC1 · Unreleased
+
+Review of 51 unanchored variants keeps 12 corrected recipes active and quarantines 39 while retaining all IDs. Added unit normalization, private image filtering, read-only release checks, a scoped rollback and incremental tests. No production change.
+
 ## Unreleased · 1.4.2 maintenance candidate
 
 Restored the Phase II Web implementation, design tokens, fonts and illustration fallbacks. Corrected session overrides, visible-group pagination, kitchen update races, logout cleanup and large ID errors. Added public asset caching, batched favorite lookups and an isolated release build. No catalog, account schema or model migration.

@@ -1,5 +1,7 @@
 # CookWhat
 
+[1.4.3 RC1 审计](docs/AUDIT-1.4.3.md) · [生产核验与发布清单](docs/RELEASE-1.4.3.md) · [Worker 风险](docs/vision/DECISIONS.md)。线上仍为 1.4.2。
+
 **基于边缘人工智能的食材视觉识别与智能菜谱推荐系统**
 
 [项目展示](https://hyatin.com/projects/cookwhat) · [在线体验](https://hyatin.com/cookwhat) · [English](README.md) · [技术架构](docs/ARCHITECTURE.md) · [模型说明](docs/MODEL_CARD.md)
