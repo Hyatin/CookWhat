@@ -45,41 +45,6 @@ def get_ancestor_ids(ingredient_id: str, ingredient_map: dict[str, Ingredient]) 
     return ancestors
 
 
-def match_hierarchy(
-    ingredient_id: str,
-    available_ids: set[str],
-    ingredient_map: dict[str, Ingredient],
-) -> str | None:
-    """Check if any ancestor of ingredient_id is in available_ids.
-    Child → Parent direction only (user has child, recipe wants parent).
-    Returns the matched ancestor ID or None."""
-    # First check: is ingredient_id itself an ancestor of something available?
-    # Actually, we want: recipe requires a PARENT, user has a CHILD.
-    # So we check if ingredient_id's descendants are in available_ids.
-    # But we don't have a children index easily.
-    #
-    # Correct logic: for each available ingredient, check if ingredient_id
-    # is its ancestor. But that's O(n) per check.
-    #
-    # Better: check if any available ingredient has ingredient_id as ancestor.
-    # We precompute ancestors for available ingredients.
-    #
-    # Actually the cleanest approach: for the requested ingredient_id,
-    # we need to find if any user ingredient is a descendant.
-    # Since we have parent_id (child→parent), we check ancestors of each
-    # user ingredient to see if ingredient_id appears.
-    #
-    # For efficiency, we precompute ancestor sets outside this function.
-    # Here we do a simple check: is ingredient_id an ancestor of any available?
-    for avail_id in available_ids:
-        if avail_id == ingredient_id:
-            return None  # exact match, handled elsewhere
-        ancestors = get_ancestor_ids(avail_id, ingredient_map)
-        if ingredient_id in ancestors:
-            return avail_id
-    return None
-
-
 def build_ancestor_map(ingredient_map: dict[str, Ingredient]) -> dict[str, list[str]]:
     """Precompute ancestor lists for all ingredients."""
     result = {}

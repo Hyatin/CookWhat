@@ -184,11 +184,21 @@ function applyAppearance() {
   }
 }
 
+function setKitchenBusy(busy) {
+  savingKitchen = busy;
+  for (const id of ['theme', 'locale', 'save-kitchen', 'merge-guest-kitchen']) {
+    el(id).disabled = busy;
+  }
+}
+
 async function changeAppearance(change) {
   if (!savedKitchen || savingKitchen) return;
-  savingKitchen = true;
+  const owner = accountSession;
+  setKitchenBusy(true);
   try {
-    savedKitchen = await accountWrite('kitchen', {...savedKitchen, ...change});
+    const updated = await accountWrite('kitchen', {...savedKitchen, ...change});
+    if (accountSession !== owner) return;
+    savedKitchen = updated;
     applyAppearance();
     await loadKitchenOptions();
     await loadFavorites();
@@ -196,7 +206,7 @@ async function changeAppearance(change) {
   } catch (error) {
     if (savedKitchen) applyAppearance();
     accountError(error);
-  } finally { savingKitchen = false; }
+  } finally { setKitchenBusy(false); }
 }
 
 function renderStaples() {
@@ -306,24 +316,27 @@ async function loadKitchenOptions() {
 el('kitchen-form').onsubmit = async event => {
   event.preventDefault();
   if (!savedKitchen || savingKitchen || !kitchenFoods.staple_grains) return;
-  savingKitchen = el('save-kitchen').disabled = true;
+  const owner = accountSession;
+  setKitchenBusy(true);
   feedback('正在保存…','Saving…');
   try {
     const kitchen = Object.fromEntries(Object.keys(kitchenGroups).map(key => [key, [...kitchenFoods[key].keys()]]));
-    savedKitchen = await accountWrite('kitchen', {...kitchen,
+    const updated = await accountWrite('kitchen', {...kitchen,
       user_equipment: checked('kitchen-equipment'), cuisines: checked('kitchen-cuisines'),
       seasoning_availability: el('kitchen-profile').value,
       servings: el('kitchen-servings').valueAsNumber, preferred_minutes: el('kitchen-minutes').valueAsNumber || null,
       difficulty: el('kitchen-difficulty').value, seasoning_preference: el('kitchen-fewer').checked ? 'PREFER_FEWER' : 'NEUTRAL',
       locale: el('kitchen-locale').value, theme: el('kitchen-theme').value
     });
+    if (accountSession !== owner) return;
+    savedKitchen = updated;
     applyAppearance();
     await loadKitchenOptions();
     await loadFavorites();
     if (el('now').childElementCount || el('near').childElementCount) recommend();
     feedback('厨房设置已保存。','Kitchen settings saved.');
   } catch (error) { accountError(error); }
-  finally { savingKitchen = el('save-kitchen').disabled = false; }
+  finally { setKitchenBusy(false); }
 };
 
 function renderFavorites() {
@@ -567,8 +580,14 @@ initAccounts();
 el('merge-guest-kitchen').onclick = async () => {
   const guest = guestKitchen();
   if (!savedKitchen || !guest) return;
-  try { savedKitchen = await accountWrite('kitchen?merge=1', {...savedKitchen, ...guest});
+  const owner = accountSession;
+  setKitchenBusy(true);
+  try {
+    const updated = await accountWrite('kitchen?merge=1', {...savedKitchen, ...guest});
+    if (accountSession !== owner) return;
+    savedKitchen = updated;
     localStorage.removeItem(guestKitchenKey); el('merge-guest-kitchen').hidden = true;
     await loadKitchenOptions();
   } catch { failure(); }
+  finally { setKitchenBusy(false); }
 };

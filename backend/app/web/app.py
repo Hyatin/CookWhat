@@ -365,6 +365,8 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
     def detail(recipe_id: int, request: Request, locale: api.Locale = "zh-CN", image: int | None = None, session: Session = Depends(db)) -> dict | FileResponse:
         if image is not None:
             return private_image(recipe_id, image, request)
+        if not 0 < recipe_id <= 2**63 - 1:
+            raise HTTPException(404, "recipe_not_found")
         v = session.get(RecipeVariant, recipe_id)
         if not v or v.status != "active":
             raise HTTPException(404, "recipe_not_found")

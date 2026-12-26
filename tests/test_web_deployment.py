@@ -38,6 +38,9 @@ def test_deployment_paths(tmp_path, base):
             illustration = await client.get(base + "/static/illustrations/plate.svg")
             assert illustration.status_code == 200
             assert illustration.headers["cache-control"] == "public, max-age=86400"
+            outside = await client.get(base + f"/api/v1/recipes/{2**63}")
+            assert outside.status_code == 404
+            assert outside.json() == {"error": {"code": "recipe_not_found"}}
             private = await client.get(base + "/api/v1/recipes/1?image=480")
             assert private.status_code == 404 and private.headers["cache-control"] == "no-store"
             for asset in ["hyatin-design-tokens.css", "fonts/geist-latin.woff2", "fonts/geist-mono-latin.woff2"]:
