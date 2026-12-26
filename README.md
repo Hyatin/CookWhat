@@ -12,7 +12,7 @@ Select ingredients manually, or upload a photograph, review the suggested ingred
 
 | Measure | Reported production result |
 | --- | --- |
-| Deployed application | 1.4.1 (Phase II; 237 vision classes unchanged) |
+| Deployed application | 1.4.2 (Phase II; 237 vision classes unchanged) |
 | Recognition vocabulary | 237 active ingredient classes |
 | Recognition tiers | 52 standard + 185 optional Beta (enabled by default) |
 | Recipe catalogue | 26,195 total recipe records: 2,855 preserved + 23,340 added; publicly searchable and recommendable |
@@ -27,7 +27,7 @@ Select ingredients manually, or upload a photograph, review the suggested ingred
 
 The figures are reported by the 19 December 2026 Phase II release and successful local production health check; they have not been independently reproduced from this repository. Historical vision latency remains from the 1.3.9 acceptance run. The 1.4.1 hotfix on the same day removed the owner-only restriction on catalogue discovery and recommendations. Source URLs and permission status remain recorded; public catalogue availability does not establish redistribution permission. In particular, 237 is the number of active classes, **not an accuracy score**. Beta suggestions may contain false positives and omissions. Every candidate requires human confirmation.
 
-> **Repository scope:** this repository contains a selected 1.3.9-era source snapshot with the 1.3.10 maintenance increment from the maintainer's Pi working tree, including web/API code, recommendation logic, vision inference, incremental fitting, release assembly and tests. The production catalogue, model weights, complete training evidence, generated bundles and some host-specific deployment inputs remain in the private archive. Phase II's deployed source, database and assets remain in the private production release archive; this documentation update does not claim to synchronize them. Cloning the repository does **not** recreate the exact deployed service.
+> This local candidate reconciles the 1.4.2 Web sources with the deployed service. See [audit](docs/AUDIT-1.4.2.md), [testing](docs/TESTING.md) and [deployment](docs/DEPLOYMENT.md). Catalogs, photographs, credentials, worker weights and historical test assets are supplied separately.
 
 ## Phase II catalogue delivery — 19 December 2026
 

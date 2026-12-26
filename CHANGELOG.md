@@ -1,5 +1,9 @@
 # Project milestones
 
+## Unreleased · 1.4.2 maintenance candidate
+
+Restored the Phase II Web implementation, design tokens, fonts and illustration fallbacks. Corrected session overrides, visible-group pagination, kitchen update races, logout cleanup and large ID errors. Added public asset caching, batched favorite lookups and an isolated release build. No catalog, account schema or model migration.
+
 The entries below describe reported product releases; they are not a complete list of Git tags. A selected 1.3.9-era source snapshot has been integrated with these technical documents.
 
 | Release | Highlights |

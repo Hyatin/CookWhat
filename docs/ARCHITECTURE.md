@@ -1,5 +1,20 @@
 # System architecture
 
+## 1.4.2 runtime boundary
+
+The public site routes to one loopback FastAPI worker. The browser uses the configured base path. The identity bridge validates short-lived site assertions. Account writes require origin and session checks. The recipe catalog opens read-only, with an in-memory requirement index built at startup. The independent user SQLite store owns sessions, kitchens and favorites. Its startup migration is in `auth/store.py` and `web/accounts.py`. Recipe schema and ingestion run offline.
+
+| Path | Responsibility |
+|---|---|
+| `backend/app/{auth,domain,recommendation,web}` | Online identity, catalog, classification, ranking, API and bundled UI |
+| `backend/app/vision/upload.py` | Shared framing for the optional Unix socket gateway |
+| Other Vision modules and training scripts | Separately released worker and frozen research, excluded from the Web package |
+| `backend/app/{database,ingestion}`, `data/{seed,fixtures,manifests}` | Database helpers, ingestion, sample and test data |
+| `scripts`, `tests`, `deploy`, `docs` | Offline maintenance, verification, release tooling and records |
+| Staging, archives, caches, SQLite files, models and photos | External artifacts. Never publish from an unfiltered working directory |
+
+The API checks availability separately from ranking. Only matched required foods, seasonings and equipment qualify for ready results. An explicit false `use_saved_kitchen` bypasses saved defaults. Omission retains legacy account behavior. Cuisine filters include descendants. Sorting precedes slicing each result group.
+
 [Back to overview](../README.md)
 
 ## Two separate lifecycle paths

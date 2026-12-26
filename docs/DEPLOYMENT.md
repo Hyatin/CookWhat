@@ -1,5 +1,32 @@
 # Deployment and reproducibility
 
+## 1.4.2 Web candidate
+
+Use Python 3.13 on the Pi. Build from the reviewed commit. Create the virtual environment outside the immutable release. The Web service uses HTTPX over a Unix socket. It does not need the legacy worker PYTHONPATH, Pillow, NumPy or model files.
+
+```bash
+revision=7497385
+deploy/build-web.sh "$OUT" "$revision"
+(cd "$OUT" && sha256sum --quiet -c SHA256SUMS)
+python3 -m venv "$WEB_ENV"
+"$WEB_ENV/bin/python" -m pip install --only-binary=:all: -r "$OUT/deploy/web-1.4.2.txt"
+"$WEB_ENV/bin/python" -m pip check
+python3 scripts/check_frozen_catalog.py "$CATALOG"
+```
+
+Set OUT to a new directory, WEB_ENV to a dedicated environment and CATALOG to the authorized frozen snapshot. Record wheel hashes in the private release store before promotion. Attach only approved public photos inside `backend/app/web/static/dishes` via a read-only mount or verified copy. Keep private assets outside static. Without photos the UI falls back to category illustrations. Preserve the existing identity bridge, gateway socket, version, feedback, owner and private image settings through protected service configuration. See [example](../deploy/web.env.example). Never source production settings in tests.
+
+For isolated startup from the package directory use the following command in a clean shell. Run `deploy/verify-web.sh 8196` from the checkout in a second shell.
+
+```bash
+COOKWHAT_RECIPE_DB="$CATALOG" COOKWHAT_PUBLIC=1 COOKWHAT_BASE_PATH=/cook \
+  "$WEB_ENV/bin/python" -m uvicorn backend.app.web.app:app --host 127.0.0.1 --port 8196 --workers 1 --no-access-log
+```
+
+Before any approved cutover verify the live catalog hash, user DB integrity and a restorable backup under the service account. Compare the effective unit and all drop-ins. Preserve the old directory, ExecStart, PYTHONPATH and settings. Stage a single higher-precedence Web override with the new WorkingDirectory and interpreter, clearing the obsolete PYTHONPATH. Keep the existing port, single worker, HTTP flags and resource limits. Do not apply historical unit templates directly. Reload systemd and restart only cookwhat-v1 after owner approval. Check health, public assets, authenticated kitchen, favorites and the 52+185 Vision status. If any gate fails, withdraw only the new override, reload, restart the previous Web unit and repeat those checks. This candidate has no data migration. Do not roll back live user writes. Restore a verified backup separately only for confirmed corruption.
+
+## Historical setup and releases
+
 [Back to overview](../README.md)
 
 ## Local source inspection and core setup
