@@ -121,6 +121,8 @@ class Exp(MyExp):
         self.dataset = dataset
 
         if is_distributed:
+            import torch.distributed as dist
+
             batch_size = batch_size // dist.get_world_size()
 
         sampler = InfiniteSampler(len(self.dataset), seed=self.seed if self.seed else 0)
@@ -155,6 +157,8 @@ class Exp(MyExp):
         valdataset = self.get_eval_dataset(**kwargs)
 
         if is_distributed:
+            from torch.utils.data.distributed import DistributedSampler
+
             sampler = DistributedSampler(valdataset, shuffle=False)
         else:
             sampler = SequentialSampler(valdataset)

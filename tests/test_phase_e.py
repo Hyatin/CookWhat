@@ -11,7 +11,6 @@ from backend.app.auth.store import IdentityStore
 from backend.app.web.accounts import KITCHEN_SCHEMA
 from backend.app.web.app import create_app
 from scripts.user_database import backup, copy_snapshot
-from tests.test_web_accounts import databases  # noqa: F401 — shared pytest fixture
 
 SECRET = "fixture-secret-with-at-least-32-characters"
 SUBJECT = "12345678-1000-4000-8000-012345678901"

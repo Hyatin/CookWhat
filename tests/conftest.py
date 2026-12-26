@@ -29,3 +29,18 @@ def db_session(db_engine):
     yield session
     session.rollback()
     session.close()
+
+
+@pytest.fixture
+def databases(tmp_path):
+    from sqlalchemy.orm import Session
+    from backend.app.database.seed import seed_all
+
+    recipes = tmp_path / "recipes.db"
+    engine = create_engine(f"sqlite:///{recipes}")
+    Base.metadata.create_all(engine)
+    with Session(engine) as session:
+        seed_all(session)
+        session.commit()
+    engine.dispose()
+    return recipes, tmp_path / "users.sqlite"

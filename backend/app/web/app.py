@@ -102,7 +102,7 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                     app.state.frozen_times = dict(session.execute(text("SELECT recipe_id,total_minutes FROM phase_ii_frozen_recipe")).all())
                     app.state.frozen_ids = frozenset(app.state.frozen_times)
                     app.state.original_locales = dict(session.execute(text("SELECT recipe_id,original_locale FROM phase_ii_frozen_recipe")).all())
-                    app.state.private_images = {r[0]: (r[1],r[2]) for r in session.execute(text("SELECT recipe_id,digest,source_url FROM phase_ii_frozen_image"))}
+                    app.state.private_images = {r[0]: (r[1],r[2]) for r in session.execute(text("SELECT i.recipe_id,i.digest,i.source_url FROM phase_ii_frozen_image i JOIN recipe_variants v ON v.id=i.recipe_id WHERE v.status='active'"))}
                     app.state.categories = dict(session.execute(text("SELECT dish_id,category FROM phase_ii_dish_category")).all())
                 app.state.functional_tags = {}
                 tables = inspect(session.connection())

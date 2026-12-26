@@ -258,7 +258,11 @@ def cmd_batch_register(args):
     errors = []
 
     for img_entry in manifest["images"]:
-        img_path = Path(img_path["path"] if "path" in img_entry else img_entry.get("path", ""))
+        path = img_entry.get("path")
+        if not isinstance(path, str) or not path.strip():
+            errors.append("Missing image path")
+            continue
+        img_path = Path(path)
 
         # Validate
         qc = validate_captured_image(img_path)

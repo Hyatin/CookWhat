@@ -4,12 +4,8 @@ import sqlite3
 
 import httpx
 import pytest
-from sqlalchemy import create_engine
-from sqlalchemy.orm import Session
 
 from backend.app.auth.store import COOKIE
-from backend.app.database.seed import seed_all
-from backend.app.domain.models import Base
 from backend.app.web.app import create_app
 
 ORIGIN = "https://cook.example"
@@ -17,18 +13,6 @@ PREFIX = "/cook/api/v1"
 CSRF = {"Origin": ORIGIN, "X-CookWhat-CSRF": "1"}
 PASSWORD = "local-test-password"
 CREDS = {"username": "alice", "password": PASSWORD}
-
-
-@pytest.fixture
-def databases(tmp_path):
-    recipes = tmp_path / "recipes.db"
-    engine = create_engine(f"sqlite:///{recipes}")
-    Base.metadata.create_all(engine)
-    with Session(engine) as session:
-        seed_all(session)
-        session.commit()
-    engine.dispose()
-    return recipes, tmp_path / "users.sqlite"
 
 
 def make_app(databases):
