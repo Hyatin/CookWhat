@@ -14,3 +14,7 @@
 **条件受限**　严重项包括 [JPEG 缩放解码](https://github.com/advisories/GHSA-8g5g-8vmr-9782)、[多帧加载](https://github.com/advisories/GHSA-v9pv-5gc8-w2m6)、FlashPix、EPS、TIFF 写入。当前先完整转 RGB，再缩略，不显式调用 JPEG draft 或切到后续帧，其他三种格式未作为输入或输出。没有据此认定远程代码执行。Pillow 13.0.0 仍报 [ImageMath](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9)，当前链路未用该 API。不要仅凭升级后总数下降放行。
 
 **决策**　不原地升级共享 venv。候选 Worker 应保留原 encoder、头、阈值、裁剪、类别顺序、NumPy 和 ONNX Runtime，在独立目录只替换复核过的依赖。先跑 [预处理对照](EXPERIMENTS.md)，再由授权环境用固定验证样本比较预处理、输出 ID、候选顺序、阈值跨越、时延和峰值内存。要求 52+185 映射不变且无未经解释的输出漂移。单独验证上传拒绝、超时、取消、手动降级及恢复原 worker。未经上述验证，Web RC 不携带 Worker 升级。
+
+## RC2 决策
+
+重新请求 OSV 的 50 条公告，全部未撤回，已安装版本均在受影响版本列表，等级一致。Pillow 公告 CVE-2026-96643、CVE-2026-128066、CVE-2026-112399 的修复版本均为 13.0.0，certifi 修复版本为 2026.10.18。隔离验证的 13.0.0 已出现模型候选跨阈值差异。相关证据见 [真实推理结果](EXPERIMENTS.md)。在同一模型输入受控的修补方案或批准暂停视觉上传前，继续阻断 Worker 升级与最终上线。

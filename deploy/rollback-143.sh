@@ -3,8 +3,8 @@
 set -euo pipefail
 unit=cookwhat-v1.service
 base=/opt/cookwhat/releases/1.4.2-design-system
-rc=/opt/cookwhat/releases/1.4.3-rc1
-override=/etc/systemd/system/$unit.d/zzzz-1.4.3-rc1.conf
+rc=/opt/cookwhat/releases/1.4.3-rc2
+override=/etc/systemd/system/$unit.d/zzzz-1.4.3-rc2.conf
 saved=$override.disabled
 case "${1:---plan}" in
   --plan)

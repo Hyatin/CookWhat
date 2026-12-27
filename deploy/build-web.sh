@@ -7,7 +7,7 @@ revision=$(git rev-parse --verify "${2:-HEAD}^{commit}")
 version=$(git show "$revision:pyproject.toml" | python3 -I -c 'import sys,tomllib; print(tomllib.load(sys.stdin.buffer)["project"]["version"])')
 case "$version" in
   1.4.2) label=1.4.2-candidate ;;
-  1.4.3) label=1.4.3-rc1 ;;
+  1.4.3) if git cat-file -e "$revision:scripts/build_rc2.py" 2>/dev/null; then label=1.4.3-rc2; else label=1.4.3-rc1; fi ;;
   *) echo 'Unreviewed version' >&2; exit 1 ;;
 esac
 mkdir -- "$out"

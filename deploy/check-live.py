@@ -16,7 +16,7 @@ EXPECTED = {
         3,
     ),
     "rc": (
-        "5136728bbf1858a941914a9f964b3fe90a87ad82a615348d2b1e2f7735548dc9",
+        "eaae03f50fc8fe088186f15af326cc05c3893f3d88e6e550a0def006fa9f6ff3",
         26156,
         42,
     ),
@@ -108,7 +108,7 @@ def inspect(catalog, users, phase):
 if __name__ == "__main__":
     try:
         if sys.argv[1:] == ["--rc"]:
-            inspect(Path("/srv/cookwhat/recipes/1.4.3-rc1.sqlite"), USERS, "rc")
+            inspect(Path("/srv/cookwhat/recipes/1.4.3-rc2.sqlite"), USERS, "rc")
         elif len(sys.argv) == 1:
             inspect(CATALOG, USERS, "before")
         else:

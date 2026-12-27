@@ -152,16 +152,19 @@ def router(base, origin, site_mode=False):
             "cuisines": [{"id": i, "name": labels[locale]} for i, labels in state.cuisines.items()],
         }
 
+    def validate_kitchen(data: Kitchen, state) -> None:
+        foods = set(data.staple_grains + data.staple_ingredients + data.custom_seasonings)
+        if (foods.difference(state.catalog.names) or not state.tools.valid(data.user_equipment)
+                or set(data.cuisines).difference(state.cuisines)):
+            raise HTTPException(422, "unknown_identifier")
+
     @routes.post("/kitchen")
     def save_kitchen(data: Kitchen, request: Request, merge: bool = False) -> Kitchen:
         if merge:
             return merge_kitchen(data, request)
         account_id = signed_write(request)
         state = request.app.state
-        foods = set(data.staple_grains + data.staple_ingredients + data.custom_seasonings)
-        if (foods.difference(state.catalog.names) or not state.tools.valid(data.user_equipment)
-                or set(data.cuisines).difference(state.cuisines)):
-            raise HTTPException(422, "unknown_identifier")
+        validate_kitchen(data, state)
         with state.identity.connect() as db:
             db.execute("""INSERT INTO cookwhat_kitchens VALUES (?, ?)
                        ON CONFLICT(account_id) DO UPDATE SET settings=excluded.settings""",
@@ -172,10 +175,7 @@ def router(base, origin, site_mode=False):
     def merge_kitchen(data: Kitchen, request: Request) -> Kitchen:
         account_id = signed_write(request)
         state = request.app.state
-        foods = set(data.staple_grains + data.staple_ingredients + data.custom_seasonings)
-        if (foods.difference(state.catalog.names) or not state.tools.valid(data.user_equipment)
-                or set(data.cuisines).difference(state.cuisines)):
-            raise HTTPException(422, "unknown_identifier")
+        validate_kitchen(data, state)
         with state.identity.connect() as db:
             db.execute("BEGIN IMMEDIATE")
             row = db.execute("SELECT settings FROM cookwhat_kitchens WHERE account_id = ?", (account_id,)).fetchone()

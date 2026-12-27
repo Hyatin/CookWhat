@@ -23,7 +23,7 @@ from starlette.exceptions import HTTPException as StarletteError
 from backend.app.domain.ingredient_search import IngredientCatalog
 from backend.app.domain.equipment_catalog import EquipmentCatalog
 from backend.app.domain.localization import resolve_name
-from backend.app.domain.models import Cuisine, Dish, Equipment, RecipeVariant, SeasoningProfile, Substitution
+from backend.app.domain.models import Cuisine, Dish, Equipment, RecipeIngredient, RecipeStep, RecipeVariant, SeasoningProfile, Substitution
 from backend.app.domain.schemas import RecommendationRequest
 from backend.app.recommendation.engine import RecommendationEngine
 from backend.app.recommendation.dietary import load_composition_evidence
@@ -367,7 +367,10 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
             return private_image(recipe_id, image, request)
         if not 0 < recipe_id <= 2**63 - 1:
             raise HTTPException(404, "recipe_not_found")
-        v = session.get(RecipeVariant, recipe_id)
+        v = session.get(RecipeVariant, recipe_id, options=(
+            selectinload(RecipeVariant.steps).selectinload(RecipeStep.texts),
+            selectinload(RecipeVariant.recipe_ingredients).selectinload(RecipeIngredient.texts),
+        ))
         if not v or v.status != "active":
             raise HTTPException(404, "recipe_not_found")
         def translation(records, field):

@@ -89,6 +89,9 @@ def test_candidate_catalog(tmp_path, databases):
                 )
                 return {r["recipe_id"] for r in result["can_cook_now"]}
 
+            sandwich = ["peanut_butter", "flash:0b49cb29a5be5a730ae0424c"]
+            assert 5744 not in await ready(sandwich, [])
+            assert 5744 in await ready(sandwich + ["bread"], [])
             assert 6197 in await ready(["carrot", "olive_oil"], ["oven"])
             assert 6197 not in await ready(["carrot", "olive_oil"], [])
             assert 6197 not in await ready(["olive_oil"], ["oven"])
@@ -97,6 +100,12 @@ def test_candidate_catalog(tmp_path, databases):
 
     asyncio.run(verify())
     gate["inspect"](path, users, "rc")
+    from datetime import date
+
+    from scripts.user_database import backup
+
+    backup(users, tmp_path, date.today())
+    runpy.run_path("deploy/restore-drill.py")["drill"](tmp_path)
     with sqlite3.connect(users) as con:
         con.execute("INSERT INTO cookwhat_favorites VALUES ('fake',-1)")
     with pytest.raises(SystemExit, match="foreign keys"):
