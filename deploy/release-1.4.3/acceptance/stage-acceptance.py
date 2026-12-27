@@ -25,7 +25,7 @@ for name in ("package.json", "next.config.ts", "next.config.mjs", "next.config.j
         shutil.copyfile(MAIN / name, next_dir / name)
 (next_dir / "node_modules").symlink_to(MAIN / "node_modules")
 auth = {}
-allowed = {"NEXT_PUBLIC_SUPABASE_URL", "NEXT_PUBLIC_SUPABASE_ANON_KEY", "SUPABASE_SERVICE_ROLE_KEY"}
+allowed = {"NEXT_PUBLIC_SUPABASE_URL", "NEXT_PUBLIC_SUPABASE_ANON_KEY"}
 for row in (MAIN / ".env.local").read_text().splitlines():
     key, equals, value = row.partition("=")
     if equals and key in allowed:
