@@ -1,14 +1,20 @@
 # Project milestones
 
-## 1.4.3 RC1 · Unreleased
+## 1.4.3 · 27 December 2026
 
-Review of 51 unanchored variants keeps 12 corrected recipes active and quarantines 39 while retaining all IDs. Added unit normalization, private image filtering, read-only release checks, a scoped rollback and incremental tests. No production change.
+Maintainer-confirmed production release: RC2 Web and data corrections plus RC3 Vision security/compatibility work.
 
-## Unreleased · 1.4.2 maintenance candidate
+- 26,156 active recipes, 42 quarantined, 26,198 total; 3,631 ingredients and existing IDs preserved. Corrected 12 of 51 unanchored recipes, quarantined 39, normalized 1,523 unit entries and restored 109 evidence-supported ingredient lines across 106 recipes. Retained 12,437 source anomaly review flags.
+- Fixed kitchen session/override handling, pagination, logout cleanup and concurrent settings writes; batched detail and favorites queries and improved public asset caching. Added repeatable builds, isolated release verification and rollback.
+- 149 business + 7 gateway tests passed; 90.35% measured business-module line coverage. Real-account acceptance and production backup recovery reported passed by the maintainer.
+- Upgraded Vision runtime dependencies including Pillow 13.0.0, retaining all model weights, thresholds and 237 classes. 1,495/1,495 encoded views and 63/63 frozen-photo candidate outputs matched; one unused-path medium advisory remains recorded. See [RC3](docs/vision/RC3.md).
+- [Final release evidence and rollback](docs/FINAL-1.4.3.md). No catalogue expansion or additional training.
 
-Restored the Phase II Web implementation, design tokens, fonts and illustration fallbacks. Corrected session overrides, visible-group pagination, kitchen update races, logout cleanup and large ID errors. Added public asset caching, batched favorite lookups and an isolated release build. No catalog, account schema or model migration.
+## 1.4.2 · December 2026
 
-The entries below describe reported product releases; they are not a complete list of Git tags. A selected 1.3.9-era source snapshot has been integrated with these technical documents.
+Adopted Hyatin Design System v1.0.0. The maintenance audit reconciled deployed Phase II Web source, restored tokens/fonts/illustrations and prepared the fixes released in 1.4.3.
+
+The entries below describe reported product releases; they are not a complete list of Git tags. Earlier source snapshots have been integrated into the audited 1.4.3 release source.
 
 | Release | Highlights |
 | --- | --- |
