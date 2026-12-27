@@ -1,7 +1,5 @@
 # CookWhat
 
-[1.4.3 RC1 maintenance audit](docs/AUDIT-1.4.3.md) · [Release gates](docs/RELEASE-1.4.3.md) · [Worker assessment](docs/vision/DECISIONS.md). Production remains on 1.4.2.
-
 **Edge AI-powered ingredient recognition & recipe recommendation**
 
 [Project showcase](https://hyatin.com/projects/cookwhat) · [Live demo](https://hyatin.com/cookwhat) · [简体中文](README.zh-CN.md) · [Architecture](docs/ARCHITECTURE.md) · [Model card](docs/MODEL_CARD.md)
@@ -10,14 +8,26 @@ CookWhat answers a practical question: **What can I cook with the ingredients I 
 
 Select ingredients manually, or upload a photograph, review the suggested ingredients, and discover recipes ranked by what you have, what is missing and what kitchen equipment is available.
 
-## Phase II release snapshot — 19 December 2026
+## 1.4.3 maintenance release — 27 December 2026
+
+The maintainer confirmed the production cutover and real-account acceptance. The public health endpoint returned `{"status":"ok"}` and the public application loaded after cutover. The release integrates RC2 Web/catalogue fixes and the RC3 Vision dependency upgrade; the [release source](https://github.com/Hyatin/CookWhat/tree/release/1.4.3) is preserved at `03e57cc`.
+
+- **26,156 active recipes**, 42 quarantined records (26,198 total), 3,631 canonical ingredients; all existing IDs retained. Of 51 records without required ingredient roles, 12 were corrected and 39 quarantined. Evidence-based recovery added 109 ingredient lines to 106 recipes; 12,437 source records remain flagged for review rather than guessed.
+- Corrected guest kitchen/session behavior, recommendation pagination, account-state cleanup and concurrent kitchen writes. Batched detail queries, improved API contracts, tests, reproducible builds and rollback; retained Hyatin Design System v1.0.0.
+- RC2: 149 business tests and 7 gateway tests passed; 90.35% line coverage for the measured Web/domain/auth/recommendation modules. Production database integrity and backup restoration were verified by the maintainer.
+- Vision dependencies upgraded with an offline hashed lock (including Pillow 13.0.0). Explicit horizontal-then-vertical resampling preserved all 1,495 encoded views from 65 photos; paired candidate outputs matched on 63/63 frozen photos. All 237 classes, model weights and thresholds remain unchanged. Candidate P95 inference latency: 17.46 → 16.03 s on that frozen set; not a new public end-to-end benchmark.
+- The frozen labels cover only nine positive classes among the 237 enabled classes; this is a compatibility regression, not a comprehensive accuracy evaluation. The dependency audit records one remaining medium-severity ImageMath advisory outside the current upload path.
+
+See [final release and rollback](docs/FINAL-1.4.3.md), [RC2 evidence](docs/RELEASE-RC2.md), [Vision RC3 evidence](docs/vision/RC3.md) and [Food.com investigation](docs/FOODCOM-RC2.md). Candidate evidence is reported from the maintainer's Pi; the repository does not include production databases, weights or private test files.
+
+## Phase II historical release snapshot — 19 December 2026
 
 | Measure | Reported production result |
 | --- | --- |
-| Deployed application | 1.4.2 (Phase II; 237 vision classes unchanged) |
+| Deployed application on 19 December | 1.4.1 (Phase II; 237 vision classes unchanged) |
 | Recognition vocabulary | 237 active ingredient classes |
 | Recognition tiers | 52 standard + 185 optional Beta (enabled by default) |
-| Recipe catalogue | 26,195 total recipe records: 2,855 preserved + 23,340 added; publicly searchable and recommendable |
+| Recipe catalogue | 26,195 active recipe records: 2,855 preserved + 23,340 added; publicly searchable and recommendable |
 | Ingredient ontology | 3,631 canonical ingredients |
 | Public photo processing | P95 15.86 s in the 1.3.9 17-photo browser acceptance run |
 | Production backend / inference | Self-hosted Raspberry Pi 5, CPU-only inference |
@@ -29,7 +39,7 @@ Select ingredients manually, or upload a photograph, review the suggested ingred
 
 The figures are reported by the 19 December 2026 Phase II release and successful local production health check; they have not been independently reproduced from this repository. Historical vision latency remains from the 1.3.9 acceptance run. The 1.4.1 hotfix on the same day removed the owner-only restriction on catalogue discovery and recommendations. Source URLs and permission status remain recorded; public catalogue availability does not establish redistribution permission. In particular, 237 is the number of active classes, **not an accuracy score**. Beta suggestions may contain false positives and omissions. Every candidate requires human confirmation.
 
-> This local candidate reconciles the 1.4.2 Web sources with the deployed service. See [audit](docs/AUDIT-1.4.2.md), [testing](docs/TESTING.md) and [deployment](docs/DEPLOYMENT.md). Catalogs, photographs, credentials, worker weights and historical test assets are supplied separately.
+> The 1.4.3 release source reconciles the Phase II Web implementation with the audited maintenance code. See [audit](docs/AUDIT-1.4.2.md), [testing](docs/TESTING.md) and [deployment](docs/DEPLOYMENT.md). Catalogs, photographs, credentials, worker weights and historical test assets are supplied separately.
 
 ## Phase II catalogue delivery — 19 December 2026
 
@@ -107,6 +117,7 @@ The deployed inference path does not require a cloud vision-language model per r
 | 1.3.7 | 59 |
 | 1.3.9 | 237 |
 | 1.3.10 (maintenance; unchanged vision) | 237 |
+| 1.4.1–1.4.3 (Phase II and maintenance) | 237 |
 
 ## Technical documentation
 
@@ -128,7 +139,7 @@ The deployed inference path does not require a cloud vision-language model per r
 
 ## Project status
 
-Phase II was deployed on 19 December 2026 after the first vision phase and the 18 December account maintenance release. Production remains online on the Raspberry Pi 5. The catalogue is frozen at the reported 26,195 records; the next planned work is bilingual translation in January 2027 when the MiMo quota renews, with targeted fixes driven by real use. Continuous training and expansion remain paused. See the [public project showcase](https://hyatin.com/projects/cookwhat) for screenshots, bilingual presentation and the development timeline.
+Phase II was deployed on 19 December 2026 after the first vision phase and the 18 December account maintenance release. Production remains online on the Raspberry Pi 5. After the 1.4.3 maintenance release the catalogue is frozen at 26,156 active recipes (26,198 total records); the next planned work is bilingual translation in January 2027 when the MiMo quota renews, with targeted fixes driven by real use. Continuous training and expansion remain paused. See the [public project showcase](https://hyatin.com/projects/cookwhat) for screenshots, bilingual presentation and the development timeline.
 
 ## Code and data availability
 
