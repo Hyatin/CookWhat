@@ -2,13 +2,13 @@
 
 ## Current status
 
-CookWhat Phase II was deployed on 19 December 2026. The 1.4.3 maintenance release (27 December 2026) retains 237 vision classes with upgraded Worker dependencies. The catalogue is frozen at 26,156 active records (26,198 total), 3,631 canonical ingredients; the Phase II bilingual coverage baseline was 10.90%, not remeasured after this maintenance release. Concentrated research is paused and compute is not continuously running. Improvements should be driven by actual use, maintenance needs and evidence.
+CookWhat Phase II was deployed on 19 December 2026. The 1.4.3 maintenance release (27 December 2026) retains 237 vision classes with upgraded Worker dependencies. The catalogue is frozen at 26,156 active records (26,198 total), 3,631 canonical ingredients. **Project status: Maintenance Mode.** Bilingual coverage (variant-level, remeasured 1 January 2027): 10.9% fully bilingual on 1.4.3; 13.7% in the 1.4.4 content patch (736 accepted translations, 304 held in a review queue). The full translation programme is paused. Concentrated research is paused and compute is not continuously running. Improvements should be driven by actual use, maintenance needs and evidence.
 
 ## Potential next phases (not committed release dates)
 
 | Direction | Intended outcome |
 | --- | --- |
-| January 2027 priority | Complete Chinese–English recipe translation using MiMo once the quota renews, subject to availability; preserve source quantities, ingredients and steps, and validate translation quality. No new recipe expansion is planned. |
+| Recipe translation (deferred, on demand) | Chinese–English recipe translation is paused after the first 1,000-recipe batch; remaining work (~22k records) proceeds only on demand, without a committed completion date. Resumable state, ranked queue and tooling are archived; preserve source quantities, ingredients and steps and validate quality before publishing. No new recipe expansion is planned. |
 | User-driven maintenance | Diagnose high-impact false positives, missed ingredients and ranking errors using consented feedback |
 | Broader vocabulary | Explore 300 and 600+ classes, with the longer-term aim of covering the expanded 3,631-entity ingredient ontology through visual recognition, OCR, barcode evidence and user confirmation. Not all entities can be distinguished from images alone. |
 | Fine-grained recognition | Improve small, occluded and visually similar ingredients; evaluate detection or localized classification |

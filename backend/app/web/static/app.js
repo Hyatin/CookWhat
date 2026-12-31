@@ -335,6 +335,7 @@ async function detail(id) {
       if (scaling) paragraph(tr('数值数量已换算，文字用量仍为原文。', 'Numeric amounts are scaled. Text amounts remain as written.'), node);
     }
     if (savedKitchen) node.append(favoriteButton(id));
+    if (r.description) paragraph(r.description, node);
     paragraph(tr('食材','Ingredients'), node, 'h3');
     const ul = document.createElement('ul');
     for (const item of r.ingredients) {

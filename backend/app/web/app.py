@@ -17,6 +17,7 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.responses import HTMLResponse, JSONResponse, FileResponse
 from fastapi.staticfiles import StaticFiles
 from sqlalchemy import create_engine, inspect, text
+from sqlalchemy.exc import OperationalError
 from sqlalchemy.orm import Session, selectinload
 from starlette.exceptions import HTTPException as StarletteError
 
@@ -401,6 +402,16 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                 except ValidationError:
                     logging.getLogger(__name__).warning("Invalid reviewed content for recipe %d", v.id)
         required_ids = {row.ingredient_id for row in v.recipe_ingredients}
+        description = content.description.get(locale)
+        if not description:
+            try:
+                description = session.execute(text(
+                    "SELECT description FROM recipe_descriptions WHERE recipe_id=:rid AND locale=:loc"
+                ), {"rid": v.id, "loc": locale}).scalar_one_or_none() or session.execute(text(
+                    "SELECT description FROM recipe_descriptions WHERE recipe_id=:rid ORDER BY locale LIMIT 1"
+                ), {"rid": v.id}).scalar_one_or_none()
+            except OperationalError:
+                description = None  # 1.4.3 databases have no recipe_descriptions table
         known_allergens = sorted(set().union(*(app.state.allergen_evidence.get(identifier, ()) for identifier in required_ids)))
         swaps = session.query(Substitution).filter(Substitution.from_ingredient_id.in_(required_ids),
                     Substitution.quality.in_(("EQUIVALENT", "GOOD")), Substitution.context.is_(None)).order_by(Substitution.from_ingredient_id, Substitution.to_ingredient_id).all()
@@ -408,7 +419,7 @@ def create_app(database: Path = CANDIDATE, vision: bool = False, vision_factory=
                     servings=v.servings, difficulty=v.difficulty, prep_minutes=v.prep_minutes,
                     cuisine_id=v.dish.cuisine_id, active_minutes=v.active_minutes,
                     image=recipe_image(request, v.id, v.dish_id), functional_tags=functional_tags(v.dish_id, locale),
-                    description=content.description.get(locale), food_safety_notes=content.food_safety_notes.get(locale, []),
+                    description=description, food_safety_notes=content.food_safety_notes.get(locale, []),
                     cooking_tips=content.cooking_tips.get(locale, []), known_allergen_groups=known_allergens,
                     substitutions=[dict(required=ingredient(s.from_ingredient_id, locale), available=ingredient(s.to_ingredient_id, locale), quality=s.quality, ratio=s.ratio) for s in swaps],
                     cook_minutes=v.cook_minutes, total_minutes=total, estimated_minutes=estimate,
