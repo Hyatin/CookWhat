@@ -8,7 +8,7 @@ Worker 独立版本锁定 Pillow 13.0.0、certifi 2026.11.20 和 pip 26.3.1。Nu
 
 ## 像素差异归因
 
-同一个冰箱样例中，原解码、缩略、RGB 和裁剪保持一致。Pillow 13 的 C 实现新增重采样次序优化。当纵向缩小量为正，且大于横向缩小量的两倍时，先纵向再横向。8 位 RGB 的中间像素会量化和截断，故顺序改变影响输出。固定编码为横向 BICUBIC 后纵向 BICUBIC，核函数、224×224、归一化和色彩转换保持部署配置。修补后，63 张冻结图片和 2 张冰箱图片共 1495 组 224×224 视图均逐字节一致。63 张冻结样本只有 10 个有标注的食材类别，评估时仍启用全部 237 类。 [Pillow 12.3.0 Resample.c](https://github.com/python-pillow/Pillow/blob/12.3.0/src/libImaging/Resample.c) · [Pillow 13.0.0 Resample.c](https://github.com/python-pillow/Pillow/blob/13.0.0/src/libImaging/Resample.c)
+同一个冰箱样例中，原解码、缩略、RGB 和裁剪保持一致。Pillow 13 的 C 实现新增重采样次序优化。当纵向缩小量为正，且大于横向缩小量的两倍时，先纵向再横向。8 位 RGB 的中间像素会量化和截断，故顺序改变影响输出。固定编码为横向 BICUBIC 后纵向 BICUBIC，核函数、224×224、归一化和色彩转换保持部署配置。修补后，63 张冻结图片和 2 张冰箱图片共 1495 组 224×224 视图均逐字节一致。63 张冻结照片共标注了 10 个食材类别，其中 9 类属于评估时启用的 237 类。下表的精确率和召回率按启用范围内的标签计算。 [Pillow 12.3.0 Resample.c](https://github.com/python-pillow/Pillow/blob/12.3.0/src/libImaging/Resample.c) · [Pillow 13.0.0 Resample.c](https://github.com/python-pillow/Pillow/blob/13.0.0/src/libImaging/Resample.c)
 
 ## 运维验收
 

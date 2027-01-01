@@ -100,7 +100,7 @@ The production region policy is `detail_grid_interleaved`: 1 whole image + 9 ove
 | --- | --- | --- | --- | --- | --- |
 | 1.3.9 | Isolated Pi acceptance | 17 photos | End-to-end P95; peak process memory | 16.21 s; ~1.07 GiB | Still-photo workflow; not 237-class accuracy |
 | 1.3.9 | Public HTTPS acceptance | 17 photos | End-to-end P95 | 15.86 s | Includes network/queue; functional + latency check |
-| 1.4.3 | Frozen Pi compatibility (RC3) | 63 frozen photos; 9 labelled classes | Candidate output match; P50/P95; peak RSS | 63/63; 17.46 → 16.03 s; 907.7 → 925.7 MiB | Compatibility regression after Pillow 13.0.0, not accuracy |
+| 1.4.3 | Frozen Pi compatibility test (RC3) | 63 frozen photos with 10 labelled classes, 9 of them enabled | Candidate output match; P50 / P95; peak RSS | 63/63 matched · P50 15.699 → 15.525 s · P95 17.459 → 16.030 s · Peak RSS 907.7 → 925.7 MiB | Previous runtime → RC3. Measures inference latency and output consistency after the Pillow upgrade. Excludes public network time and does not establish accuracy across all 237 classes. |
 | 1.2.1 | Historical recommendation benchmark | 39 labelled cases; 11,851 combos | Correctness; Pi request P95 | 39/39 hit; 91 ms serial / 470 ms at 4 concurrent | Recommendation engine, not image latency |
 
 These are historical measured snapshots, not fresh benchmarks; public end-to-end time, worker P95, compatibility tests and recommendation latency are kept separate. See [Benchmarks](docs/BENCHMARKS.md) and [Vision RC3](docs/vision/RC3.md).

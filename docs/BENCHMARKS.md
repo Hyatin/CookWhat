@@ -30,6 +30,18 @@ Public 1.3.9 acceptance included the original refrigerator photos, multi-ingredi
 
 These are recommendation measurements, not image processing latency. The benchmark cases are limited and do not imply universal recommendation correctness.
 
+## 1.4.3 · Vision runtime compatibility
+
+The [RC3 paired test](vision/RC3.md) ran the same model on the Pi before and after the Pillow upgrade. These are inference times, excluding public network latency.
+
+| Metric | Previous runtime | RC3 |
+| --- | ---: | ---: |
+| P50 | 15.699 s | 15.525 s |
+| P95 | 17.459 s | 16.030 s |
+| Peak process RSS | 907.7 MiB | 925.7 MiB |
+
+Candidate outputs matched on all 63 frozen photos. The labels covered 10 classes, 9 of which were among the 237 enabled classes. This comparison checks compatibility, not overall recognition accuracy. The separate pixel check included two additional fridge photos and matched all 1,495 encoded views byte for byte.
+
 ## Interpreting results
 
 The final recognizer expands the number of supported classes by sharing the encoder and fitting lightweight incremental prototype rows. It does not claim an equivalent increase in precision or recall. The available 17-photo acceptance is primarily functional and latency validation, not a statistically representative accuracy study. Detailed class-level positive and negative group counts, hardware configuration and timing traces belong to the separate archive. A future reproducible benchmark should freeze image hashes, versioned weights, source-isolated truth labels and end-to-end timing definitions.
