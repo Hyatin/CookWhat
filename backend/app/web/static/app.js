@@ -484,6 +484,8 @@ async function loadVisionStatus() {
   el('photo-inputs').hidden = !available;
   el('photo-feedback').hidden = !(available && capabilities.feedback);
   const experimental = available ? capabilities.experimental_ingredients || [] : [];
+  const supported = available ? capabilities.supported_ingredients || [] : [];
+  const standardCount = supported.length;
   el('photo-experimental').hidden = !experimental.length;
   el('photo-experimental-label').textContent = tr('启用 Beta 识别（' + experimental.length + ' 类）',
     'Enable Beta recognition (' + experimental.length + ' classes)');
@@ -492,13 +494,19 @@ async function loadVisionStatus() {
   try { savedBeta = localStorage.getItem('cookwhat-beta-recognition'); } catch {}
   betaToggle.checked = Boolean(experimental.length &&
     (savedBeta == null ? capabilities.experimental_default : savedBeta === '1'));
+  const standardNotice = standardCount
+    ? tr(standardCount + ' 类标准识别' + (experimental.length ? '，另有 ' + experimental.length + ' 类 Beta 可选' : ''),
+         standardCount + ' standard classes' + (experimental.length ? ' and ' + experimental.length + ' optional Beta classes' : ''))
+    : '';
   el('vision-state').textContent = available
     ? capabilities.asynchronous
-      ? tr('拍照识别 1.3.10 Beta。请确认候选并补充遗漏。识别结果不能判断过敏原或食品安全。',
-           'Photo recognition Beta (1.3.10). Review suggestions and add missed ingredients. Vision cannot verify allergens or food safety.')
+      ? standardCount
+        ? tr('拍照识别 · ' + standardNotice + '。请确认识别结果并补充遗漏的食材。识别结果无法验证过敏原或食品安全。',
+             'Photo recognition · ' + standardNotice + '. Review the suggestions and add any missing ingredients. Image recognition cannot verify allergens or food safety.')
+        : tr('拍照识别。请确认识别结果并补充遗漏的食材。识别结果无法验证过敏原或食品安全。',
+             'Photo recognition. Review the suggestions and add any missing ingredients. Image recognition cannot verify allergens or food safety.')
       : tr('本地照片识别 · 实验功能', 'Local photo recognition · Experimental')
     : tr('照片识别暂不可用，可继续手动添加。', 'Photo recognition is unavailable. You can still add ingredients.');
-  const supported = available ? capabilities.supported_ingredients || [] : [];
   el('photo-supported').hidden = !supported.length;
   el('photo-supported-list').textContent = supported.map(item => item.name).join(tr('、', ', '));
 }

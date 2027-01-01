@@ -2,6 +2,8 @@
 
 [Back to overview](../README.md)
 
+> Production note: the CookWhat 1.4.4 web/content maintenance release keeps this same Vision 1.3.9 Beta worker, model weights, thresholds and 237 classes unchanged. Product copy and localized recipe descriptions were updated; no model retraining or vocabulary expansion was part of 1.4.4.
+
 | Field | Description |
 | --- | --- |
 | Model design | Frozen pretrained SigLIP 2 encoder; 768-dimensional visual embeddings, baseline scoring and incremental weighted prototype heads |

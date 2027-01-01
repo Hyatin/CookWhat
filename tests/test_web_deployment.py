@@ -35,6 +35,9 @@ def test_deployment_paths(tmp_path, base):
                 assert '<option value="chinese" data-zh=' in page.text
             script = await client.get(base + "/static/app.js")
             assert script.status_code == 200 and script.headers["cache-control"] == "no-store"
+            assert "1.3.10 Beta" not in script.text
+            assert "supported_ingredients" in script.text and "experimental_ingredients" in script.text
+            assert "standard classes" in script.text and "optional Beta classes" in script.text
             illustration = await client.get(base + "/static/illustrations/plate.svg")
             assert illustration.status_code == 200
             assert illustration.headers["cache-control"] == "public, max-age=86400"
