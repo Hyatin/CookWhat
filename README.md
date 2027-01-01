@@ -8,6 +8,14 @@ CookWhat answers a practical question: **What can I cook with the ingredients I 
 
 Select ingredients manually, or upload a photograph, review the suggested ingredients, and discover recipes ranked by what you have, what is missing and what kitchen equipment is available.
 
+## 1.4.4 · Maintenance mode · 1 January 2027
+
+Of **26,156 active recipes**, **3,579 (13.68%)** now have a title, steps and ingredient descriptions in both Chinese and English. The patch adds translated content to 736 recipes. Of these, 730 meet the full coverage criteria for the first time, up from 2,849. Six have blank source ingredient lines, which remain blank.
+
+Recipe details show localized introductions when available. The same recipe and ingredient IDs serve both languages. The catalogue retains 3,631 canonical ingredients and 237 visual classes. Full translation is on hold. Future fixes and translations will follow user needs.
+
+[Patch notes and rollback](docs/recovery/COOKWHAT_1_4_4_PATCH.md) · [Roadmap](ROADMAP.md)
+
 ## 1.4.3 maintenance release — 27 December 2026
 
 The maintainer confirmed the production cutover and real-account acceptance. The public health endpoint returned `{"status":"ok"}` and the public application loaded after cutover. The release integrates RC2 Web/catalogue fixes and the RC3 Vision dependency upgrade; the [release source](https://github.com/Hyatin/CookWhat/tree/release/1.4.3) is preserved at `03e57cc`.
@@ -48,7 +56,6 @@ The 1.4.1 hotfix enables full-catalogue guest and signed-in recommendations, cui
 - Froze 23,343 ingredient-mapped candidates and imported 23,340 after deduplication, preserving all 2,855 original recipes, IDs, account data and 2,835 existing Qwen outputs.
 - Expanded the ingredient ontology from 1,181 to 3,631 entities with stable identities and localized names; preserved all 237 vision classes.
 - Added category illustrations for recipes without source photos, and retained source links when available. Unknown quantities, cooking times and cuisines are not invented.
-- Next priority: Chinese–English recipe translation using MiMo once the quota renews in January 2027, subject to availability; no further catalogue expansion is scheduled.
 
 ## 1.3.10 maintenance release — 18 December 2026
 
@@ -139,7 +146,7 @@ The deployed inference path does not require a cloud vision-language model per r
 
 ## Project status
 
-Phase II was deployed on 19 December 2026 after the first vision phase and the 18 December account maintenance release. Production remains online on the Raspberry Pi 5. After the 1.4.3 maintenance release the catalogue is frozen at 26,156 active recipes (26,198 total records); the next planned work is bilingual translation in January 2027 when the MiMo quota renews, with targeted fixes driven by real use. Continuous training and expansion remain paused. See the [public project showcase](https://hyatin.com/projects/cookwhat) for screenshots, bilingual presentation and the development timeline.
+Phase II was deployed on 19 December 2026 after the first vision phase and the 18 December account maintenance release. Production remains online on the Raspberry Pi 5. Maintenance now focuses on reported issues. See the [public project showcase](https://hyatin.com/projects/cookwhat) for screenshots, bilingual presentation and the development timeline.
 
 ## Code and data availability
 

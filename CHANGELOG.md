@@ -1,5 +1,11 @@
 # Project milestones
 
+## 1.4.4 · 1 January 2027
+
+- Added localized recipe introductions with legacy database support. Preserved recipe IDs and the 237-class vision model.
+- Accepted translations for 736 recipes. Full bilingual coverage across active variants rose from 2,849 to 3,579 of 26,156 (+730). Six records retain blank ingredient lines from the source.
+- Maintainer-reported candidate checks passed with 80 tests passing and two skipped. Bulk translation paused. See the [maintenance patch](docs/recovery/COOKWHAT_1_4_4_PATCH.md).
+
 ## 1.4.3 · 27 December 2026
 
 Maintainer-confirmed production release: RC2 Web and data corrections plus RC3 Vision security/compatibility work.
